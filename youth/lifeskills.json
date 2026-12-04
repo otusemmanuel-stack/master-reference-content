@@ -1,0 +1,487 @@
+{
+ "v": 1,
+ "groups": [
+  {
+   "id": "money",
+   "icon": "💰",
+   "en": {
+    "t": "Money",
+    "d": "Budget, tithing, saving, giving"
+   },
+   "fr": {
+    "t": "Argent",
+    "d": "Budget, dîme, épargne, don"
+   }
+  },
+  {
+   "id": "study",
+   "icon": "📚",
+   "en": {
+    "t": "Study",
+    "d": "Focus, notes, tests, questions"
+   },
+   "fr": {
+    "t": "Études",
+    "d": "Concentration, notes, examens, questions"
+   }
+  },
+  {
+   "id": "time",
+   "icon": "🕐",
+   "en": {
+    "t": "Time",
+    "d": "Sleep, planning, balance, phone"
+   },
+   "fr": {
+    "t": "Temps",
+    "d": "Sommeil, planification, équilibre, téléphone"
+   }
+  },
+  {
+   "id": "talking",
+   "icon": "💬",
+   "en": {
+    "t": "Talking",
+    "d": "Listening, sorry, speaking up"
+   },
+   "fr": {
+    "t": "Parler",
+    "d": "Écouter, pardon, s’exprimer"
+   }
+  },
+  {
+   "id": "friends",
+   "icon": "🤝",
+   "en": {
+    "t": "Friends and service",
+    "d": "Kindness, including, teamwork"
+   },
+   "fr": {
+    "t": "Amis et service",
+    "d": "Bonté, inclure, travail d’équipe"
+   }
+  },
+  {
+   "id": "home",
+   "icon": "🥣",
+   "en": {
+    "t": "Home",
+    "d": "Cooking, tidying, health, helping"
+   },
+   "fr": {
+    "t": "Maison",
+    "d": "Cuisine, rangement, santé, aider"
+   }
+  }
+ ],
+ "items": [
+  {
+   "n": 1,
+   "g": "money",
+   "ref": "Luke 14:28",
+   "en": {
+    "t": "Make Your First Budget",
+    "l": "A budget is a plan for your money before you spend it. It tells each coin where to go, so money does not just disappear.",
+    "y": "Next time you receive money, set aside tithing first, then savings, then plan what is left.",
+    "th": "What is one thing you would like to save for?"
+   },
+   "fr": {
+    "t": "Fais ton premier budget",
+    "l": "Un budget est un plan pour ton argent avant de le dépenser. Il dit à chaque pièce où aller, pour que l’argent ne disparaisse pas.",
+    "y": "La prochaine fois que tu reçois de l’argent, mets de côté la dîme d’abord, puis l’épargne, puis planifie le reste.",
+    "th": "Pour quoi aimerais-tu économiser ?"
+   }
+  },
+  {
+   "n": 2,
+   "g": "money",
+   "ref": "Malachi 3:10",
+   "en": {
+    "t": "Put God First With Tithing",
+    "l": "Tithing is one tenth of what you receive. It teaches trust, because you give first and believe God will bless you. It is not a payment. It is faith.",
+    "y": "Take one tenth from the next money you receive and set it aside for tithing before you spend anything.",
+    "th": "What does giving first teach you about trust?"
+   },
+   "fr": {
+    "t": "Mets Dieu en premier avec la dîme",
+    "l": "La dîme est un dixième de ce que tu reçois. Elle enseigne la confiance, car tu donnes d’abord et tu crois que Dieu te bénira. Ce n’est pas un paiement. C’est de la foi.",
+    "y": "Prends un dixième du prochain argent que tu reçois et mets-le de côté pour la dîme avant de dépenser quoi que ce soit.",
+    "th": "Qu’est-ce que donner en premier t’apprend sur la confiance ?"
+   }
+  },
+  {
+   "n": 3,
+   "g": "money",
+   "ref": "Proverbs 21:20",
+   "en": {
+    "t": "Save a Little Each Time",
+    "l": "Wise people store up for later. Small amounts add up. Saving is easier when you do it first, right after you receive money, not with what is left.",
+    "y": "Choose a small amount to save each time you receive money, and put it in a safe place.",
+    "th": "What could a small habit of saving give you in a year?"
+   },
+   "fr": {
+    "t": "Épargne un peu à chaque fois",
+    "l": "Les sages mettent de côté pour plus tard. Les petites sommes s’additionnent. Épargner est plus facile quand tu le fais en premier, juste après avoir reçu l’argent, et pas avec ce qui reste.",
+    "y": "Choisis une petite somme à épargner chaque fois que tu reçois de l’argent et mets-la en lieu sûr.",
+    "th": "Que pourrait t’apporter une petite habitude d’épargne en un an ?"
+   }
+  },
+  {
+   "n": 4,
+   "g": "money",
+   "ref": "Mosiah 4:26",
+   "en": {
+    "t": "Give and Share",
+    "l": "Giving to those in need is part of following Jesus Christ. It does not need to be big. A small gift given with love matters, and it keeps your heart soft.",
+    "y": "Give something small this week: a gift, your time, or a meal to someone who needs it.",
+    "th": "Who could use your help right now?"
+   },
+   "fr": {
+    "t": "Donne et partage",
+    "l": "Donner à ceux qui sont dans le besoin fait partie de suivre Jésus-Christ. Pas besoin que ce soit grand. Un petit don fait avec amour compte, et il garde ton cœur tendre.",
+    "y": "Donne quelque chose de petit cette semaine : un cadeau, ton temps ou un repas à quelqu’un qui en a besoin.",
+    "th": "Qui pourrait avoir besoin de ton aide en ce moment ?"
+   }
+  },
+  {
+   "n": 5,
+   "g": "study",
+   "ref": "Doctrine and Covenants 88:118",
+   "en": {
+    "t": "Focus for 25 Minutes",
+    "l": "Seeking learning takes real attention. A good way to focus is to work for 25 minutes, then rest for five. Put your phone out of reach. A short, focused effort beats a long, distracted one.",
+    "y": "Set a timer for 25 minutes and study with your phone in another room. Then take a five minute break.",
+    "th": "What usually pulls your attention away?"
+   },
+   "fr": {
+    "t": "Concentre-toi pendant 25 minutes",
+    "l": "Chercher à apprendre demande une vraie attention. Une bonne méthode : travaille 25 minutes, puis repose-toi cinq minutes. Mets ton téléphone hors de portée. Un effort court et concentré vaut mieux qu’un long effort distrait.",
+    "y": "Règle un minuteur sur 25 minutes et étudie avec ton téléphone dans une autre pièce. Puis fais une pause de cinq minutes.",
+    "th": "Qu’est-ce qui détourne le plus souvent ton attention ?"
+   }
+  },
+  {
+   "n": 6,
+   "g": "study",
+   "ref": "Proverbs 4:7",
+   "en": {
+    "t": "Take Notes You Can Use",
+    "l": "Understanding matters more than copying. Write short notes in your own words. Add one question you still have. When you can say it simply, you understand it.",
+    "y": "After your next lesson, write five lines in your own words and one question.",
+    "th": "What did you understand best today?"
+   },
+   "fr": {
+    "t": "Prends des notes utiles",
+    "l": "Comprendre compte plus que copier. Écris de courtes notes avec tes propres mots. Ajoute une question qui te reste. Quand tu peux le dire simplement, tu as compris.",
+    "y": "Après ton prochain cours, écris cinq lignes avec tes mots et une question.",
+    "th": "Qu’as-tu le mieux compris aujourd’hui ?"
+   }
+  },
+  {
+   "n": 7,
+   "g": "study",
+   "ref": "Proverbs 14:23",
+   "en": {
+    "t": "Prepare for a Test",
+    "l": "Hard work brings profit. Start a few days early. Study a little each day, test yourself with questions, and sleep well the night before. Cramming at the last minute is stressful and does not last.",
+    "y": "Plan three short study times before your next test, and write them on your calendar.",
+    "th": "When do you study best, morning or evening?"
+   },
+   "fr": {
+    "t": "Prépare un examen",
+    "l": "Le travail apporte du profit. Commence quelques jours à l’avance. Étudie un peu chaque jour, teste-toi avec des questions et dors bien la veille. Réviser à la dernière minute est stressant et ne reste pas.",
+    "y": "Prévois trois courtes séances d’étude avant ton prochain examen et note-les dans ton agenda.",
+    "th": "À quel moment étudies-tu le mieux, le matin ou le soir ?"
+   }
+  },
+  {
+   "n": 8,
+   "g": "study",
+   "ref": "James 1:5",
+   "en": {
+    "t": "When You Do Not Understand",
+    "l": "Not understanding is normal. Ask God for wisdom, then ask a teacher or a friend. Say exactly which part is hard. Asking early saves time and shows you care.",
+    "y": "Pick one thing you do not understand and ask someone about it this week.",
+    "th": "What stops you from asking questions?"
+   },
+   "fr": {
+    "t": "Quand tu ne comprends pas",
+    "l": "Ne pas comprendre est normal. Demande la sagesse à Dieu, puis demande à un enseignant ou à un ami. Dis exactement quelle partie est difficile. Demander tôt fait gagner du temps et montre que tu t’investis.",
+    "y": "Choisis une chose que tu ne comprends pas et pose la question à quelqu’un cette semaine.",
+    "th": "Qu’est-ce qui t’empêche de poser des questions ?"
+   }
+  },
+  {
+   "n": 9,
+   "g": "time",
+   "ref": "Doctrine and Covenants 88:124",
+   "en": {
+    "t": "Sleep Well",
+    "l": "Your body and mind need rest to learn and feel steady. A regular bedtime helps most. Turning off screens 30 minutes before bed helps you fall asleep faster.",
+    "y": "Choose a bedtime, write it down, and put your phone away 30 minutes before it.",
+    "th": "How do you feel after a good night of sleep?"
+   },
+   "fr": {
+    "t": "Dors bien",
+    "l": "Ton corps et ton esprit ont besoin de repos pour apprendre et rester stables. Une heure de coucher régulière aide le plus. Éteindre les écrans 30 minutes avant le coucher t’aide à t’endormir plus vite.",
+    "y": "Choisis une heure de coucher, écris-la et range ton téléphone 30 minutes avant.",
+    "th": "Comment te sens-tu après une bonne nuit de sommeil ?"
+   }
+  },
+  {
+   "n": 10,
+   "g": "time",
+   "ref": "Ecclesiastes 3:1",
+   "en": {
+    "t": "Plan Your Day",
+    "l": "There is a time for everything. Write down the two or three most important things for today. Do the most important one first. A simple plan makes the day feel lighter.",
+    "y": "Tonight, write three things you want to do tomorrow, and do the first one early.",
+    "th": "What matters most to you this week?"
+   },
+   "fr": {
+    "t": "Planifie ta journée",
+    "l": "Il y a un temps pour tout. Écris les deux ou trois choses les plus importantes pour aujourd’hui. Fais la plus importante en premier. Un plan simple allège la journée.",
+    "y": "Ce soir, écris trois choses que tu veux faire demain et fais la première tôt.",
+    "th": "Qu’est-ce qui compte le plus pour toi cette semaine ?"
+   }
+  },
+  {
+   "n": 11,
+   "g": "time",
+   "ref": "Mosiah 4:27",
+   "en": {
+    "t": "Balance Your Time",
+    "l": "You do not have to run faster than you have strength. Rest is part of good work. Make room for school, family, service, friends and quiet time, and do not try to do everything at once.",
+    "y": "Look at your week. Choose one thing to let go of, so you have room for what matters.",
+    "th": "What is one thing you could say no to?"
+   },
+   "fr": {
+    "t": "Équilibre ton temps",
+    "l": "Tu n’as pas à courir plus vite que tu n’en as la force. Le repos fait partie d’un bon travail. Fais de la place pour l’école, la famille, le service, les amis et le calme, et n’essaie pas de tout faire à la fois.",
+    "y": "Regarde ta semaine. Choisis une chose à laisser tomber, pour avoir de la place pour ce qui compte.",
+    "th": "À quelle chose pourrais-tu dire non ?"
+   }
+  },
+  {
+   "n": 12,
+   "g": "time",
+   "ref": "Psalm 90:12",
+   "en": {
+    "t": "Use Your Phone, Do Not Let It Use You",
+    "l": "Number your days. Time with your phone passes quickly. Decide when you will use it and when you will not, so it serves you and does not run your day.",
+    "y": "Choose one phone-free hour today and do something real, like walking, reading or talking.",
+    "th": "How would you like to spend that hour?"
+   },
+   "fr": {
+    "t": "Utilise ton téléphone, ne le laisse pas t’utiliser",
+    "l": "Compte tes jours. Le temps passé sur ton téléphone file vite. Décide quand tu l’utilises et quand tu ne l’utilises pas, pour qu’il te serve sans diriger ta journée.",
+    "y": "Choisis une heure sans téléphone aujourd’hui et fais quelque chose de réel, comme marcher, lire ou parler.",
+    "th": "Comment aimerais-tu passer cette heure ?"
+   }
+  },
+  {
+   "n": 13,
+   "g": "talking",
+   "ref": "James 1:19",
+   "en": {
+    "t": "Listen First",
+    "l": "Be quick to hear and slow to speak. Listening shows love. Let the other person finish. Ask one question to understand before you answer.",
+    "y": "In your next conversation, listen without interrupting and ask one question.",
+    "th": "Who feels truly heard by you?"
+   },
+   "fr": {
+    "t": "Écoute d’abord",
+    "l": "Sois prompt à écouter et lent à parler. Écouter montre de l’amour. Laisse l’autre finir. Pose une question pour comprendre avant de répondre.",
+    "y": "Dans ta prochaine conversation, écoute sans interrompre et pose une question.",
+    "th": "Qui se sent vraiment écouté par toi ?"
+   }
+  },
+  {
+   "n": 14,
+   "g": "talking",
+   "ref": "Proverbs 28:13",
+   "en": {
+    "t": "Say Sorry Well",
+    "l": "A good apology is short and honest. Say what you did, say you are sorry, and say how you will do better. Do not add “but.” Giving others a chance to forgive builds trust.",
+    "y": "Think of someone you hurt. Write or say a short apology with no excuses.",
+    "th": "How does it feel when someone says a real sorry?"
+   },
+   "fr": {
+    "t": "Dis pardon correctement",
+    "l": "Un bon pardon est court et honnête. Dis ce que tu as fait, dis que tu es désolé et dis comment tu feras mieux. N’ajoute pas « mais ». Donner aux autres la chance de pardonner construit la confiance.",
+    "y": "Pense à quelqu’un que tu as blessé. Écris ou dis des excuses courtes, sans prétexte.",
+    "th": "Que ressens-tu quand quelqu’un dit un vrai pardon ?"
+   }
+  },
+  {
+   "n": 15,
+   "g": "talking",
+   "ref": "Ephesians 4:15",
+   "en": {
+    "t": "Speak Up Kindly",
+    "l": "You can tell the truth and stay kind. Start with how you feel, not with blame. Say it calmly, and choose a good time. Kind words are heard more clearly.",
+    "y": "Practice one sentence that starts with “I feel” about something that bothers you.",
+    "th": "What do you need to say that you have been holding in?"
+   },
+   "fr": {
+    "t": "Exprime-toi avec bonté",
+    "l": "Tu peux dire la vérité en restant bienveillant. Commence par ce que tu ressens, pas par un reproche. Dis-le calmement et choisis un bon moment. Des mots gentils sont mieux entendus.",
+    "y": "Entraîne-toi à dire une phrase qui commence par « Je ressens » sur quelque chose qui te dérange.",
+    "th": "Que dois-tu dire que tu gardes pour toi ?"
+   }
+  },
+  {
+   "n": 16,
+   "g": "talking",
+   "ref": "Proverbs 15:1",
+   "en": {
+    "t": "Handle a Disagreement",
+    "l": "A gentle answer turns away anger. When you disagree, lower your voice, listen, and look for what you both want. You can disagree and still respect each other.",
+    "y": "Next time you disagree, repeat what the other person said before you answer.",
+    "th": "What helps you stay calm when you are upset?"
+   },
+   "fr": {
+    "t": "Gère un désaccord",
+    "l": "Une réponse douce calme la colère. Quand tu n’es pas d’accord, baisse la voix, écoute et cherche ce que vous voulez tous les deux. Tu peux être en désaccord tout en te respectant.",
+    "y": "La prochaine fois que tu n’es pas d’accord, répète ce que l’autre a dit avant de répondre.",
+    "th": "Qu’est-ce qui t’aide à rester calme quand tu es contrarié ?"
+   }
+  },
+  {
+   "n": 17,
+   "g": "friends",
+   "ref": "Proverbs 17:17",
+   "en": {
+    "t": "Be a Good Friend",
+    "l": "A friend loves at all times. Good friends show up, listen, keep secrets and tell the truth kindly. You do not need many friends. A few real ones matter most.",
+    "y": "Send a kind message to a friend you have not talked to in a while.",
+    "th": "What makes someone a good friend to you?"
+   },
+   "fr": {
+    "t": "Sois un bon ami",
+    "l": "Un ami aime en tout temps. Les bons amis sont présents, écoutent, gardent les secrets et disent la vérité avec bonté. Tu n’as pas besoin de beaucoup d’amis. Quelques vrais amis comptent le plus.",
+    "y": "Envoie un message gentil à un ami à qui tu n’as pas parlé depuis un moment.",
+    "th": "Qu’est-ce qui fait de quelqu’un un bon ami pour toi ?"
+   }
+  },
+  {
+   "n": 18,
+   "g": "friends",
+   "ref": "Matthew 25:40",
+   "en": {
+    "t": "Include the One Left Out",
+    "l": "Jesus Christ taught that what you do for the least of these, you do for Him. Notice who sits alone. A simple hello or an invitation can change someone’s whole day.",
+    "y": "Invite someone who is often alone to sit with you or join your group.",
+    "th": "Who might feel left out around you?"
+   },
+   "fr": {
+    "t": "Inclus celui qu’on laisse de côté",
+    "l": "Jésus-Christ a enseigné que ce que tu fais au plus petit, tu le fais pour lui. Remarque qui est seul. Un simple bonjour ou une invitation peut changer toute la journée de quelqu’un.",
+    "y": "Invite quelqu’un qui est souvent seul à s’asseoir avec toi ou à rejoindre ton groupe.",
+    "th": "Qui pourrait se sentir exclu autour de toi ?"
+   }
+  },
+  {
+   "n": 19,
+   "g": "friends",
+   "ref": "Mosiah 2:17",
+   "en": {
+    "t": "Serve Without Being Asked",
+    "l": "When you serve others, you serve God. Look around for a need, then meet it quietly. Service does not have to be big. It only has to be real.",
+    "y": "Do one helpful thing today that no one asked you to do, and do not tell anyone.",
+    "th": "How did it feel to serve quietly?"
+   },
+   "fr": {
+    "t": "Sers sans qu’on te le demande",
+    "l": "Quand tu sers les autres, tu sers Dieu. Cherche autour de toi un besoin, puis comble-le discrètement. Le service n’a pas à être grand. Il doit seulement être réel.",
+    "y": "Fais aujourd’hui une chose utile que personne ne t’a demandée, et n’en parle à personne.",
+    "th": "Qu’as-tu ressenti en servant discrètement ?"
+   }
+  },
+  {
+   "n": 20,
+   "g": "friends",
+   "ref": "1 Corinthians 12:21",
+   "en": {
+    "t": "Work in a Team",
+    "l": "Every person has something to give, and a team needs all of them. Listen to others’ ideas, share the work fairly, and celebrate each other’s part. Good teams are built on respect.",
+    "y": "In your next group task, ask one quiet person what they think.",
+    "th": "What strength do you bring to a team?"
+   },
+   "fr": {
+    "t": "Travaille en équipe",
+    "l": "Chaque personne a quelque chose à donner, et une équipe a besoin de tous. Écoute les idées des autres, partage le travail équitablement et célèbre la part de chacun. Les bonnes équipes reposent sur le respect.",
+    "y": "Dans ton prochain travail de groupe, demande à une personne discrète ce qu’elle en pense.",
+    "th": "Quelle force apportes-tu à une équipe ?"
+   }
+  },
+  {
+   "n": 21,
+   "g": "home",
+   "ref": "Proverbs 24:3",
+   "en": {
+    "t": "Cook One Simple Meal",
+    "l": "Through wisdom a house is built. Learning to cook one simple meal is a gift to yourself and your family. Start with something easy, wash your hands, and clean as you go.",
+    "y": "Cook one simple meal with an adult this week and write down what you learned.",
+    "th": "Which dish would you like to learn first?"
+   },
+   "fr": {
+    "t": "Prépare un repas simple",
+    "l": "C’est par la sagesse qu’une maison se bâtit. Apprendre à préparer un repas simple est un cadeau pour toi et ta famille. Commence par quelque chose de facile, lave-toi les mains et nettoie au fur et à mesure.",
+    "y": "Prépare un repas simple avec un adulte cette semaine et note ce que tu as appris.",
+    "th": "Quel plat aimerais-tu apprendre en premier ?"
+   }
+  },
+  {
+   "n": 22,
+   "g": "home",
+   "ref": "1 Corinthians 14:40",
+   "en": {
+    "t": "Keep Your Space Tidy",
+    "l": "Let all things be done decently and in order. A tidy space helps a clear mind. Spend ten minutes putting things where they belong, and you will find them again quickly.",
+    "y": "Set a timer for ten minutes and tidy one corner of your room.",
+    "th": "How does a tidy space change your mood?"
+   },
+   "fr": {
+    "t": "Garde ton espace rangé",
+    "l": "Que tout se fasse avec bienséance et avec ordre. Un espace rangé aide à avoir l’esprit clair. Passe dix minutes à remettre les choses à leur place, et tu les retrouveras vite.",
+    "y": "Règle un minuteur sur dix minutes et range un coin de ta chambre.",
+    "th": "Comment un espace rangé change-t-il ton humeur ?"
+   }
+  },
+  {
+   "n": 23,
+   "g": "home",
+   "ref": "3 John 1:2",
+   "en": {
+    "t": "Care for Your Health",
+    "l": "Your body is a gift. Drink water, move every day, eat simple food and sleep enough. Small habits kept for a long time matter more than big plans that stop.",
+    "y": "Choose one health habit, such as a daily walk, and do it every day this week.",
+    "th": "Which habit would help you most?"
+   },
+   "fr": {
+    "t": "Prends soin de ta santé",
+    "l": "Ton corps est un don. Bois de l’eau, bouge chaque jour, mange simplement et dors assez. De petites habitudes gardées longtemps comptent plus que de grands projets qui s’arrêtent.",
+    "y": "Choisis une habitude de santé, comme une marche quotidienne, et pratique-la chaque jour cette semaine.",
+    "th": "Quelle habitude t’aiderait le plus ?"
+   }
+  },
+  {
+   "n": 24,
+   "g": "home",
+   "ref": "Colossians 3:23",
+   "en": {
+    "t": "Help at Home With a Good Heart",
+    "l": "Whatever you do, do it heartily. Helping at home builds love and teaches responsibility. Do your part before you are asked, and do it with a smile.",
+    "y": "Choose one chore to do each day this week without being reminded.",
+    "th": "How does your family feel when you help?"
+   },
+   "fr": {
+    "t": "Aide à la maison de bon cœur",
+    "l": "Quoi que tu fasses, fais-le de bon cœur. Aider à la maison construit l’amour et enseigne la responsabilité. Fais ta part avant qu’on te le demande, et avec le sourire.",
+    "y": "Choisis une tâche à faire chaque jour cette semaine sans qu’on te le rappelle.",
+    "th": "Que ressent ta famille quand tu aides ?"
+   }
+  }
+ ]
+}
