@@ -1,0 +1,14 @@
+Yoruba Bible text used in Master Reference
+
+Title: Biblica Open Yoruba Contemporary Bible (Bíbélì Mímọ́ ní Èdè Yorùbá Òde-Òní)
+Copyright (c) 2009, 2017 Biblica, Inc.
+Source: https://ebible.org/yor/ and https://open.bible
+License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes made: the text was converted into a JSON file (book, chapter, verse) so it can be
+read in the app. The wording was not changed. The Biblica(R) trademark is not used on this copy.
+
+The original work by Biblica, Inc. is available for free at www.biblica.com and open.bible.
+
+This copy is shared under the same license (CC BY-SA 4.0).
