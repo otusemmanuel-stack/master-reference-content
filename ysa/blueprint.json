@@ -1,0 +1,189 @@
+{
+ "areas": [
+  {
+   "id": "faith",
+   "emoji": "🕊",
+   "ref": "2 Nephi 32:3",
+   "en": {
+    "title": "Faith",
+    "goalHint": "Read scripture every day",
+    "ideas": [
+     "Read scripture every day",
+     "Pray morning and night",
+     "Go to the temple each month",
+     "Plan my Sabbath each week"
+    ],
+    "steps": [
+     "Choose a time, such as after morning prayer",
+     "Read for ten minutes a day for one month",
+     "Write one thing I learned each week"
+    ],
+    "why": "I want to feel closer to God."
+   },
+   "fr": {
+    "title": "Foi",
+    "goalHint": "Lire les Écritures chaque jour",
+    "ideas": [
+     "Lire les Écritures chaque jour",
+     "Prier matin et soir",
+     "Aller au temple chaque mois",
+     "Préparer mon sabbat chaque semaine"
+    ],
+    "steps": [
+     "Choisir un moment, par exemple après la prière du matin",
+     "Lire dix minutes par jour pendant un mois",
+     "Écrire chaque semaine une chose apprise"
+    ],
+    "why": "Je veux me sentir plus proche de Dieu."
+   }
+  },
+  {
+   "id": "work",
+   "emoji": "🎓",
+   "ref": "Doctrine and Covenants 88:118",
+   "en": {
+    "title": "Work or school",
+    "goalHint": "Finish my degree",
+    "ideas": [
+     "Start BYU–Pathway",
+     "Finish my degree",
+     "Find a steady job",
+     "Learn one new skill"
+    ],
+    "steps": [
+     "Write down my next step and its date",
+     "Finish one lesson or application each week",
+     "Ask someone who has done it for advice"
+    ],
+    "why": "I want to support myself and serve others."
+   },
+   "fr": {
+    "title": "Travail ou études",
+    "goalHint": "Terminer mon diplôme",
+    "ideas": [
+     "Commencer BYU–Pathway",
+     "Terminer mon diplôme",
+     "Trouver un emploi stable",
+     "Apprendre une nouvelle compétence"
+    ],
+    "steps": [
+     "Écrire ma prochaine étape et sa date",
+     "Terminer une leçon ou une candidature par semaine",
+     "Demander conseil à quelqu’un qui l’a fait"
+    ],
+    "why": "Je veux subvenir à mes besoins et servir les autres."
+   }
+  },
+  {
+   "id": "money",
+   "emoji": "💰",
+   "ref": "Malachi 3:10",
+   "en": {
+    "title": "Money",
+    "goalHint": "Save three months of needs",
+    "ideas": [
+     "Pay tithing first each month",
+     "Save three months of needs",
+     "Pay off one debt",
+     "Keep a monthly budget"
+    ],
+    "steps": [
+     "Write down what I earn and spend this month",
+     "Set savings aside on payday",
+     "Review my budget on the first of each month"
+    ],
+    "why": "I want peace, not worry, about money."
+   },
+   "fr": {
+    "title": "Argent",
+    "goalHint": "Épargner trois mois de besoins",
+    "ideas": [
+     "Payer la dîme en premier chaque mois",
+     "Épargner trois mois de besoins",
+     "Rembourser une dette",
+     "Tenir un budget mensuel"
+    ],
+    "steps": [
+     "Noter ce que je gagne et ce que je dépense ce mois-ci",
+     "Mettre de côté mon épargne le jour de la paie",
+     "Revoir mon budget le premier de chaque mois"
+    ],
+    "why": "Je veux la paix, pas l’inquiétude, au sujet de l’argent."
+   }
+  },
+  {
+   "id": "love",
+   "emoji": "💞",
+   "ref": "Ephesians 4:32",
+   "en": {
+    "title": "Love and family",
+    "goalHint": "Call my parents each week",
+    "ideas": [
+     "Call my parents each week",
+     "Spend a day with family each month",
+     "Write to a grandparent",
+     "Serve someone at home each week"
+    ],
+    "steps": [
+     "Pick a day and time to call",
+     "Ask about their week and listen",
+     "Tell them one thing I am thankful for"
+    ],
+    "why": "I want strong bonds with the people I love."
+   },
+   "fr": {
+    "title": "Amour et famille",
+    "goalHint": "Appeler mes parents chaque semaine",
+    "ideas": [
+     "Appeler mes parents chaque semaine",
+     "Passer une journée en famille chaque mois",
+     "Écrire à un grand-parent",
+     "Rendre service à la maison chaque semaine"
+    ],
+    "steps": [
+     "Choisir un jour et une heure pour appeler",
+     "Demander comment s’est passée leur semaine et écouter",
+     "Leur dire une chose pour laquelle je suis reconnaissant(e)"
+    ],
+    "why": "Je veux des liens solides avec ceux que j’aime."
+   }
+  },
+  {
+   "id": "health",
+   "emoji": "🌱",
+   "ref": "Doctrine and Covenants 89:18-20",
+   "en": {
+    "title": "Health",
+    "goalHint": "Walk three times a week",
+    "ideas": [
+     "Walk three times a week",
+     "Sleep seven to eight hours",
+     "Eat regular meals",
+     "Talk to someone when I feel low"
+    ],
+    "steps": [
+     "Choose days and times that fit my week",
+     "Start with ten minutes",
+     "Tell a friend so they can ask how it went"
+    ],
+    "why": "I want the energy to do what matters."
+   },
+   "fr": {
+    "title": "Santé",
+    "goalHint": "Marcher trois fois par semaine",
+    "ideas": [
+     "Marcher trois fois par semaine",
+     "Dormir sept à huit heures",
+     "Manger à heures régulières",
+     "Parler à quelqu’un quand je me sens mal"
+    ],
+    "steps": [
+     "Choisir des jours et des heures qui conviennent à ma semaine",
+     "Commencer par dix minutes",
+     "En parler à un ami pour qu’il me demande comment ça va"
+    ],
+    "why": "Je veux l’énergie de faire ce qui compte."
+   }
+  }
+ ]
+}
