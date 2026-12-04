@@ -1,0 +1,323 @@
+{
+ "v": 1,
+ "areas": [
+  {
+   "id": "spiritual",
+   "icon": "🙏",
+   "en": {
+    "t": "Spiritual"
+   },
+   "fr": {
+    "t": "Spirituel"
+   }
+  },
+  {
+   "id": "gospel",
+   "icon": "📖",
+   "en": {
+    "t": "Gospel knowledge"
+   },
+   "fr": {
+    "t": "Connaissance de l’Évangile"
+   }
+  },
+  {
+   "id": "life",
+   "icon": "🧺",
+   "en": {
+    "t": "Daily life skills"
+   },
+   "fr": {
+    "t": "Compétences de vie"
+   }
+  },
+  {
+   "id": "talking",
+   "icon": "💬",
+   "en": {
+    "t": "Talking with people"
+   },
+   "fr": {
+    "t": "Parler avec les gens"
+   }
+  },
+  {
+   "id": "family",
+   "icon": "🏠",
+   "en": {
+    "t": "Family and leaders"
+   },
+   "fr": {
+    "t": "Famille et dirigeants"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "sp1",
+   "a": "spiritual",
+   "link": "",
+   "en": "Pray morning and evening for two weeks in a row",
+   "fr": "Prier matin et soir pendant deux semaines de suite"
+  },
+  {
+   "id": "sp2",
+   "a": "spiritual",
+   "link": "",
+   "en": "Read the Book of Mormon a little each day for a month",
+   "fr": "Lire un peu le Livre de Mormon chaque jour pendant un mois"
+  },
+  {
+   "id": "sp3",
+   "a": "spiritual",
+   "link": "",
+   "en": "Write down one thing the Holy Ghost taught you this week",
+   "fr": "Écrire une chose que le Saint-Esprit t’a enseignée cette semaine"
+  },
+  {
+   "id": "sp4",
+   "a": "spiritual",
+   "link": "",
+   "en": "Fast and pray about something important to you",
+   "fr": "Jeûner et prier au sujet de quelque chose d’important pour toi"
+  },
+  {
+   "id": "sp5",
+   "a": "spiritual",
+   "link": "",
+   "en": "Take the sacrament thoughtfully every week for a month",
+   "fr": "Prendre la Sainte-Cène avec réflexion chaque semaine pendant un mois"
+  },
+  {
+   "id": "sp6",
+   "a": "spiritual",
+   "link": "",
+   "en": "Serve someone in your ward or branch",
+   "fr": "Servir quelqu’un dans ta paroisse ou ta branche"
+  },
+  {
+   "id": "sp7",
+   "a": "spiritual",
+   "link": "",
+   "en": "Share a scripture you love with someone",
+   "fr": "Partager avec quelqu’un une Écriture que tu aimes"
+  },
+  {
+   "id": "sp8",
+   "a": "spiritual",
+   "link": "",
+   "en": "Spend ten quiet minutes pondering the Savior’s life",
+   "fr": "Passer dix minutes calmes à méditer sur la vie du Sauveur"
+  },
+  {
+   "id": "go1",
+   "a": "gospel",
+   "link": "",
+   "en": "Explain prayer in your own words, in two minutes",
+   "fr": "Expliquer la prière avec tes propres mots, en deux minutes"
+  },
+  {
+   "id": "go2",
+   "a": "gospel",
+   "link": "",
+   "en": "Explain faith in Jesus Christ in your own words",
+   "fr": "Expliquer la foi en Jésus-Christ avec tes propres mots"
+  },
+  {
+   "id": "go3",
+   "a": "gospel",
+   "link": "",
+   "en": "Tell the story of the First Vision as if to a friend",
+   "fr": "Raconter la Première Vision comme à un ami"
+  },
+  {
+   "id": "go4",
+   "a": "gospel",
+   "link": "mastery",
+   "en": "Learn three Scripture Mastery verses by heart",
+   "fr": "Apprendre trois versets de Maîtrise des Écritures par cœur"
+  },
+  {
+   "id": "go5",
+   "a": "gospel",
+   "link": "",
+   "en": "Explain why the Book of Mormon matters to you",
+   "fr": "Expliquer pourquoi le Livre de Mormon compte pour toi"
+  },
+  {
+   "id": "go6",
+   "a": "gospel",
+   "link": "",
+   "en": "Read about the Atonement of Jesus Christ and write what it means to you",
+   "fr": "Lire sur l’expiation de Jésus-Christ et écrire ce qu’elle représente pour toi"
+  },
+  {
+   "id": "go7",
+   "a": "gospel",
+   "link": "",
+   "en": "Explain repentance as a fresh start",
+   "fr": "Expliquer la repentance comme un nouveau départ"
+  },
+  {
+   "id": "go8",
+   "a": "gospel",
+   "link": "",
+   "en": "Write your testimony in your own words, for yourself",
+   "fr": "Écrire ton témoignage avec tes propres mots, pour toi"
+  },
+  {
+   "id": "li1",
+   "a": "life",
+   "link": "lifeskills",
+   "en": "Cook three simple meals",
+   "fr": "Préparer trois repas simples"
+  },
+  {
+   "id": "li2",
+   "a": "life",
+   "link": "",
+   "en": "Wash and fold your own clothes",
+   "fr": "Laver et plier tes propres vêtements"
+  },
+  {
+   "id": "li3",
+   "a": "life",
+   "link": "lifeskills",
+   "en": "Make a monthly budget",
+   "fr": "Faire un budget mensuel"
+  },
+  {
+   "id": "li4",
+   "a": "life",
+   "link": "lifeskills",
+   "en": "Keep the same bedtime for two weeks",
+   "fr": "Garder la même heure de coucher pendant deux semaines"
+  },
+  {
+   "id": "li5",
+   "a": "life",
+   "link": "",
+   "en": "Get up on time without being called",
+   "fr": "Te lever à l’heure sans qu’on t’appelle"
+  },
+  {
+   "id": "li6",
+   "a": "life",
+   "link": "",
+   "en": "Keep your room tidy for one week",
+   "fr": "Garder ta chambre rangée pendant une semaine"
+  },
+  {
+   "id": "li7",
+   "a": "life",
+   "link": "",
+   "en": "Learn basic first aid",
+   "fr": "Apprendre les premiers secours de base"
+  },
+  {
+   "id": "li8",
+   "a": "life",
+   "link": "",
+   "en": "Take care of your health every day",
+   "fr": "Prendre soin de ta santé chaque jour"
+  },
+  {
+   "id": "ta1",
+   "a": "talking",
+   "link": "",
+   "en": "Start a friendly conversation with someone you do not know",
+   "fr": "Engager une conversation amicale avec quelqu’un que tu ne connais pas"
+  },
+  {
+   "id": "ta2",
+   "a": "talking",
+   "link": "lifeskills",
+   "en": "Listen for two minutes without interrupting",
+   "fr": "Écouter pendant deux minutes sans interrompre"
+  },
+  {
+   "id": "ta3",
+   "a": "talking",
+   "link": "",
+   "en": "Ask three good questions in a conversation",
+   "fr": "Poser trois bonnes questions dans une conversation"
+  },
+  {
+   "id": "ta4",
+   "a": "talking",
+   "link": "talk",
+   "en": "Give a short talk or lesson at church",
+   "fr": "Donner un court discours ou une leçon à l’église"
+  },
+  {
+   "id": "ta5",
+   "a": "talking",
+   "link": "",
+   "en": "Offer a prayer out loud in a group",
+   "fr": "Offrir une prière à voix haute dans un groupe"
+  },
+  {
+   "id": "ta6",
+   "a": "talking",
+   "link": "",
+   "en": "Invite a friend to a good activity",
+   "fr": "Inviter un ami à une bonne activité"
+  },
+  {
+   "id": "ta7",
+   "a": "talking",
+   "link": "",
+   "en": "Hear “no” kindly and stay friendly",
+   "fr": "Entendre « non » avec bienveillance et rester amical"
+  },
+  {
+   "id": "ta8",
+   "a": "talking",
+   "link": "",
+   "en": "Share a simple testimony in your own words",
+   "fr": "Partager un témoignage simple avec tes propres mots"
+  },
+  {
+   "id": "fa1",
+   "a": "family",
+   "link": "",
+   "en": "Talk with your parents about your goals and serving",
+   "fr": "Parler avec tes parents de tes projets et du service"
+  },
+  {
+   "id": "fa2",
+   "a": "family",
+   "link": "",
+   "en": "Talk with your bishop or branch president about your goals",
+   "fr": "Parler avec ton évêque ou président de branche de tes projets"
+  },
+  {
+   "id": "fa3",
+   "a": "family",
+   "link": "",
+   "en": "Thank a leader or teacher who has helped you",
+   "fr": "Remercier un dirigeant ou un enseignant qui t’a aidé"
+  },
+  {
+   "id": "fa4",
+   "a": "family",
+   "link": "",
+   "en": "Help a younger brother, sister or friend with something",
+   "fr": "Aider un frère, une sœur ou un ami plus jeune pour quelque chose"
+  },
+  {
+   "id": "fa5",
+   "a": "family",
+   "link": "",
+   "en": "Write an encouraging note to a missionary",
+   "fr": "Écrire un mot d’encouragement à un missionnaire"
+  },
+  {
+   "id": "fa6",
+   "a": "family",
+   "link": "",
+   "en": "Ask a returned missionary what they learned",
+   "fr": "Demander à un missionnaire de retour ce qu’il a appris"
+  }
+ ]
+}
