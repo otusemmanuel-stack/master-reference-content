@@ -1,0 +1,215 @@
+{
+ "v": 1,
+ "cards": [
+  {
+   "id": "signs",
+   "section": "healthy",
+   "en": {
+    "title": "Healthy or not?",
+    "ask": "Signs to look for, and signs to watch.",
+    "body": "Healthy signs: they respect your no. You can be yourself. They support your faith and help you keep your covenants. Disagreements stay kind. Family and friends are welcome. You both feel closer to God and to others.\n\nWarning signs: pressure to go further than your standards. Checking your phone or controlling where you go. Jokes or comments that leave you smaller. Pulling you away from family, friends or your ward or branch. Anger you fear, so you change what you say.\n\nA warning sign is not a verdict. It is a reason to pause and talk with someone you trust."
+   },
+   "fr": {
+    "title": "Saine ou non ?",
+    "ask": "Des signes à chercher, et des signes à surveiller.",
+    "body": "Signes sains : la personne respecte ton non. Tu peux être toi-même. Elle soutient ta foi et t’aide à respecter tes alliances. Les désaccords restent bienveillants. La famille et les amis sont les bienvenus. Vous vous sentez tous les deux plus proches de Dieu et des autres.\n\nSignes d’alerte : pression pour aller plus loin que tes normes. Contrôle de ton téléphone ou de tes déplacements. Blagues ou remarques qui te rabaissent. Éloignement de ta famille, de tes amis ou de ta paroisse ou branche. Une colère que tu crains, au point de changer ce que tu dis.\n\nUn signe d’alerte n’est pas un verdict. C’est une raison de faire une pause et d’en parler avec quelqu’un de confiance."
+   },
+   "ref": "1 Corinthians 13:4-5"
+  },
+  {
+   "id": "no",
+   "section": "healthy",
+   "en": {
+    "title": "Saying no with kindness",
+    "ask": "Words you can use, and how to hear no.",
+    "body": "You can say no and still be kind. Be clear and short. Try: \"Thank you for asking. I am not interested in dating, but I wish you well.\" Do not give a false hope, and do not leave someone waiting.\n\nWhen you hear no, say thank you and let it go. A no does not measure your worth. Do not argue, ask again and again, or speak badly of the person to others.\n\nClear words are a kindness to both of you."
+   },
+   "fr": {
+    "title": "Dire non avec bonté",
+    "ask": "Des mots à utiliser, et comment accepter un non.",
+    "body": "Tu peux dire non et rester bienveillant. Sois clair et bref. Essaie : « Merci de me l’avoir proposé. Je ne souhaite pas sortir avec toi, mais je te souhaite le meilleur. » Ne donne pas de faux espoir et ne fais pas attendre la personne.\n\nQuand on te dit non, dis merci et laisse tomber. Un non ne mesure pas ta valeur. Ne discute pas, ne redemande pas sans cesse et ne dis pas de mal de la personne.\n\nDes mots clairs sont une bonté pour vous deux."
+   },
+   "ref": "Ephesians 4:15"
+  },
+  {
+   "id": "disagree",
+   "section": "healthy",
+   "en": {
+    "title": "Disagreeing well",
+    "ask": "How to stay kind when you see it differently.",
+    "body": "Every relationship has disagreements. What matters is how you handle them.\n\nWait until you are calm. Listen first, then say how you feel using \"I\" instead of \"you always\". Do not mock, shout or go silent for days. Say sorry when you are wrong, and forgive when you are asked.\n\nIf the same problem keeps coming back, write it down and talk about it when you are both rested."
+   },
+   "fr": {
+    "title": "Être en désaccord avec respect",
+    "ask": "Rester bienveillant quand on voit les choses autrement.",
+    "body": "Chaque relation connaît des désaccords. Ce qui compte, c’est la façon de les vivre.\n\nAttends d’être calme. Écoute d’abord, puis dis ce que tu ressens avec « je » plutôt que « tu fais toujours ». Ne te moque pas, ne crie pas et ne te tais pas des jours entiers. Dis pardon quand tu as tort, et pardonne quand on te le demande.\n\nSi le même problème revient sans cesse, écris-le et parlez-en quand vous êtes reposés tous les deux."
+   },
+   "ref": "Proverbs 15:1"
+  },
+  {
+   "id": "boundaries",
+   "section": "healthy",
+   "en": {
+    "title": "Respect and boundaries",
+    "ask": "What your standards protect, for both of you.",
+    "body": "Your body is sacred. Your standards, including the law of chastity, protect you and the person you are with. They also protect your ability to think clearly and to feel the Holy Ghost.\n\nDecide your limits before you are alone with someone. Choose simple, public settings. Avoid late nights and places where it is hard to keep your standards. Say your limits in plain words, and expect them to be respected.\n\nIf you have crossed a line, you can begin again. Speak with your bishop or branch president. Forgiveness is real."
+   },
+   "fr": {
+    "title": "Respect et limites",
+    "ask": "Ce que tes normes protègent, pour vous deux.",
+    "body": "Ton corps est sacré. Tes normes, y compris la loi de chasteté, te protègent et protègent la personne qui est avec toi. Elles protègent aussi ta capacité de penser clairement et de ressentir le Saint-Esprit.\n\nFixe tes limites avant de te retrouver seul avec quelqu’un. Choisis des cadres simples et publics. Évite les soirées tardives et les endroits où il est difficile de garder tes normes. Dis tes limites avec des mots simples, et attends qu’elles soient respectées.\n\nSi tu as franchi une limite, tu peux recommencer. Parle avec ton évêque ou ton président de branche. Le pardon est réel."
+   },
+   "ref": "1 Corinthians 6:19-20"
+  },
+  {
+   "id": "unsafe",
+   "section": "healthy",
+   "en": {
+    "title": "If you feel unsafe",
+    "ask": "Who to talk to, and what to do first.",
+    "body": "Everyone has the right to be safe. No one may hurt, scare, control or force you. This is true in dating and in marriage.\n\nIf you are in danger now, contact your local emergency services. If you feel unsafe, step away and go to a place with other people. Tell someone you trust, such as a family member, a friend, your bishop or branch president, or a counsellor. You can ask them to stay with you.\n\nYou are not to blame for what another person does. Your safety comes first, and God loves you."
+   },
+   "fr": {
+    "title": "Si tu ne te sens pas en sécurité",
+    "ask": "À qui parler, et que faire en premier.",
+    "body": "Personne n’a le droit de te blesser, de t’effrayer, de te contrôler ou de te forcer. C’est vrai dans les sorties comme dans le mariage.\n\nSi tu es en danger maintenant, contacte les services d’urgence de ton pays. Si tu ne te sens pas en sécurité, éloigne-toi et va dans un endroit où il y a d’autres personnes. Parle à quelqu’un de confiance, comme un membre de ta famille, un ami, ton évêque ou ton président de branche, ou un conseiller. Tu peux lui demander de rester avec toi.\n\nTu n’es pas responsable de ce que fait une autre personne. Ta sécurité passe en premier, et Dieu t’aime."
+   },
+   "ref": "Psalm 46:1"
+  },
+  {
+   "id": "whole",
+   "section": "single",
+   "en": {
+    "title": "You are whole as you are",
+    "ask": "Your worth does not depend on a relationship.",
+    "body": "Being single is not a problem to fix. Your worth comes from being a child of God, and it does not change with your relationship status.\n\nThis season has its own purpose. You can grow in faith, finish your studies, build a career, serve others and make good friends. A good relationship adds to a full life. It does not replace one."
+   },
+   "fr": {
+    "title": "Tu es entier tel que tu es",
+    "ask": "Ta valeur ne dépend pas d’une relation.",
+    "body": "Être célibataire n’est pas un problème à régler. Ta valeur vient du fait que tu es enfant de Dieu, et elle ne change pas selon ta situation amoureuse.\n\nCette période a son propre but. Tu peux grandir dans la foi, terminer tes études, bâtir une carrière, servir les autres et te faire de bons amis. Une bonne relation enrichit une vie bien remplie. Elle ne la remplace pas."
+   },
+   "ref": "Doctrine and Covenants 18:10"
+  },
+  {
+   "id": "lonely",
+   "section": "single",
+   "en": {
+    "title": "When you feel lonely",
+    "ask": "Small steps that help.",
+    "body": "Loneliness is real, and many people feel it, married or not. It does not mean something is wrong with you.\n\nReach out first: send a message, invite someone for a meal or a walk. Go to ward or branch activities, even when you do not feel like it. Serve someone, because helping others often lifts our own heart. Spend a few minutes each day in prayer, and tell God how you feel.\n\nIf the sadness stays or grows heavy, speak with a trusted person, your bishop or branch president, or a counsellor."
+   },
+   "fr": {
+    "title": "Quand tu te sens seul",
+    "ask": "De petits pas qui aident.",
+    "body": "La solitude est réelle, et beaucoup de gens la ressentent, mariés ou non. Cela ne veut pas dire que quelque chose ne va pas chez toi.\n\nFais le premier pas : envoie un message, invite quelqu’un à partager un repas ou à marcher. Va aux activités de ta paroisse ou de ta branche, même quand tu n’en as pas envie. Sers quelqu’un, car aider les autres soulage souvent notre propre cœur. Prends quelques minutes chaque jour pour prier, et dis à Dieu ce que tu ressens.\n\nSi la tristesse dure ou devient lourde, parle avec une personne de confiance, ton évêque ou ton président de branche, ou un conseiller."
+   },
+   "ref": "Psalm 34:18"
+  },
+  {
+   "id": "friends",
+   "section": "single",
+   "en": {
+    "title": "Good friendships",
+    "ask": "Friends help you grow, and make dating healthier.",
+    "body": "Strong friendships come first, and many good relationships begin there. Spend time in groups. Choose friends who help you keep your covenants and who are kind to others.\n\nBe the kind of friend you want to have: show up, listen, keep your word and include people who are alone. Friendships also help you see how someone treats others, which matters later in dating."
+   },
+   "fr": {
+    "title": "De bonnes amitiés",
+    "ask": "Les amis t’aident à grandir et rendent les sorties plus saines.",
+    "body": "Les amitiés solides passent en premier, et beaucoup de bonnes relations y commencent. Passe du temps en groupe. Choisis des amis qui t’aident à respecter tes alliances et qui sont bienveillants envers les autres.\n\nSois le genre d’ami que tu aimerais avoir : sois présent, écoute, tiens parole et inclus ceux qui sont seuls. Les amitiés t’aident aussi à voir comment quelqu’un traite les autres, ce qui compte plus tard dans les sorties."
+   },
+   "ref": "Proverbs 17:17"
+  },
+  {
+   "id": "hope",
+   "section": "single",
+   "en": {
+    "title": "Hope for the future",
+    "ask": "Waiting is not the same as being left behind.",
+    "body": "Some people marry young, some later, and some not in this life. God knows your heart and your situation. Blessings from faithful living are not lost because a plan took longer than you hoped.\n\nKeep doing what is good today. Keep your covenants, keep growing and stay open to what comes. Trust that God has not forgotten you."
+   },
+   "fr": {
+    "title": "L’espoir pour l’avenir",
+    "ask": "Attendre n’est pas être laissé de côté.",
+    "body": "Certains se marient jeunes, d’autres plus tard, et d’autres pas dans cette vie. Dieu connaît ton cœur et ta situation. Les bénédictions d’une vie fidèle ne sont pas perdues parce qu’un projet a pris plus de temps que prévu.\n\nContinue à faire ce qui est bien aujourd’hui. Respecte tes alliances, continue à grandir et reste ouvert à ce qui vient. Aie confiance : Dieu ne t’a pas oublié."
+   },
+   "ref": "Isaiah 40:31"
+  },
+  {
+   "id": "ready",
+   "section": "marriage",
+   "en": {
+    "title": "Am I ready?",
+    "ask": "Questions to ask yourself before a big step.",
+    "body": "Readiness is not about being perfect. Ask yourself: Can I put another person first? Do I keep my promises? Can I handle money and work responsibly? Do I forgive and say sorry? Am I living my covenants?\n\nTalk with someone who knows you well. Study it out, pray and listen. The Lord can help you feel peace about the decision."
+   },
+   "fr": {
+    "title": "Suis-je prêt ?",
+    "ask": "Des questions à te poser avant un grand pas.",
+    "body": "Être prêt ne veut pas dire être parfait. Demande-toi : puis-je mettre une autre personne en premier ? Est-ce que je tiens mes promesses ? Puis-je gérer l’argent et le travail avec responsabilité ? Est-ce que je pardonne et dis pardon ? Est-ce que je vis selon mes alliances ?\n\nParle avec quelqu’un qui te connaît bien. Réfléchis, prie et écoute. Le Seigneur peut t’aider à ressentir la paix au sujet de la décision."
+   },
+   "ref": "Doctrine and Covenants 9:8"
+  },
+  {
+   "id": "talks",
+   "section": "marriage",
+   "en": {
+    "title": "Talks before marriage",
+    "ask": "Six topics to cover, kindly and honestly.",
+    "body": "Do not wait until the wedding to talk about the big things. Cover these, over time:\n\nFaith: how you will pray, study and worship together.\nFamily: children, and how you each grew up.\nMoney: income, savings, debts and spending habits.\nWork and school: plans and where you will live.\nHome: who does what, and how you rest.\nDisagreements: how you will handle them.\n\nWrite down what you learn. Notice where you agree, and where you need more time."
+   },
+   "fr": {
+    "title": "Parler avant le mariage",
+    "ask": "Six sujets à aborder, avec bonté et honnêteté.",
+    "body": "N’attendez pas le mariage pour parler des sujets importants. Abordez ceci, petit à petit :\n\nLa foi : comment vous prierez, étudierez et adorerez ensemble.\nLa famille : les enfants, et comment chacun a grandi.\nL’argent : revenus, économies, dettes et habitudes de dépense.\nLe travail et les études : projets et lieu de vie.\nLe foyer : qui fait quoi, et comment vous vous reposez.\nLes désaccords : comment vous les gérerez.\n\nNote ce que tu apprends. Remarque où vous êtes d’accord, et où il vous faut plus de temps."
+   },
+   "ref": "Amos 3:3"
+  },
+  {
+   "id": "money",
+   "section": "marriage",
+   "en": {
+    "title": "Money before marriage",
+    "ask": "Be open about money early.",
+    "body": "Money is one of the most common causes of stress in marriage. Be open early.\n\nShare your real picture: income, savings and any debts. Talk about tithing, giving and saving. Make a simple monthly budget together. Agree how you will make big purchases. Plan to spend less than you earn and to avoid debt you cannot repay.\n\nHonesty about money builds trust."
+   },
+   "fr": {
+    "title": "L’argent avant le mariage",
+    "ask": "Parler d’argent tôt, ouvertement.",
+    "body": "L’argent est l’une des causes de stress les plus fréquentes dans le mariage. Parlez-en ouvertement dès le début.\n\nPartagez votre situation réelle : revenus, économies et dettes éventuelles. Parlez de la dîme, des dons et de l’épargne. Faites ensemble un budget mensuel simple. Convenez de la façon dont vous ferez les gros achats. Prévoyez de dépenser moins que vous ne gagnez et d’éviter les dettes que vous ne pouvez pas rembourser.\n\nL’honnêteté sur l’argent construit la confiance."
+   },
+   "ref": "Mosiah 4:27"
+  },
+  {
+   "id": "temple",
+   "section": "marriage",
+   "en": {
+    "title": "Marrying in the temple",
+    "ask": "Preparing for the sealing of an eternal family.",
+    "body": "Families can be together forever through the sealing power of the priesthood in the temple. A temple marriage is a covenant between a couple and God.\n\nTo prepare, live worthy of a temple recommend, keep your covenants and learn about the temple. Speak with your bishop or branch president about preparing, and about the interviews that come first.\n\nThe covenants and ordinances of the temple are sacred and are not discussed outside the temple. Preparing now makes the day more meaningful."
+   },
+   "fr": {
+    "title": "Se marier au temple",
+    "ask": "Se préparer au scellement d’une famille éternelle.",
+    "body": "Les familles peuvent être ensemble pour toujours grâce au pouvoir de scellement de la prêtrise dans le temple. Un mariage au temple est une alliance entre un couple et Dieu.\n\nPour te préparer, vis de manière à être digne d’une recommandation à l’usage du temple, respecte tes alliances et apprends à connaître le temple. Parle avec ton évêque ou ton président de branche de ta préparation et des entretiens qui viennent en premier.\n\nLes alliances et les ordonnances du temple sont sacrées et ne se discutent pas hors du temple. Te préparer maintenant rend ce jour plus significatif."
+   },
+   "ref": "Doctrine and Covenants 131:1-2"
+  },
+  {
+   "id": "engaged",
+   "section": "marriage",
+   "en": {
+    "title": "While you are engaged",
+    "ask": "Keep your standards and prepare together.",
+    "body": "Engagement is a time to prepare, not only to plan a party. Keep your standards. Plan time together in simple settings. Pray and study together. Meet each other’s families and learn how each family lives.\n\nDo not let wedding plans crowd out the marriage itself. Keep talking about faith, money and daily life. If doubts come up, say so. It is better to talk than to carry them in silence."
+   },
+   "fr": {
+    "title": "Pendant les fiançailles",
+    "ask": "Garder vos normes et vous préparer ensemble.",
+    "body": "Les fiançailles sont un temps de préparation, pas seulement d’organisation d’une fête. Gardez vos normes. Prévoyez des moments ensemble dans des cadres simples. Priez et étudiez ensemble. Rencontrez la famille de l’autre et voyez comment chaque famille vit.\n\nQue les préparatifs du mariage ne prennent pas la place du mariage lui-même. Continuez à parler de la foi, de l’argent et de la vie de tous les jours. Si des doutes surviennent, dis-le. Il vaut mieux en parler que de les porter en silence."
+   },
+   "ref": "Ecclesiastes 4:9-12"
+  }
+ ]
+}
