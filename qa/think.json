@@ -952,6 +952,76 @@
    "sting": "Who pays for yours at home?",
    "setup_fr": "La colère est une décision prise vite.",
    "sting_fr": "Qui paie la vôtre à la maison ?"
+  },
+  {
+   "match": "Why Are Temples Not Open to Everyone After Dedication?",
+   "setup": "A house that belongs to God is worth preparing for.",
+   "sting": "What would you change this month if you knew you would soon stand inside it?",
+   "setup_fr": "Une maison qui appartient à Dieu mérite qu'on s'y prépare.",
+   "sting_fr": "Que changeriez-vous ce mois-ci si vous saviez que vous alliez bientôt y entrer ?"
+  },
+  {
+   "match": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+   "setup": "Before you enter any home that matters, you prepare.",
+   "sting": "Are you preparing to visit the temple, and what do you think God would want you to settle first?",
+   "setup_fr": "Avant d'entrer dans une maison importante, vous vous préparez.",
+   "sting_fr": "Vous préparez-vous à aller au temple, et que pensez-vous que Dieu voudrait que vous régliez d'abord ?"
+  },
+  {
+   "match": "Why Does the Church Build Temples While There Are Still People Living in Poverty?",
+   "setup": "Caring for the poor and entering the temple are not rivals. Both ask you to give something.",
+   "sting": "What are you giving to God's house that actually costs you?",
+   "setup_fr": "Prendre soin des pauvres et entrer au temple ne sont pas rivaux. Les deux demandent de donner quelque chose.",
+   "sting_fr": "Que donnez-vous à la maison de Dieu qui vous coûte vraiment ?"
+  },
+  {
+   "match": "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?",
+   "setup": "Some promises are made once, and you want to be ready for them.",
+   "sting": "Who would you want to be on that day?",
+   "setup_fr": "Certaines promesses ne se font qu'une fois, et on veut y être prêt.",
+   "sting_fr": "Qui voudriez-vous être ce jour-là ?"
+  },
+  {
+   "match": "Will Temple Work and Missionary Work Continue During the Millennium?",
+   "setup": "The work of the temple is not waiting for you to be perfect.",
+   "sting": "What name could you carry there this month?",
+   "setup_fr": "L'œuvre du temple n'attend pas que vous soyez parfait.",
+   "sting_fr": "Quel nom pourriez-vous y porter ce mois-ci ?"
+  },
+  {
+   "match": "What Is the Connection Between Temple Ceremonies and Freemasonry?",
+   "setup": "You can hear about the temple from many voices. Only one can tell you it is true.",
+   "sting": "Have you asked God, or only asked about Him?",
+   "setup_fr": "Vous pouvez entendre parler du temple par bien des voix. Une seule peut vous dire qu'il est vrai.",
+   "sting_fr": "Avez-vous demandé à Dieu, ou seulement demandé à son sujet ?"
+  },
+  {
+   "match": "Are Temple Signs and Tokens Secret Requirements for Entering Heaven?",
+   "setup": "No word spoken at a door can make up for who you have been becoming.",
+   "sting": "Would that person feel at home in God's house?",
+   "setup_fr": "Aucun mot prononcé à une porte ne peut remplacer ce que vous êtes devenu.",
+   "sting_fr": "Cette personne se sentirait-elle chez elle dans la maison de Dieu ?"
+  },
+  {
+   "match": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+   "setup": "A covenant is a promise that God also keeps, and He has never missed one.",
+   "sting": "Which of your promises to Him have you let slide, and what would it take to renew it?",
+   "setup_fr": "Une alliance est une promesse que Dieu tient aussi, et Il n'en a jamais manqué une.",
+   "sting_fr": "Laquelle de vos promesses envers Lui avez-vous laissée de côté, et que faudrait-il pour la renouveler ?"
+  },
+  {
+   "match": "What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?",
+   "setup": "Heaven does not ratify a promise you do not intend to keep.",
+   "sting": "Which promise are you keeping only when it is easy?",
+   "setup_fr": "Le ciel ne ratifie pas une promesse que vous n'avez pas l'intention de tenir.",
+   "sting_fr": "Quelle promesse ne tenez-vous que lorsque c'est facile ?"
+  },
+  {
+   "match": "What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?",
+   "setup": "Everything God asks of you leads to one promise: to come back to Him.",
+   "sting": "What is still between you and that promise?",
+   "setup_fr": "Tout ce que Dieu vous demande mène à une seule promesse : revenir à Lui.",
+   "sting_fr": "Qu'est-ce qui se trouve encore entre vous et cette promesse ?"
   }
  ]
 }
