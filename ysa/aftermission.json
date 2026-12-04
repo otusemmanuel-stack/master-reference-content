@@ -1,0 +1,383 @@
+{
+ "v": 1,
+ "phases": [
+  {
+   "id": "w1",
+   "when": {
+    "en": "WEEK 1",
+    "fr": "SEMAINE 1"
+   },
+   "en": {
+    "title": "Rest and reconnect",
+    "summary": "Sleep. Spend time with family. Do not decide everything yet.",
+    "checks": [
+     "Sleep and eat well. Your body needs time.",
+     "Sit with your family and listen first.",
+     "Keep a short prayer and scripture time each day.",
+     "Write down three things you learned on your mission.",
+     "Wait on big decisions for a few weeks."
+    ],
+    "know": "It is normal to feel tired, quiet or out of place. Many returned missionaries do. It passes as you build a routine."
+   },
+   "fr": {
+    "title": "Se reposer et renouer",
+    "summary": "Dors. Passe du temps avec ta famille. Ne décide pas tout tout de suite.",
+    "checks": [
+     "Dors et mange bien. Ton corps a besoin de temps.",
+     "Assieds-toi avec ta famille et écoute d’abord.",
+     "Garde un court moment de prière et d’Écritures chaque jour.",
+     "Écris trois choses que tu as apprises pendant ta mission.",
+     "Attends quelques semaines avant les grandes décisions."
+    ],
+    "know": "Il est normal de se sentir fatigué, silencieux ou décalé. Beaucoup de missionnaires de retour le vivent. Cela passe quand tu mets en place une routine."
+   },
+   "ref": "Doctrine and Covenants 123:17",
+   "helps": [
+    "lost",
+    "plan"
+   ]
+  },
+  {
+   "id": "w2",
+   "when": {
+    "en": "WEEKS 2–4",
+    "fr": "SEMAINES 2–4"
+   },
+   "en": {
+    "title": "Build a rhythm",
+    "summary": "Keep prayer and scripture daily. Meet your bishop or branch president.",
+    "checks": [
+     "Wake up at the same time each day.",
+     "Plan the day each morning, as you did on your mission.",
+     "Keep personal prayer and scripture study.",
+     "Go to church and say hello to people in your ward or branch.",
+     "Meet your bishop or branch president and tell him you are home."
+    ],
+    "know": "A steady rhythm matters more than a perfect one. Start small and keep it."
+   },
+   "fr": {
+    "title": "Bâtir un rythme",
+    "summary": "Garde la prière et les Écritures chaque jour. Rencontre ton évêque ou ton président de branche.",
+    "checks": [
+     "Lève-toi à la même heure chaque jour.",
+     "Planifie la journée chaque matin, comme en mission.",
+     "Garde la prière et l’étude personnelle des Écritures.",
+     "Va à l’église et salue les gens de ta paroisse ou de ta branche.",
+     "Rencontre ton évêque ou ton président de branche et dis-lui que tu es rentré."
+    ],
+    "know": "Un rythme régulier compte plus qu’un rythme parfait. Commence petit et tiens-le."
+   },
+   "ref": "Alma 37:37",
+   "helps": [
+    "faith",
+    "miss"
+   ]
+  },
+  {
+   "id": "m2",
+   "when": {
+    "en": "MONTH 2",
+    "fr": "MOIS 2"
+   },
+   "en": {
+    "title": "Work and study",
+    "summary": "Choose school or work. Make a simple budget.",
+    "checks": [
+     "Decide on your next step: school, work, or both.",
+     "Write one goal for the next year.",
+     "Make a simple monthly budget and keep it for a month.",
+     "Update your CV (see the Life tab).",
+     "Talk with someone who does the work you hope to do."
+    ],
+    "know": "Many people take time to find the right path. Start with what is in front of you and learn as you go."
+   },
+   "fr": {
+    "title": "Travail et études",
+    "summary": "Choisis les études ou le travail. Fais un budget simple.",
+    "checks": [
+     "Décide de ta prochaine étape : études, travail, ou les deux.",
+     "Écris un objectif pour l’année à venir.",
+     "Fais un budget mensuel simple et tiens-le pendant un mois.",
+     "Mets ton CV à jour (voir l’onglet Vie).",
+     "Parle avec quelqu’un qui fait le travail que tu espères faire."
+    ],
+    "know": "Beaucoup de gens mettent du temps à trouver la bonne voie. Commence par ce qui est devant toi et apprends en chemin."
+   },
+   "ref": "Doctrine and Covenants 88:118",
+   "helps": [
+    "work",
+    "compare"
+   ]
+  },
+  {
+   "id": "m3",
+   "when": {
+    "en": "MONTH 3",
+    "fr": "MOIS 3"
+   },
+   "en": {
+    "title": "Serve and look ahead",
+    "summary": "Take a calling. Set goals for the year. Think about relationships.",
+    "checks": [
+     "Accept a calling, or ask how you can serve.",
+     "Choose one way to teach or lift someone each week.",
+     "Set goals for the year in faith, work, health and family.",
+     "Think about relationships and read the Relationships tab.",
+     "Think about temple attendance and keep your covenants."
+    ],
+    "know": "Your service does not end with a name tag. Keep serving where you are."
+   },
+   "fr": {
+    "title": "Servir et regarder devant",
+    "summary": "Accepte un appel. Fixe des objectifs pour l’année. Pense aux relations.",
+    "checks": [
+     "Accepte un appel, ou demande comment servir.",
+     "Choisis chaque semaine une façon d’enseigner ou de relever quelqu’un.",
+     "Fixe des objectifs pour l’année en foi, travail, santé et famille.",
+     "Pense aux relations et lis l’onglet Relations.",
+     "Pense à fréquenter le temple et respecte tes alliances."
+    ],
+    "know": "Ton service ne s’arrête pas avec le badge. Continue à servir là où tu es."
+   },
+   "ref": "Matthew 5:16",
+   "helps": [
+    "dating",
+    "miss"
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "lost",
+   "en": {
+    "title": "I feel lost without my schedule",
+    "sub": "How to build a daily rhythm that holds",
+    "happening": "On a mission every hour had a purpose. At home you choose your own. Feeling lost is a normal part of the change. It does not mean you lost your testimony.",
+    "try": [
+     "Wake up at the same time each day.",
+     "Plan the day each morning, like you did on your mission.",
+     "Keep personal study and prayer.",
+     "Keep one mission habit that still fits your life."
+    ],
+    "ask": "What part of my mission routine can I keep?"
+   },
+   "fr": {
+    "title": "Je me sens perdu sans mon emploi du temps",
+    "sub": "Comment bâtir un rythme quotidien qui tient",
+    "happening": "En mission, chaque heure avait un but. À la maison, c’est toi qui choisis. Se sentir perdu fait partie du changement. Cela ne veut pas dire que tu as perdu ton témoignage.",
+    "try": [
+     "Lève-toi à la même heure chaque jour.",
+     "Planifie la journée chaque matin, comme en mission.",
+     "Garde l’étude personnelle et la prière.",
+     "Garde une habitude de mission qui convient encore à ta vie."
+    ],
+    "ask": "Quelle partie de ma routine de mission puis-je garder ?"
+   },
+   "read": [
+    {
+     "ref": "Proverbs 3:5-6",
+     "en": "Trust in the Lord when the way is not clear.",
+     "fr": "Aie confiance au Seigneur quand le chemin n’est pas clair."
+    }
+   ]
+  },
+  {
+   "id": "compare",
+   "en": {
+    "title": "I compare my service to others",
+    "sub": "Your mission was your own",
+    "happening": "It is easy to compare numbers, places or stories. Every mission is different, and God knows what you gave and who you became.",
+    "try": [
+     "Write three ways you grew on your mission.",
+     "Thank God for one person you helped.",
+     "Stop checking what others did, and look at what you can do next."
+    ],
+    "ask": "What did my mission teach me that no one else can take away?"
+   },
+   "fr": {
+    "title": "Je compare mon service à celui des autres",
+    "sub": "Ta mission était la tienne",
+    "happening": "Il est facile de comparer des chiffres, des lieux ou des récits. Chaque mission est différente, et Dieu sait ce que tu as donné et qui tu es devenu.",
+    "try": [
+     "Écris trois façons dont tu as grandi en mission.",
+     "Remercie Dieu pour une personne que tu as aidée.",
+     "Arrête de regarder ce que les autres ont fait, et regarde ce que tu peux faire ensuite."
+    ],
+    "ask": "Que m’a appris ma mission que personne ne peut m’enlever ?"
+   },
+   "read": [
+    {
+     "ref": "Galatians 6:4-5",
+     "en": "Look at your own work, and not at someone else’s.",
+     "fr": "Regarde ton propre travail, et non celui d’un autre."
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "en": {
+    "title": "Everyone expects me to have a plan",
+    "sub": "What to say, and how to plan slowly",
+    "happening": "Family and friends often ask, “What next?” You do not need every answer. It is fine to take a few weeks.",
+    "try": [
+     "Try saying: “I am taking a few weeks, and I will share my plan soon.”",
+     "Write three options, then pray about each.",
+     "Pick one small step for this week."
+    ],
+    "ask": "What is one small step I can take this week?"
+   },
+   "fr": {
+    "title": "Tout le monde attend que j’aie un plan",
+    "sub": "Quoi dire, et comment planifier lentement",
+    "happening": "La famille et les amis demandent souvent : « Et maintenant ? » Tu n’as pas besoin de toutes les réponses. Tu peux prendre quelques semaines.",
+    "try": [
+     "Essaie de dire : « Je prends quelques semaines, et je partagerai bientôt mon plan. »",
+     "Écris trois options, puis prie au sujet de chacune.",
+     "Choisis un petit pas pour cette semaine."
+    ],
+    "ask": "Quel petit pas puis-je faire cette semaine ?"
+   },
+   "read": [
+    {
+     "ref": "Proverbs 16:3",
+     "en": "Commit your work to the Lord, and your plans will stand.",
+     "fr": "Remets tes œuvres au Seigneur, et tes projets réussiront."
+    }
+   ]
+  },
+  {
+   "id": "miss",
+   "en": {
+    "title": "I miss my companion and the work",
+    "sub": "Keep serving, where you are now",
+    "happening": "On a mission you were with someone all day and focused on others. Missing that is a sign of love. You can keep that love alive.",
+    "try": [
+     "Send a short message to your companion or a member you taught.",
+     "Look for one person to help this week.",
+     "Ask your bishop or branch president where you can serve."
+    ],
+    "ask": "Who near me could use my help today?"
+   },
+   "fr": {
+    "title": "Mon compagnon et le travail me manquent",
+    "sub": "Continue à servir, là où tu es maintenant",
+    "happening": "En mission, tu étais avec quelqu’un toute la journée et tourné vers les autres. Ce manque est un signe d’amour. Tu peux garder cet amour vivant.",
+    "try": [
+     "Envoie un court message à ton compagnon ou à un membre que tu as enseigné.",
+     "Cherche une personne à aider cette semaine.",
+     "Demande à ton évêque ou à ton président de branche où tu peux servir."
+    ],
+    "ask": "Qui près de moi aurait besoin de mon aide aujourd’hui ?"
+   },
+   "read": [
+    {
+     "ref": "Matthew 25:40",
+     "en": "When you serve one of these, you serve Jesus Christ.",
+     "fr": "Quand tu sers l’un de ces petits, tu sers Jésus-Christ."
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "en": {
+    "title": "My faith routine is slipping",
+    "sub": "Small habits that keep it alive",
+    "happening": "Without a daily schedule, study and prayer can slip. It happens to many. You can begin again today.",
+    "try": [
+     "Choose a set time: morning is easiest.",
+     "Start with five minutes of prayer and one chapter.",
+     "Take the sacrament each week with a prayerful heart.",
+     "Tell someone you trust that you want to keep this habit."
+    ],
+    "ask": "What is the smallest habit I can keep for a week?"
+   },
+   "fr": {
+    "title": "Ma routine de foi se relâche",
+    "sub": "De petites habitudes qui la gardent vivante",
+    "happening": "Sans emploi du temps quotidien, l’étude et la prière peuvent se relâcher. Cela arrive à beaucoup. Tu peux recommencer aujourd’hui.",
+    "try": [
+     "Choisis une heure fixe : le matin est le plus facile.",
+     "Commence par cinq minutes de prière et un chapitre.",
+     "Prends la Sainte-Cène chaque semaine avec un cœur prêt à prier.",
+     "Dis à une personne de confiance que tu veux garder cette habitude."
+    ],
+    "ask": "Quelle est la plus petite habitude que je peux garder pendant une semaine ?"
+   },
+   "read": [
+    {
+     "ref": "Alma 37:37",
+     "en": "Counsel with the Lord in all you do.",
+     "fr": "Consulte le Seigneur dans tout ce que tu fais."
+    }
+   ]
+  },
+  {
+   "id": "dating",
+   "en": {
+    "title": "Dating after the mission",
+    "sub": "Where to start, and what to avoid",
+    "happening": "Many returned missionaries feel pressure to find someone fast. There is no deadline. Start with friendship, honesty and respect.",
+    "try": [
+     "Spend time in groups and in simple settings.",
+     "Be honest about what you want, and kind about what you do not.",
+     "Keep your standards. They protect both of you.",
+     "Read the Relationships tab."
+    ],
+    "ask": "What do I want in a partner, and what can I offer?"
+   },
+   "fr": {
+    "title": "Les sorties après la mission",
+    "sub": "Par où commencer, et quoi éviter",
+    "happening": "Beaucoup de missionnaires de retour ressentent la pression de trouver quelqu’un vite. Il n’y a pas de date limite. Commence par l’amitié, l’honnêteté et le respect.",
+    "try": [
+     "Passe du temps en groupe et dans des cadres simples.",
+     "Sois honnête sur ce que tu veux, et bienveillant sur ce que tu ne veux pas.",
+     "Garde tes normes. Elles vous protègent tous les deux.",
+     "Lis l’onglet Relations."
+    ],
+    "ask": "Que veux-je chez un partenaire, et que puis-je offrir ?"
+   },
+   "read": [
+    {
+     "ref": "Ecclesiastes 3:1",
+     "en": "To everything there is a season.",
+     "fr": "Il y a un temps pour tout."
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "en": {
+    "title": "Finding work or school",
+    "sub": "Your first steps, with money in mind",
+    "happening": "You learned discipline, planning and how to work with people. These skills help in school and at work. Start with one clear goal.",
+    "try": [
+     "List three skills from your mission: for example planning, teaching and teamwork.",
+     "Update your CV and ask someone to read it.",
+     "Make a simple monthly budget.",
+     "Apply to one opportunity this week."
+    ],
+    "ask": "Which skill from my mission could help me most right now?"
+   },
+   "fr": {
+    "title": "Trouver du travail ou des études",
+    "sub": "Tes premiers pas, en pensant à l’argent",
+    "happening": "Tu as appris la discipline, la planification et le travail avec les autres. Ces compétences aident aux études et au travail. Commence par un objectif clair.",
+    "try": [
+     "Note trois compétences de ta mission : par exemple la planification, l’enseignement et le travail d’équipe.",
+     "Mets ton CV à jour et demande à quelqu’un de le relire.",
+     "Fais un budget mensuel simple.",
+     "Postule à une opportunité cette semaine."
+    ],
+    "ask": "Quelle compétence de ma mission pourrait le plus m’aider en ce moment ?"
+   },
+   "read": [
+    {
+     "ref": "Ecclesiastes 9:10",
+     "en": "Whatever your hand finds to do, do it with all your might.",
+     "fr": "Tout ce que ta main trouve à faire, fais-le de toute ta force."
+    }
+   ]
+  }
+ ]
+}
