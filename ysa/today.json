@@ -4,267 +4,454 @@
   {
    "id": "st1",
    "en": "Message one person who may be feeling alone this week.",
-   "fr": "Écris à une personne qui se sent peut-être seule cette semaine."
+   "fr": "Écris à une personne qui se sent peut-être seule cette semaine.",
+   "for": []
   },
   {
    "id": "st2",
    "en": "Thank someone who helped you, in person or by message.",
-   "fr": "Remercie quelqu’un qui t’a aidé, en personne ou par message."
+   "fr": "Remercie quelqu’un qui t’a aidé, en personne ou par message.",
+   "for": []
   },
   {
    "id": "st3",
    "en": "Pray before you make your next decision, even a small one.",
-   "fr": "Prie avant de prendre ta prochaine décision, même petite."
+   "fr": "Prie avant de prendre ta prochaine décision, même petite.",
+   "for": [
+    "spiritual",
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st4",
    "en": "Write down one goal for this month and one small step toward it.",
-   "fr": "Écris un objectif pour ce mois et un petit pas pour l’atteindre."
+   "fr": "Écris un objectif pour ce mois et un petit pas pour l’atteindre.",
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st5",
    "en": "Read one chapter of scripture and note one line that stands out.",
-   "fr": "Lis un chapitre des Écritures et note une phrase qui t’a marqué."
+   "fr": "Lis un chapitre des Écritures et note une phrase qui t’a marqué.",
+   "for": [
+    "spiritual",
+    "mission",
+    "returned"
+   ]
   },
   {
    "id": "st6",
    "en": "Put your phone away for the first 30 minutes after you wake up.",
-   "fr": "Range ton téléphone pendant les 30 premières minutes après le réveil."
+   "fr": "Range ton téléphone pendant les 30 premières minutes après le réveil.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st7",
    "en": "Look at what you spent this week. Write one thing you could do differently.",
-   "fr": "Regarde ce que tu as dépensé cette semaine. Note une chose à changer."
+   "fr": "Regarde ce que tu as dépensé cette semaine. Note une chose à changer.",
+   "for": [
+    "career",
+    "marriage",
+    "newstage"
+   ]
   },
   {
    "id": "st8",
    "en": "Invite someone to a meal or a walk.",
-   "fr": "Invite quelqu’un à manger ou à marcher."
+   "fr": "Invite quelqu’un à manger ou à marcher.",
+   "for": [
+    "dating",
+    "returned",
+    "newstage"
+   ]
   },
   {
    "id": "st9",
    "en": "Call a family member and ask how they are really doing.",
-   "fr": "Appelle un membre de ta famille et demande-lui comment il va vraiment."
+   "fr": "Appelle un membre de ta famille et demande-lui comment il va vraiment.",
+   "for": [
+    "returned"
+   ]
   },
   {
    "id": "st10",
    "en": "Go to bed at the same time tonight as you plan to tomorrow.",
-   "fr": "Couche-toi ce soir à l’heure que tu veux garder demain."
+   "fr": "Couche-toi ce soir à l’heure que tu veux garder demain.",
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st11",
    "en": "Forgive one small thing today and let it go.",
-   "fr": "Pardonne une petite chose aujourd’hui et laisse-la partir."
+   "fr": "Pardonne une petite chose aujourd’hui et laisse-la partir.",
+   "for": []
   },
   {
    "id": "st12",
    "en": "Tidy one space that has been bothering you.",
-   "fr": "Range un endroit qui te dérange depuis un moment."
+   "fr": "Range un endroit qui te dérange depuis un moment.",
+   "for": [
+    "newstage"
+   ]
   },
   {
    "id": "st13",
    "en": "Say a kind word to someone you do not know well.",
-   "fr": "Dis un mot gentil à quelqu’un que tu connais peu."
+   "fr": "Dis un mot gentil à quelqu’un que tu connais peu.",
+   "for": [
+    "dating"
+   ]
   },
   {
    "id": "st14",
    "en": "Write three things you are grateful to God for.",
-   "fr": "Écris trois choses pour lesquelles tu remercies Dieu."
+   "fr": "Écris trois choses pour lesquelles tu remercies Dieu.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st15",
    "en": "Spend ten minutes on a skill you want to grow.",
-   "fr": "Consacre dix minutes à une compétence que tu veux développer."
+   "fr": "Consacre dix minutes à une compétence que tu veux développer.",
+   "for": [
+    "career"
+   ]
   },
   {
    "id": "st16",
    "en": "Ask someone older than you about a hard choice they made.",
-   "fr": "Demande à une personne plus âgée de te parler d’un choix difficile qu’elle a fait."
+   "fr": "Demande à une personne plus âgée de te parler d’un choix difficile qu’elle a fait.",
+   "for": [
+    "career",
+    "marriage",
+    "newstage"
+   ]
   },
   {
    "id": "st17",
    "en": "Listen without interrupting in your next conversation.",
-   "fr": "Écoute sans couper la parole dans ta prochaine conversation."
+   "fr": "Écoute sans couper la parole dans ta prochaine conversation.",
+   "for": [
+    "dating",
+    "marriage"
+   ]
   },
   {
    "id": "st18",
    "en": "Plan your week on paper. Include time for rest.",
-   "fr": "Planifie ta semaine sur papier. Prévois du temps de repos."
+   "fr": "Planifie ta semaine sur papier. Prévois du temps de repos.",
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st19",
    "en": "Do one thing for your ward or branch this week.",
-   "fr": "Fais une chose pour ta paroisse ou ta branche cette semaine."
+   "fr": "Fais une chose pour ta paroisse ou ta branche cette semaine.",
+   "for": [
+    "mission",
+    "returned"
+   ]
   },
   {
    "id": "st20",
    "en": "Offer to help someone with a task they have been avoiding.",
-   "fr": "Propose ton aide à quelqu’un pour une tâche qu’il repousse."
+   "fr": "Propose ton aide à quelqu’un pour une tâche qu’il repousse.",
+   "for": []
   },
   {
    "id": "st21",
    "en": "Pray for someone by name, then do one small thing for them.",
-   "fr": "Prie pour quelqu’un par son nom, puis fais une petite chose pour lui."
+   "fr": "Prie pour quelqu’un par son nom, puis fais une petite chose pour lui.",
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "st22",
    "en": "Drink water, take a walk and sleep well today. Look after your body.",
-   "fr": "Bois de l’eau, marche et dors bien aujourd’hui. Prends soin de ton corps."
+   "fr": "Bois de l’eau, marche et dors bien aujourd’hui. Prends soin de ton corps.",
+   "for": [
+    "newstage"
+   ]
   },
   {
    "id": "st23",
    "en": "Update your CV or write down three things you are proud of at work or school.",
-   "fr": "Mets à jour ton CV ou note trois choses dont tu es fier au travail ou aux études."
+   "fr": "Mets à jour ton CV ou note trois choses dont tu es fier au travail ou aux études.",
+   "for": [
+    "career"
+   ]
   },
   {
    "id": "st24",
    "en": "Set aside a small amount of money today, even a little.",
-   "fr": "Mets de côté un peu d’argent aujourd’hui, même une petite somme."
+   "fr": "Mets de côté un peu d’argent aujourd’hui, même une petite somme.",
+   "for": [
+    "career",
+    "marriage"
+   ]
   },
   {
    "id": "st25",
    "en": "Share one thing you learned from scripture with a friend.",
-   "fr": "Partage avec un ami une chose que tu as apprise dans les Écritures."
+   "fr": "Partage avec un ami une chose que tu as apprise dans les Écritures.",
+   "for": [
+    "mission",
+    "returned",
+    "spiritual"
+   ]
   },
   {
    "id": "st26",
    "en": "Sit in silence for five minutes and listen for what God may be telling you.",
-   "fr": "Reste cinq minutes en silence et écoute ce que Dieu veut peut-être te dire."
+   "fr": "Reste cinq minutes en silence et écoute ce que Dieu veut peut-être te dire.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st27",
    "en": "Reach out to someone you have lost touch with.",
-   "fr": "Reprends contact avec quelqu’un dont tu as perdu le contact."
+   "fr": "Reprends contact avec quelqu’un dont tu as perdu le contact.",
+   "for": [
+    "returned",
+    "newstage"
+   ]
   },
   {
    "id": "st28",
    "en": "Finish one task you have been putting off.",
-   "fr": "Termine une tâche que tu repousses."
+   "fr": "Termine une tâche que tu repousses.",
+   "for": [
+    "career"
+   ]
   },
   {
    "id": "st29",
    "en": "Write a short note of encouragement and give it to someone.",
-   "fr": "Écris un petit mot d’encouragement et donne-le à quelqu’un."
+   "fr": "Écris un petit mot d’encouragement et donne-le à quelqu’un.",
+   "for": []
   },
   {
    "id": "st30",
    "en": "Cook a simple meal and share it with someone.",
-   "fr": "Prépare un repas simple et partage-le avec quelqu’un."
+   "fr": "Prépare un repas simple et partage-le avec quelqu’un.",
+   "for": [
+    "dating",
+    "newstage"
+   ]
   },
   {
    "id": "st31",
    "en": "Ask yourself where you feel stretched too thin. Choose one thing to lighten.",
-   "fr": "Demande-toi où tu es trop sollicité. Choisis une chose à alléger."
+   "fr": "Demande-toi où tu es trop sollicité. Choisis une chose à alléger.",
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st32",
    "en": "Learn the name of someone who is new in your ward or branch, and greet them.",
-   "fr": "Apprends le prénom d’une personne nouvelle dans ta paroisse ou ta branche, et salue-la."
+   "fr": "Apprends le prénom d’une personne nouvelle dans ta paroisse ou ta branche, et salue-la.",
+   "for": [
+    "mission",
+    "returned"
+   ]
   },
   {
    "id": "st33",
    "en": "Pray out loud for two minutes, as if talking to a close friend.",
-   "fr": "Prie à voix haute pendant deux minutes, comme si tu parlais à un ami proche."
+   "fr": "Prie à voix haute pendant deux minutes, comme si tu parlais à un ami proche.",
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "st34",
    "en": "Read one hymn text slowly and think about the words.",
-   "fr": "Lis lentement les paroles d’un cantique et réfléchis à leur sens."
+   "fr": "Lis lentement les paroles d’un cantique et réfléchis à leur sens.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st35",
    "en": "Tell someone what you appreciate about them.",
-   "fr": "Dis à quelqu’un ce que tu apprécies chez lui."
+   "fr": "Dis à quelqu’un ce que tu apprécies chez lui.",
+   "for": [
+    "marriage",
+    "dating"
+   ]
   },
   {
    "id": "st36",
    "en": "Review one commitment you made. Keep it or make it right.",
-   "fr": "Relis un engagement que tu as pris. Tiens-le ou répare-le."
+   "fr": "Relis un engagement que tu as pris. Tiens-le ou répare-le.",
+   "for": [
+    "marriage",
+    "spiritual"
+   ]
   },
   {
    "id": "st37",
    "en": "Take a break from social media for the day.",
-   "fr": "Fais une pause des réseaux sociaux pour la journée."
+   "fr": "Fais une pause des réseaux sociaux pour la journée.",
+   "for": [
+    "dating",
+    "spiritual"
+   ]
   },
   {
    "id": "st38",
    "en": "Visit or call someone who may not get many visitors.",
-   "fr": "Rends visite ou téléphone à quelqu’un qui reçoit peu de visites."
+   "fr": "Rends visite ou téléphone à quelqu’un qui reçoit peu de visites.",
+   "for": [
+    "returned",
+    "mission"
+   ]
   },
   {
    "id": "st39",
    "en": "Write what you would tell a younger person about faith.",
-   "fr": "Écris ce que tu dirais à une personne plus jeune sur la foi."
+   "fr": "Écris ce que tu dirais à une personne plus jeune sur la foi.",
+   "for": [
+    "spiritual",
+    "returned"
+   ]
   },
   {
    "id": "st40",
    "en": "Practice saying a hard thing kindly, out loud, before you need to.",
-   "fr": "Entraîne-toi à dire une chose difficile avec douceur, à voix haute, avant d’en avoir besoin."
+   "fr": "Entraîne-toi à dire une chose difficile avec douceur, à voix haute, avant d’en avoir besoin.",
+   "for": [
+    "dating",
+    "marriage",
+    "mission"
+   ]
   },
   {
    "id": "st41",
    "en": "Learn one new thing about a career you are curious about.",
-   "fr": "Apprends une chose nouvelle sur un métier qui t’intéresse."
+   "fr": "Apprends une chose nouvelle sur un métier qui t’intéresse.",
+   "for": [
+    "career"
+   ]
   },
   {
    "id": "st42",
    "en": "Clear one unread message or task that is weighing on you.",
-   "fr": "Réponds à un message ou règle une tâche qui te pèse."
+   "fr": "Réponds à un message ou règle une tâche qui te pèse.",
+   "for": [
+    "career"
+   ]
   },
   {
    "id": "st43",
    "en": "Pray for the person you find hardest to understand.",
-   "fr": "Prie pour la personne que tu comprends le moins."
+   "fr": "Prie pour la personne que tu comprends le moins.",
+   "for": [
+    "mission",
+    "marriage"
+   ]
   },
   {
    "id": "st44",
    "en": "Take one step toward a goal you have only been thinking about.",
-   "fr": "Fais un pas vers un objectif auquel tu ne fais que penser."
+   "fr": "Fais un pas vers un objectif auquel tu ne fais que penser.",
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "st45",
    "en": "Write down one blessing you noticed this week.",
-   "fr": "Écris une bénédiction que tu as remarquée cette semaine."
+   "fr": "Écris une bénédiction que tu as remarquée cette semaine.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st46",
    "en": "Choose one habit to start and one habit to stop this week.",
-   "fr": "Choisis une habitude à commencer et une à arrêter cette semaine."
+   "fr": "Choisis une habitude à commencer et une à arrêter cette semaine.",
+   "for": [
+    "newstage",
+    "spiritual"
+   ]
   },
   {
    "id": "st47",
    "en": "Share a meal with someone who eats alone.",
-   "fr": "Partage un repas avec quelqu’un qui mange seul."
+   "fr": "Partage un repas avec quelqu’un qui mange seul.",
+   "for": []
   },
   {
    "id": "st48",
    "en": "Ask a friend how you can support them. Then do it.",
-   "fr": "Demande à un ami comment tu peux le soutenir. Puis fais-le."
+   "fr": "Demande à un ami comment tu peux le soutenir. Puis fais-le.",
+   "for": [
+    "marriage",
+    "dating"
+   ]
   },
   {
    "id": "st49",
    "en": "Read a verse you know well and find one thing you had not noticed.",
-   "fr": "Relis un verset que tu connais bien et trouve une chose que tu n’avais pas remarquée."
+   "fr": "Relis un verset que tu connais bien et trouve une chose que tu n’avais pas remarquée.",
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "st50",
    "en": "Let someone else go first today. Notice how it feels.",
-   "fr": "Laisse quelqu’un d’autre passer en premier aujourd’hui. Remarque ce que tu ressens."
+   "fr": "Laisse quelqu’un d’autre passer en premier aujourd’hui. Remarque ce que tu ressens.",
+   "for": [
+    "marriage",
+    "dating"
+   ]
   },
   {
    "id": "st51",
    "en": "Write a few lines about where you hope to be in five years.",
-   "fr": "Écris quelques lignes sur l’endroit où tu espères être dans cinq ans."
+   "fr": "Écris quelques lignes sur l’endroit où tu espères être dans cinq ans.",
+   "for": [
+    "career",
+    "newstage",
+    "returned"
+   ]
   },
   {
    "id": "st52",
    "en": "Thank a leader or teacher who has helped you grow.",
-   "fr": "Remercie un dirigeant ou un enseignant qui t’a aidé à grandir."
+   "fr": "Remercie un dirigeant ou un enseignant qui t’a aidé à grandir.",
+   "for": [
+    "mission",
+    "returned"
+   ]
   },
   {
    "id": "st53",
    "en": "End the day by telling God one thing you did well and one thing you want to improve.",
-   "fr": "Termine la journée en disant à Dieu une chose bien faite et une chose à améliorer."
+   "fr": "Termine la journée en disant à Dieu une chose bien faite et une chose à améliorer.",
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   }
  ],
  "explore": [
@@ -283,7 +470,10 @@
     "q": "Pourquoi Dieu semble-t-il parfois silencieux ?",
     "intro": "Le silence n’est pas toujours une absence. Parfois Dieu attend que tu agisses, ou te laisse de la place pour grandir. Beaucoup de personnes dans les Écritures ont attendu longtemps une réponse.",
     "think": "Où Dieu répond-il peut-être déjà, doucement ?"
-   }
+   },
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "ex2",
@@ -299,7 +489,10 @@
     "q": "Et si mes prières ne reçoivent pas la réponse espérée ?",
     "intro": "Paul a demandé trois fois qu’une épreuve lui soit retirée. La réponse a été la grâce pour la porter. Parfois Dieu répond par de la force, pas par un changement de situation.",
     "think": "Quelle force ai-je reçue sans l’avoir demandée ?"
-   }
+   },
+   "for": [
+    "spiritual"
+   ]
   },
   {
    "id": "ex3",
@@ -316,7 +509,11 @@
     "q": "Comment rebâtir sa foi après une déception ?",
     "intro": "Commence petit. Alma a enseigné que même le désir de croire est un point de départ. Moroni a enseigné que le témoignage vient après l’épreuve de ta foi, pas avant.",
     "think": "Quelle petite chose puis-je encore croire et mettre en pratique ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "returned"
+   ]
   },
   {
    "id": "ex4",
@@ -332,7 +529,11 @@
     "q": "Comment distinguer la doctrine d’une opinion personnelle ?",
     "intro": "La doctrine, c’est ce que le Sauveur et ses prophètes enseignent de façon constante, et ce qui se trouve dans les Écritures. Une opinion personnelle, une supposition ou une vieille explication n’est pas de la doctrine, même quand une personne respectée la partage.",
     "think": "Quand j’entends un enseignement, comment le vérifier avec les Écritures ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "ex5",
@@ -349,7 +550,11 @@
     "q": "Comment comprendre un passage difficile des Écritures ?",
     "intro": "Déjà à l’époque du Sauveur, certaines choses étaient difficiles à comprendre. Lis les versets autour, demande-toi qui parlait et à qui, et continue de te nourrir des paroles du Christ.",
     "think": "Quel verset ai-je évité ? Qui parlait, et à qui ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "ex6",
@@ -365,7 +570,11 @@
     "q": "Et si j’ai des questions sur l’histoire de l’Église ?",
     "intro": "Les questions sont les bienvenues. Le Seigneur nous invite à chercher la connaissance par l’étude et aussi par la foi. Cherche l’histoire complète, auprès de sources fiables, et sois patient avec ce que tu ne comprends pas encore.",
     "think": "Quelle est ma question, et où puis-je chercher une réponse fiable ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "ex7",
@@ -381,7 +590,12 @@
     "q": "Que signifie tenir une alliance ?",
     "intro": "Une alliance est une promesse entre toi et Dieu. Au baptême, nous promettons de prendre son nom sur nous et d’aider à porter les fardeaux les uns des autres. On la tient dans les choix de tous les jours.",
     "think": "Où ai-je tenu ma promesse envers Dieu cette semaine, même un peu ?"
-   }
+   },
+   "for": [
+    "mission",
+    "marriage",
+    "spiritual"
+   ]
   },
   {
    "id": "ex8",
@@ -398,7 +612,11 @@
     "q": "Comment reconnaître le Saint-Esprit ?",
     "intro": "Le Saint-Esprit parle à l’esprit et au cœur. Son fruit est l’amour, la joie, la paix et la patience. La paix et des pensées claires, plus qu’une forte émotion, en sont souvent le signe.",
     "think": "Quand ai-je ressenti de la paix après un bon choix pour la dernière fois ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "mission"
+   ]
   },
   {
    "id": "ex9",
@@ -415,7 +633,12 @@
     "q": "Comment garder une habitude d’étude des Écritures ?",
     "intro": "Reste simple et régulier. Dix minutes tranquilles valent mieux qu’une heure par mois. Choisis une heure, un lieu et un petit plan, et recommence quand tu manques un jour.",
     "think": "Quel moment de la journée est le plus calme pour moi ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "mission",
+    "returned"
+   ]
   },
   {
    "id": "ex10",
@@ -431,7 +654,12 @@
     "q": "Et si tous les autres semblent avoir de l’avance sur moi ?",
     "intro": "Chaque vie a ses propres saisons. Comparer ton chapitre trois au chapitre dix d’un autre n’est pas juste envers toi. Ta valeur ne dépend pas de ta vitesse.",
     "think": "Dans quelle saison suis-je, et que me demande-t-elle ?"
-   }
+   },
+   "for": [
+    "newstage",
+    "dating",
+    "career"
+   ]
   },
   {
    "id": "ex11",
@@ -447,7 +675,12 @@
     "q": "Que faire quand je me sens seul ?",
     "intro": "La solitude est réelle, et ce n’est pas un échec. Le Sauveur a promis de ne pas nous laisser orphelins. Tendre la main, même un peu, ouvre souvent la porte.",
     "think": "À qui puis-je tendre la main aujourd’hui ?"
-   }
+   },
+   "for": [
+    "newstage",
+    "returned",
+    "dating"
+   ]
   },
   {
    "id": "ex12",
@@ -463,7 +696,11 @@
     "q": "Comment pardonner quand c’est difficile ?",
     "intro": "Pierre a demandé combien de fois pardonner. Le Sauveur a répondu soixante-dix fois sept fois. Pardonner ne veut pas dire que la blessure était petite. Cela veut dire que tu cesses de la porter seul.",
     "think": "Que suis-je prêt à remettre au Seigneur aujourd’hui ?"
-   }
+   },
+   "for": [
+    "marriage",
+    "dating"
+   ]
   },
   {
    "id": "ex13",
@@ -479,7 +716,13 @@
     "q": "Comment équilibrer travail, service dans l’Église et famille ?",
     "intro": "Le roi Benjamin a enseigné que tout doit se faire avec sagesse et ordre. Tu n’as pas à courir plus vite que tu n’as de force. L’équilibre se choisit de nouveau chaque semaine.",
     "think": "Qu’est-ce que je peux alléger ou simplifier cette semaine ?"
-   }
+   },
+   "for": [
+    "career",
+    "returned",
+    "marriage",
+    "newstage"
+   ]
   },
   {
    "id": "ex14",
@@ -496,7 +739,11 @@
     "q": "Comment réfléchir à une grande décision de carrière ?",
     "intro": "Étudie la question dans ton esprit, puis demande à Dieu si c’est juste. Rassemble les faits, parle avec des personnes de confiance et prie. La décision t’appartient. Dieu t’aide à penser clairement.",
     "think": "Quels faits me manquent encore avant de décider ?"
-   }
+   },
+   "for": [
+    "career",
+    "newstage"
+   ]
   },
   {
    "id": "ex15",
@@ -512,7 +759,11 @@
     "q": "Que faire quand on me pousse à abandonner mes normes ?",
     "intro": "Daniel a décidé dans son cœur avant que la pression arrive. Décider à l’avance rend le moment plus facile. Une issue existe généralement quand on la cherche.",
     "think": "Qu’est-ce que je veux décider à l’avance ?"
-   }
+   },
+   "for": [
+    "dating",
+    "mission"
+   ]
   },
   {
    "id": "ex16",
@@ -528,7 +779,12 @@
     "q": "Que faire en attendant quelque chose de bon ?",
     "intro": "L’attente fait partie de beaucoup de vies. Ésaïe a promis que ceux qui se confient au Seigneur renouvellent leur force. L’attente n’est pas perdue quand tu continues à grandir et à servir.",
     "think": "En quoi puis-je grandir pendant que j’attends ?"
-   }
+   },
+   "for": [
+    "dating",
+    "marriage",
+    "newstage"
+   ]
   },
   {
    "id": "ex17",
@@ -544,7 +800,11 @@
     "q": "Ma valeur dépend-elle de mon état civil ?",
     "intro": "Dieu dit que la valeur de chaque âme est grande à ses yeux. Ta valeur ne monte ni ne baisse selon ta situation amoureuse, ton travail ou ton âge.",
     "think": "Que sais-je de ma valeur qui ne dépend de personne d’autre ?"
-   }
+   },
+   "for": [
+    "dating",
+    "marriage"
+   ]
   },
   {
    "id": "ex18",
@@ -561,7 +821,11 @@
     "q": "Est-ce mal d’avoir des doutes ?",
     "intro": "Un homme a dit un jour au Sauveur : Je crois, viens au secours de mon incrédulité. Les doutes peuvent mener à une foi plus profonde quand on les apporte à Dieu et qu’on continue d’agir selon ce que l’on sait.",
     "think": "Que crois-je encore, malgré mes doutes ?"
-   }
+   },
+   "for": [
+    "spiritual",
+    "returned"
+   ]
   }
  ]
 }
