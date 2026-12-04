@@ -1,0 +1,453 @@
+{
+ "groups": [
+  {
+   "id": "work",
+   "en": "WORK AND MONEY",
+   "fr": "TRAVAIL ET ARGENT"
+  },
+  {
+   "id": "family",
+   "en": "FAMILY AND FAITH",
+   "fr": "FAMILLE ET FOI"
+  },
+  {
+   "id": "love",
+   "en": "LOVE",
+   "fr": "AMOUR"
+  },
+  {
+   "id": "hard",
+   "en": "HARD MOMENTS",
+   "fr": "MOMENTS DIFFICILES"
+  }
+ ],
+ "rehearse": {
+  "en": [
+   "Read the words out loud once.",
+   "Change them until they sound like you.",
+   "Write your one key line on a card or in your phone.",
+   "Pray for the right moment and the right words."
+  ],
+  "fr": [
+   "Lis les mots à voix haute une fois.",
+   "Change-les jusqu’à ce qu’ils te ressemblent.",
+   "Écris ta phrase clé sur une carte ou dans ton téléphone.",
+   "Prie pour le bon moment et les bonnes paroles."
+  ]
+ },
+ "items": [
+  {
+   "id": "sundays",
+   "group": "work",
+   "emoji": "💼",
+   "refs": [
+    "Doctrine and Covenants 59:9-10",
+    "Exodus 20:8-10"
+   ],
+   "en": {
+    "title": "Asking your boss about Sundays",
+    "sub": "Keep the job and the Sabbath",
+    "say": "“I value this job and I want to do it well. I keep Sunday for worship. Could we plan my schedule around it? I can cover other days.”",
+    "key": "I keep Sunday for worship, and I can cover other days.",
+    "listen": [
+     "Which days the team is short",
+     "Whether a swap with a coworker would work",
+     "Any rule you did not know about"
+    ],
+    "avoid": [
+     "Giving an ultimatum",
+     "Saying yes now and regretting it later",
+     "Complaining about other workers"
+    ]
+   },
+   "fr": {
+    "title": "Parler à ton patron des dimanches",
+    "sub": "Garder l’emploi et le sabbat",
+    "say": "« J’apprécie cet emploi et je veux bien le faire. Je consacre le dimanche au culte. Pourrait-on organiser mon horaire autour de cela ? Je peux travailler d’autres jours. »",
+    "key": "Je consacre le dimanche au culte, et je peux travailler d’autres jours.",
+    "listen": [
+     "Les jours où l’équipe manque de monde",
+     "Si un échange avec un collègue est possible",
+     "Une règle que tu ne connaissais pas"
+    ],
+    "avoid": [
+     "Poser un ultimatum",
+     "Dire oui maintenant et le regretter plus tard",
+     "Te plaindre des autres employés"
+    ]
+   }
+  },
+  {
+   "id": "money",
+   "group": "work",
+   "emoji": "💰",
+   "refs": [
+    "Malachi 3:10",
+    "Proverbs 22:7",
+    "Doctrine and Covenants 104:78"
+   ],
+   "en": {
+    "title": "Talking about money before marriage",
+    "sub": "Debt, savings and tithing",
+    "say": "“Before we go further, I would like us to be open about money. Here is what I owe, what I earn and what I save. Could you share yours? Then we can plan together.”",
+    "key": "Let us be honest about money and plan it together.",
+    "listen": [
+     "Any debt and how big it is",
+     "How each of you thinks about saving and spending",
+     "Honesty, more than the amounts"
+    ],
+    "avoid": [
+     "Hiding debt until after the wedding",
+     "Turning it into a test",
+     "Judging the other person for past mistakes"
+    ]
+   },
+   "fr": {
+    "title": "Parler d’argent avant le mariage",
+    "sub": "Dettes, épargne et dîme",
+    "say": "« Avant d’aller plus loin, j’aimerais que nous soyons transparents sur l’argent. Voici ce que je dois, ce que je gagne et ce que j’épargne. Peux-tu partager les tiens ? Ensuite, nous pourrons planifier ensemble. »",
+    "key": "Soyons honnêtes sur l’argent et planifions-le ensemble.",
+    "listen": [
+     "Les dettes éventuelles et leur montant",
+     "La façon dont chacun voit l’épargne et les dépenses",
+     "L’honnêteté, plus que les chiffres"
+    ],
+    "avoid": [
+     "Cacher une dette jusqu’après le mariage",
+     "En faire un test",
+     "Juger l’autre pour ses erreurs passées"
+    ]
+   }
+  },
+  {
+   "id": "parents",
+   "group": "family",
+   "emoji": "🏠",
+   "refs": [
+    "Exodus 20:12",
+    "Proverbs 15:22"
+   ],
+   "en": {
+    "title": "Telling your parents about a big decision",
+    "sub": "Mission, school or a move",
+    "say": "“I want to tell you about a decision I have been praying about. I would like you to hear it from me first. I want your thoughts, and I also want you to know I have thought about this carefully.”",
+    "key": "I want you to hear it from me, and I want your thoughts.",
+    "listen": [
+     "Their worries, even if they seem big",
+     "What they are afraid of losing",
+     "Advice you may not have thought about"
+    ],
+    "avoid": [
+     "Telling them after it is done",
+     "Arguing back in the first minute",
+     "Taking their worry as a lack of faith in you"
+    ]
+   },
+   "fr": {
+    "title": "Annoncer une grande décision à tes parents",
+    "sub": "Mission, études ou déménagement",
+    "say": "« Je veux vous parler d’une décision pour laquelle j’ai prié. J’aimerais que vous l’appreniez de moi en premier. Je veux connaître votre avis, et je veux aussi que vous sachiez que j’y ai réfléchi sérieusement. »",
+    "key": "Je veux que vous l’appreniez de moi, et je veux votre avis.",
+    "listen": [
+     "Leurs inquiétudes, même si elles semblent grandes",
+     "Ce qu’ils ont peur de perdre",
+     "Des conseils auxquels tu n’avais pas pensé"
+    ],
+    "avoid": [
+     "Leur dire quand tout est déjà décidé",
+     "Répondre sèchement dès la première minute",
+     "Voir leur inquiétude comme un manque de confiance"
+    ]
+   }
+  },
+  {
+   "id": "friend",
+   "group": "family",
+   "emoji": "🤝",
+   "refs": [
+    "1 Peter 3:15",
+    "Doctrine and Covenants 121:41-42"
+   ],
+   "en": {
+    "title": "Sharing your faith with a friend",
+    "sub": "Without pressure",
+    "say": "“Something has been helping me lately, and I would like to tell you about it. You do not have to agree. I just want you to know what it means to me.”",
+    "key": "Share what it means to you, then let them choose.",
+    "listen": [
+     "What they believe and why",
+     "The questions they ask",
+     "Whether they want to hear more now"
+    ],
+    "avoid": [
+     "Arguing about who is right",
+     "Pushing after they say not now",
+     "Talking down to their beliefs"
+    ]
+   },
+   "fr": {
+    "title": "Partager ta foi avec un ami",
+    "sub": "Sans pression",
+    "say": "« Quelque chose m’aide beaucoup en ce moment et j’aimerais t’en parler. Tu n’es pas obligé d’être d’accord. Je veux simplement que tu saches ce que cela représente pour moi. »",
+    "key": "Partage ce que cela représente pour toi, puis laisse-le choisir.",
+    "listen": [
+     "Ce qu’il croit et pourquoi",
+     "Les questions qu’il pose",
+     "S’il veut en savoir plus maintenant"
+    ],
+    "avoid": [
+     "Débattre pour savoir qui a raison",
+     "Insister après un « pas maintenant »",
+     "Mépriser ses croyances"
+    ]
+   }
+  },
+  {
+   "id": "pressure",
+   "group": "family",
+   "emoji": "🛡",
+   "refs": [
+    "Daniel 1:8",
+    "1 Corinthians 10:13"
+   ],
+   "en": {
+    "title": "Saying no to pressure",
+    "sub": "A party, a drink or a dare",
+    "say": "“No thanks, I am good. I keep my standards, and I am still glad to be here with you.”",
+    "key": "A short, calm no. You do not owe a long reason.",
+    "listen": [
+     "Whether it is a joke or real pressure",
+     "Who respects your answer",
+     "An exit you can use: a ride, a call, a reason to leave"
+    ],
+    "avoid": [
+     "Preaching at them",
+     "Making up a lie about why",
+     "Staying where you feel unsafe"
+    ]
+   },
+   "fr": {
+    "title": "Dire non à la pression",
+    "sub": "Une fête, un verre ou un défi",
+    "say": "« Non merci, ça va. Je garde mes principes, et je suis quand même content d’être avec vous. »",
+    "key": "Un non court et calme. Tu n’as pas à donner une longue raison.",
+    "listen": [
+     "Si c’est une blague ou une vraie pression",
+     "Qui respecte ta réponse",
+     "Une sortie possible : un trajet, un appel, une raison de partir"
+    ],
+    "avoid": [
+     "Leur faire la morale",
+     "Inventer un mensonge",
+     "Rester là où tu ne te sens pas en sécurité"
+    ]
+   }
+  },
+  {
+   "id": "nonmember",
+   "group": "love",
+   "emoji": "💬",
+   "refs": [
+    "Amos 3:3",
+    "Proverbs 3:5-6"
+   ],
+   "en": {
+    "title": "Dating someone who is not a member",
+    "sub": "Honest, kind and clear",
+    "say": "“I like you a lot, so I want to be open about something that matters to me. My faith shapes how I live, including Sundays, my standards and my hopes for family. I would like you to know that early.”",
+    "key": "Be open early about what matters most to you.",
+    "listen": [
+     "How they feel about your faith",
+     "Whether they respect it without wanting you to change",
+     "What they want for their own life"
+    ],
+    "avoid": [
+     "Hiding your standards to keep the peace",
+     "Hoping they will join so you can stay together",
+     "Pushing them toward the Church"
+    ]
+   },
+   "fr": {
+    "title": "Sortir avec quelqu’un qui n’est pas membre",
+    "sub": "Honnête, bienveillant et clair",
+    "say": "« Je t’apprécie beaucoup, alors je veux être franc sur quelque chose qui compte pour moi. Ma foi guide ma vie, y compris les dimanches, mes principes et mes espoirs pour ma famille. J’aimerais que tu le saches tôt. »",
+    "key": "Sois ouvert tôt sur ce qui compte le plus pour toi.",
+    "listen": [
+     "Ce qu’il ou elle pense de ta foi",
+     "S’il ou elle la respecte sans vouloir que tu changes",
+     "Ce qu’il ou elle veut pour sa propre vie"
+    ],
+    "avoid": [
+     "Cacher tes principes pour garder la paix",
+     "Espérer qu’il ou elle se joigne à l’Église pour rester ensemble",
+     "Le ou la pousser vers l’Église"
+    ]
+   }
+  },
+  {
+   "id": "breakup",
+   "group": "love",
+   "emoji": "🌿",
+   "refs": [
+    "Ephesians 4:15",
+    "Proverbs 15:1"
+   ],
+   "en": {
+    "title": "Ending a relationship kindly",
+    "sub": "Clear, respectful, no games",
+    "say": "“I have thought and prayed about this. I do not feel we should keep dating. I am grateful for our time together, and I wish you well.”",
+    "key": "Be clear and kind. Say it face to face if you can.",
+    "listen": [
+     "Their hurt, without trying to fix it",
+     "Questions they need answered",
+     "What they need from you now"
+    ],
+    "avoid": [
+     "Going silent without a word",
+     "Blaming them",
+     "Sending mixed signals to soften it"
+    ]
+   },
+   "fr": {
+    "title": "Mettre fin à une relation avec bonté",
+    "sub": "Clair, respectueux, sans jeux",
+    "say": "« J’y ai réfléchi et j’ai prié à ce sujet. Je ne pense pas que nous devions continuer à sortir ensemble. Je suis reconnaissant pour le temps passé ensemble et je te souhaite le meilleur. »",
+    "key": "Sois clair et bienveillant. Dis-le en face si possible.",
+    "listen": [
+     "Sa peine, sans chercher à la réparer",
+     "Les questions auxquelles il ou elle a besoin de réponses",
+     "Ce dont il ou elle a besoin de ta part maintenant"
+    ],
+    "avoid": [
+     "Disparaître sans un mot",
+     "Le ou la blâmer",
+     "Envoyer des signaux contradictoires pour adoucir"
+    ]
+   }
+  },
+  {
+   "id": "sorry",
+   "group": "hard",
+   "emoji": "🕊",
+   "refs": [
+    "Matthew 5:23-24",
+    "Doctrine and Covenants 64:9-10"
+   ],
+   "en": {
+    "title": "Saying sorry and making it right",
+    "sub": "To a friend, a family member or a partner",
+    "say": "“I was wrong when I ____. I am sorry. I should have ____. What can I do to make it right?”",
+    "key": "Name what you did, say sorry, and ask how to make it right.",
+    "listen": [
+     "How it affected them",
+     "Whether they need time",
+     "What would help repair it"
+    ],
+    "avoid": [
+     "Adding “but” after the sorry",
+     "Explaining until it sounds like an excuse",
+     "Expecting instant forgiveness"
+    ]
+   },
+   "fr": {
+    "title": "Demander pardon et réparer",
+    "sub": "À un ami, un proche ou un partenaire",
+    "say": "« J’avais tort quand j’ai ____. Je suis désolé(e). J’aurais dû ____. Que puis-je faire pour réparer ? »",
+    "key": "Dis ce que tu as fait, demande pardon et demande comment réparer.",
+    "listen": [
+     "La façon dont cela l’a touché",
+     "S’il a besoin de temps",
+     "Ce qui aiderait à réparer"
+    ],
+    "avoid": [
+     "Ajouter « mais » après le pardon",
+     "Expliquer jusqu’à ce que ça ressemble à une excuse",
+     "T’attendre à un pardon immédiat"
+    ]
+   }
+  },
+  {
+   "id": "roommate",
+   "group": "hard",
+   "emoji": "🏘",
+   "refs": [
+    "Matthew 18:15",
+    "Proverbs 15:1"
+   ],
+   "en": {
+    "title": "Raising a problem with a roommate",
+    "sub": "Dishes, noise, money or space",
+    "say": "“I want us to get along, so I would like to talk about something small before it grows. When ____ happens, I feel ____. Could we find a plan that works for both of us?”",
+    "key": "Talk to them first, in private, and early.",
+    "listen": [
+     "Their side of the story",
+     "Things you may be doing without noticing",
+     "One change each of you can make"
+    ],
+    "avoid": [
+     "Leaving hints or notes",
+     "Waiting until you are angry",
+     "Talking to others before talking to them"
+    ]
+   },
+   "fr": {
+    "title": "Parler d’un problème avec un colocataire",
+    "sub": "Vaisselle, bruit, argent ou espace",
+    "say": "« Je veux que nous nous entendions bien, alors j’aimerais parler d’une petite chose avant qu’elle grandisse. Quand ____ arrive, je me sens ____. Pourrait-on trouver un arrangement qui nous convienne à tous les deux ? »",
+    "key": "Parle-lui d’abord, en privé, et tôt.",
+    "listen": [
+     "Sa version des faits",
+     "Ce que tu fais peut-être sans t’en rendre compte",
+     "Un changement que chacun peut faire"
+    ],
+    "avoid": [
+     "Laisser des allusions ou des mots",
+     "Attendre d’être en colère",
+     "En parler à d’autres avant de lui parler"
+    ]
+   }
+  },
+  {
+   "id": "help",
+   "group": "hard",
+   "emoji": "🤲",
+   "refs": [
+    "Mosiah 18:8-9",
+    "Galatians 6:2"
+   ],
+   "en": {
+    "title": "Asking for help when you are struggling",
+    "sub": "A parent, your bishop or branch president, or a trusted friend",
+    "say": "“I have been having a hard time and I do not want to carry it alone. Could we talk? I do not need you to fix it. I need someone to listen.”",
+    "key": "You do not have to carry it alone. Ask one person today.",
+    "listen": [
+     "Care without judgment",
+     "Practical next steps",
+     "A suggestion to see a doctor or counselor, if needed"
+    ],
+    "avoid": [
+     "Waiting until it feels unbearable",
+     "Telling yourself no one cares",
+     "Handling it alone for months"
+    ],
+    "note": "If you are thinking about hurting yourself, call your local emergency number or a crisis line now, and tell someone near you."
+   },
+   "fr": {
+    "title": "Demander de l’aide quand tu as du mal",
+    "sub": "Un parent, ton évêque ou président de branche, ou un ami de confiance",
+    "say": "« Je traverse une période difficile et je ne veux pas porter cela seul(e). Pourrait-on parler ? Je n’ai pas besoin que tu règles tout. J’ai besoin que quelqu’un m’écoute. »",
+    "key": "Tu n’as pas à porter cela seul(e). Demande à une personne aujourd’hui.",
+    "listen": [
+     "Une écoute sans jugement",
+     "Des pistes concrètes",
+     "Une suggestion de voir un médecin ou un conseiller, si nécessaire"
+    ],
+    "avoid": [
+     "Attendre que ce soit insupportable",
+     "Te dire que personne ne s’en soucie",
+     "Gérer cela seul(e) pendant des mois"
+    ],
+    "note": "Si tu penses à te faire du mal, appelle tout de suite le numéro d’urgence de ton pays ou une ligne d’aide, et parle à quelqu’un près de toi."
+   }
+  }
+ ]
+}
