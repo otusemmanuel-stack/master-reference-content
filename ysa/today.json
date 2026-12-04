@@ -1,0 +1,567 @@
+{
+ "v": 1,
+ "steps": [
+  {
+   "id": "st1",
+   "en": "Message one person who may be feeling alone this week.",
+   "fr": "Écris à une personne qui se sent peut-être seule cette semaine."
+  },
+  {
+   "id": "st2",
+   "en": "Thank someone who helped you, in person or by message.",
+   "fr": "Remercie quelqu’un qui t’a aidé, en personne ou par message."
+  },
+  {
+   "id": "st3",
+   "en": "Pray before you make your next decision, even a small one.",
+   "fr": "Prie avant de prendre ta prochaine décision, même petite."
+  },
+  {
+   "id": "st4",
+   "en": "Write down one goal for this month and one small step toward it.",
+   "fr": "Écris un objectif pour ce mois et un petit pas pour l’atteindre."
+  },
+  {
+   "id": "st5",
+   "en": "Read one chapter of scripture and note one line that stands out.",
+   "fr": "Lis un chapitre des Écritures et note une phrase qui t’a marqué."
+  },
+  {
+   "id": "st6",
+   "en": "Put your phone away for the first 30 minutes after you wake up.",
+   "fr": "Range ton téléphone pendant les 30 premières minutes après le réveil."
+  },
+  {
+   "id": "st7",
+   "en": "Look at what you spent this week. Write one thing you could do differently.",
+   "fr": "Regarde ce que tu as dépensé cette semaine. Note une chose à changer."
+  },
+  {
+   "id": "st8",
+   "en": "Invite someone to a meal or a walk.",
+   "fr": "Invite quelqu’un à manger ou à marcher."
+  },
+  {
+   "id": "st9",
+   "en": "Call a family member and ask how they are really doing.",
+   "fr": "Appelle un membre de ta famille et demande-lui comment il va vraiment."
+  },
+  {
+   "id": "st10",
+   "en": "Go to bed at the same time tonight as you plan to tomorrow.",
+   "fr": "Couche-toi ce soir à l’heure que tu veux garder demain."
+  },
+  {
+   "id": "st11",
+   "en": "Forgive one small thing today and let it go.",
+   "fr": "Pardonne une petite chose aujourd’hui et laisse-la partir."
+  },
+  {
+   "id": "st12",
+   "en": "Tidy one space that has been bothering you.",
+   "fr": "Range un endroit qui te dérange depuis un moment."
+  },
+  {
+   "id": "st13",
+   "en": "Say a kind word to someone you do not know well.",
+   "fr": "Dis un mot gentil à quelqu’un que tu connais peu."
+  },
+  {
+   "id": "st14",
+   "en": "Write three things you are grateful to God for.",
+   "fr": "Écris trois choses pour lesquelles tu remercies Dieu."
+  },
+  {
+   "id": "st15",
+   "en": "Spend ten minutes on a skill you want to grow.",
+   "fr": "Consacre dix minutes à une compétence que tu veux développer."
+  },
+  {
+   "id": "st16",
+   "en": "Ask someone older than you about a hard choice they made.",
+   "fr": "Demande à une personne plus âgée de te parler d’un choix difficile qu’elle a fait."
+  },
+  {
+   "id": "st17",
+   "en": "Listen without interrupting in your next conversation.",
+   "fr": "Écoute sans couper la parole dans ta prochaine conversation."
+  },
+  {
+   "id": "st18",
+   "en": "Plan your week on paper. Include time for rest.",
+   "fr": "Planifie ta semaine sur papier. Prévois du temps de repos."
+  },
+  {
+   "id": "st19",
+   "en": "Do one thing for your ward or branch this week.",
+   "fr": "Fais une chose pour ta paroisse ou ta branche cette semaine."
+  },
+  {
+   "id": "st20",
+   "en": "Offer to help someone with a task they have been avoiding.",
+   "fr": "Propose ton aide à quelqu’un pour une tâche qu’il repousse."
+  },
+  {
+   "id": "st21",
+   "en": "Pray for someone by name, then do one small thing for them.",
+   "fr": "Prie pour quelqu’un par son nom, puis fais une petite chose pour lui."
+  },
+  {
+   "id": "st22",
+   "en": "Drink water, take a walk and sleep well today. Look after your body.",
+   "fr": "Bois de l’eau, marche et dors bien aujourd’hui. Prends soin de ton corps."
+  },
+  {
+   "id": "st23",
+   "en": "Update your CV or write down three things you are proud of at work or school.",
+   "fr": "Mets à jour ton CV ou note trois choses dont tu es fier au travail ou aux études."
+  },
+  {
+   "id": "st24",
+   "en": "Set aside a small amount of money today, even a little.",
+   "fr": "Mets de côté un peu d’argent aujourd’hui, même une petite somme."
+  },
+  {
+   "id": "st25",
+   "en": "Share one thing you learned from scripture with a friend.",
+   "fr": "Partage avec un ami une chose que tu as apprise dans les Écritures."
+  },
+  {
+   "id": "st26",
+   "en": "Sit in silence for five minutes and listen for what God may be telling you.",
+   "fr": "Reste cinq minutes en silence et écoute ce que Dieu veut peut-être te dire."
+  },
+  {
+   "id": "st27",
+   "en": "Reach out to someone you have lost touch with.",
+   "fr": "Reprends contact avec quelqu’un dont tu as perdu le contact."
+  },
+  {
+   "id": "st28",
+   "en": "Finish one task you have been putting off.",
+   "fr": "Termine une tâche que tu repousses."
+  },
+  {
+   "id": "st29",
+   "en": "Write a short note of encouragement and give it to someone.",
+   "fr": "Écris un petit mot d’encouragement et donne-le à quelqu’un."
+  },
+  {
+   "id": "st30",
+   "en": "Cook a simple meal and share it with someone.",
+   "fr": "Prépare un repas simple et partage-le avec quelqu’un."
+  },
+  {
+   "id": "st31",
+   "en": "Ask yourself where you feel stretched too thin. Choose one thing to lighten.",
+   "fr": "Demande-toi où tu es trop sollicité. Choisis une chose à alléger."
+  },
+  {
+   "id": "st32",
+   "en": "Learn the name of someone who is new in your ward or branch, and greet them.",
+   "fr": "Apprends le prénom d’une personne nouvelle dans ta paroisse ou ta branche, et salue-la."
+  },
+  {
+   "id": "st33",
+   "en": "Pray out loud for two minutes, as if talking to a close friend.",
+   "fr": "Prie à voix haute pendant deux minutes, comme si tu parlais à un ami proche."
+  },
+  {
+   "id": "st34",
+   "en": "Read one hymn text slowly and think about the words.",
+   "fr": "Lis lentement les paroles d’un cantique et réfléchis à leur sens."
+  },
+  {
+   "id": "st35",
+   "en": "Tell someone what you appreciate about them.",
+   "fr": "Dis à quelqu’un ce que tu apprécies chez lui."
+  },
+  {
+   "id": "st36",
+   "en": "Review one commitment you made. Keep it or make it right.",
+   "fr": "Relis un engagement que tu as pris. Tiens-le ou répare-le."
+  },
+  {
+   "id": "st37",
+   "en": "Take a break from social media for the day.",
+   "fr": "Fais une pause des réseaux sociaux pour la journée."
+  },
+  {
+   "id": "st38",
+   "en": "Visit or call someone who may not get many visitors.",
+   "fr": "Rends visite ou téléphone à quelqu’un qui reçoit peu de visites."
+  },
+  {
+   "id": "st39",
+   "en": "Write what you would tell a younger person about faith.",
+   "fr": "Écris ce que tu dirais à une personne plus jeune sur la foi."
+  },
+  {
+   "id": "st40",
+   "en": "Practice saying a hard thing kindly, out loud, before you need to.",
+   "fr": "Entraîne-toi à dire une chose difficile avec douceur, à voix haute, avant d’en avoir besoin."
+  },
+  {
+   "id": "st41",
+   "en": "Learn one new thing about a career you are curious about.",
+   "fr": "Apprends une chose nouvelle sur un métier qui t’intéresse."
+  },
+  {
+   "id": "st42",
+   "en": "Clear one unread message or task that is weighing on you.",
+   "fr": "Réponds à un message ou règle une tâche qui te pèse."
+  },
+  {
+   "id": "st43",
+   "en": "Pray for the person you find hardest to understand.",
+   "fr": "Prie pour la personne que tu comprends le moins."
+  },
+  {
+   "id": "st44",
+   "en": "Take one step toward a goal you have only been thinking about.",
+   "fr": "Fais un pas vers un objectif auquel tu ne fais que penser."
+  },
+  {
+   "id": "st45",
+   "en": "Write down one blessing you noticed this week.",
+   "fr": "Écris une bénédiction que tu as remarquée cette semaine."
+  },
+  {
+   "id": "st46",
+   "en": "Choose one habit to start and one habit to stop this week.",
+   "fr": "Choisis une habitude à commencer et une à arrêter cette semaine."
+  },
+  {
+   "id": "st47",
+   "en": "Share a meal with someone who eats alone.",
+   "fr": "Partage un repas avec quelqu’un qui mange seul."
+  },
+  {
+   "id": "st48",
+   "en": "Ask a friend how you can support them. Then do it.",
+   "fr": "Demande à un ami comment tu peux le soutenir. Puis fais-le."
+  },
+  {
+   "id": "st49",
+   "en": "Read a verse you know well and find one thing you had not noticed.",
+   "fr": "Relis un verset que tu connais bien et trouve une chose que tu n’avais pas remarquée."
+  },
+  {
+   "id": "st50",
+   "en": "Let someone else go first today. Notice how it feels.",
+   "fr": "Laisse quelqu’un d’autre passer en premier aujourd’hui. Remarque ce que tu ressens."
+  },
+  {
+   "id": "st51",
+   "en": "Write a few lines about where you hope to be in five years.",
+   "fr": "Écris quelques lignes sur l’endroit où tu espères être dans cinq ans."
+  },
+  {
+   "id": "st52",
+   "en": "Thank a leader or teacher who has helped you grow.",
+   "fr": "Remercie un dirigeant ou un enseignant qui t’a aidé à grandir."
+  },
+  {
+   "id": "st53",
+   "en": "End the day by telling God one thing you did well and one thing you want to improve.",
+   "fr": "Termine la journée en disant à Dieu une chose bien faite et une chose à améliorer."
+  }
+ ],
+ "explore": [
+  {
+   "id": "ex1",
+   "refs": [
+    "Psalm 46:10",
+    "Isaiah 55:8-9"
+   ],
+   "en": {
+    "q": "Why does God sometimes seem silent?",
+    "intro": "Silence is not always absence. Sometimes God is waiting for you to act, or giving you room to grow. Many in the scriptures waited a long time for an answer.",
+    "think": "Where might God already be answering in a quiet way?"
+   },
+   "fr": {
+    "q": "Pourquoi Dieu semble-t-il parfois silencieux ?",
+    "intro": "Le silence n’est pas toujours une absence. Parfois Dieu attend que tu agisses, ou te laisse de la place pour grandir. Beaucoup de personnes dans les Écritures ont attendu longtemps une réponse.",
+    "think": "Où Dieu répond-il peut-être déjà, doucement ?"
+   }
+  },
+  {
+   "id": "ex2",
+   "refs": [
+    "2 Corinthians 12:9"
+   ],
+   "en": {
+    "q": "What if my prayers are not answered the way I hoped?",
+    "intro": "Paul asked three times for a hardship to be taken away. The answer was grace to carry it. Sometimes God answers with strength, not with a change in the situation.",
+    "think": "What strength have I received that I did not ask for?"
+   },
+   "fr": {
+    "q": "Et si mes prières ne reçoivent pas la réponse espérée ?",
+    "intro": "Paul a demandé trois fois qu’une épreuve lui soit retirée. La réponse a été la grâce pour la porter. Parfois Dieu répond par de la force, pas par un changement de situation.",
+    "think": "Quelle force ai-je reçue sans l’avoir demandée ?"
+   }
+  },
+  {
+   "id": "ex3",
+   "refs": [
+    "Alma 32:27",
+    "Ether 12:6"
+   ],
+   "en": {
+    "q": "How do I rebuild faith after a disappointment?",
+    "intro": "Start small. Alma taught that even a desire to believe is a place to begin. Moroni taught that the witness comes after the trial of your faith, not before it.",
+    "think": "What is one small thing I can still believe and act on?"
+   },
+   "fr": {
+    "q": "Comment rebâtir sa foi après une déception ?",
+    "intro": "Commence petit. Alma a enseigné que même le désir de croire est un point de départ. Moroni a enseigné que le témoignage vient après l’épreuve de ta foi, pas avant.",
+    "think": "Quelle petite chose puis-je encore croire et mettre en pratique ?"
+   }
+  },
+  {
+   "id": "ex4",
+   "refs": [
+    "Doctrine and Covenants 1:38"
+   ],
+   "en": {
+    "q": "How do I tell doctrine from personal opinion?",
+    "intro": "Doctrine is what the Savior and His prophets teach consistently, and what is found in the scriptures. A personal opinion, a guess or an old explanation is not doctrine, even when someone respected shares it.",
+    "think": "When I hear a teaching, how can I check it against the scriptures?"
+   },
+   "fr": {
+    "q": "Comment distinguer la doctrine d’une opinion personnelle ?",
+    "intro": "La doctrine, c’est ce que le Sauveur et ses prophètes enseignent de façon constante, et ce qui se trouve dans les Écritures. Une opinion personnelle, une supposition ou une vieille explication n’est pas de la doctrine, même quand une personne respectée la partage.",
+    "think": "Quand j’entends un enseignement, comment le vérifier avec les Écritures ?"
+   }
+  },
+  {
+   "id": "ex5",
+   "refs": [
+    "2 Peter 3:16",
+    "2 Nephi 32:3"
+   ],
+   "en": {
+    "q": "How can I understand a hard scripture?",
+    "intro": "Even in the Savior’s day, some things were hard to understand. Read the verses around it, ask who was speaking and to whom, and keep feasting on the words of Christ.",
+    "think": "Which verse have I been avoiding? Who was speaking, and to whom?"
+   },
+   "fr": {
+    "q": "Comment comprendre un passage difficile des Écritures ?",
+    "intro": "Déjà à l’époque du Sauveur, certaines choses étaient difficiles à comprendre. Lis les versets autour, demande-toi qui parlait et à qui, et continue de te nourrir des paroles du Christ.",
+    "think": "Quel verset ai-je évité ? Qui parlait, et à qui ?"
+   }
+  },
+  {
+   "id": "ex6",
+   "refs": [
+    "Doctrine and Covenants 88:118"
+   ],
+   "en": {
+    "q": "What if I have questions about Church history?",
+    "intro": "Questions are welcome. The Lord invites us to seek learning by study and also by faith. Look for the whole story, from reliable sources, and be patient with what you do not yet understand.",
+    "think": "What is my question, and where can I look for a reliable answer?"
+   },
+   "fr": {
+    "q": "Et si j’ai des questions sur l’histoire de l’Église ?",
+    "intro": "Les questions sont les bienvenues. Le Seigneur nous invite à chercher la connaissance par l’étude et aussi par la foi. Cherche l’histoire complète, auprès de sources fiables, et sois patient avec ce que tu ne comprends pas encore.",
+    "think": "Quelle est ma question, et où puis-je chercher une réponse fiable ?"
+   }
+  },
+  {
+   "id": "ex7",
+   "refs": [
+    "Mosiah 18:8-10"
+   ],
+   "en": {
+    "q": "What does it mean to keep a covenant?",
+    "intro": "A covenant is a promise between you and God. At baptism we promise to take His name upon us and to help carry one another’s burdens. Keeping it shows up in ordinary choices.",
+    "think": "Where did I keep my promise to God this week, even in a small way?"
+   },
+   "fr": {
+    "q": "Que signifie tenir une alliance ?",
+    "intro": "Une alliance est une promesse entre toi et Dieu. Au baptême, nous promettons de prendre son nom sur nous et d’aider à porter les fardeaux les uns des autres. On la tient dans les choix de tous les jours.",
+    "think": "Où ai-je tenu ma promesse envers Dieu cette semaine, même un peu ?"
+   }
+  },
+  {
+   "id": "ex8",
+   "refs": [
+    "Doctrine and Covenants 8:2-3",
+    "Galatians 5:22-23"
+   ],
+   "en": {
+    "q": "How do I recognize the Holy Ghost?",
+    "intro": "The Holy Ghost speaks to the mind and the heart. His fruit is love, joy, peace and patience. Peace and clear thoughts, more than strong emotion, are often the sign.",
+    "think": "When did I last feel peace after a right choice?"
+   },
+   "fr": {
+    "q": "Comment reconnaître le Saint-Esprit ?",
+    "intro": "Le Saint-Esprit parle à l’esprit et au cœur. Son fruit est l’amour, la joie, la paix et la patience. La paix et des pensées claires, plus qu’une forte émotion, en sont souvent le signe.",
+    "think": "Quand ai-je ressenti de la paix après un bon choix pour la dernière fois ?"
+   }
+  },
+  {
+   "id": "ex9",
+   "refs": [
+    "2 Nephi 32:3",
+    "Psalm 119:105"
+   ],
+   "en": {
+    "q": "How do I build a scripture study habit that lasts?",
+    "intro": "Keep it small and keep it daily. Ten quiet minutes beat an hour once a month. Choose a time, a place and a short plan, and begin again when you miss a day.",
+    "think": "What time of day is quietest for me?"
+   },
+   "fr": {
+    "q": "Comment garder une habitude d’étude des Écritures ?",
+    "intro": "Reste simple et régulier. Dix minutes tranquilles valent mieux qu’une heure par mois. Choisis une heure, un lieu et un petit plan, et recommence quand tu manques un jour.",
+    "think": "Quel moment de la journée est le plus calme pour moi ?"
+   }
+  },
+  {
+   "id": "ex10",
+   "refs": [
+    "Ecclesiastes 3:1"
+   ],
+   "en": {
+    "q": "What if everyone around me seems further ahead?",
+    "intro": "Every life has its own seasons. Comparing your chapter three with someone else’s chapter ten is not fair to you. Your worth does not depend on how fast you move.",
+    "think": "What season am I in, and what is it asking of me?"
+   },
+   "fr": {
+    "q": "Et si tous les autres semblent avoir de l’avance sur moi ?",
+    "intro": "Chaque vie a ses propres saisons. Comparer ton chapitre trois au chapitre dix d’un autre n’est pas juste envers toi. Ta valeur ne dépend pas de ta vitesse.",
+    "think": "Dans quelle saison suis-je, et que me demande-t-elle ?"
+   }
+  },
+  {
+   "id": "ex11",
+   "refs": [
+    "John 14:18"
+   ],
+   "en": {
+    "q": "What can I do when I feel lonely?",
+    "intro": "Loneliness is real, and it is not a failure. The Savior promised not to leave us comfortless. Reaching out, even in a small way, often opens the door.",
+    "think": "Who could I reach out to today?"
+   },
+   "fr": {
+    "q": "Que faire quand je me sens seul ?",
+    "intro": "La solitude est réelle, et ce n’est pas un échec. Le Sauveur a promis de ne pas nous laisser orphelins. Tendre la main, même un peu, ouvre souvent la porte.",
+    "think": "À qui puis-je tendre la main aujourd’hui ?"
+   }
+  },
+  {
+   "id": "ex12",
+   "refs": [
+    "Matthew 18:21-22"
+   ],
+   "en": {
+    "q": "How do I forgive when it is hard?",
+    "intro": "Peter asked how often to forgive. The Savior answered seventy times seven. Forgiving does not mean the hurt was small. It means you stop carrying it alone.",
+    "think": "What am I ready to hand over to the Lord today?"
+   },
+   "fr": {
+    "q": "Comment pardonner quand c’est difficile ?",
+    "intro": "Pierre a demandé combien de fois pardonner. Le Sauveur a répondu soixante-dix fois sept fois. Pardonner ne veut pas dire que la blessure était petite. Cela veut dire que tu cesses de la porter seul.",
+    "think": "Que suis-je prêt à remettre au Seigneur aujourd’hui ?"
+   }
+  },
+  {
+   "id": "ex13",
+   "refs": [
+    "Mosiah 4:27"
+   ],
+   "en": {
+    "q": "How can I balance work, Church service and family?",
+    "intro": "King Benjamin taught that things should be done in wisdom and order. You do not have to run faster than you have strength. Balance is chosen again each week.",
+    "think": "What is one thing I can lighten or simplify this week?"
+   },
+   "fr": {
+    "q": "Comment équilibrer travail, service dans l’Église et famille ?",
+    "intro": "Le roi Benjamin a enseigné que tout doit se faire avec sagesse et ordre. Tu n’as pas à courir plus vite que tu n’as de force. L’équilibre se choisit de nouveau chaque semaine.",
+    "think": "Qu’est-ce que je peux alléger ou simplifier cette semaine ?"
+   }
+  },
+  {
+   "id": "ex14",
+   "refs": [
+    "Doctrine and Covenants 9:8-9",
+    "Proverbs 3:5-6"
+   ],
+   "en": {
+    "q": "How should I think through a big career decision?",
+    "intro": "Study it out in your mind, then ask God if it is right. Gather facts, talk with people you trust and pray. The decision is yours. God helps you think clearly.",
+    "think": "What facts do I still need before I decide?"
+   },
+   "fr": {
+    "q": "Comment réfléchir à une grande décision de carrière ?",
+    "intro": "Étudie la question dans ton esprit, puis demande à Dieu si c’est juste. Rassemble les faits, parle avec des personnes de confiance et prie. La décision t’appartient. Dieu t’aide à penser clairement.",
+    "think": "Quels faits me manquent encore avant de décider ?"
+   }
+  },
+  {
+   "id": "ex15",
+   "refs": [
+    "Daniel 1:8"
+   ],
+   "en": {
+    "q": "What can I do when I feel pressure to compromise my standards?",
+    "intro": "Daniel decided in his heart before the pressure came. Deciding ahead makes the moment easier. A way out is usually there when we look for it.",
+    "think": "What do I want to decide ahead of time?"
+   },
+   "fr": {
+    "q": "Que faire quand on me pousse à abandonner mes normes ?",
+    "intro": "Daniel a décidé dans son cœur avant que la pression arrive. Décider à l’avance rend le moment plus facile. Une issue existe généralement quand on la cherche.",
+    "think": "Qu’est-ce que je veux décider à l’avance ?"
+   }
+  },
+  {
+   "id": "ex16",
+   "refs": [
+    "Isaiah 40:31"
+   ],
+   "en": {
+    "q": "What can I do while I wait for something good?",
+    "intro": "Waiting is part of many life stories. Isaiah promised that those who wait on the Lord renew their strength. Waiting is not wasted when you keep growing and serving.",
+    "think": "What can I grow in while I wait?"
+   },
+   "fr": {
+    "q": "Que faire en attendant quelque chose de bon ?",
+    "intro": "L’attente fait partie de beaucoup de vies. Ésaïe a promis que ceux qui se confient au Seigneur renouvellent leur force. L’attente n’est pas perdue quand tu continues à grandir et à servir.",
+    "think": "En quoi puis-je grandir pendant que j’attends ?"
+   }
+  },
+  {
+   "id": "ex17",
+   "refs": [
+    "Doctrine and Covenants 18:10"
+   ],
+   "en": {
+    "q": "Is my worth tied to whether I am married?",
+    "intro": "God says the worth of every soul is great in His sight. Your value does not rise or fall with your relationship status, your job or your age.",
+    "think": "What do I know about my worth that does not depend on anyone else?"
+   },
+   "fr": {
+    "q": "Ma valeur dépend-elle de mon état civil ?",
+    "intro": "Dieu dit que la valeur de chaque âme est grande à ses yeux. Ta valeur ne monte ni ne baisse selon ta situation amoureuse, ton travail ou ton âge.",
+    "think": "Que sais-je de ma valeur qui ne dépend de personne d’autre ?"
+   }
+  },
+  {
+   "id": "ex18",
+   "refs": [
+    "Mark 9:24",
+    "James 1:5"
+   ],
+   "en": {
+    "q": "Is it wrong to have doubts?",
+    "intro": "A man once said to the Savior, Lord, I believe, help thou mine unbelief. Doubts can lead to deeper faith when we bring them to God and keep acting on what we know.",
+    "think": "What do I still believe, even with my doubts?"
+   },
+   "fr": {
+    "q": "Est-ce mal d’avoir des doutes ?",
+    "intro": "Un homme a dit un jour au Sauveur : Je crois, viens au secours de mon incrédulité. Les doutes peuvent mener à une foi plus profonde quand on les apporte à Dieu et qu’on continue d’agir selon ce que l’on sait.",
+    "think": "Que crois-je encore, malgré mes doutes ?"
+   }
+  }
+ ]
+}
