@@ -1,0 +1,431 @@
+{
+ "v": 1,
+ "guides": [
+  {
+   "id": "mission",
+   "en": {
+    "know": [
+     "A mission is a call to serve and teach about Jesus Christ. It is a choice made with prayer, not only a duty or a date.",
+     "Speak early with your bishop or branch president. He helps you through each step, and you can begin before you are ready to apply.",
+     "Your health, your savings and the support of your family all matter. Plan for them early.",
+     "You do not need to be perfect. You need to be willing, honest and ready to keep learning."
+    ],
+    "do": [
+     "Pray about serving, and write down what you feel and what you learn.",
+     "Study scripture every day. Choose one book and read a little each day.",
+     "Practise explaining one gospel truth out loud in two minutes, in simple words.",
+     "Serve someone in your ward or branch each week.",
+     "Look after your health. Keep regular check-ups and a steady sleep routine."
+    ],
+    "ask": [
+     "What do I want to learn before I go?",
+     "Which habit would make me a better companion?",
+     "Who can I speak with about my questions?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Une mission est un appel à servir et à enseigner au sujet de Jésus-Christ. C’est un choix fait avec prière, pas seulement un devoir ou une date.",
+     "Parle tôt avec ton évêque ou ton président de branche. Il t’aide à chaque étape, et tu peux commencer avant d’être prêt à faire ta demande.",
+     "Ta santé, tes économies et le soutien de ta famille comptent. Prévois-les tôt.",
+     "Tu n’as pas besoin d’être parfait. Tu as besoin d’être disposé, honnête et prêt à continuer d’apprendre."
+    ],
+    "do": [
+     "Prie au sujet du service missionnaire, et note ce que tu ressens et apprends.",
+     "Étudie les Écritures chaque jour. Choisis un livre et lis un peu chaque jour.",
+     "Entraîne-toi à expliquer à voix haute une vérité de l’Évangile en deux minutes, avec des mots simples.",
+     "Sers quelqu’un dans ta paroisse ou ta branche chaque semaine.",
+     "Prends soin de ta santé. Fais des contrôles réguliers et garde un sommeil régulier."
+    ],
+    "ask": [
+     "Que veux-je apprendre avant de partir ?",
+     "Quelle habitude ferait de moi un meilleur compagnon ?",
+     "Avec qui puis-je parler de mes questions ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Doctrine and Covenants 4:1-7",
+     "en": "The qualities of a person who serves: faith, hope, charity, love and an eye single to God’s glory.",
+     "fr": "Les qualités de celui qui sert : la foi, l’espérance, la charité, l’amour et un regard fixé sur la gloire de Dieu."
+    },
+    {
+     "ref": "Alma 17:2-3",
+     "en": "The sons of Mosiah prepared with prayer, fasting and deep study of scripture.",
+     "fr": "Les fils de Mosiah se sont préparés par la prière, le jeûne et une étude attentive des Écritures."
+    },
+    {
+     "ref": "Matthew 28:19-20",
+     "en": "The Savior’s invitation to teach, and His promise to be with those who go.",
+     "fr": "L’invitation du Sauveur à enseigner, et sa promesse d’être avec ceux qui vont."
+    }
+   ]
+  },
+  {
+   "id": "returned",
+   "en": {
+    "know": [
+     "Whether you are serving or just home, change is normal. Feeling unsettled does not mean something is wrong.",
+     "Your service does not end with a name tag. You can keep serving, teaching and lifting people where you live.",
+     "The habits you built, like prayer, scripture study and a daily plan, are worth keeping in a form that fits your life.",
+     "Decisions about school, work and relationships come in time. You do not need to settle them all in the first week."
+    ],
+    "do": [
+     "Keep a simple daily rhythm: prayer, scripture and a plan for the day.",
+     "Reconnect with family and friends. Listen first.",
+     "Choose one way to serve in your ward or branch.",
+     "Write goals for school, work and money. Start with one.",
+     "Speak with your bishop or branch president, or a leader you trust, about your next steps."
+    ],
+    "ask": [
+     "What did I learn about myself that I want to keep?",
+     "Where could I serve this week?",
+     "What is one small goal for this month?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Que tu sois en mission ou tout juste rentré, le changement est normal. Te sentir déstabilisé ne veut pas dire que quelque chose ne va pas.",
+     "Ton service ne s’arrête pas avec le badge. Tu peux continuer à servir, à enseigner et à relever les autres là où tu vis.",
+     "Les habitudes que tu as bâties, comme la prière, l’étude des Écritures et un plan quotidien, valent la peine d’être gardées sous une forme qui convient à ta vie.",
+     "Les décisions sur les études, le travail et les relations viennent avec le temps. Tu n’as pas à tout régler la première semaine."
+    ],
+    "do": [
+     "Garde un rythme quotidien simple : prière, Écritures et un plan pour la journée.",
+     "Reprends contact avec ta famille et tes amis. Écoute d’abord.",
+     "Choisis une façon de servir dans ta paroisse ou ta branche.",
+     "Écris des objectifs pour les études, le travail et l’argent. Commence par un seul.",
+     "Parle avec ton évêque ou ton président de branche, ou un dirigeant de confiance, de tes prochaines étapes."
+    ],
+    "ask": [
+     "Qu’ai-je appris sur moi que je veux garder ?",
+     "Où pourrais-je servir cette semaine ?",
+     "Quel petit objectif puis-je me fixer ce mois-ci ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Doctrine and Covenants 123:17",
+     "en": "A call to cheerfully do all that lies in our power, and trust God with the rest.",
+     "fr": "Un appel à faire avec joie tout ce qui est en notre pouvoir, et à faire confiance à Dieu pour le reste."
+    },
+    {
+     "ref": "Matthew 5:16",
+     "en": "Your light does not need a name tag. Let it shine in your daily life.",
+     "fr": "Ta lumière n’a pas besoin de badge. Laisse-la briller dans ta vie de tous les jours."
+    },
+    {
+     "ref": "Proverbs 3:5-6",
+     "en": "Trust in the Lord when the next step is not clear.",
+     "fr": "Aie confiance au Seigneur quand le prochain pas n’est pas clair."
+    }
+   ]
+  },
+  {
+   "id": "career",
+   "en": {
+    "know": [
+     "Study and honest work are part of a faithful life. Learning and working well bless you and the people you serve.",
+     "The Lord encourages learning by study and also by faith.",
+     "Big choices about school or work call for thought, advice and prayer. The decision is yours, and God helps you think clearly.",
+     "Money habits matter early: spend less than you earn, save a little each time and avoid debt you cannot repay."
+    ],
+    "do": [
+     "Write one goal for the next year in school or work, and one small step toward it.",
+     "Update your CV, or list three things you are proud of in your work or studies.",
+     "Make a simple monthly budget and keep it for one month.",
+     "Talk with someone who does the work you hope to do.",
+     "Plan time for rest and for family, not only for study and work."
+    ],
+    "ask": [
+     "What work or study would use my talents to bless others?",
+     "What am I afraid of, and what can I do about it?",
+     "What is the next step I can take this week?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Les études et le travail honnête font partie d’une vie fidèle. Bien apprendre et bien travailler te bénit, toi et ceux que tu sers.",
+     "Le Seigneur encourage à apprendre par l’étude et aussi par la foi.",
+     "Les grands choix d’études ou de travail demandent réflexion, conseils et prière. La décision t’appartient, et Dieu t’aide à penser clairement.",
+     "Les habitudes d’argent comptent tôt : dépense moins que tu ne gagnes, épargne un peu à chaque fois et évite les dettes que tu ne peux pas rembourser."
+    ],
+    "do": [
+     "Écris un objectif pour l’année à venir dans tes études ou ton travail, et un petit pas pour l’atteindre.",
+     "Mets ton CV à jour, ou note trois choses dont tu es fier dans ton travail ou tes études.",
+     "Fais un budget mensuel simple et tiens-le un mois.",
+     "Parle avec quelqu’un qui fait le travail que tu espères faire.",
+     "Prévois du temps pour le repos et la famille, pas seulement pour les études et le travail."
+    ],
+    "ask": [
+     "Quel travail ou quelles études utiliseraient mes talents pour bénir les autres ?",
+     "De quoi ai-je peur, et que puis-je faire ?",
+     "Quel est le prochain pas que je peux faire cette semaine ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Doctrine and Covenants 88:118",
+     "en": "Seek learning by study and also by faith.",
+     "fr": "Cherche la connaissance par l’étude et aussi par la foi."
+    },
+    {
+     "ref": "Doctrine and Covenants 9:8-9",
+     "en": "How to make a decision: study it out in your mind, then ask God.",
+     "fr": "Comment décider : étudie la question dans ton esprit, puis demande à Dieu."
+    },
+    {
+     "ref": "Mosiah 4:27",
+     "en": "Do things in wisdom and order. You do not have to run faster than you have strength.",
+     "fr": "Fais tout avec sagesse et ordre. Tu n’as pas à courir plus vite que tu n’as de force."
+    }
+   ]
+  },
+  {
+   "id": "dating",
+   "en": {
+    "know": [
+     "Dating is a way to get to know people with respect and honesty. It does not have to lead to marriage right away, and there is no hurry.",
+     "Look at character: kindness, honesty, faith and how a person treats others. Attraction matters, and shared values matter too.",
+     "Be clear about your intentions. Honest and kind words help everyone, including when you say no or hear no.",
+     "Keep your standards. The law of chastity protects relationships. Pressure or disrespect is never right.",
+     "Rejection hurts, and it does not measure your worth."
+    ],
+    "do": [
+     "Spend time in groups and in simple settings. Get to know people as friends first.",
+     "Write three qualities that matter most to you in a partner, and three you hope to offer.",
+     "Practise kind, direct words for asking, accepting and declining.",
+     "Pray for guidance, and keep your life in balance with study, work and service.",
+     "If a relationship feels unsafe or controlling, step away and speak with a trusted adult, a leader or a counsellor."
+    ],
+    "ask": [
+     "What qualities matter most to me?",
+     "Am I being honest about what I want?",
+     "How do I treat people when I am not interested?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Les sorties servent à connaître les autres avec respect et honnêteté. Elles ne mènent pas forcément tout de suite au mariage, et rien ne presse.",
+     "Regarde le caractère : la bonté, l’honnêteté, la foi et la façon dont la personne traite les autres. L’attirance compte, et les valeurs communes aussi.",
+     "Sois clair sur tes intentions. Des mots honnêtes et bienveillants aident tout le monde, y compris quand tu dis non ou quand on te dit non.",
+     "Garde tes normes. La loi de chasteté protège les relations. La pression ou le manque de respect ne sont jamais acceptables.",
+     "Le rejet fait mal, et il ne mesure pas ta valeur."
+    ],
+    "do": [
+     "Passe du temps en groupe et dans des cadres simples. Apprends d’abord à connaître les gens comme amis.",
+     "Écris trois qualités qui comptent le plus pour toi chez un partenaire, et trois que tu espères offrir.",
+     "Entraîne-toi à trouver des mots bienveillants et directs pour proposer, accepter et refuser.",
+     "Prie pour être guidé, et garde ta vie en équilibre entre études, travail et service.",
+     "Si une relation te semble dangereuse ou contrôlante, éloigne-toi et parle avec un adulte de confiance, un dirigeant ou un conseiller."
+    ],
+    "ask": [
+     "Quelles qualités comptent le plus pour moi ?",
+     "Suis-je honnête sur ce que je veux ?",
+     "Comment est-ce que je traite les gens quand je ne suis pas intéressé ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "1 Corinthians 13:4-7",
+     "en": "What love looks like in daily life: patient, kind and not self-seeking.",
+     "fr": "À quoi ressemble l’amour au quotidien : patient, bienveillant et qui ne cherche pas son intérêt."
+    },
+    {
+     "ref": "Doctrine and Covenants 18:10",
+     "en": "Your worth does not depend on whether you are dating.",
+     "fr": "Ta valeur ne dépend pas du fait que tu sortes avec quelqu’un."
+    },
+    {
+     "ref": "Doctrine and Covenants 121:45",
+     "en": "Let virtue fill your thoughts, and your confidence grows.",
+     "fr": "Que la vertu remplisse tes pensées, et ta confiance grandira."
+    }
+   ]
+  },
+  {
+   "id": "marriage",
+   "en": {
+    "know": [
+     "A strong marriage is built before the wedding, in honest talks and shared values.",
+     "Talk early about faith, money, family, children, work and how you handle disagreements.",
+     "Love shows in daily kindness, forgiveness and listening more than in strong feelings.",
+     "Families can be together forever through the sealing power of the priesthood in the temple. If you plan to marry in the temple, speak with your bishop or branch president about preparing.",
+     "Control, disrespect or pressure are not signs of a healthy relationship. If you see them, step back and seek help."
+    ],
+    "do": [
+     "List the topics to talk about before marriage: faith, money, family, work, children and home.",
+     "Share your real money picture: income, savings and debts. Make a plan together.",
+     "Practise listening without interrupting, and saying sorry first.",
+     "Pray about big decisions, then act on what you feel.",
+     "Meet each other’s family and friends, and notice how you each treat them."
+    ],
+    "ask": [
+     "What do we both believe about faith and family?",
+     "Can we disagree and stay kind?",
+     "How do I handle money, and how does my partner?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Un mariage solide se construit avant la cérémonie, par des conversations honnêtes et des valeurs communes.",
+     "Parlez tôt de la foi, de l’argent, de la famille, des enfants, du travail et de votre façon de gérer les désaccords.",
+     "L’amour se montre dans la bonté de tous les jours, le pardon et l’écoute, plus que dans les sentiments forts.",
+     "Les familles peuvent être ensemble pour toujours grâce au pouvoir de scellement de la prêtrise dans le temple. Si tu prévois de te marier au temple, parle avec ton évêque ou ton président de branche pour te préparer.",
+     "Le contrôle, le manque de respect ou la pression ne sont pas des signes d’une relation saine. Si tu les vois, prends du recul et cherche de l’aide."
+    ],
+    "do": [
+     "Dresse la liste des sujets à aborder avant le mariage : foi, argent, famille, travail, enfants et foyer.",
+     "Partagez votre situation d’argent réelle : revenus, économies et dettes. Faites un plan ensemble.",
+     "Entraîne-toi à écouter sans interrompre, et à dire pardon le premier.",
+     "Prie au sujet des grandes décisions, puis agis selon ce que tu ressens.",
+     "Rencontrez chacun la famille et les amis de l’autre, et remarquez comment chacun les traite."
+    ],
+    "ask": [
+     "Que croyons-nous tous les deux au sujet de la foi et de la famille ?",
+     "Pouvons-nous être en désaccord et rester bienveillants ?",
+     "Comment est-ce que je gère l’argent, et comment le fait mon partenaire ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Ecclesiastes 4:9-12",
+     "en": "Two are better than one. A cord of three strands is not quickly broken.",
+     "fr": "Deux valent mieux qu’un. Un cordon de trois fils ne rompt pas vite."
+    },
+    {
+     "ref": "Ephesians 4:31-32",
+     "en": "Be kind, tenderhearted and forgiving. Marriage lives on small kindnesses.",
+     "fr": "Soyez bons, compatissants et pardonnez. Le mariage vit de petites bontés."
+    },
+    {
+     "ref": "Doctrine and Covenants 131:1-2",
+     "en": "The temple marriage covenant opens the way to the highest glory.",
+     "fr": "L’alliance du mariage au temple ouvre la voie à la plus haute gloire."
+    }
+   ]
+  },
+  {
+   "id": "spiritual",
+   "en": {
+    "know": [
+     "Spiritual growth comes from small habits kept every day, not from one big moment.",
+     "Prayer, scripture study and keeping covenants, like those of baptism and the sacrament, draw us near to God and to Jesus Christ.",
+     "Doubt and quiet seasons are part of many faithful lives. Keep acting on what you know.",
+     "The Holy Ghost speaks to the mind and the heart. Peace and clear thoughts are often the sign.",
+     "The Atonement of Jesus Christ gives forgiveness and strength to change, so you can begin again at any time."
+    ],
+    "do": [
+     "Choose a quiet time each day for ten minutes of prayer and scripture.",
+     "Write one thing you learned or felt each day for a week.",
+     "Take the sacrament each week with a prayerful heart. Think about the promises you renew.",
+     "Serve someone in need. Faith grows through service.",
+     "If you carry a mistake, begin to repent. For serious matters, speak with your bishop or branch president."
+    ],
+    "ask": [
+     "When did I last feel close to God?",
+     "Which habit would help me most right now?",
+     "What do I need to let go of?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "La croissance spirituelle vient de petites habitudes tenues chaque jour, pas d’un grand moment unique.",
+     "La prière, l’étude des Écritures et le respect des alliances, comme celles du baptême et de la Sainte-Cène, nous rapprochent de Dieu et de Jésus-Christ.",
+     "Le doute et les périodes de silence font partie de nombreuses vies fidèles. Continue d’agir selon ce que tu sais.",
+     "Le Saint-Esprit parle à l’esprit et au cœur. La paix et des pensées claires en sont souvent le signe.",
+     "L’expiation de Jésus-Christ donne le pardon et la force de changer, pour que tu puisses recommencer à tout moment."
+    ],
+    "do": [
+     "Choisis un moment calme chaque jour pour dix minutes de prière et d’Écritures.",
+     "Écris chaque jour une chose que tu as apprise ou ressentie, pendant une semaine.",
+     "Prends la Sainte-Cène chaque semaine avec un cœur prêt à prier. Pense aux promesses que tu renouvelles.",
+     "Sers quelqu’un dans le besoin. La foi grandit par le service.",
+     "Si tu portes une erreur, commence à te repentir. Pour les choses graves, parle avec ton évêque ou ton président de branche."
+    ],
+    "ask": [
+     "Quand me suis-je senti proche de Dieu pour la dernière fois ?",
+     "Quelle habitude m’aiderait le plus en ce moment ?",
+     "De quoi ai-je besoin de me libérer ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Alma 37:37",
+     "en": "Counsel with the Lord in all you do, and He will direct you for good.",
+     "fr": "Consulte le Seigneur dans tout ce que tu fais, et il te dirigera vers le bien."
+    },
+    {
+     "ref": "2 Nephi 32:3",
+     "en": "Feast upon the words of Christ. They will tell you what to do.",
+     "fr": "Nourris-toi des paroles du Christ. Elles te diront ce que tu dois faire."
+    },
+    {
+     "ref": "Moroni 10:4-5",
+     "en": "How to receive a witness of truth: ask God with a sincere heart.",
+     "fr": "Comment recevoir un témoignage de la vérité : demande à Dieu avec un cœur sincère."
+    }
+   ]
+  },
+  {
+   "id": "newstage",
+   "en": {
+    "know": [
+     "A new stage, like a move, a new job or a change in your family, can feel uncertain. That feeling is normal, and it eases as you settle in.",
+     "You do not need every answer today. Take the next faithful step.",
+     "Keep the anchors that stay the same: prayer, scripture, the sacrament and your ward or branch family.",
+     "Reach out. Meeting people and asking for help are signs of strength."
+    ],
+    "do": [
+     "Find your ward or branch and introduce yourself to one person this week.",
+     "Keep your daily prayer and scripture habit, even a short one.",
+     "Write what is changing and what is staying the same.",
+     "Set one small goal for the first month.",
+     "Ask someone who has been through a similar change for advice."
+    ],
+    "ask": [
+     "What am I afraid of, and what is within my control?",
+     "Who can help me?",
+     "What small step can I take today?"
+    ]
+   },
+   "fr": {
+    "know": [
+     "Une nouvelle étape, comme un déménagement, un nouvel emploi ou un changement dans ta famille, peut sembler incertaine. Ce sentiment est normal, et il s’apaise quand tu t’installes.",
+     "Tu n’as pas besoin de toutes les réponses aujourd’hui. Fais le prochain pas fidèle.",
+     "Garde les repères qui ne changent pas : la prière, les Écritures, la Sainte-Cène et ta famille de paroisse ou de branche.",
+     "Va vers les autres. Rencontrer des gens et demander de l’aide sont des signes de force."
+    ],
+    "do": [
+     "Trouve ta paroisse ou ta branche et présente-toi à une personne cette semaine.",
+     "Garde ton habitude de prière et d’Écritures, même courte.",
+     "Écris ce qui change et ce qui reste pareil.",
+     "Fixe-toi un petit objectif pour le premier mois.",
+     "Demande conseil à quelqu’un qui a vécu un changement semblable."
+    ],
+    "ask": [
+     "De quoi ai-je peur, et qu’est-ce qui dépend de moi ?",
+     "Qui peut m’aider ?",
+     "Quel petit pas puis-je faire aujourd’hui ?"
+    ]
+   },
+   "read": [
+    {
+     "ref": "Proverbs 3:5-6",
+     "en": "Trust in the Lord when the road ahead is not clear.",
+     "fr": "Aie confiance au Seigneur quand la route devant toi n’est pas claire."
+    },
+    {
+     "ref": "Isaiah 41:10",
+     "en": "God promises to be with you, so you do not need to fear.",
+     "fr": "Dieu promet d’être avec toi, tu n’as donc pas besoin d’avoir peur."
+    },
+    {
+     "ref": "Joshua 1:9",
+     "en": "Be strong and of good courage. The Lord goes with you.",
+     "fr": "Sois fort et courageux. Le Seigneur est avec toi."
+    }
+   ]
+  }
+ ]
+}
