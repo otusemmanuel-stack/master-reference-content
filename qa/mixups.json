@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "items": [
+    {
+      "match": "Does God Have a Body? Understanding the Bible's description of God.",
+      "list": [
+        {
+          "say": "God is a Spirit, so He has no body.",
+          "say_fr": "Dieu est Esprit, donc Il n'a pas de corps.",
+          "fact": "Jesus Christ said this about how to worship, to a woman who asked where to worship.",
+          "fact_fr": "Jésus-Christ a dit cela pour expliquer comment adorer, à une femme qui demandait où adorer.",
+          "ref": "John 4:24"
+        },
+        {
+          "say": "No man hath seen God, so no one ever has.",
+          "say_fr": "Nul homme n'a jamais vu Dieu, donc personne ne L'a vu.",
+          "fact": "That speaks of seeing God unprepared. Moses saw Him and could endure His presence.",
+          "fact_fr": "Cela parle de voir Dieu sans y être préparé. Moïse L'a vu et a pu supporter Sa présence.",
+          "ref": "Moses 1:2"
+        }
+      ]
+    }
+  ]
+}
