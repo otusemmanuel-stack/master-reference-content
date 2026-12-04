@@ -1,0 +1,666 @@
+{
+ "v": 1,
+ "count": 11,
+ "items": [
+  {
+   "n": 1,
+   "ref": "1 Timothy 4:12",
+   "w": 1,
+   "name": "Daniel",
+   "en": {
+    "cat": "School",
+    "msg": "Hey, I forgot the homework. Can I copy yours? Everyone does it.",
+    "choices": [
+     {
+      "r": "Sure, but don’t tell anyone.",
+      "f": "Thanks! You’re the best.",
+      "t": "Daniel is happy. You feel a small knot in your stomach.",
+      "k": "You worry about being caught. Daniel still has not learned the lesson.",
+      "y": "Small shortcuts can turn into a habit that is hard to break."
+     },
+     {
+      "r": "I can’t share it, but let’s do it together tonight.",
+      "f": "…ok. Fair. Call me at 7?",
+      "t": "A short, kind refusal. No lecture.",
+      "k": "Daniel learns the work with you. Your grade stays honest.",
+      "y": "People know your word is good."
+     },
+     {
+      "r": "Not my problem.",
+      "f": "Wow. Okay.",
+      "t": "Daniel feels dropped. You kept your answers, but the friendship takes a hit.",
+      "k": "Things feel awkward between you.",
+      "y": "Friends remember how you treated them when they struggled."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "École",
+    "msg": "Salut, j’ai oublié le devoir. Je peux copier le tien ? Tout le monde le fait.",
+    "choices": [
+     {
+      "r": "Bon d’accord, mais ne le dis à personne.",
+      "f": "Merci ! T’es le meilleur.",
+      "t": "Daniel est content. Toi, tu as une petite boule au ventre.",
+      "k": "Tu as peur d’être découvert. Daniel n’a toujours pas appris la leçon.",
+      "y": "Les petits raccourcis peuvent devenir une habitude difficile à perdre."
+     },
+     {
+      "r": "Je ne peux pas te le donner, mais faisons-le ensemble ce soir.",
+      "f": "…d’accord. C’est juste. Tu m’appelles à 19 h ?",
+      "t": "Un refus court et gentil. Pas de sermon.",
+      "k": "Daniel apprend le travail avec toi. Ta note reste honnête.",
+      "y": "Les gens savent que ta parole est bonne."
+     },
+     {
+      "r": "Ce n’est pas mon problème.",
+      "f": "Waouh. D’accord.",
+      "t": "Daniel se sent lâché. Tu as gardé tes réponses, mais l’amitié en souffre.",
+      "k": "L’ambiance est gênante entre vous.",
+      "y": "Les amis se souviennent de la façon dont tu les as traités quand ils avaient du mal."
+     }
+    ]
+   }
+  },
+  {
+   "n": 2,
+   "ref": "Daniel 1:8",
+   "w": 0,
+   "name": "Sam",
+   "en": {
+    "cat": "Friends",
+    "msg": "Come on, just try it once. Nobody will know. Don’t be boring.",
+    "choices": [
+     {
+      "r": "No thanks. I’m good. What else are we doing?",
+      "f": "Fine. Chips?",
+      "t": "You stay calm and change the subject. Most pressure fades fast.",
+      "k": "Sam stops asking. Some friends respect you more.",
+      "y": "You learn you can stand firm and still keep friends."
+     },
+     {
+      "r": "Okay, just once.",
+      "f": "See? Not so bad.",
+      "t": "You feel accepted for a moment. Then you feel uneasy.",
+      "k": "It gets harder to say no the second time.",
+      "y": "A first yes often makes the next yes feel easier."
+     },
+     {
+      "r": "Maybe later.",
+      "f": "Cool, later then.",
+      "t": "You avoid the moment, but the question stays open.",
+      "k": "Sam asks again, and you face the same choice.",
+      "y": "Deciding ahead of time makes hard moments simpler."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Amis",
+    "msg": "Allez, essaie juste une fois. Personne ne saura. Ne sois pas ennuyeux.",
+    "choices": [
+     {
+      "r": "Non merci, ça va. On fait quoi d’autre ?",
+      "f": "Bon. Des chips ?",
+      "t": "Tu restes calme et tu changes de sujet. La pression retombe vite.",
+      "k": "Sam arrête de demander. Certains amis te respectent davantage.",
+      "y": "Tu apprends que tu peux rester ferme et garder tes amis."
+     },
+     {
+      "r": "D’accord, juste une fois.",
+      "f": "Tu vois ? Ce n’est pas si terrible.",
+      "t": "Tu te sens accepté un instant. Puis mal à l’aise.",
+      "k": "C’est plus dur de dire non la deuxième fois.",
+      "y": "Un premier oui rend souvent le suivant plus facile."
+     },
+     {
+      "r": "Peut-être plus tard.",
+      "f": "Cool, plus tard alors.",
+      "t": "Tu évites le moment, mais la question reste ouverte.",
+      "k": "Sam redemande, et tu fais face au même choix.",
+      "y": "Décider à l’avance rend les moments difficiles plus simples."
+     }
+    ]
+   }
+  },
+  {
+   "n": 3,
+   "ref": "Ephesians 4:29",
+   "w": 1,
+   "name": "Maya",
+   "en": {
+    "cat": "Group chat",
+    "msg": "Did you see what she posted? LOL. Everyone is roasting her in the chat. Say something!",
+    "choices": [
+     {
+      "r": "Haha, that’s so true.",
+      "f": "Right?? 😂",
+      "t": "You fit in for a minute. Someone is hurt, and she may see it.",
+      "k": "The chat moves on. She does not forget.",
+      "y": "Words you type can follow you and hurt someone for years."
+     },
+     {
+      "r": "Not going to lie, that feels mean.",
+      "f": "Ok ok…",
+      "t": "You may feel a little alone for a minute.",
+      "k": "A few others quietly agree with you.",
+      "y": "You become someone people feel safe around."
+     },
+     {
+      "r": "Leave the chat quietly.",
+      "f": "…bye?",
+      "t": "You stay out of it without a speech.",
+      "k": "Some wonder where you went. Some copy you.",
+      "y": "Walking away is brave, and so is speaking up kindly."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Groupe de discussion",
+    "msg": "Tu as vu ce qu’elle a publié ? MDR. Tout le monde se moque d’elle dans le groupe. Dis quelque chose !",
+    "choices": [
+     {
+      "r": "Haha, tellement vrai.",
+      "f": "N’est-ce pas ?? 😂",
+      "t": "Tu t’intègres une minute. Quelqu’un est blessé, et elle peut le voir.",
+      "k": "Le groupe passe à autre chose. Pas elle.",
+      "y": "Les mots que tu écris peuvent te suivre et blesser quelqu’un pendant des années."
+     },
+     {
+      "r": "Franchement, je trouve ça méchant.",
+      "f": "Ok ok…",
+      "t": "Tu te sens peut-être un peu seul une minute.",
+      "k": "Quelques autres sont discrètement d’accord avec toi.",
+      "y": "Tu deviens quelqu’un près de qui on se sent en sécurité."
+     },
+     {
+      "r": "Quitter le groupe discrètement.",
+      "f": "…salut ?",
+      "t": "Tu restes en dehors sans faire de discours.",
+      "k": "Certains se demandent où tu es parti. Certains t’imitent.",
+      "y": "Partir est courageux, et parler avec bonté l’est aussi."
+     }
+    ]
+   }
+  },
+  {
+   "n": 4,
+   "ref": "Matthew 7:12",
+   "w": 1,
+   "name": "Chloe",
+   "en": {
+    "cat": "Phone",
+    "msg": "Someone sent me a private photo of a classmate. Forward it to everyone. It’s funny.",
+    "choices": [
+     {
+      "r": "Send it to me.",
+      "f": "Sending now 😏",
+      "t": "You get the photo. A person you may know is about to be hurt.",
+      "k": "It spreads. The classmate is shamed, and your name is on it.",
+      "y": "Sharing private photos can cause deep pain and real trouble."
+     },
+     {
+      "r": "No. Delete it. That’s not okay.",
+      "f": "You’re no fun.",
+      "t": "You say it once, and delete it yourself.",
+      "k": "The photo stops with you. The classmate never knows how close it came.",
+      "y": "You become a person others can trust with their privacy."
+     },
+     {
+      "r": "Don’t send me anything.",
+      "f": "Whatever.",
+      "t": "You stay out of it, but the photo may still spread.",
+      "k": "You wonder if you should have said more.",
+      "y": "Speaking up early often stops harm before it grows."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Téléphone",
+    "msg": "Quelqu’un m’a envoyé une photo privée d’une camarade. Transmets-la à tout le monde. C’est drôle.",
+    "choices": [
+     {
+      "r": "Envoie-la-moi.",
+      "f": "Je l’envoie 😏",
+      "t": "Tu reçois la photo. Une personne que tu connais est sur le point d’être blessée.",
+      "k": "Elle circule. La camarade est humiliée, et ton nom y est lié.",
+      "y": "Partager des photos privées peut causer une douleur profonde et de vrais ennuis."
+     },
+     {
+      "r": "Non. Supprime-la. Ce n’est pas correct.",
+      "f": "T’es pas drôle.",
+      "t": "Tu le dis une fois, et tu supprimes la photo toi-même.",
+      "k": "La photo s’arrête avec toi. La camarade ne saura jamais à quel point c’était proche.",
+      "y": "Tu deviens quelqu’un à qui les autres confient leur vie privée."
+     },
+     {
+      "r": "Ne m’envoie rien.",
+      "f": "Peu importe.",
+      "t": "Tu restes en dehors, mais la photo peut quand même circuler.",
+      "k": "Tu te demandes si tu aurais dû en dire plus.",
+      "y": "Parler tôt arrête souvent le mal avant qu’il grandisse."
+     }
+    ]
+   }
+  },
+  {
+   "n": 5,
+   "ref": "Exodus 20:8",
+   "w": 1,
+   "name": "Leo",
+   "en": {
+    "cat": "Sunday",
+    "msg": "Our team has an extra practice Sunday morning. You have to come, we need you!",
+    "choices": [
+     {
+      "r": "Fine, I’ll skip church.",
+      "f": "Yes! See you there.",
+      "t": "You help the team. You also feel you left something behind.",
+      "k": "The team counts on you more, and Sundays slip away.",
+      "y": "Habits you build now shape what you value later."
+     },
+     {
+      "r": "I can’t on Sunday. Can I do Saturday?",
+      "f": "Hmm. I’ll ask coach.",
+      "t": "You are clear and kind about your priority.",
+      "k": "Coach may find another time, or you may miss one practice.",
+      "y": "People learn what matters to you, and many respect it."
+     },
+     {
+      "r": "I’ll see. Maybe.",
+      "f": "Ok, tell me soon.",
+      "t": "You keep options open, but feel stuck.",
+      "k": "The decision gets harder as the day gets close.",
+      "y": "Deciding what matters before pressure comes makes choices lighter."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Dimanche",
+    "msg": "Notre équipe a un entraînement en plus dimanche matin. Tu dois venir, on a besoin de toi !",
+    "choices": [
+     {
+      "r": "Bon, je sauterai l’église.",
+      "f": "Oui ! À dimanche.",
+      "t": "Tu aides l’équipe. Tu sens aussi que tu as laissé quelque chose derrière toi.",
+      "k": "L’équipe compte plus sur toi, et les dimanches disparaissent.",
+      "y": "Les habitudes que tu construis maintenant façonnent ce que tu valorises plus tard."
+     },
+     {
+      "r": "Je ne peux pas le dimanche. On peut faire samedi ?",
+      "f": "Hmm. Je demande au coach.",
+      "t": "Tu es clair et gentil sur ta priorité.",
+      "k": "Le coach trouvera peut-être un autre moment, ou tu rateras un entraînement.",
+      "y": "Les gens apprennent ce qui compte pour toi, et beaucoup le respectent."
+     },
+     {
+      "r": "On verra. Peut-être.",
+      "f": "Ok, dis-moi vite.",
+      "t": "Tu gardes des options ouvertes, mais tu te sens coincé.",
+      "k": "La décision devient plus dure à mesure que le jour approche.",
+      "y": "Décider de ce qui compte avant la pression rend les choix plus légers."
+     }
+    ]
+   }
+  },
+  {
+   "n": 6,
+   "ref": "Matthew 25:40",
+   "w": 0,
+   "name": "Nora",
+   "en": {
+    "cat": "School",
+    "msg": "We saved you a seat! Come on. (Amina is eating alone again, but whatever.)",
+    "choices": [
+     {
+      "r": "Wait. Can Amina sit with us?",
+      "f": "Uh… sure, I guess.",
+      "t": "You walk over and invite her. It takes five seconds.",
+      "k": "Amina has someone to talk to. Your group gets a little bigger.",
+      "y": "Small invitations can change how someone sees their whole school."
+     },
+     {
+      "r": "Coming!",
+      "f": "Yay!",
+      "t": "You sit with your friends. Amina stays alone.",
+      "k": "Nothing changes for her.",
+      "y": "Kindness often needs someone to go first."
+     },
+     {
+      "r": "I’ll sit with Amina today.",
+      "f": "Seriously? Okay.",
+      "t": "You choose to sit with her. It feels brave.",
+      "k": "You make a new friend. Some friends join you.",
+      "y": "Welcoming people is one of the best habits you can build."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "École",
+    "msg": "On t’a gardé une place ! Viens. (Amina mange seule encore, mais bon.)",
+    "choices": [
+     {
+      "r": "Attends. Amina peut venir avec nous ?",
+      "f": "Euh… si tu veux, je suppose.",
+      "t": "Tu vas l’inviter. Ça prend cinq secondes.",
+      "k": "Amina a quelqu’un à qui parler. Votre groupe s’agrandit un peu.",
+      "y": "De petites invitations peuvent changer la façon dont quelqu’un voit toute son école."
+     },
+     {
+      "r": "J’arrive !",
+      "f": "Yes !",
+      "t": "Tu t’assieds avec tes amis. Amina reste seule.",
+      "k": "Rien ne change pour elle.",
+      "y": "La bonté a souvent besoin que quelqu’un commence."
+     },
+     {
+      "r": "Je m’assois avec Amina aujourd’hui.",
+      "f": "Sérieux ? D’accord.",
+      "t": "Tu choisis de t’asseoir avec elle. C’est courageux.",
+      "k": "Tu te fais une nouvelle amie. Des amis te rejoignent.",
+      "y": "Accueillir les gens est l’une des meilleures habitudes que tu puisses construire."
+     }
+    ]
+   }
+  },
+  {
+   "n": 7,
+   "ref": "Doctrine and Covenants 88:124",
+   "w": 1,
+   "name": "Kai",
+   "en": {
+    "cat": "Late night",
+    "msg": "You up? New level just dropped. One more game. Please? It’s only 11:30.",
+    "choices": [
+     {
+      "r": "Okay, one more.",
+      "f": "Yesss.",
+      "t": "It’s fun. One game turns into three.",
+      "k": "You are tired at school and a little grumpy.",
+      "y": "Sleep habits shape your mood, grades and health."
+     },
+     {
+      "r": "I’m going to bed. Tomorrow after school?",
+      "f": "Fine. Sleep well, I guess.",
+      "t": "You put the phone away. You feel in control.",
+      "k": "You have energy to enjoy the game when you play.",
+      "y": "You learn that you can say when to stop."
+     },
+     {
+      "r": "Maybe… let me see.",
+      "f": "Don’t leave me hanging!",
+      "t": "You keep scrolling while you decide.",
+      "k": "Midnight comes, and so does the tired feeling.",
+      "y": "Deciding the stop time in advance makes it easier."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Tard le soir",
+    "msg": "Tu dors ? Le nouveau niveau vient de sortir. Une dernière partie. S’il te plaît ? Il est seulement 23 h 30.",
+    "choices": [
+     {
+      "r": "D’accord, une dernière.",
+      "f": "Yesss.",
+      "t": "C’est amusant. Une partie devient trois.",
+      "k": "Tu es fatigué à l’école et un peu grognon.",
+      "y": "Les habitudes de sommeil façonnent ton humeur, tes notes et ta santé."
+     },
+     {
+      "r": "Je vais me coucher. Demain après l’école ?",
+      "f": "Bon. Dors bien, je suppose.",
+      "t": "Tu ranges ton téléphone. Tu te sens maître de toi.",
+      "k": "Tu as de l’énergie pour profiter du jeu quand tu joues.",
+      "y": "Tu apprends que tu peux décider quand t’arrêter."
+     },
+     {
+      "r": "Peut-être… attends.",
+      "f": "Ne me laisse pas en plan !",
+      "t": "Tu continues à faire défiler pendant que tu décides.",
+      "k": "Minuit arrive, et la fatigue aussi.",
+      "y": "Décider d’avance de l’heure d’arrêt rend les choses plus faciles."
+     }
+    ]
+   }
+  },
+  {
+   "n": 8,
+   "ref": "1 Peter 3:15",
+   "w": 0,
+   "name": "Tobi",
+   "en": {
+    "cat": "Faith",
+    "msg": "Lol, you actually believe all that church stuff? That’s so weird.",
+    "choices": [
+     {
+      "r": "Yeah, it’s a little weird. I’m okay with it. Want to know why it matters to me?",
+      "f": "Huh. Sure, go on.",
+      "t": "You answer calmly, without arguing.",
+      "k": "Tobi may ask more questions. Even if not, the door stays open.",
+      "y": "Gentle honesty helps people respect your faith."
+     },
+     {
+      "r": "Haha, no, I’m just there for my parents.",
+      "f": "Thought so.",
+      "t": "The moment passes. You feel a little empty.",
+      "k": "Tobi thinks your faith is not real to you.",
+      "y": "Hiding what you believe can make it feel smaller."
+     },
+     {
+      "r": "Change the subject.",
+      "f": "Ok… anyway.",
+      "t": "You avoid the argument, and also the chance to share.",
+      "k": "The topic may come back later.",
+      "y": "You can pick your moment, and you do not need to rush."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Foi",
+    "msg": "Lol, tu crois vraiment à tout ce truc d’église ? C’est bizarre.",
+    "choices": [
+     {
+      "r": "Oui, c’est un peu bizarre. Ça me va. Tu veux savoir pourquoi c’est important pour moi ?",
+      "f": "Hmm. Vas-y.",
+      "t": "Tu réponds calmement, sans te disputer.",
+      "k": "Tobi posera peut-être d’autres questions. Sinon, la porte reste ouverte.",
+      "y": "Une honnêteté douce aide les gens à respecter ta foi."
+     },
+     {
+      "r": "Haha, non, j’y vais juste pour mes parents.",
+      "f": "Je m’en doutais.",
+      "t": "Le moment passe. Tu te sens un peu vide.",
+      "k": "Tobi pense que ta foi n’est pas vraie pour toi.",
+      "y": "Cacher ce que tu crois peut le faire paraître plus petit."
+     },
+     {
+      "r": "Changer de sujet.",
+      "f": "Ok… bref.",
+      "t": "Tu évites la dispute, et aussi l’occasion de partager.",
+      "k": "Le sujet reviendra peut-être plus tard.",
+      "y": "Tu peux choisir ton moment, et tu n’as pas besoin de te presser."
+     }
+    ]
+   }
+  },
+  {
+   "n": 9,
+   "ref": "Exodus 20:15",
+   "w": 1,
+   "name": "Joy",
+   "en": {
+    "cat": "Shop",
+    "msg": "The cashier gave you too much change. Keep it! She won’t notice.",
+    "choices": [
+     {
+      "r": "Ok, thanks!",
+      "f": "Free money 😎",
+      "t": "You walk out with a few extra coins. You also feel uneasy.",
+      "k": "You think about it more than the money is worth.",
+      "y": "Small dishonest choices make honesty harder next time."
+     },
+     {
+      "r": "Hang on, you gave me too much.",
+      "f": "Seriously?! Wow.",
+      "t": "You hand it back. The cashier smiles, surprised.",
+      "k": "You feel light. Joy sees what honesty looks like.",
+      "y": "People learn they can trust you with bigger things."
+     },
+     {
+      "r": "Walk out quickly.",
+      "f": "Ha, nice.",
+      "t": "You avoid the choice, but the extra change is still in your pocket.",
+      "k": "The thought keeps coming back.",
+      "y": "Fixing small wrongs early keeps your conscience clear."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Magasin",
+    "msg": "La caissière t’a rendu trop de monnaie. Garde-la ! Elle ne le verra pas.",
+    "choices": [
+     {
+      "r": "Ok, merci !",
+      "f": "De l’argent gratuit 😎",
+      "t": "Tu sors avec quelques pièces en plus. Tu es aussi mal à l’aise.",
+      "k": "Tu y penses plus que l’argent ne le vaut.",
+      "y": "Les petits choix malhonnêtes rendent l’honnêteté plus difficile la fois suivante."
+     },
+     {
+      "r": "Attendez, vous m’en avez trop rendu.",
+      "f": "Sérieux ?! Waouh.",
+      "t": "Tu rends l’argent. La caissière sourit, surprise.",
+      "k": "Tu te sens léger. Joy voit à quoi ressemble l’honnêteté.",
+      "y": "Les gens apprennent qu’ils peuvent te faire confiance pour de plus grandes choses."
+     },
+     {
+      "r": "Sortir vite.",
+      "f": "Ha, bien joué.",
+      "t": "Tu évites le choix, mais la monnaie est toujours dans ta poche.",
+      "k": "La pensée revient sans cesse.",
+      "y": "Réparer tôt les petits torts garde ta conscience claire."
+     }
+    ]
+   }
+  },
+  {
+   "n": 10,
+   "ref": "Ephesians 6:1",
+   "w": 2,
+   "name": "Zara",
+   "en": {
+    "cat": "Family",
+    "msg": "Your mom said no to the party? Just sneak out. She’ll never know.",
+    "choices": [
+     {
+      "r": "Fine, I’ll sneak out.",
+      "f": "Yay, see you at 9.",
+      "t": "You go. All night you wonder if you will be caught.",
+      "k": "Trust at home is damaged if it is found out.",
+      "y": "Trust is hard to rebuild once it is broken."
+     },
+     {
+      "r": "Maybe, but I’ll think about it.",
+      "f": "Don’t think too long.",
+      "t": "You buy time and avoid deciding.",
+      "k": "The pressure grows as the party gets closer.",
+      "y": "Decisions made early feel calmer."
+     },
+     {
+      "r": "I’ll ask Mom what would make it okay.",
+      "f": "Boring, but ok.",
+      "t": "You talk with her instead of hiding.",
+      "k": "Mom may say yes next time, or explain why not.",
+      "y": "Open talks with your family build the freedom you want."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Famille",
+    "msg": "Ta mère a dit non pour la fête ? Sors en cachette. Elle ne le saura jamais.",
+    "choices": [
+     {
+      "r": "Ok, je sors en cachette.",
+      "f": "Youpi, à 21 h.",
+      "t": "Tu y vas. Toute la nuit, tu te demandes si tu seras découvert.",
+      "k": "La confiance à la maison est abîmée si ça se sait.",
+      "y": "La confiance est difficile à reconstruire une fois brisée."
+     },
+     {
+      "r": "Peut-être, je vais réfléchir.",
+      "f": "Ne réfléchis pas trop longtemps.",
+      "t": "Tu gagnes du temps et tu évites de décider.",
+      "k": "La pression grandit à mesure que la fête approche.",
+      "y": "Les décisions prises tôt sont plus paisibles."
+     },
+     {
+      "r": "Je vais demander à maman ce qui rendrait ça possible.",
+      "f": "Ennuyeux, mais ok.",
+      "t": "Tu lui parles au lieu de te cacher.",
+      "k": "Maman dira peut-être oui la prochaine fois, ou expliquera pourquoi non.",
+      "y": "Parler ouvertement avec ta famille construit la liberté que tu veux."
+     }
+    ]
+   }
+  },
+  {
+   "n": 11,
+   "ref": "Proverbs 15:1",
+   "w": 1,
+   "name": "Eli",
+   "en": {
+    "cat": "Anger",
+    "msg": "Why did you tell everyone my secret?! I can’t believe you!",
+    "choices": [
+     {
+      "r": "I didn’t! You’re the one who talks!",
+      "f": "Don’t lie to me!",
+      "t": "You defend yourself loudly. Both of you get hotter.",
+      "k": "You stop talking for a week.",
+      "y": "An unspoken sorry and loud pride can end friendships."
+     },
+     {
+      "r": "I’m sorry you’re hurt. Can we talk about what happened?",
+      "f": "…ok. I’m listening.",
+      "t": "A soft answer lowers the heat.",
+      "k": "You find out what really happened and fix it.",
+      "y": "You learn how to solve problems without losing people."
+     },
+     {
+      "r": "Leave him on read.",
+      "f": "…seriously?",
+      "t": "You avoid the fight for now.",
+      "k": "Eli feels ignored and more angry.",
+      "y": "Silence can say more than you mean it to."
+     }
+    ]
+   },
+   "fr": {
+    "cat": "Colère",
+    "msg": "Pourquoi tu as raconté mon secret à tout le monde ?! Je n’en reviens pas !",
+    "choices": [
+     {
+      "r": "Je n’ai rien dit ! C’est toi qui parles trop !",
+      "f": "Ne me mens pas !",
+      "t": "Tu te défends fort. Vous vous échauffez tous les deux.",
+      "k": "Vous arrêtez de vous parler pendant une semaine.",
+      "y": "Un pardon qu’on ne dit pas et un orgueil bruyant peuvent mettre fin à des amitiés."
+     },
+     {
+      "r": "Je suis désolé que tu sois blessé. On peut parler de ce qui s’est passé ?",
+      "f": "…ok. J’écoute.",
+      "t": "Une réponse douce fait baisser la chaleur.",
+      "k": "Tu découvres ce qui s’est vraiment passé et tu répares.",
+      "y": "Tu apprends à résoudre les problèmes sans perdre les gens."
+     },
+     {
+      "r": "Le laisser sans réponse.",
+      "f": "…sérieux ?",
+      "t": "Tu évites la dispute pour l’instant.",
+      "k": "Eli se sent ignoré et plus en colère.",
+      "y": "Le silence peut dire plus que tu ne le veux."
+     }
+    ]
+   }
+  }
+ ]
+}
