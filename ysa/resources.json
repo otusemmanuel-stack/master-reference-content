@@ -226,6 +226,22 @@
    }
   },
   {
+   "id": "hall_foundation_scholarship",
+   "topic": "school",
+   "group": "byu",
+   "url": "https://hall-foundation.org/educational-scholarships/",
+   "en": {
+    "title": "Hall Foundation Scholarship",
+    "text": "Extra tuition help for BYU–Pathway students who live outside the USA. You need financial need, PathwayConnect completed, a 2.0 GPA, and the Heber J. Grant discount. The next window is expected March 1–6, 2027. It is an independent foundation, not part of the Church or BYU–Pathway. Open to all who qualify.",
+    "cta": "hall-foundation.org"
+   },
+   "fr": {
+    "title": "Bourse de la Hall Foundation",
+    "text": "Aide supplémentaire pour les frais de scolarité des étudiants de BYU–Pathway qui vivent hors des États-Unis. Il faut un besoin financier, PathwayConnect terminé, une moyenne de 2,0 et la réduction Heber J. Grant. La prochaine période devrait être du 1er au 6 mars 2027. C’est une fondation indépendante, qui ne fait pas partie de l’Église ni de BYU–Pathway. Ouverte à toute personne qui remplit les conditions.",
+    "cta": "hall-foundation.org"
+   }
+  },
+  {
    "id": "all_byu_pathway_financia",
    "topic": "school",
    "group": "byu",
