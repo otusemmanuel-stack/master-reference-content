@@ -1,0 +1,569 @@
+{
+ "v": 1,
+ "links": [
+  {
+   "id": "church_employment_servic",
+   "topic": "work",
+   "group": "church",
+   "url": "https://employment.churchofjesuschrist.org",
+   "en": {
+    "title": "Church Employment Services",
+    "text": "One-on-one coaching, job search groups and workshops. Ask your priesthood leader whether it is offered in your area.",
+    "cta": "employment.churchofjesuschrist.org"
+   },
+   "fr": {
+    "title": "Services d’emploi de l’Église",
+    "text": "Accompagnement personnel, groupes de recherche d’emploi et ateliers. Demande à ton dirigeant de la prêtrise si ce service existe dans ta région.",
+    "cta": "employment.churchofjesuschrist.org"
+   }
+  },
+  {
+   "id": "work_for_the_church",
+   "topic": "work",
+   "group": "church",
+   "url": "https://churchofjesuschrist.org/church/employment",
+   "en": {
+    "title": "Work for the Church",
+    "text": "Jobs with the Church itself, on its official employment site.",
+    "cta": "churchofjesuschrist.org/church/employment"
+   },
+   "fr": {
+    "title": "Travailler pour l’Église",
+    "text": "Des emplois au sein de l’Église, sur son site officiel d’emploi.",
+    "cta": "churchofjesuschrist.org/church/employment"
+   }
+  },
+  {
+   "id": "we_work_remotely",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://weworkremotely.com/",
+   "en": {
+    "title": "We Work Remotely",
+    "text": "A remote job board. Companies pay to post, so there is less filler.",
+    "cta": "weworkremotely.com"
+   },
+   "fr": {
+    "title": "We Work Remotely",
+    "text": "Un site d’emplois à distance. Les entreprises paient pour publier, il y a donc moins d’annonces inutiles.",
+    "cta": "weworkremotely.com"
+   }
+  },
+  {
+   "id": "remote_ok",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://remoteok.com/",
+   "en": {
+    "title": "Remote OK",
+    "text": "Frequently updated remote jobs, with filters for pay and skills.",
+    "cta": "remoteok.com"
+   },
+   "fr": {
+    "title": "Remote OK",
+    "text": "Des emplois à distance mis à jour souvent, avec des filtres de salaire et de compétences.",
+    "cta": "remoteok.com"
+   }
+  },
+  {
+   "id": "working_nomads",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://www.workingnomads.com/jobs",
+   "en": {
+    "title": "Working Nomads",
+    "text": "Remote roles you can do from anywhere, with daily email alerts.",
+    "cta": "workingnomads.com"
+   },
+   "fr": {
+    "title": "Working Nomads",
+    "text": "Des postes à distance faisables de partout, avec des alertes quotidiennes par e-mail.",
+    "cta": "workingnomads.com"
+   }
+  },
+  {
+   "id": "remote_co",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://remote.co/",
+   "en": {
+    "title": "Remote.co",
+    "text": "A free site. Company interviews show how remote employers work.",
+    "cta": "remote.co"
+   },
+   "fr": {
+    "title": "Remote.co",
+    "text": "Un site gratuit. Les entretiens avec les entreprises montrent comment elles travaillent à distance.",
+    "cta": "remote.co"
+   }
+  },
+  {
+   "id": "flexjobs",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://www.flexjobs.com/",
+   "en": {
+    "title": "FlexJobs",
+    "text": "Paid. Staff check every listing by hand to remove scams.",
+    "cta": "flexjobs.com"
+   },
+   "fr": {
+    "title": "FlexJobs",
+    "text": "Payant. L’équipe vérifie chaque annonce à la main pour écarter les arnaques.",
+    "cta": "flexjobs.com"
+   }
+  },
+  {
+   "id": "3mtt_tech_skills_nigeria",
+   "topic": "work",
+   "group": "skills",
+   "url": "https://3mtt.nitda.gov.ng/",
+   "en": {
+    "title": "3MTT tech skills (Nigeria)",
+    "text": "Free tech training from the Federal Government. No fee, but no stipend: you pay your own transport and meals. Applicants take an entry test first.",
+    "cta": "3mtt.nitda.gov.ng"
+   },
+   "fr": {
+    "title": "3MTT, compétences numériques (Nigeria)",
+    "text": "Formation technologique gratuite du gouvernement fédéral. Aucun frais, mais pas d’allocation : tu paies ton transport et tes repas. Un test d’entrée est demandé.",
+    "cta": "3mtt.nitda.gov.ng"
+   }
+  },
+  {
+   "id": "national_directorate_of_",
+   "topic": "work",
+   "group": "skills",
+   "url": "https://nde.gov.ng/",
+   "en": {
+    "title": "National Directorate of Employment (Nigeria)",
+    "text": "Federal skills training for unemployed youths and small business support. Register only through official NDE channels when a round opens, and never pay to join.",
+    "cta": "nde.gov.ng"
+   },
+   "fr": {
+    "title": "Direction nationale de l’emploi (Nigeria)",
+    "text": "Formation fédérale aux métiers pour jeunes sans emploi et aide aux petites entreprises. Inscris-toi seulement par les canaux officiels du NDE quand une session ouvre, sans jamais payer.",
+    "cta": "nde.gov.ng"
+   }
+  },
+  {
+   "id": "n_power_nigeria_",
+   "topic": "work",
+   "group": "skills",
+   "url": "https://nsipa.gov.ng/programmes/npower.html",
+   "en": {
+    "title": "N-Power (Nigeria)",
+    "text": "For unemployed Nigerian graduates aged 18 to 35. N-Teach and N-Health pay a monthly stipend of 30,000 naira for one year. Check the official site to see whether enrolment is open.",
+    "cta": "nsipa.gov.ng"
+   },
+   "fr": {
+    "title": "N-Power (Nigeria)",
+    "text": "Pour les diplômés nigérians sans emploi de 18 à 35 ans. N-Teach et N-Health versent 30 000 nairas par mois pendant un an. Vérifie sur le site officiel si les inscriptions sont ouvertes.",
+    "cta": "nsipa.gov.ng"
+   }
+  },
+  {
+   "id": "lagos_state_employment_t",
+   "topic": "work",
+   "group": "skills",
+   "url": "https://lsetf.ng/content/employability",
+   "en": {
+    "title": "Lagos State Employment Trust Fund",
+    "text": "Lagos State vocational training and employability support. Phone 02017000945 or email info@lsetf.ng for current openings.",
+    "cta": "lsetf.ng"
+   },
+   "fr": {
+    "title": "Fonds d’emploi de l’État de Lagos",
+    "text": "Formation professionnelle et aide à l’emploi de l’État de Lagos. Appelle le 02017000945 ou écris à info@lsetf.ng pour connaître les sessions ouvertes.",
+    "cta": "lsetf.ng"
+   }
+  },
+  {
+   "id": "byu_pathway_worldwide",
+   "topic": "school",
+   "group": "pay",
+   "url": "https://www.byupathway.edu/applynow",
+   "en": {
+    "title": "BYU–Pathway Worldwide",
+    "text": "Affordable and fully online. Every degree starts with PathwayConnect. Open to members of the Church, and to others who agree to live the Honor Code. Prices are shown on their site.",
+    "cta": "byupathway.edu/applynow"
+   },
+   "fr": {
+    "title": "BYU–Pathway Worldwide",
+    "text": "Abordable et entièrement en ligne. Chaque diplôme commence par PathwayConnect. Ouvert aux membres de l’Église et aux autres qui acceptent de vivre selon le code d’honneur. Les prix sont sur leur site.",
+    "cta": "byupathway.edu/applynow"
+   }
+  },
+  {
+   "id": "perpetual_education_fund",
+   "topic": "school",
+   "group": "pay",
+   "url": "https://churchofjesuschrist.org/self-reliance/pef-perpetual-education-fund",
+   "en": {
+    "title": "Perpetual Education Fund",
+    "text": "A Church loan with little or no interest for study that leads to better work. Needs a current temple recommend and your bishop or branch president’s endorsement. Check whether your country is on the list.",
+    "cta": "churchofjesuschrist.org/self-reliance"
+   },
+   "fr": {
+    "title": "Fonds perpétuel d’études",
+    "text": "Un prêt de l’Église avec peu ou pas d’intérêt pour des études qui mènent à un meilleur travail. Il faut une recommandation à l’usage du temple valide et l’appui de ton évêque ou président de branche. Vérifie si ton pays est sur la liste.",
+    "cta": "churchofjesuschrist.org/self-reliance"
+   }
+  },
+  {
+   "id": "nelfund_nigeria_",
+   "topic": "school",
+   "group": "pay",
+   "url": "https://nelf.gov.ng",
+   "en": {
+    "title": "NELFUND (Nigeria)",
+    "text": "A government loan for study at recognized institutions in Nigeria. It can cover tuition and upkeep. You need an admission letter.",
+    "cta": "nelf.gov.ng"
+   },
+   "fr": {
+    "title": "NELFUND (Nigeria)",
+    "text": "Un prêt du gouvernement pour étudier dans un établissement reconnu au Nigeria. Il peut couvrir les frais de scolarité et la vie courante. Une lettre d’admission est requise.",
+    "cta": "nelf.gov.ng"
+   }
+  },
+  {
+   "id": "mastercard_foundation_sc",
+   "topic": "school",
+   "group": "scholarship",
+   "url": "https://mastercardfdn.org/all/scholars/becoming-a-scholar/",
+   "en": {
+    "title": "Mastercard Foundation Scholars",
+    "text": "For young Africans. Up to age 29 for a bachelor’s degree and 35 for a master’s. You apply to the partner university, not to a middleman.",
+    "cta": "mastercardfdn.org"
+   },
+   "fr": {
+    "title": "Mastercard Foundation Scholars",
+    "text": "Pour les jeunes Africains. Jusqu’à 29 ans pour une licence et 35 ans pour un master. Tu postules auprès de l’université partenaire, pas d’un intermédiaire.",
+    "cta": "mastercardfdn.org"
+   }
+  },
+  {
+   "id": "jim_ovia_scholarship_nig",
+   "topic": "school",
+   "group": "scholarship",
+   "url": "https://jimoviafoundation.org/",
+   "en": {
+    "title": "Jim Ovia Scholarship (Nigeria)",
+    "text": "For Nigerian undergraduates studying in Nigeria. It gives tuition support and an allowance. Read the current rules on the foundation’s site.",
+    "cta": "jimoviafoundation.org"
+   },
+   "fr": {
+    "title": "Bourse Jim Ovia (Nigeria)",
+    "text": "Pour les étudiants nigérians en licence qui étudient au Nigeria. Elle offre une aide aux frais de scolarité et une allocation. Lis les règles actuelles sur le site de la fondation.",
+    "cta": "jimoviafoundation.org"
+   }
+  },
+  {
+   "id": "rotary_peace_fellowship",
+   "topic": "school",
+   "group": "scholarship",
+   "url": "https://www.rotary.org/en/our-programs/peace-fellowships",
+   "en": {
+    "title": "Rotary Peace Fellowship",
+    "text": "Fully funded master’s fellowships for people from any African country.",
+    "cta": "rotary.org"
+   },
+   "fr": {
+    "title": "Bourse Rotary pour la paix",
+    "text": "Bourses de master entièrement financées pour des personnes de tout pays africain.",
+    "cta": "rotary.org"
+   }
+  },
+  {
+   "id": "coursera_financial_aid",
+   "topic": "school",
+   "group": "courses",
+   "url": "https://www.coursera.org/financial-aid",
+   "en": {
+    "title": "Coursera financial aid",
+    "text": "If you cannot pay the fee, you can ask for a waiver on a course. You write a short application for each course.",
+    "cta": "coursera.org"
+   },
+   "fr": {
+    "title": "Aide financière Coursera",
+    "text": "Si tu ne peux pas payer les frais, tu peux demander une exemption pour un cours. Tu rédiges une courte demande pour chaque cours.",
+    "cta": "coursera.org"
+   }
+  }
+ ],
+ "advice": [
+  {
+   "id": "a0",
+   "emoji": "🧭",
+   "en": {
+    "title": "The simple formula",
+    "points": [
+     "Act in faith, work hard, and work smart.",
+     "Treat every job as a chance to learn. A good worker keeps the job, grows, and earns more.",
+     "Great employees come on time, finish what they start, and help others."
+    ]
+   },
+   "fr": {
+    "title": "La formule simple",
+    "points": [
+     "Agis avec foi, travaille dur et travaille intelligemment.",
+     "Vois chaque emploi comme une occasion d’apprendre. Un bon employé garde son poste, progresse et gagne davantage.",
+     "Les bons employés arrivent à l’heure, finissent ce qu’ils commencent et aident les autres."
+    ]
+   }
+  },
+  {
+   "id": "a1",
+   "emoji": "🛠",
+   "en": {
+    "title": "Keep your job and grow",
+    "points": [
+     "Try not to leave a job until you have another one lined up.",
+     "Ask your manager what a good month looks like, then aim above it.",
+     "Learn one new skill each quarter and write it down for your CV."
+    ]
+   },
+   "fr": {
+    "title": "Garder ton emploi et progresser",
+    "points": [
+     "Essaie de ne pas quitter un emploi avant d’en avoir trouvé un autre.",
+     "Demande à ton responsable à quoi ressemble un bon mois, puis vise plus haut.",
+     "Apprends une nouvelle compétence chaque trimestre et note-la pour ton CV."
+    ]
+   }
+  },
+  {
+   "id": "a2",
+   "emoji": "🎯",
+   "en": {
+    "title": "Set a goal for 2 to 4 years",
+    "points": [
+     "Write where you are now and where you want to be in two to four years.",
+     "List the skills, knowledge or education that job needs.",
+     "Choose one step to start this month, such as a course, a project or a talk with someone in that work."
+    ]
+   },
+   "fr": {
+    "title": "Fixer un objectif sur 2 à 4 ans",
+    "points": [
+     "Écris où tu en es maintenant et où tu veux être dans deux à quatre ans.",
+     "Note les compétences, connaissances ou études que cet emploi demande.",
+     "Choisis une étape à commencer ce mois-ci : un cours, un projet ou une conversation avec quelqu’un du métier."
+    ]
+   }
+  },
+  {
+   "id": "a3",
+   "emoji": "🤝",
+   "en": {
+    "title": "Build contacts",
+    "points": [
+     "Tell family, ward or branch members and friends what work you are looking for.",
+     "Ask someone in the work you want for 15 minutes to learn how they got started.",
+     "Thank people, and share job leads you find with others."
+    ]
+   },
+   "fr": {
+    "title": "Se faire des contacts",
+    "points": [
+     "Dis à ta famille, aux membres de ta paroisse ou branche et à tes amis quel travail tu cherches.",
+     "Demande 15 minutes à quelqu’un qui fait le travail que tu veux, pour savoir comment il a commencé.",
+     "Remercie les gens et partage les pistes d’emploi que tu trouves."
+    ]
+   }
+  },
+  {
+   "id": "a4",
+   "emoji": "🔎",
+   "en": {
+    "title": "Spot a fake job",
+    "points": [
+     "Be careful when the job is vague or the company has no real history.",
+     "Be careful when the pay is unusually high.",
+     "Spelling and grammar mistakes are a warning sign.",
+     "Never pay for supplies, a background check, a starter kit or training before you start earning.",
+     "Never send your ID number or bank details to someone you have not checked."
+    ]
+   },
+   "fr": {
+    "title": "Reconnaître une fausse offre",
+    "points": [
+     "Méfie-toi quand l’offre est vague ou que l’entreprise n’a pas de vrai passé.",
+     "Méfie-toi quand le salaire est anormalement élevé.",
+     "Les fautes d’orthographe et de grammaire sont un signal d’alerte.",
+     "Ne paie jamais de matériel, de vérification, de kit de départ ou de formation avant de gagner de l’argent.",
+     "N’envoie jamais ton numéro d’identité ni tes coordonnées bancaires à quelqu’un que tu n’as pas vérifié."
+    ]
+   }
+  }
+ ],
+ "samples": [
+  {
+   "id": "sales",
+   "emoji": "🛍",
+   "en": {
+    "title": "Sales or shop assistant",
+    "sub": "Retail, customers, cash",
+    "headline": "Sales assistant",
+    "summary": "Reliable sales assistant who serves customers politely, keeps the till correct and learns products fast.",
+    "experience": "Sales assistant, [Shop name], [Year]–[Year]\nServed about [40] customers a day\nKept the till and stock records correct\nHelped train [2] new staff",
+    "service": "[Volunteer or church service, years]\nTaught and supported groups of people each week",
+    "education": "[Certificate or school], [Year]",
+    "skills": "Customer service\nCash handling\nStock counting\nEnglish and [local language]"
+   },
+   "fr": {
+    "title": "Vendeur ou assistant de magasin",
+    "sub": "Vente, clients, caisse",
+    "headline": "Vendeur",
+    "summary": "Vendeur fiable qui sert les clients avec respect, tient la caisse sans erreur et apprend vite les produits.",
+    "experience": "Vendeur, [Nom du magasin], [Année]–[Année]\nJ’ai servi environ [40] clients par jour\nJ’ai tenu la caisse et le stock sans erreur\nJ’ai aidé à former [2] nouveaux employés",
+    "service": "[Service bénévole ou d’Église, durée]\nJ’ai enseigné et soutenu des groupes chaque semaine",
+    "education": "[Diplôme ou école], [Année]",
+    "skills": "Service client\nGestion de la caisse\nComptage du stock\nFrançais et [langue locale]"
+   }
+  },
+  {
+   "id": "teacher",
+   "emoji": "📚",
+   "en": {
+    "title": "Teacher or tutor",
+    "sub": "Classroom and lessons",
+    "headline": "Teacher",
+    "summary": "Patient teacher who plans clear lessons and helps each learner make progress.",
+    "experience": "Teacher, [School name], [Year]–[Year]\nTaught [subject] to [30] learners\nPlanned weekly lessons and marked tests\nHelped slower learners with extra classes",
+    "service": "[Volunteer or church service, years]\nTaught groups of 2–10 people each day",
+    "education": "[Degree or certificate], [School], [Year]",
+    "skills": "Lesson planning\nClassroom management\nClear speaking\nBasic computer use"
+   },
+   "fr": {
+    "title": "Enseignant ou tuteur",
+    "sub": "Classe et leçons",
+    "headline": "Enseignant",
+    "summary": "Enseignant patient qui prépare des leçons claires et aide chaque élève à progresser.",
+    "experience": "Enseignant, [Nom de l’école], [Année]–[Année]\nJ’ai enseigné [matière] à [30] élèves\nJ’ai préparé les leçons de la semaine et corrigé les devoirs\nJ’ai aidé les élèves en difficulté avec des cours de soutien",
+    "service": "[Service bénévole ou d’Église, durée]\nJ’ai enseigné chaque jour à des groupes de 2 à 10 personnes",
+    "education": "[Diplôme], [École], [Année]",
+    "skills": "Préparation des leçons\nGestion de classe\nExpression claire\nInformatique de base"
+   }
+  },
+  {
+   "id": "driver",
+   "emoji": "🚚",
+   "en": {
+    "title": "Driver or delivery",
+    "sub": "Routes, safety, time",
+    "headline": "Driver",
+    "summary": "Safe driver with a clean record who delivers on time and takes care of the vehicle.",
+    "experience": "Driver, [Company name], [Year]–[Year]\nMade about [20] deliveries a day on time\nChecked the vehicle each morning\nKept trip and fuel records",
+    "service": "[Volunteer or church service, years]\nTransported and helped people in the community",
+    "education": "[School or certificate], [Year]",
+    "skills": "Valid driver’s licence, class [ ]\nKnows [city] roads well\nTime keeping\nBasic vehicle care"
+   },
+   "fr": {
+    "title": "Chauffeur ou livreur",
+    "sub": "Trajets, sécurité, ponctualité",
+    "headline": "Chauffeur",
+    "summary": "Chauffeur prudent, sans accident, qui livre à l’heure et prend soin du véhicule.",
+    "experience": "Chauffeur, [Nom de l’entreprise], [Année]–[Année]\nJ’ai fait environ [20] livraisons par jour à l’heure\nJ’ai contrôlé le véhicule chaque matin\nJ’ai tenu les registres de trajets et de carburant",
+    "service": "[Service bénévole ou d’Église, durée]\nJ’ai transporté et aidé des personnes de la communauté",
+    "education": "[École ou diplôme], [Année]",
+    "skills": "Permis de conduire valide, catégorie [ ]\nBonne connaissance des routes de [ville]\nPonctualité\nEntretien de base du véhicule"
+   }
+  },
+  {
+   "id": "security",
+   "emoji": "🛡",
+   "en": {
+    "title": "Security officer",
+    "sub": "Watch, reports, safety",
+    "headline": "Security officer",
+    "summary": "Alert and honest security officer who watches carefully, writes clear reports and stays calm under pressure.",
+    "experience": "Security officer, [Company or site], [Year]–[Year]\nChecked visitors and kept the entry log\nPatrolled the site on set rounds\nWrote clear incident reports",
+    "service": "[Volunteer or church service, years]\nHelped keep order and safety at gatherings",
+    "education": "[School or training], [Year]",
+    "skills": "Observation\nReport writing\nFirst aid basics\nCalm with people"
+   },
+   "fr": {
+    "title": "Agent de sécurité",
+    "sub": "Surveillance, rapports, sécurité",
+    "headline": "Agent de sécurité",
+    "summary": "Agent de sécurité attentif et honnête, qui surveille avec soin, rédige des rapports clairs et reste calme sous pression.",
+    "experience": "Agent de sécurité, [Entreprise ou site], [Année]–[Année]\nJ’ai contrôlé les visiteurs et tenu le registre d’entrée\nJ’ai fait des rondes à heures fixes\nJ’ai rédigé des rapports d’incident clairs",
+    "service": "[Service bénévole ou d’Église, durée]\nJ’ai aidé à maintenir l’ordre et la sécurité lors des rassemblements",
+    "education": "[École ou formation], [Année]",
+    "skills": "Observation\nRédaction de rapports\nNotions de premiers secours\nCalme avec les gens"
+   }
+  },
+  {
+   "id": "office",
+   "emoji": "💻",
+   "en": {
+    "title": "Office or admin",
+    "sub": "Records, email, Excel",
+    "headline": "Office assistant",
+    "summary": "Organised office assistant who keeps records in order, writes clear emails and works well in Word and Excel.",
+    "experience": "Office assistant, [Company name], [Year]–[Year]\nKept files and records up to date\nAnswered calls and emails the same day\nPrepared simple reports in Excel",
+    "service": "[Volunteer or church service, years]\nKept records and helped plan activities",
+    "education": "[Diploma or degree], [School], [Year]",
+    "skills": "Microsoft Word and Excel\nTyping\nFiling and records\nClear writing"
+   },
+   "fr": {
+    "title": "Employé de bureau",
+    "sub": "Dossiers, e-mails, Excel",
+    "headline": "Assistant de bureau",
+    "summary": "Assistant de bureau organisé, qui tient les dossiers à jour, écrit des e-mails clairs et maîtrise Word et Excel.",
+    "experience": "Assistant de bureau, [Nom de l’entreprise], [Année]–[Année]\nJ’ai tenu les dossiers et registres à jour\nJ’ai répondu aux appels et e-mails le jour même\nJ’ai préparé des rapports simples dans Excel",
+    "service": "[Service bénévole ou d’Église, durée]\nJ’ai tenu des registres et aidé à organiser des activités",
+    "education": "[Diplôme], [École], [Année]",
+    "skills": "Microsoft Word et Excel\nSaisie rapide\nClassement et archives\nRédaction claire"
+   }
+  },
+  {
+   "id": "graduate",
+   "emoji": "🎓",
+   "en": {
+    "title": "Fresh graduate",
+    "sub": "No job yet, show potential",
+    "headline": "Graduate",
+    "summary": "Recent graduate in [course] who learns fast, works well in a team and is ready to start.",
+    "experience": "Project or internship, [Place], [Year]\nWhat you did and the result\nA skill you used",
+    "service": "[Volunteer, church or community service]\nWhat you did and how many people it helped",
+    "education": "[Degree], [School], [Year]\n[Final project or best result]",
+    "skills": "[Skill from your course]\nTeamwork\nTime keeping\nComputer skills"
+   },
+   "fr": {
+    "title": "Jeune diplômé",
+    "sub": "Pas encore d’emploi, montre ton potentiel",
+    "headline": "Jeune diplômé",
+    "summary": "Jeune diplômé en [filière] qui apprend vite, travaille bien en équipe et est prêt à commencer.",
+    "experience": "Projet ou stage, [Lieu], [Année]\nCe que tu as fait et le résultat\nUne compétence utilisée",
+    "service": "[Service bénévole, d’Église ou communautaire]\nCe que tu as fait et combien de personnes tu as aidées",
+    "education": "[Diplôme], [École], [Année]\n[Projet final ou meilleur résultat]",
+    "skills": "[Compétence de ta filière]\nTravail d’équipe\nPonctualité\nCompétences informatiques"
+   }
+  },
+  {
+   "id": "missionary",
+   "emoji": "🕊",
+   "en": {
+    "title": "Returned missionary",
+    "sub": "Service years as experience",
+    "headline": "Returned full-time missionary",
+    "summary": "Returned volunteer missionary who is used to hard work, planning each day and serving people from many backgrounds.",
+    "experience": "Full-time volunteer missionary, [Mission name], [Year]–[Year]\nPlanned each week and set daily goals\nTaught groups of 2–10 people every day\nTrained and led [2–4] other volunteers\nLearned [language] and worked with people from different cultures",
+    "service": "Ward or branch service\n[Calling], [Year]–[Year]",
+    "education": "[School or certificate], [Year]",
+    "skills": "Public speaking\nPlanning and goal setting\nTeaching and training\nWorking in teams\n[Language]"
+   },
+   "fr": {
+    "title": "Missionnaire de retour",
+    "sub": "Les années de service comme expérience",
+    "headline": "Missionnaire à plein temps de retour",
+    "summary": "Missionnaire bénévole de retour, habitué au travail soutenu, à planifier chaque jour et à servir des personnes de milieux très différents.",
+    "experience": "Missionnaire bénévole à plein temps, [Nom de la mission], [Année]–[Année]\nJ’ai planifié chaque semaine et fixé des objectifs quotidiens\nJ’ai enseigné chaque jour à des groupes de 2 à 10 personnes\nJ’ai formé et dirigé [2 à 4] autres bénévoles\nJ’ai appris le [langue] et travaillé avec des personnes de cultures différentes",
+    "service": "Service dans la paroisse ou la branche\n[Appel], [Année]–[Année]",
+    "education": "[École ou diplôme], [Année]",
+    "skills": "Prise de parole en public\nPlanification et objectifs\nEnseignement et formation\nTravail d’équipe\n[Langue]"
+   }
+  }
+ ]
+}
