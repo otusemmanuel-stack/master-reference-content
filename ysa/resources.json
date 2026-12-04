@@ -194,6 +194,54 @@
    }
   },
   {
+   "id": "returned_missionary_scho",
+   "topic": "school",
+   "group": "byu",
+   "url": "https://www.byupathway.edu/scholarship25",
+   "en": {
+    "title": "Returned Missionary Scholarship",
+    "text": "25% off tuition if you returned from a Church mission in the past 60 months, even if you did not finish it. It is given automatically. Register at least three days before each term starts.",
+    "cta": "byupathway.edu/scholarship25"
+   },
+   "fr": {
+    "title": "Bourse pour missionnaires de retour",
+    "text": "25 % de réduction sur les frais de scolarité si tu es rentré de mission de l’Église depuis moins de 60 mois, même sans l’avoir terminée. Elle est accordée automatiquement. Inscris-toi au moins trois jours avant le début de chaque période.",
+    "cta": "byupathway.edu/scholarship25"
+   }
+  },
+  {
+   "id": "heber_j_grant_tuition_di",
+   "topic": "school",
+   "group": "byu",
+   "url": "https://www.byupathway.edu/hjg-scholarship",
+   "en": {
+    "title": "Heber J. Grant Tuition Discount",
+    "text": "A discount of 10%, 25% or 50% depending on need. You apply to BYU–Pathway, register for courses, and finish a short self-reliance lesson in the student portal. Degree students reapply every two years.",
+    "cta": "byupathway.edu/hjg-scholarship"
+   },
+   "fr": {
+    "title": "Réduction Heber J. Grant",
+    "text": "Une réduction de 10 %, 25 % ou 50 % selon les besoins. Tu postules à BYU–Pathway, tu t’inscris aux cours et tu suis une courte leçon sur l’autonomie dans le portail étudiant. Les étudiants en diplôme refont la demande tous les deux ans.",
+    "cta": "byupathway.edu/hjg-scholarship"
+   }
+  },
+  {
+   "id": "all_byu_pathway_financia",
+   "topic": "school",
+   "group": "byu",
+   "url": "https://www.byupathway.edu/financial-aid",
+   "en": {
+    "title": "All BYU–Pathway financial aid",
+    "text": "Needs-based help (decided with your mentor, one term in your first year), reduced PathwayConnect tuition for the whole degree, and links to every discount.",
+    "cta": "byupathway.edu/financial-aid"
+   },
+   "fr": {
+    "title": "Toutes les aides de BYU–Pathway",
+    "text": "Aide selon les besoins (décidée avec ton mentor, une période la première année), tarif réduit de PathwayConnect pour tout le diplôme, et liens vers chaque réduction.",
+    "cta": "byupathway.edu/financial-aid"
+   }
+  },
+  {
    "id": "perpetual_education_fund",
    "topic": "school",
    "group": "pay",
@@ -248,12 +296,12 @@
    "url": "https://jimoviafoundation.org/",
    "en": {
     "title": "Jim Ovia Scholarship (Nigeria)",
-    "text": "For Nigerian undergraduates studying in Nigeria. It gives tuition support and an allowance. Read the current rules on the foundation’s site.",
+    "text": "For Nigerian undergraduates studying in Nigeria. It gives tuition support and an allowance. The application window is short each year, so check the foundation’s site often.",
     "cta": "jimoviafoundation.org"
    },
    "fr": {
     "title": "Bourse Jim Ovia (Nigeria)",
-    "text": "Pour les étudiants nigérians en licence qui étudient au Nigeria. Elle offre une aide aux frais de scolarité et une allocation. Lis les règles actuelles sur le site de la fondation.",
+    "text": "Pour les étudiants nigérians en licence qui étudient au Nigeria. Elle offre une aide aux frais de scolarité et une allocation. La période de candidature est courte chaque année : consulte souvent le site de la fondation.",
     "cta": "jimoviafoundation.org"
    }
   },
