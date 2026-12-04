@@ -1,0 +1,625 @@
+{
+ "v": 1,
+ "topics": [
+  {
+   "id": "work",
+   "sections": [
+    {
+     "id": "find",
+     "emoji": "🔎",
+     "en": {
+      "title": "Find work",
+      "checks": [
+       "List your skills and the people who know your work.",
+       "Ask family, ward or branch members and your bishop or branch president about openings.",
+       "Apply to one place every day this week."
+      ]
+     },
+     "fr": {
+      "title": "Trouver du travail",
+      "checks": [
+       "Dresse la liste de tes compétences et des personnes qui connaissent ton travail.",
+       "Demande à ta famille, aux membres de ta paroisse ou de ta branche, et à ton évêque ou président de branche s’il y a des postes.",
+       "Postule à un endroit chaque jour cette semaine."
+      ]
+     }
+    },
+    {
+     "id": "cv",
+     "emoji": "📄",
+     "en": {
+      "title": "Your CV",
+      "checks": [
+       "Write your CV with the CV builder.",
+       "Ask someone you trust to read it and tell you what is unclear.",
+       "Keep a copy ready on your phone."
+      ]
+     },
+     "fr": {
+      "title": "Ton CV",
+      "checks": [
+       "Écris ton CV avec le créateur de CV.",
+       "Demande à quelqu’un de confiance de le relire et de te dire ce qui n’est pas clair.",
+       "Garde une copie prête sur ton téléphone."
+      ]
+     },
+     "tool": "cv"
+    },
+    {
+     "id": "interview",
+     "emoji": "🎤",
+     "en": {
+      "title": "Interviews",
+      "checks": [
+       "Practise three common questions out loud.",
+       "Learn what the place does before you go.",
+       "Arrive early and dress neatly.",
+       "Say thank you at the end, and again by message."
+      ]
+     },
+     "fr": {
+      "title": "Entretiens d’embauche",
+      "checks": [
+       "Entraîne-toi à voix haute sur trois questions courantes.",
+       "Renseigne-toi sur ce que fait l’entreprise avant d’y aller.",
+       "Arrive en avance et sois bien habillé.",
+       "Dis merci à la fin, et encore par message."
+      ]
+     },
+     "tool": "interview"
+    },
+    {
+     "id": "grow",
+     "emoji": "🌱",
+     "en": {
+      "title": "Keep it and grow",
+      "checks": [
+       "Be on time, honest and willing to learn.",
+       "Ask your manager for feedback each month.",
+       "Learn one new skill this year.",
+       "Save part of every pay, even a small amount."
+      ]
+     },
+     "fr": {
+      "title": "Garder son travail et progresser",
+      "checks": [
+       "Sois ponctuel, honnête et prêt à apprendre.",
+       "Demande des retours à ton responsable chaque mois.",
+       "Apprends une nouvelle compétence cette année.",
+       "Mets une partie de chaque paie de côté, même une petite somme."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "sections": [
+    {
+     "id": "choose",
+     "emoji": "🧭",
+     "en": {
+      "title": "Choose what to learn",
+      "checks": [
+       "Write what you want to learn, and why.",
+       "Talk with someone who works in that field.",
+       "Compare two schools or courses."
+      ]
+     },
+     "fr": {
+      "title": "Choisir quoi apprendre",
+      "checks": [
+       "Écris ce que tu veux apprendre, et pourquoi.",
+       "Parle avec quelqu’un qui travaille dans ce domaine.",
+       "Compare deux écoles ou deux formations."
+      ]
+     }
+    },
+    {
+     "id": "plan",
+     "emoji": "🗓",
+     "en": {
+      "title": "Plan and pay",
+      "checks": [
+       "Write the full cost: fees, books, travel and food.",
+       "Look for scholarships, grants and part-time work.",
+       "Borrow only what you are sure you can repay."
+      ]
+     },
+     "fr": {
+      "title": "Planifier et payer",
+      "checks": [
+       "Écris le coût total : frais, livres, transport et repas.",
+       "Cherche des bourses, des aides et un travail à temps partiel.",
+       "N’emprunte que ce que tu es sûr de pouvoir rembourser."
+      ]
+     },
+     "tool": "budget"
+    },
+    {
+     "id": "study",
+     "emoji": "📚",
+     "en": {
+      "title": "Study well",
+      "checks": [
+       "Study a little every day, at the same time.",
+       "Set aside a quiet place, with your phone away.",
+       "Review your notes within a day of class."
+      ]
+     },
+     "fr": {
+      "title": "Bien étudier",
+      "checks": [
+       "Étudie un peu chaque jour, à la même heure.",
+       "Prévois un endroit calme, sans ton téléphone.",
+       "Relis tes notes dans la journée qui suit le cours."
+      ]
+     }
+    },
+    {
+     "id": "help",
+     "emoji": "🤝",
+     "en": {
+      "title": "Ask for help",
+      "checks": [
+       "Tell a teacher early when something is hard.",
+       "Join a study group.",
+       "Ask family or ward and branch members to support you."
+      ]
+     },
+     "fr": {
+      "title": "Demander de l’aide",
+      "checks": [
+       "Dis-le tôt à un enseignant quand quelque chose est difficile.",
+       "Rejoins un groupe d’étude.",
+       "Demande à ta famille et à des membres de ta paroisse ou de ta branche de te soutenir."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "money",
+   "sections": [
+    {
+     "id": "budget",
+     "emoji": "🧮",
+     "en": {
+      "title": "Budget",
+      "checks": [
+       "Make a plan with the Budget planner.",
+       "Write down every expense for one month.",
+       "Check your plan on the same day each week."
+      ]
+     },
+     "fr": {
+      "title": "Budget",
+      "checks": [
+       "Fais un plan avec le planificateur de budget.",
+       "Note chaque dépense pendant un mois.",
+       "Revois ton plan le même jour chaque semaine."
+      ]
+     },
+     "tool": "budget"
+    },
+    {
+     "id": "tithing",
+     "emoji": "🌾",
+     "en": {
+      "title": "Tithing and giving",
+      "checks": [
+       "Pay tithing first, before other spending.",
+       "Give a fast offering when you can.",
+       "Plan your giving, so it is not left to chance."
+      ]
+     },
+     "fr": {
+      "title": "Dîme et dons",
+      "checks": [
+       "Paie ta dîme en premier, avant les autres dépenses.",
+       "Donne une offrande de jeûne quand tu le peux.",
+       "Prévois tes dons, pour qu’ils ne dépendent pas du hasard."
+      ]
+     }
+    },
+    {
+     "id": "save",
+     "emoji": "🏦",
+     "en": {
+      "title": "Save and avoid debt",
+      "checks": [
+       "Save something every time you are paid.",
+       "Wait before large purchases, and compare prices.",
+       "If you owe money, write each debt and pay the smallest first."
+      ]
+     },
+     "fr": {
+      "title": "Épargner et éviter les dettes",
+      "checks": [
+       "Mets de l’argent de côté chaque fois que tu es payé.",
+       "Attends avant les gros achats, et compare les prix.",
+       "Si tu dois de l’argent, écris chaque dette et paie la plus petite en premier."
+      ]
+     }
+    },
+    {
+     "id": "prepare",
+     "emoji": "🛟",
+     "en": {
+      "title": "Be ready for the unexpected",
+      "checks": [
+       "Start a small emergency fund, even a week of costs.",
+       "Keep it apart from your daily money.",
+       "Rebuild it after you use it."
+      ]
+     },
+     "fr": {
+      "title": "Être prêt pour l’imprévu",
+      "checks": [
+       "Commence un petit fonds d’urgence, même d’une semaine de dépenses.",
+       "Garde-le séparé de ton argent de tous les jours.",
+       "Reconstitue-le après l’avoir utilisé."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "health",
+   "sections": [
+    {
+     "id": "body",
+     "emoji": "💪",
+     "en": {
+      "title": "Body and rest",
+      "checks": [
+       "Sleep at about the same time each night.",
+       "Walk or move for twenty minutes a day.",
+       "Drink water and eat regular, simple meals."
+      ]
+     },
+     "fr": {
+      "title": "Corps et repos",
+      "checks": [
+       "Couche-toi à peu près à la même heure chaque soir.",
+       "Marche ou bouge vingt minutes par jour.",
+       "Bois de l’eau et prends des repas simples et réguliers."
+      ]
+     }
+    },
+    {
+     "id": "mind",
+     "emoji": "🧠",
+     "en": {
+      "title": "Mind and heart",
+      "checks": [
+       "Take a short walk or pray when you feel heavy.",
+       "Limit screens before bed.",
+       "Spend time with people who lift you."
+      ]
+     },
+     "fr": {
+      "title": "Esprit et cœur",
+      "checks": [
+       "Fais une courte marche ou prie quand tu te sens abattu.",
+       "Limite les écrans avant de dormir.",
+       "Passe du temps avec des personnes qui t’encouragent."
+      ]
+     }
+    },
+    {
+     "id": "wisdom",
+     "emoji": "🌿",
+     "en": {
+      "title": "The Word of Wisdom",
+      "checks": [
+       "Read Doctrine and Covenants 89 and write one thing you learned.",
+       "Choose one habit to keep this month.",
+       "Ask someone you trust to support you."
+      ]
+     },
+     "fr": {
+      "title": "La Parole de Sagesse",
+      "checks": [
+       "Lis Doctrine et Alliances 89 et écris une chose que tu as apprise.",
+       "Choisis une habitude à garder ce mois-ci.",
+       "Demande à quelqu’un de confiance de te soutenir."
+      ]
+     }
+    },
+    {
+     "id": "support",
+     "emoji": "🤲",
+     "en": {
+      "title": "Get support",
+      "checks": [
+       "Speak with a trusted person when life feels heavy.",
+       "See a doctor or counsellor for ongoing pain or worry.",
+       "Speak with your bishop or branch president, who can help you find support."
+      ]
+     },
+     "fr": {
+      "title": "Trouver du soutien",
+      "checks": [
+       "Parle à une personne de confiance quand la vie te semble lourde.",
+       "Consulte un médecin ou un conseiller si la douleur ou l’inquiétude dure.",
+       "Parle à ton évêque ou à ton président de branche, qui peut t’aider à trouver du soutien."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "interview": [
+  {
+   "id": "about",
+   "en": {
+    "q": "Tell me about yourself.",
+    "tip": "Keep it to about one minute: who you are now, what you have done, and what you want next.",
+    "include": [
+     "Your current work or study",
+     "One or two strengths",
+     "Why you are here"
+    ]
+   },
+   "fr": {
+    "q": "Parle-moi de toi.",
+    "tip": "Reste à environ une minute : qui tu es aujourd’hui, ce que tu as fait, et ce que tu veux ensuite.",
+    "include": [
+     "Ton travail ou tes études actuels",
+     "Une ou deux forces",
+     "Pourquoi tu es là"
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "en": {
+    "q": "Why do you want this job?",
+    "tip": "Show you know the place, and say how you can help them. Avoid talking only about pay.",
+    "include": [
+     "Something you learned about the place",
+     "A skill you will use",
+     "What you hope to learn"
+    ]
+   },
+   "fr": {
+    "q": "Pourquoi veux-tu ce poste ?",
+    "tip": "Montre que tu connais l’endroit, et dis comment tu peux les aider. Évite de parler seulement du salaire.",
+    "include": [
+     "Ce que tu as appris sur l’endroit",
+     "Une compétence que tu utiliseras",
+     "Ce que tu espères apprendre"
+    ]
+   }
+  },
+  {
+   "id": "strengths",
+   "en": {
+    "q": "What are your strengths?",
+    "tip": "Choose two or three, and give a real example for each.",
+    "include": [
+     "A strength",
+     "A short example",
+     "The result"
+    ]
+   },
+   "fr": {
+    "q": "Quelles sont tes forces ?",
+    "tip": "Choisis-en deux ou trois, et donne un vrai exemple pour chacune.",
+    "include": [
+     "Une force",
+     "Un court exemple",
+     "Le résultat"
+    ]
+   }
+  },
+  {
+   "id": "weakness",
+   "en": {
+    "q": "What is a weakness you are working on?",
+    "tip": "Be honest, pick something small, and say what you are doing about it.",
+    "include": [
+     "A real, small weakness",
+     "What you do to improve",
+     "Progress so far"
+    ]
+   },
+   "fr": {
+    "q": "Quelle faiblesse essaies-tu de corriger ?",
+    "tip": "Sois honnête, choisis quelque chose de petit, et dis ce que tu fais pour progresser.",
+    "include": [
+     "Une vraie petite faiblesse",
+     "Ce que tu fais pour progresser",
+     "Les progrès déjà faits"
+    ]
+   }
+  },
+  {
+   "id": "problem",
+   "en": {
+    "q": "Tell me about a time you solved a problem.",
+    "tip": "Use this order: the problem, what you did, the result.",
+    "include": [
+     "The situation",
+     "Your action",
+     "The result"
+    ]
+   },
+   "fr": {
+    "q": "Raconte-moi un moment où tu as résolu un problème.",
+    "tip": "Suis cet ordre : le problème, ce que tu as fait, le résultat.",
+    "include": [
+     "La situation",
+     "Ton action",
+     "Le résultat"
+    ]
+   }
+  },
+  {
+   "id": "pressure",
+   "en": {
+    "q": "How do you handle pressure or a disagreement?",
+    "tip": "Say you stay calm, listen first and look for a fair way forward.",
+    "include": [
+     "Staying calm",
+     "Listening first",
+     "An example"
+    ]
+   },
+   "fr": {
+    "q": "Comment gères-tu la pression ou un désaccord ?",
+    "tip": "Dis que tu restes calme, que tu écoutes d’abord et que tu cherches une solution juste.",
+    "include": [
+     "Rester calme",
+     "Écouter d’abord",
+     "Un exemple"
+    ]
+   }
+  },
+  {
+   "id": "hire",
+   "en": {
+    "q": "Why should we hire you?",
+    "tip": "Connect what they need to what you offer. Be confident and kind.",
+    "include": [
+     "Their need",
+     "Your skill",
+     "Your attitude"
+    ]
+   },
+   "fr": {
+    "q": "Pourquoi devrions-nous t’embaucher ?",
+    "tip": "Relie ce dont ils ont besoin à ce que tu offres. Sois confiant et bienveillant.",
+    "include": [
+     "Leur besoin",
+     "Ta compétence",
+     "Ton attitude"
+    ]
+   }
+  },
+  {
+   "id": "service",
+   "en": {
+    "q": "Tell me about your volunteer or mission service.",
+    "tip": "Name skills, not only places: planning, teaching, working with people, learning a language.",
+    "include": [
+     "Skills you built",
+     "A result you reached",
+     "How it helps this job"
+    ]
+   },
+   "fr": {
+    "q": "Parle-moi de ton service bénévole ou de ta mission.",
+    "tip": "Nomme des compétences, pas seulement des lieux : planifier, enseigner, travailler avec les autres, apprendre une langue.",
+    "include": [
+     "Compétences acquises",
+     "Un résultat atteint",
+     "En quoi cela aide pour ce poste"
+    ]
+   }
+  },
+  {
+   "id": "availability",
+   "en": {
+    "q": "When are you available to work?",
+    "tip": "Be honest and polite. If you cannot work on Sundays, say so plainly, and say which days and hours you can work.",
+    "include": [
+     "Days and hours you can work",
+     "Any limits, stated kindly",
+     "Your willingness to be flexible"
+    ]
+   },
+   "fr": {
+    "q": "Quand es-tu disponible pour travailler ?",
+    "tip": "Sois honnête et poli. Si tu ne peux pas travailler le dimanche, dis-le simplement, et dis quels jours et quelles heures tu peux travailler.",
+    "include": [
+     "Jours et heures disponibles",
+     "Tes limites, dites avec bienveillance",
+     "Ta souplesse"
+    ]
+   }
+  },
+  {
+   "id": "pay",
+   "en": {
+    "q": "What pay do you expect?",
+    "tip": "Research the usual pay for this work first. Give a range, and say you are open to talk.",
+    "include": [
+     "A fair range",
+     "Your reasons",
+     "Openness to talk"
+    ]
+   },
+   "fr": {
+    "q": "Quel salaire attends-tu ?",
+    "tip": "Renseigne-toi d’abord sur le salaire habituel pour ce travail. Donne une fourchette, et dis que tu es ouvert à la discussion.",
+    "include": [
+     "Une fourchette juste",
+     "Tes raisons",
+     "Ton ouverture à la discussion"
+    ]
+   }
+  },
+  {
+   "id": "future",
+   "en": {
+    "q": "Where do you see yourself in five years?",
+    "tip": "Show you want to grow. It is fine to be honest that you are still learning.",
+    "include": [
+     "Skills you want to build",
+     "How you would like to help",
+     "Humility"
+    ]
+   },
+   "fr": {
+    "q": "Où te vois-tu dans cinq ans ?",
+    "tip": "Montre que tu veux progresser. Tu peux dire honnêtement que tu apprends encore.",
+    "include": [
+     "Compétences à développer",
+     "Comment tu aimerais aider",
+     "L’humilité"
+    ]
+   }
+  },
+  {
+   "id": "ask",
+   "en": {
+    "q": "Do you have any questions for us?",
+    "tip": "Always ask one or two. It shows interest.",
+    "include": [
+     "What does a good first month look like?",
+     "How will my work be measured?",
+     "What are the next steps?"
+    ]
+   },
+   "fr": {
+    "q": "As-tu des questions pour nous ?",
+    "tip": "Pose toujours une ou deux questions. Cela montre ton intérêt.",
+    "include": [
+     "À quoi ressemble un bon premier mois ?",
+     "Comment mon travail sera-t-il évalué ?",
+     "Quelles sont les prochaines étapes ?"
+    ]
+   }
+  }
+ ],
+ "cvTips": {
+  "en": [
+   "Keep it to one page.",
+   "Put your name and a phone number or email at the top.",
+   "Start each line with an action word: led, taught, built, organised.",
+   "Use numbers where you can: how many people, how long, what result.",
+   "Write “full-time volunteer service” for a mission, and name the skills you built.",
+   "Check spelling, and ask someone to read it."
+  ],
+  "fr": [
+   "Garde-le sur une seule page.",
+   "Mets ton nom et un numéro de téléphone ou un e-mail en haut.",
+   "Commence chaque ligne par un verbe d’action : dirigé, enseigné, construit, organisé.",
+   "Utilise des chiffres quand tu peux : combien de personnes, combien de temps, quel résultat.",
+   "Écris « service bénévole à temps plein » pour une mission, et nomme les compétences acquises.",
+   "Vérifie l’orthographe, et demande à quelqu’un de le relire."
+  ]
+ }
+}
