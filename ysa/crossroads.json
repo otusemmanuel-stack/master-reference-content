@@ -1,0 +1,217 @@
+{
+ "v": 1,
+ "steps": [
+  {
+   "id": "name",
+   "en": {
+    "title": "Name the decision",
+    "intro": "Write the decision in one sentence. Clear words lead to clear thinking. Then choose the area it belongs to."
+   },
+   "fr": {
+    "title": "Nommer la décision",
+    "intro": "Écris la décision en une phrase. Des mots clairs mènent à une pensée claire. Puis choisis le domaine auquel elle appartient."
+   },
+   "refs": [
+    "Proverbs 3:5-6"
+   ]
+  },
+  {
+   "id": "options",
+   "en": {
+    "title": "List your options",
+    "intro": "Write two or three real options. If waiting is an option, write it too."
+   },
+   "fr": {
+    "title": "Lister tes options",
+    "intro": "Écris deux ou trois vraies options. Si attendre en est une, écris-la aussi."
+   },
+   "refs": [
+    "Proverbs 14:15"
+   ]
+  },
+  {
+   "id": "study",
+   "en": {
+    "title": "Study it out in your mind",
+    "intro": "Write the good sides and the hard sides. Think about what matters most to you, and what you do not know yet. Then answer the questions for your area."
+   },
+   "fr": {
+    "title": "Y réfléchir à fond",
+    "intro": "Écris les bons côtés et les côtés difficiles. Pense à ce qui compte le plus pour toi, et à ce que tu ne sais pas encore. Puis réponds aux questions de ton domaine."
+   },
+   "refs": [
+    "Doctrine and Covenants 9:8-9"
+   ]
+  },
+  {
+   "id": "counsel",
+   "en": {
+    "title": "Counsel and pray",
+    "intro": "Talk with people you trust who know you and the subject. Then pray to God about the choice you are leaning toward. Listen for peace and clear thoughts."
+   },
+   "fr": {
+    "title": "Demander conseil et prier",
+    "intro": "Parle avec des personnes de confiance qui te connaissent et connaissent le sujet. Puis prie Dieu au sujet du choix vers lequel tu penches. Écoute la paix et les pensées claires."
+   },
+   "refs": [
+    "Proverbs 15:22",
+    "James 1:5"
+   ]
+  },
+  {
+   "id": "decide",
+   "en": {
+    "title": "Decide and act",
+    "intro": "Choose, then act on what you feel is right. Set a day about a month from now to look back and see how it is going."
+   },
+   "fr": {
+    "title": "Décider et agir",
+    "intro": "Choisis, puis agis selon ce que tu sens juste. Fixe un jour dans environ un mois pour regarder en arrière et voir comment cela se passe."
+   },
+   "refs": [
+    "Doctrine and Covenants 58:27",
+    "Proverbs 16:3"
+   ]
+  }
+ ],
+ "areas": [
+  {
+   "id": "education",
+   "emoji": "🎓",
+   "en": {
+    "title": "Education",
+    "questions": [
+     "Will this help me serve and provide?",
+     "Can I pay for it without heavy debt?",
+     "Does the schedule leave room for my faith and family?",
+     "Who has taken this path, and what do they say?"
+    ]
+   },
+   "fr": {
+    "title": "Études",
+    "questions": [
+     "Cela m’aidera-t-il à servir et à subvenir à mes besoins ?",
+     "Puis-je le payer sans lourde dette ?",
+     "L’emploi du temps laisse-t-il de la place à ma foi et à ma famille ?",
+     "Qui a suivi cette voie, et que dit-il ?"
+    ]
+   },
+   "ref": "Doctrine and Covenants 88:118"
+  },
+  {
+   "id": "work",
+   "emoji": "💼",
+   "en": {
+    "title": "Work",
+    "questions": [
+     "Does this work let me keep my covenants?",
+     "Will it help me provide and serve?",
+     "Am I running from something or toward something?",
+     "Who could advise me, someone who has done this work?"
+    ]
+   },
+   "fr": {
+    "title": "Travail",
+    "questions": [
+     "Ce travail me permet-il de respecter mes alliances ?",
+     "M’aidera-t-il à subvenir à mes besoins et à servir ?",
+     "Est-ce que je fuis quelque chose ou que je vais vers quelque chose ?",
+     "Qui pourrait me conseiller, quelqu’un qui a fait ce travail ?"
+    ]
+   },
+   "ref": "Ecclesiastes 9:10"
+  },
+  {
+   "id": "relationships",
+   "emoji": "💬",
+   "en": {
+    "title": "Relationships",
+    "questions": [
+     "Is this person kind, honest and keeping covenants?",
+     "Can we talk openly about faith, money and family?",
+     "Do I feel closer to God and more like myself?",
+     "Am I rushing, or am I pressured?"
+    ]
+   },
+   "fr": {
+    "title": "Relations",
+    "questions": [
+     "Cette personne est-elle bonne, honnête et fidèle à ses alliances ?",
+     "Pouvons-nous parler ouvertement de foi, d’argent et de famille ?",
+     "Est-ce que je me sens plus proche de Dieu et plus moi-même ?",
+     "Suis-je pressé, ou poussé à aller vite ?"
+    ]
+   },
+   "ref": "1 Corinthians 13:4-7"
+  },
+  {
+   "id": "mission",
+   "emoji": "🕊",
+   "en": {
+    "title": "Mission",
+    "questions": [
+     "Why do I want to serve, and is it my own desire?",
+     "What do I need to settle first: health, money, family?",
+     "What has my bishop or branch president said?",
+     "What small step can I take this week?"
+    ]
+   },
+   "fr": {
+    "title": "Mission",
+    "questions": [
+     "Pourquoi est-ce que je veux servir, et est-ce mon propre désir ?",
+     "Que dois-je régler d’abord : santé, argent, famille ?",
+     "Qu’a dit mon évêque ou mon président de branche ?",
+     "Quel petit pas puis-je faire cette semaine ?"
+    ]
+   },
+   "ref": "Doctrine and Covenants 4:2-3"
+  },
+  {
+   "id": "moving",
+   "emoji": "🏠",
+   "en": {
+    "title": "Moving",
+    "questions": [
+     "What will I gain, and what will I leave behind?",
+     "How will I stay connected to family and my ward or branch?",
+     "Can I afford the move and the first months?",
+     "Is there a ward or branch where I would go?"
+    ]
+   },
+   "fr": {
+    "title": "Déménagement",
+    "questions": [
+     "Qu’est-ce que je gagnerai, et qu’est-ce que je laisserai ?",
+     "Comment resterai-je en lien avec ma famille et ma paroisse ou ma branche ?",
+     "Puis-je me permettre le déménagement et les premiers mois ?",
+     "Y a-t-il une paroisse ou une branche où j’irais ?"
+    ]
+   },
+   "ref": "Joshua 1:9"
+  },
+  {
+   "id": "money",
+   "emoji": "💰",
+   "en": {
+    "title": "Money",
+    "questions": [
+     "Will this leave me with debt I cannot repay?",
+     "Do I have savings for the unexpected?",
+     "Am I paying tithing and giving first?",
+     "Can I wait and save, instead of borrowing?"
+    ]
+   },
+   "fr": {
+    "title": "Argent",
+    "questions": [
+     "Cela me laissera-t-il des dettes que je ne peux pas rembourser ?",
+     "Ai-je des économies pour les imprévus ?",
+     "Est-ce que je paie la dîme et fais mes dons d’abord ?",
+     "Puis-je attendre et épargner, au lieu d’emprunter ?"
+    ]
+   },
+   "ref": "Mosiah 4:27"
+  }
+ ]
+}
