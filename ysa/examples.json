@@ -1,0 +1,256 @@
+{
+ "examples": [
+  {
+   "id": "daniel",
+   "emoji": "💼",
+   "area": "work",
+   "ref": "Doctrine and Covenants 59:9-10",
+   "en": {
+    "title": "Daniel and the Sunday shifts",
+    "tag": "Work",
+    "intro": "Example. Daniel is 26 and has looked for work for eight months.",
+    "name": "Should I take a job that needs some Sunday shifts?",
+    "options": [
+     "Take it and ask to swap the Sundays",
+     "Take it only if Sundays are free",
+     "Keep looking"
+    ],
+    "good": "A steady income after eight months of waiting.",
+    "hard": "The Sabbath matters to me, and the shifts may be fixed.",
+    "matters": "Keeping the Sabbath, and being able to support myself.",
+    "unknown": "Whether the manager can change the schedule.",
+    "who": "My parents, my bishop and a friend who works at the company.",
+    "felt": "I felt peace about asking first. I felt worry about saying yes without asking.",
+    "decision": "Ask the manager about swaps before I answer. If it cannot change, keep looking and ask my bishop or branch president about help."
+   },
+   "fr": {
+    "title": "Daniel et les horaires du dimanche",
+    "tag": "Travail",
+    "intro": "Exemple. Daniel a 26 ans et cherche du travail depuis huit mois.",
+    "name": "Dois-je accepter un emploi qui demande quelques dimanches ?",
+    "options": [
+     "L’accepter et demander à échanger les dimanches",
+     "L’accepter seulement si les dimanches sont libres",
+     "Continuer à chercher"
+    ],
+    "good": "Un revenu stable après huit mois d’attente.",
+    "hard": "Le sabbat compte pour moi, et les horaires sont peut-être fixes.",
+    "matters": "Garder le sabbat, et pouvoir subvenir à mes besoins.",
+    "unknown": "Si le responsable peut changer l’horaire.",
+    "who": "Mes parents, mon évêque et un ami qui travaille dans l’entreprise.",
+    "felt": "J’ai ressenti de la paix à l’idée de demander d’abord. J’ai ressenti de l’inquiétude à l’idée de dire oui sans demander.",
+    "decision": "Demander au responsable s’il est possible d’échanger avant de répondre. Si ce n’est pas possible, continuer à chercher et demander de l’aide à mon évêque ou président de branche."
+   }
+  },
+  {
+   "id": "ruth",
+   "emoji": "💞",
+   "area": "relationships",
+   "ref": "Proverbs 3:5-6",
+   "en": {
+    "title": "Ruth and a friend who is not a member",
+    "tag": "Love",
+    "intro": "Example. Ruth is 24. She enjoys the company of a man at work who is not a member.",
+    "name": "Should I keep dating someone who does not share my faith?",
+    "options": [
+     "Keep dating and be open about my faith",
+     "Stay friends only",
+     "Stop and focus on other things"
+    ],
+    "good": "He is kind, honest and respects me.",
+    "hard": "We may want different things for Sundays, family and the future.",
+    "matters": "Living my covenants, and a home built on shared faith.",
+    "unknown": "Whether he would ever want to learn about the gospel, and why.",
+    "who": "My sister, my bishop and a friend who married a nonmember.",
+    "felt": "I felt calm when I was honest with him. I felt uneasy when I stayed quiet.",
+    "decision": "Tell him plainly what my faith asks of me, listen to his answer, keep praying, and talk again in two months."
+   },
+   "fr": {
+    "title": "Ruth et un ami qui n’est pas membre",
+    "tag": "Amour",
+    "intro": "Exemple. Ruth a 24 ans. Elle apprécie la compagnie d’un collègue qui n’est pas membre.",
+    "name": "Dois-je continuer à sortir avec quelqu’un qui ne partage pas ma foi ?",
+    "options": [
+     "Continuer et être franche sur ma foi",
+     "Rester amis seulement",
+     "Arrêter et me concentrer sur autre chose"
+    ],
+    "good": "Il est gentil, honnête et me respecte.",
+    "hard": "Nous voulons peut-être des choses différentes pour les dimanches, la famille et l’avenir.",
+    "matters": "Vivre mes alliances, et un foyer fondé sur une foi commune.",
+    "unknown": "Si un jour il voudrait en savoir plus sur l’Évangile, et pourquoi.",
+    "who": "Ma sœur, mon évêque et une amie mariée à un non-membre.",
+    "felt": "Je me suis sentie calme quand j’étais honnête avec lui. Je me suis sentie mal à l’aise quand je me taisais.",
+    "decision": "Lui dire clairement ce que ma foi demande de moi, écouter sa réponse, continuer à prier, et en reparler dans deux mois."
+   }
+  },
+  {
+   "id": "samuel",
+   "emoji": "🧳",
+   "area": "moving",
+   "ref": "Joshua 1:9",
+   "en": {
+    "title": "Samuel and the job in another city",
+    "tag": "Moving",
+    "intro": "Example. Samuel is 27. A company offers him a job six hours from home.",
+    "name": "Should I move to another city for this job?",
+    "options": [
+     "Take the job and move",
+     "Ask to work from home first",
+     "Stay and keep looking nearby"
+    ],
+    "good": "A better salary and a way to grow.",
+    "hard": "I would leave my family and my ward, and rent would cost more.",
+    "matters": "Being close to family and having a ward that supports me.",
+    "unknown": "Whether there is a ward or branch near the new office.",
+    "who": "My parents, my bishop and a friend who moved for work.",
+    "felt": "I felt hope about the work. I felt sad about leaving, and that was honest too.",
+    "decision": "Visit the new city for a weekend, find the ward and the cost of rent, then answer the company by Friday."
+   },
+   "fr": {
+    "title": "Samuel et l’emploi dans une autre ville",
+    "tag": "Déménagement",
+    "intro": "Exemple. Samuel a 27 ans. Une entreprise lui propose un emploi à six heures de chez lui.",
+    "name": "Dois-je déménager dans une autre ville pour cet emploi ?",
+    "options": [
+     "Accepter et déménager",
+     "Demander à travailler de chez moi d’abord",
+     "Rester et continuer à chercher près de chez moi"
+    ],
+    "good": "Un meilleur salaire et une façon de progresser.",
+    "hard": "Je quitterais ma famille et ma paroisse, et le loyer serait plus cher.",
+    "matters": "Être proche de ma famille et avoir une paroisse qui me soutient.",
+    "unknown": "S’il y a une paroisse ou une branche près du nouveau bureau.",
+    "who": "Mes parents, mon évêque et un ami qui a déménagé pour le travail.",
+    "felt": "J’ai ressenti de l’espoir pour le travail. J’ai ressenti de la tristesse à l’idée de partir, et c’était honnête aussi.",
+    "decision": "Visiter la ville un week-end, trouver la paroisse et le coût du loyer, puis répondre à l’entreprise avant vendredi."
+   }
+  },
+  {
+   "id": "esther",
+   "emoji": "💳",
+   "area": "money",
+   "ref": "Doctrine and Covenants 104:78",
+   "en": {
+    "title": "Esther and Paul and the debt",
+    "tag": "Money",
+    "intro": "Example. Esther and Paul are engaged. Esther has a student loan she has not told many people about.",
+    "name": "Should we marry this year, or wait until the debt is smaller?",
+    "options": [
+     "Marry this year and pay it together",
+     "Wait twelve months",
+     "Marry in the spring with a written payment plan"
+    ],
+    "good": "We love each other and want to start our life together.",
+    "hard": "The payments are large and the trust must be built openly.",
+    "matters": "Honesty with each other, and a home free of money worry.",
+    "unknown": "How fast we can pay it, and what we both earn after the wedding.",
+    "who": "Both families, our bishop and a person who teaches budgeting.",
+    "felt": "We felt relief when we shared everything. We felt peace about a plan we could both read.",
+    "decision": "Write down all debts and income, make a payment plan together, and choose the wedding date after we review it."
+   },
+   "fr": {
+    "title": "Esther et Paul et la dette",
+    "tag": "Argent",
+    "intro": "Exemple. Esther et Paul sont fiancés. Esther a un prêt d’études dont elle a peu parlé.",
+    "name": "Devons-nous nous marier cette année ou attendre que la dette diminue ?",
+    "options": [
+     "Nous marier cette année et rembourser ensemble",
+     "Attendre douze mois",
+     "Nous marier au printemps avec un plan de remboursement écrit"
+    ],
+    "good": "Nous nous aimons et voulons commencer notre vie ensemble.",
+    "hard": "Les remboursements sont importants et la confiance doit se bâtir dans la transparence.",
+    "matters": "L’honnêteté l’un envers l’autre, et un foyer sans souci d’argent.",
+    "unknown": "À quelle vitesse nous pouvons rembourser, et ce que nous gagnerons après le mariage.",
+    "who": "Les deux familles, notre évêque et une personne qui enseigne la gestion du budget.",
+    "felt": "Nous avons ressenti du soulagement en partageant tout. Nous avons ressenti de la paix à propos d’un plan que nous pouvions lire tous les deux.",
+    "decision": "Noter toutes les dettes et tous les revenus, établir un plan de remboursement ensemble, puis choisir la date du mariage après l’avoir relu."
+   }
+  },
+  {
+   "id": "amara",
+   "emoji": "🔄",
+   "area": "work",
+   "ref": "Doctrine and Covenants 88:118",
+   "en": {
+    "title": "Amara and the career change",
+    "tag": "Work",
+    "intro": "Example. Amara is 28 and a nurse. She is curious about software.",
+    "name": "Should I leave nursing to train as a software developer?",
+    "options": [
+     "Stay and study at night",
+     "Leave and study full time",
+     "Stay for now"
+    ],
+    "good": "I enjoy it, and the field is open.",
+    "hard": "I need savings, a plan, and time away from my family.",
+    "matters": "Providing for my family and using my gifts.",
+    "unknown": "How long a job search takes.",
+    "who": "My husband, my bishop and a developer I know.",
+    "felt": "I felt peace about studying while I still earn. I felt fear about leaving at once.",
+    "decision": "Study at night for six months, then decide again."
+   },
+   "fr": {
+    "title": "Amara et le changement de carrière",
+    "tag": "Travail",
+    "intro": "Exemple. Amara a 28 ans et est infirmière. Elle est curieuse du développement logiciel.",
+    "name": "Dois-je quitter les soins infirmiers pour devenir développeuse ?",
+    "options": [
+     "Rester et étudier le soir",
+     "Partir et étudier à plein temps",
+     "Rester pour l’instant"
+    ],
+    "good": "J’aime cela, et le domaine est ouvert.",
+    "hard": "J’ai besoin d’économies, d’un plan et de temps loin de ma famille.",
+    "matters": "Subvenir aux besoins de ma famille et utiliser mes talents.",
+    "unknown": "Combien de temps prend une recherche d’emploi.",
+    "who": "Mon mari, mon évêque et un développeur que je connais.",
+    "felt": "J’ai ressenti de la paix à l’idée d’étudier tout en gagnant ma vie. J’ai ressenti de la peur à l’idée de partir d’un coup.",
+    "decision": "Étudier le soir pendant six mois, puis décider à nouveau."
+   }
+  },
+  {
+   "id": "michael",
+   "emoji": "🌅",
+   "area": "mission",
+   "ref": "Doctrine and Covenants 4:2-3",
+   "en": {
+    "title": "Michael and the late mission",
+    "tag": "Mission",
+    "intro": "Example. Michael is 26. He drifted from the Church for a few years and wants to come back.",
+    "name": "Should I begin preparing to serve a mission?",
+    "options": [
+     "Start preparing now",
+     "Wait a year and rebuild first",
+     "Serve the Church at home instead"
+    ],
+    "good": "I want to serve, and I feel the desire is real.",
+    "hard": "I feel behind my friends, and I have habits to change.",
+    "matters": "Being worthy and sincere, not just on time.",
+    "unknown": "What my bishop or branch president advises.",
+    "who": "My bishop or branch president, my mother and a returned missionary.",
+    "felt": "I felt peace when I prayed about serving. I felt unsure about timing.",
+    "decision": "Meet my bishop or branch president this week, ask about the steps, and begin small habits of prayer and scripture each day."
+   },
+   "fr": {
+    "title": "Michael et la mission tardive",
+    "tag": "Mission",
+    "intro": "Exemple. Michael a 26 ans. Il s’est éloigné de l’Église pendant quelques années et veut revenir.",
+    "name": "Dois-je commencer à me préparer à une mission ?",
+    "options": [
+     "Commencer à me préparer maintenant",
+     "Attendre un an et me reconstruire d’abord",
+     "Servir l’Église chez moi à la place"
+    ],
+    "good": "Je veux servir, et je sens que ce désir est réel.",
+    "hard": "Je me sens en retard sur mes amis, et j’ai des habitudes à changer.",
+    "matters": "Être digne et sincère, pas seulement à l’heure.",
+    "unknown": "Ce que mon évêque ou président de branche conseille.",
+    "who": "Mon évêque ou président de branche, ma mère et un missionnaire de retour.",
+    "felt": "J’ai ressenti de la paix en priant à propos du service. Je n’étais pas sûr du moment.",
+    "decision": "Rencontrer mon évêque ou président de branche cette semaine, demander les étapes, et commencer de petites habitudes de prière et d’étude des Écritures chaque jour."
+   }
+  }
+ ]
+}
