@@ -1,0 +1,618 @@
+{
+ "v": 1,
+ "count": 36,
+ "items": [
+  {
+   "n": 1,
+   "cat": "feelings",
+   "ref": "Luke 18:1",
+   "en": {
+    "q": "Why do I feel like God is not listening?",
+    "a": "God is listening, every time. Silence is not rejection. It is often patience. Answers come in God’s time and not always in the way we expect. Keep asking, keep seeking, and keep doing what you know is right.",
+    "th": "When did an answer come later than you wanted?",
+    "tr": "Pray tonight and then listen quietly for two minutes."
+   },
+   "fr": {
+    "q": "Pourquoi ai-je l’impression que Dieu ne m’écoute pas ?",
+    "a": "Dieu écoute, à chaque fois. Le silence n’est pas un rejet. C’est souvent de la patience. Les réponses viennent au moment de Dieu et pas toujours comme nous l’attendons. Continue de demander, de chercher et de faire ce que tu sais être juste.",
+    "th": "Quand une réponse est-elle venue plus tard que tu ne le voulais ?",
+    "tr": "Prie ce soir, puis écoute en silence pendant deux minutes."
+   }
+  },
+  {
+   "n": 2,
+   "cat": "feelings",
+   "ref": "Psalm 22:1",
+   "en": {
+    "q": "Is it okay to feel angry at God?",
+    "a": "Painful feelings, even anger, do not mean you have lost your faith. Scripture records faithful people who poured out their pain and questions to God. What matters is that you bring those feelings to Heavenly Father in prayer and do not walk away from Him.",
+    "th": "What feeling are you afraid to bring to God?",
+    "tr": "Tell God honestly how you feel, in your own words."
+   },
+   "fr": {
+    "q": "Est-ce normal d’être en colère contre Dieu ?",
+    "a": "Les sentiments douloureux, même la colère, ne veulent pas dire que tu as perdu la foi. Les Écritures parlent de personnes fidèles qui ont confié à Dieu leur douleur et leurs questions. L’important est d’apporter ces sentiments à notre Père céleste dans la prière, sans te détourner de lui.",
+    "th": "Quel sentiment as-tu peur d’apporter à Dieu ?",
+    "tr": "Dis honnêtement à Dieu ce que tu ressens, avec tes propres mots."
+   }
+  },
+  {
+   "n": 3,
+   "cat": "feelings",
+   "ref": "Romans 8:38-39",
+   "en": {
+    "q": "Am I good enough for God?",
+    "a": "You were never meant to earn Heavenly Father’s love. You already have it. He loves you because you are His child, and that does not change with how you perform. Your choices still matter, and repentance and obedience bring you closer to Him.",
+    "th": "What makes you feel you must earn love?",
+    "tr": "Write down three things God sees in you that are good."
+   },
+   "fr": {
+    "q": "Suis-je assez bien pour Dieu ?",
+    "a": "Tu n’as jamais eu à gagner l’amour de notre Père céleste. Tu l’as déjà. Il t’aime parce que tu es son enfant, et cela ne change pas selon tes résultats. Tes choix comptent toujours, et la repentance et l’obéissance te rapprochent de lui.",
+    "th": "Qu’est-ce qui te fait croire que tu dois mériter l’amour ?",
+    "tr": "Écris trois choses bonnes que Dieu voit en toi."
+   }
+  },
+  {
+   "n": 4,
+   "cat": "feelings",
+   "ref": "Isaiah 1:18",
+   "en": {
+    "q": "What if I have sinned too much?",
+    "a": "The Atonement of Jesus Christ is bigger than any sin when you truly repent. It was made for all of us, not only for small mistakes. Come back, start today, and if the sin is serious, speak with your bishop or branch president. He will help you.",
+    "th": "What stops you from coming back?",
+    "tr": "Pray about one thing you want to leave behind, and ask for help."
+   },
+   "fr": {
+    "q": "Et si j’avais trop péché ?",
+    "a": "Aucun péché n’est trop grand pour l’expiation de Jésus-Christ quand tu te repens vraiment. Elle a été faite pour nous tous, pas seulement pour les petites erreurs. Reviens, recommence aujourd’hui, et si le péché est grave, parle à ton évêque ou à ton président de branche. Il t’aidera.",
+    "th": "Qu’est-ce qui t’empêche de revenir ?",
+    "tr": "Prie au sujet de quelque chose que tu veux laisser derrière toi et demande de l’aide."
+   }
+  },
+  {
+   "n": 5,
+   "cat": "faith",
+   "ref": "Moroni 10:4",
+   "en": {
+    "q": "How do I know the Church is true?",
+    "a": "Find out the way Joseph Smith did: ask Heavenly Father. Read the Book of Mormon with an open heart, then pray in the name of Jesus Christ and ask if it is true. The answer comes by the Holy Ghost, not through arguments. Live the principles and watch what happens in your life.",
+    "th": "What have you noticed when you live the gospel?",
+    "tr": "Read one page of the Book of Mormon and ask God if it is true."
+   },
+   "fr": {
+    "q": "Comment savoir si l’Église est vraie ?",
+    "a": "Découvre-le comme Joseph Smith : demande à notre Père céleste. Lis le Livre de Mormon d’un cœur ouvert, puis prie au nom de Jésus-Christ et demande si c’est vrai. La réponse vient par le Saint-Esprit, pas par des arguments. Vis les principes et observe ce qui change dans ta vie.",
+    "th": "Qu’as-tu remarqué quand tu vis l’Évangile ?",
+    "tr": "Lis une page du Livre de Mormon et demande à Dieu si c’est vrai."
+   }
+  },
+  {
+   "n": 6,
+   "cat": "church",
+   "ref": "Hebrews 10:25",
+   "en": {
+    "q": "Why do I have to go to Church every Sunday?",
+    "a": "The sacrament matters every week. You also need a community, because disciples who stand alone often struggle to stay strong. Church is not a performance test. It is a lifeline. Each Sunday you can renew your covenants and begin again.",
+    "th": "What do you receive when you go?",
+    "tr": "Go this Sunday, and greet one person you do not know well."
+   },
+   "fr": {
+    "q": "Pourquoi dois-je aller à l’église chaque dimanche ?",
+    "a": "La Sainte-Cène compte chaque semaine. Tu as aussi besoin d’une communauté, car les disciples qui restent seuls ont souvent du mal à rester forts. L’église n’est pas un test de performance. C’est une bouée. Chaque dimanche, tu peux renouveler tes alliances et recommencer.",
+    "th": "Que reçois-tu quand tu y vas ?",
+    "tr": "Va à l’église dimanche et salue une personne que tu connais peu."
+   }
+  },
+  {
+   "n": 7,
+   "cat": "choices",
+   "ref": "1 Timothy 4:12",
+   "en": {
+    "q": "Is it wrong to have a crush?",
+    "a": "Attraction is natural and normal. The question is what you do with it. The law of chastity is not about hiding feelings. It is about keeping them within the boundaries God has set. A crush is not a sin. Acting on it outside those boundaries is where it becomes a problem.",
+    "th": "What boundaries will you set before you need them?",
+    "tr": "Decide now what you will and will not do on a date."
+   },
+   "fr": {
+    "q": "Est-ce mal d’avoir un béguin ?",
+    "a": "L’attirance est naturelle et normale. La question est ce que tu en fais. La loi de chasteté n’est pas de cacher tes sentiments. Elle consiste à les garder dans les limites fixées par Dieu. Un béguin n’est pas un péché. Agir en dehors de ces limites, voilà le problème.",
+    "th": "Quelles limites fixeras-tu avant d’en avoir besoin ?",
+    "tr": "Décide dès maintenant ce que tu feras et ne feras pas lors d’un rendez-vous."
+   }
+  },
+  {
+   "n": 8,
+   "cat": "choices",
+   "ref": "1 Corinthians 6:19",
+   "en": {
+    "q": "Why is the Word of Wisdom a commandment?",
+    "a": "Your body is a temple, and God has promised health, wisdom, strength and protection to those who keep this law. It protects your mind and body, and it keeps you free to make your own choices.",
+    "th": "What does keeping this law protect in your life?",
+    "tr": "Choose one healthy habit today and keep it all week."
+   },
+   "fr": {
+    "q": "Pourquoi la Parole de Sagesse est-elle un commandement ?",
+    "a": "Ton corps est un temple, et Dieu a promis la santé, la sagesse, la force et la protection à ceux qui observent cette loi. Elle protège ton esprit et ton corps, et elle te garde libre de faire tes propres choix.",
+    "th": "Qu’est-ce que cette loi protège dans ta vie ?",
+    "tr": "Choisis une bonne habitude aujourd’hui et garde-la toute la semaine."
+   }
+  },
+  {
+   "n": 9,
+   "cat": "family",
+   "ref": "Exodus 20:12",
+   "en": {
+    "q": "What do I do if my parents are not members?",
+    "a": "Honor them, as God commanded. Live the gospel without making them feel judged. Pray for them. Let your example speak louder than your arguments. Many people have joined the Church because a faithful son or daughter simply lived what they believed.",
+    "th": "What could you do today to show love at home?",
+    "tr": "Do one kind thing for your parents without being asked."
+   },
+   "fr": {
+    "q": "Que faire si mes parents ne sont pas membres ?",
+    "a": "Honore-les, comme Dieu l’a commandé. Vis l’Évangile sans leur donner l’impression d’être jugés. Prie pour eux. Que ton exemple parle plus fort que tes arguments. Beaucoup de gens ont rejoint l’Église parce qu’un fils ou une fille fidèle vivait simplement ce qu’il croyait.",
+    "th": "Que pourrais-tu faire aujourd’hui pour montrer ton amour à la maison ?",
+    "tr": "Fais une chose gentille pour tes parents sans qu’on te le demande."
+   }
+  },
+  {
+   "n": 10,
+   "cat": "church",
+   "ref": "John 15:12",
+   "en": {
+    "q": "I feel lonely at Church.",
+    "a": "That is more common than you think. Many young people feel unseen at Church even when surrounded by people. Start with one person, not the most popular one, but someone who also seems to be standing alone. Connection starts with one honest conversation. You can also tell a leader you trust how you feel.",
+    "th": "Who looks like they could use a friend?",
+    "tr": "Sit next to someone new this Sunday and ask one question."
+   },
+   "fr": {
+    "q": "Je me sens seul à l’église.",
+    "a": "C’est plus courant que tu ne le penses. Beaucoup de jeunes se sentent invisibles à l’église même entourés de monde. Commence par une personne, pas la plus populaire, mais quelqu’un qui semble aussi seul. Un lien commence par une conversation sincère. Tu peux aussi dire à un dirigeant de confiance ce que tu ressens.",
+    "th": "Qui semble avoir besoin d’un ami ?",
+    "tr": "Assieds-toi près de quelqu’un de nouveau dimanche et pose-lui une question."
+   }
+  },
+  {
+   "n": 11,
+   "cat": "faith",
+   "ref": "Romans 8:18",
+   "en": {
+    "q": "Why does God allow suffering?",
+    "a": "This life is a school, not a reward system. Trials can build the qualities you will need forever. God does not always remove the hard thing, but He walks through it with you. The question is not only why it is hard. It is also what you will become because of it.",
+    "th": "What has a hard time taught you?",
+    "tr": "Thank God for one lesson that came from a hard season."
+   },
+   "fr": {
+    "q": "Pourquoi Dieu permet-il la souffrance ?",
+    "a": "Cette vie est une école, pas un système de récompenses. Les épreuves peuvent forger les qualités dont tu auras besoin pour toujours. Dieu n’enlève pas toujours la difficulté, mais il la traverse avec toi. La question n’est pas seulement pourquoi c’est dur. C’est aussi ce que tu deviendras grâce à cela.",
+    "th": "Qu’est-ce qu’une période difficile t’a appris ?",
+    "tr": "Remercie Dieu pour une leçon venue d’une période difficile."
+   }
+  },
+  {
+   "n": 12,
+   "cat": "faith",
+   "ref": "Alma 32:27",
+   "en": {
+    "q": "Is it okay to not know if I have a testimony?",
+    "a": "Not knowing is the beginning of finding out. A testimony is built by acting on small impressions over time, not received all at once. Start where you are. Do what you know. The knowing grows as you do.",
+    "th": "What is one thing you already know to be true?",
+    "tr": "Do one small thing you know is right, and notice how you feel."
+   },
+   "fr": {
+    "q": "Est-ce normal de ne pas savoir si j’ai un témoignage ?",
+    "a": "Ne pas savoir est le début de la découverte. Un témoignage se construit en agissant sur de petites impressions avec le temps, et ne se reçoit pas d’un coup. Commence là où tu es. Fais ce que tu sais. La connaissance grandit à mesure que tu agis.",
+    "th": "Qu’est-ce que tu sais déjà être vrai ?",
+    "tr": "Fais une petite chose que tu sais être juste et remarque ce que tu ressens."
+   }
+  },
+  {
+   "n": 13,
+   "cat": "future",
+   "ref": "Doctrine and Covenants 4:3",
+   "en": {
+    "q": "What if I do not want to go on a mission?",
+    "a": "Honesty is where the right answer begins. Talk to God about it, then ask yourself why you feel that way. Is it fear? Unresolved habits? A weak testimony? Each one has a different answer. Talk with your parents and your bishop or branch president too. God wants you to serve because you love Him and love people.",
+    "th": "What is behind your hesitation?",
+    "tr": "Pray about it, and write down your honest feelings."
+   },
+   "fr": {
+    "q": "Et si je ne veux pas partir en mission ?",
+    "a": "L’honnêteté est le point de départ de la bonne réponse. Parles-en à Dieu, puis demande-toi pourquoi tu ressens cela. Est-ce la peur ? Des habitudes non réglées ? Un témoignage fragile ? Chaque cas a une réponse différente. Parles-en aussi à tes parents et à ton évêque ou président de branche. Dieu veut que tu serves parce que tu l’aimes et que tu aimes les gens.",
+    "th": "Qu’y a-t-il derrière ton hésitation ?",
+    "tr": "Prie à ce sujet et écris honnêtement ce que tu ressens."
+   }
+  },
+  {
+   "n": 14,
+   "cat": "choices",
+   "ref": "Matthew 6:24",
+   "en": {
+    "q": "I think I am addicted to my phone.",
+    "a": "Admitting it is the first step. Many apps are built to keep you scrolling, so you are not weak for struggling. Set a daily limit. Delete the worst apps for one week. Replace the scroll with something real. The grip loosens once you decide to break it.",
+    "th": "What do you reach for your phone to avoid?",
+    "tr": "Keep your phone out of your bedroom tonight."
+   },
+   "fr": {
+    "q": "Je crois que je suis accro à mon téléphone.",
+    "a": "Le reconnaître est le premier pas. Beaucoup d’applis sont conçues pour te faire défiler, donc tu n’es pas faible si tu luttes. Fixe une limite quotidienne. Supprime les pires applis pendant une semaine. Remplace le défilement par quelque chose de réel. L’emprise se relâche dès que tu décides de la briser.",
+    "th": "Qu’essaies-tu d’éviter en prenant ton téléphone ?",
+    "tr": "Garde ton téléphone hors de ta chambre ce soir."
+   }
+  },
+  {
+   "n": 15,
+   "cat": "choices",
+   "ref": "Psalm 119:37",
+   "en": {
+    "q": "I have been watching things online I should not.",
+    "a": "Stop today. Tell a parent, and your bishop or branch president if it has become a pattern. The shame you feel is not God rejecting you. It is your conscience working, and that is good. What you have seen can be healed through repentance and the Savior’s help.",
+    "th": "What would make it easier to stop?",
+    "tr": "Move your devices to a shared space and set a filter today."
+   },
+   "fr": {
+    "q": "Je regarde sur internet des choses que je ne devrais pas.",
+    "a": "Arrête dès aujourd’hui. Parles-en à un parent, et à ton évêque ou président de branche si c’est devenu une habitude. La honte que tu ressens n’est pas Dieu qui te rejette. C’est ta conscience qui travaille, et c’est bien. Ce que tu as vu peut être guéri par la repentance et l’aide du Sauveur.",
+    "th": "Qu’est-ce qui t’aiderait à arrêter ?",
+    "tr": "Place tes appareils dans un espace commun et mets un filtre aujourd’hui."
+   }
+  },
+  {
+   "n": 16,
+   "cat": "faith",
+   "ref": "Psalm 139:1-3",
+   "en": {
+    "q": "Does God know me personally?",
+    "a": "Heavenly Father knows you, not as one of billions, but as one. He knows your name, your fears, your struggles and what you can become. He is not managing you from a distance. He is involved in your life.",
+    "th": "When did you feel that God knew you?",
+    "tr": "Thank God today for something He did for you personally."
+   },
+   "fr": {
+    "q": "Dieu me connaît-il personnellement ?",
+    "a": "Notre Père céleste te connaît, non pas comme l’un des milliards, mais comme toi. Il connaît ton nom, tes peurs, tes luttes et ce que tu peux devenir. Il ne te dirige pas de loin. Il est présent dans ta vie.",
+    "th": "Quand as-tu senti que Dieu te connaissait ?",
+    "tr": "Remercie Dieu aujourd’hui pour quelque chose qu’il a fait pour toi personnellement."
+   }
+  },
+  {
+   "n": 17,
+   "cat": "feelings",
+   "ref": "Mosiah 26:30",
+   "en": {
+    "q": "How do I forgive myself?",
+    "a": "Start by accepting that the Atonement is real and that it applies to you. Repentance is not punishing yourself until you feel bad enough. It is turning around and walking in a new direction. Speak with your bishop or branch president if you need help with a serious sin.",
+    "th": "What are you still carrying that God has already forgiven?",
+    "tr": "Pray, name what you did, and let it go."
+   },
+   "fr": {
+    "q": "Comment me pardonner à moi-même ?",
+    "a": "Commence par accepter que l’expiation est réelle et qu’elle s’applique à toi. La repentance, ce n’est pas te punir jusqu’à te sentir assez mal. C’est faire demi-tour et marcher dans une nouvelle direction. Parle à ton évêque ou président de branche si tu as besoin d’aide pour un péché grave.",
+    "th": "Que portes-tu encore que Dieu a déjà pardonné ?",
+    "tr": "Prie, nomme ce que tu as fait et laisse-le partir."
+   }
+  },
+  {
+   "n": 18,
+   "cat": "church",
+   "ref": "Malachi 3:10",
+   "en": {
+    "q": "Why do I need to pay tithing?",
+    "a": "Tithing teaches you that God comes first, and it builds trust between you and Him. It also supports the work of the Church: temples, missionary work and education. The promise is not that you will get rich. The promise is blessings that you may not have room to receive.",
+    "th": "What could you trust God with?",
+    "tr": "Set aside one tenth of the next money you receive."
+   },
+   "fr": {
+    "q": "Pourquoi dois-je payer la dîme ?",
+    "a": "La dîme t’apprend que Dieu passe en premier et construit la confiance entre toi et lui. Elle soutient aussi l’œuvre de l’Église : temples, œuvre missionnaire et éducation. La promesse n’est pas de devenir riche. C’est des bénédictions que tu n’auras pas assez de place pour recevoir.",
+    "th": "À quoi pourrais-tu faire confiance à Dieu ?",
+    "tr": "Mets de côté un dixième du prochain argent que tu reçois."
+   }
+  },
+  {
+   "n": 19,
+   "cat": "faith",
+   "ref": "Mark 9:24",
+   "en": {
+    "q": "Why do I doubt sometimes?",
+    "a": "Doubt is not the opposite of faith. A man once told the Savior, “Lord, I believe; help thou mine unbelief,” and Jesus Christ helped him. Bring your questions to God, keep doing what you know is true, and let faith grow slowly.",
+    "th": "What question are you holding?",
+    "tr": "Write your question down and pray about it this week."
+   },
+   "fr": {
+    "q": "Pourquoi ai-je parfois des doutes ?",
+    "a": "Le doute n’est pas le contraire de la foi. Un homme a dit un jour au Sauveur : « Je crois ! Viens au secours de mon incrédulité », et Jésus-Christ l’a aidé. Apporte tes questions à Dieu, continue de faire ce que tu sais être vrai et laisse ta foi grandir lentement.",
+    "th": "Quelle question portes-tu en toi ?",
+    "tr": "Écris ta question et prie à ce sujet cette semaine."
+   }
+  },
+  {
+   "n": 20,
+   "cat": "faith",
+   "ref": "Matthew 6:6",
+   "en": {
+    "q": "How do I pray when I do not know what to say?",
+    "a": "Begin with “Dear Heavenly Father.” Thank Him for what you have, tell Him what is on your heart, ask for what you need, and close in the name of Jesus Christ. Simple words are enough. You do not need fancy language.",
+    "th": "What are you grateful for right now?",
+    "tr": "Pray tonight with only three things: thanks, a worry, a request."
+   },
+   "fr": {
+    "q": "Comment prier quand je ne sais pas quoi dire ?",
+    "a": "Commence par « Cher Père céleste ». Remercie-le pour ce que tu as, dis-lui ce que tu as sur le cœur, demande ce dont tu as besoin et termine au nom de Jésus-Christ. Des mots simples suffisent. Tu n’as pas besoin d’un langage compliqué.",
+    "th": "De quoi es-tu reconnaissant en ce moment ?",
+    "tr": "Prie ce soir avec trois choses seulement : un merci, une inquiétude, une demande."
+   }
+  },
+  {
+   "n": 21,
+   "cat": "faith",
+   "ref": "Doctrine and Covenants 8:2",
+   "en": {
+    "q": "How can I feel the Holy Ghost?",
+    "a": "God said He would speak to your mind and your heart by the Holy Ghost. It often comes as a calm feeling of peace, light or warmth, or a clear thought that leads you to do good. Quiet places, prayer, scripture and righteous choices make it easier to notice.",
+    "th": "When have you felt peace after doing right?",
+    "tr": "Spend five quiet minutes with scripture and listen."
+   },
+   "fr": {
+    "q": "Comment ressentir le Saint-Esprit ?",
+    "a": "Dieu a dit qu’il parlerait à ton esprit et à ton cœur par le Saint-Esprit. Il vient souvent comme un sentiment calme de paix, de lumière ou de chaleur, ou une pensée claire qui te pousse à faire le bien. Les lieux calmes, la prière, les Écritures et les choix justes aident à le remarquer.",
+    "th": "Quand as-tu ressenti la paix après avoir bien agi ?",
+    "tr": "Passe cinq minutes tranquilles avec les Écritures et écoute."
+   }
+  },
+  {
+   "n": 22,
+   "cat": "faith",
+   "ref": "2 Nephi 32:3",
+   "en": {
+    "q": "Why should I read the scriptures every day?",
+    "a": "The words of Christ will tell you all things you should do. A few minutes each day keep your mind turned to Him and give you answers when you need them. Small and steady beats long and rare.",
+    "th": "What is one question you could take to the scriptures?",
+    "tr": "Read for five minutes, and mark one verse that stands out."
+   },
+   "fr": {
+    "q": "Pourquoi lire les Écritures chaque jour ?",
+    "a": "Les paroles du Christ te diront tout ce que tu dois faire. Quelques minutes par jour gardent ton esprit tourné vers lui et te donnent des réponses quand tu en as besoin. Petit et régulier vaut mieux que long et rare.",
+    "th": "Quelle question pourrais-tu apporter aux Écritures ?",
+    "tr": "Lis cinq minutes et marque un verset qui te touche."
+   }
+  },
+  {
+   "n": 23,
+   "cat": "choices",
+   "ref": "Proverbs 13:20",
+   "en": {
+    "q": "What if my friends do not share my standards?",
+    "a": "You can be kind to everyone and still choose close friends who lift you. The people you spend the most time with shape you. Be a good friend to those who do not share your standards, and also build friendships with those who help you grow.",
+    "th": "Who makes it easier for you to do right?",
+    "tr": "Invite one friend who shares your standards to do something fun."
+   },
+   "fr": {
+    "q": "Et si mes amis n’ont pas les mêmes valeurs que moi ?",
+    "a": "Tu peux être gentil avec tout le monde et pourtant choisir des amis proches qui t’élèvent. Les personnes avec qui tu passes le plus de temps te façonnent. Sois un bon ami pour ceux qui n’ont pas tes valeurs, et construis aussi des amitiés avec ceux qui t’aident à grandir.",
+    "th": "Qui t’aide à faire le bien plus facilement ?",
+    "tr": "Invite un ami qui partage tes valeurs à faire quelque chose d’amusant."
+   }
+  },
+  {
+   "n": 24,
+   "cat": "choices",
+   "ref": "Joshua 24:15",
+   "en": {
+    "q": "How do I say no to my friends without losing them?",
+    "a": "Decide ahead of time what you will do, so the choice is already made. Say it simply and kindly, then suggest something else. Most pressure fades fast. Real friends respect a calm no, and you often give others courage to do the same.",
+    "th": "What will you say before you are asked?",
+    "tr": "Practice one short, friendly no out loud today."
+   },
+   "fr": {
+    "q": "Comment dire non à mes amis sans les perdre ?",
+    "a": "Décide à l’avance ce que tu feras, pour que le choix soit déjà fait. Dis-le simplement et gentiment, puis propose autre chose. La pression retombe vite. De vrais amis respectent un non calme, et tu donnes souvent aux autres le courage d’en faire autant.",
+    "th": "Que diras-tu avant qu’on te le demande ?",
+    "tr": "Entraîne-toi à dire à voix haute un non court et amical."
+   }
+  },
+  {
+   "n": 25,
+   "cat": "choices",
+   "ref": "Articles of Faith 1:13",
+   "en": {
+    "q": "Why is honesty so important?",
+    "a": "Trust is the base of every friendship and every family. Small lies make the next lie easier, while honesty keeps your conscience clear and your word strong. Being honest also frees you from having to remember what you said.",
+    "th": "When has telling the truth been hard for you?",
+    "tr": "Tell the truth in one small moment today, even if it is uncomfortable."
+   },
+   "fr": {
+    "q": "Pourquoi l’honnêteté est-elle si importante ?",
+    "a": "La confiance est la base de toute amitié et de toute famille. Les petits mensonges rendent le suivant plus facile, alors que l’honnêteté garde ta conscience claire et ta parole forte. Être honnête te libère aussi de devoir te rappeler ce que tu as dit.",
+    "th": "Quand t’a-t-il été difficile de dire la vérité ?",
+    "tr": "Dis la vérité dans un petit moment aujourd’hui, même si c’est inconfortable."
+   }
+  },
+  {
+   "n": 26,
+   "cat": "church",
+   "ref": "3 Nephi 18:7",
+   "en": {
+    "q": "Why do we take the sacrament?",
+    "a": "The sacrament helps you remember Jesus Christ and renew your covenants each week. You take His name upon you, promise to remember Him and keep His commandments, and He promises that His Spirit may be with you. It is a weekly new start.",
+    "th": "What would you like to leave behind this week?",
+    "tr": "Prepare before the sacrament by thinking about one thing to improve."
+   },
+   "fr": {
+    "q": "Pourquoi prend-on la Sainte-Cène ?",
+    "a": "La Sainte-Cène t’aide à te souvenir de Jésus-Christ et à renouveler tes alliances chaque semaine. Tu prends son nom sur toi, tu promets de te souvenir de lui et de garder ses commandements, et il promet que son Esprit soit avec toi. C’est un nouveau départ chaque semaine.",
+    "th": "Que voudrais-tu laisser derrière toi cette semaine ?",
+    "tr": "Avant la Sainte-Cène, pense à une chose à améliorer."
+   }
+  },
+  {
+   "n": 27,
+   "cat": "church",
+   "ref": "Ephesians 4:11-12",
+   "en": {
+    "q": "Why do we have a bishop or a branch president?",
+    "a": "God calls leaders to help people come to Christ. A bishop leads a ward and a branch president leads a branch. They care for the young, the poor and the struggling, and they can help you repent and find peace. They are there for you.",
+    "th": "What could you ask a leader you trust?",
+    "tr": "Greet your bishop or branch president this Sunday and say thank you."
+   },
+   "fr": {
+    "q": "Pourquoi avons-nous un évêque ou un président de branche ?",
+    "a": "Dieu appelle des dirigeants pour aider les gens à venir au Christ. Un évêque dirige une paroisse et un président de branche dirige une branche. Ils prennent soin des jeunes, des pauvres et de ceux qui luttent, et ils peuvent t’aider à te repentir et à trouver la paix. Ils sont là pour toi.",
+    "th": "Que pourrais-tu demander à un dirigeant de confiance ?",
+    "tr": "Salue ton évêque ou ton président de branche dimanche et dis-lui merci."
+   }
+  },
+  {
+   "n": 28,
+   "cat": "church",
+   "ref": "Mosiah 2:17",
+   "en": {
+    "q": "Why do I have a calling or assignment?",
+    "a": "When you serve others, you are serving God. A calling is not only a job. It is a way to grow, to bless others and to feel that you belong. Even small assignments can change someone’s day.",
+    "th": "Who could you help through your assignment?",
+    "tr": "Do your assignment early and do it with a smile."
+   },
+   "fr": {
+    "q": "Pourquoi ai-je un appel ou une responsabilité ?",
+    "a": "Quand tu sers les autres, tu sers Dieu. Un appel n’est pas qu’un travail. C’est une façon de grandir, de bénir les autres et de sentir que tu as ta place. Même de petites responsabilités peuvent changer la journée de quelqu’un.",
+    "th": "Qui pourrais-tu aider grâce à ta responsabilité ?",
+    "tr": "Fais ta responsabilité tôt et avec le sourire."
+   }
+  },
+  {
+   "n": 29,
+   "cat": "family",
+   "ref": "Proverbs 22:6",
+   "en": {
+    "q": "Why do my parents have rules?",
+    "a": "Most rules come from love and from seeing what you cannot yet see. They protect you and help you learn to choose well. Ask your parents about the reason behind a rule, and talk calmly when you disagree. Trust grows when you keep your word.",
+    "th": "Which rule do you understand better now?",
+    "tr": "Ask a parent why a rule matters, and listen."
+   },
+   "fr": {
+    "q": "Pourquoi mes parents ont-ils des règles ?",
+    "a": "La plupart des règles viennent de l’amour et de ce qu’ils voient et que tu ne vois pas encore. Elles te protègent et t’aident à apprendre à bien choisir. Demande à tes parents la raison d’une règle et parle calmement quand tu n’es pas d’accord. La confiance grandit quand tu tiens parole.",
+    "th": "Quelle règle comprends-tu mieux maintenant ?",
+    "tr": "Demande à un parent pourquoi une règle compte, et écoute."
+   }
+  },
+  {
+   "n": 30,
+   "cat": "family",
+   "ref": "Psalm 46:1",
+   "en": {
+    "q": "What if my family is going through hard times?",
+    "a": "God is a refuge and strength, a present help in trouble. You cannot fix everything, but you can pray, be kind, and do your part at home. Speak with a trusted adult, such as a parent, your bishop or branch president, or a teacher, if it feels like too much.",
+    "th": "What small help could you give at home today?",
+    "tr": "Say one encouraging thing to a family member today."
+   },
+   "fr": {
+    "q": "Et si ma famille traverse des moments difficiles ?",
+    "a": "Dieu est un refuge et une force, un secours toujours présent dans la détresse. Tu ne peux pas tout réparer, mais tu peux prier, être gentil et faire ta part à la maison. Parle à un adulte de confiance, comme un parent, ton évêque ou président de branche, ou un enseignant, si c’est trop pour toi.",
+    "th": "Quelle petite aide pourrais-tu apporter à la maison aujourd’hui ?",
+    "tr": "Dis une parole d’encouragement à un membre de ta famille aujourd’hui."
+   }
+  },
+  {
+   "n": 31,
+   "cat": "family",
+   "ref": "Ephesians 4:32",
+   "en": {
+    "q": "How do I get along with my brothers and sisters?",
+    "a": "Be kind and forgive, as God forgives you. Listen before you answer. Say sorry first, even when it is not all your fault. Doing small kind things in secret can change the feeling at home faster than arguing about who is right.",
+    "th": "What do your siblings need from you?",
+    "tr": "Do one kind thing for a sibling and do not mention it."
+   },
+   "fr": {
+    "q": "Comment m’entendre avec mes frères et sœurs ?",
+    "a": "Sois bon et pardonne, comme Dieu te pardonne. Écoute avant de répondre. Dis pardon le premier, même si ce n’est pas entièrement ta faute. De petites gentillesses discrètes peuvent changer l’ambiance à la maison plus vite que se disputer pour savoir qui a raison.",
+    "th": "De quoi tes frères et sœurs ont-ils besoin de ta part ?",
+    "tr": "Fais une gentillesse à un frère ou une sœur sans en parler."
+   }
+  },
+  {
+   "n": 32,
+   "cat": "feelings",
+   "ref": "1 Samuel 16:7",
+   "en": {
+    "q": "What if I do not feel like I fit in?",
+    "a": "God looks at the heart. You do not need to be like everyone else to belong. Look for people who are kind and show interest in them. Fitting in is not about being the same. It is about finding where you can give and receive kindness.",
+    "th": "Where do you feel most like yourself?",
+    "tr": "Start one real conversation with someone today."
+   },
+   "fr": {
+    "q": "Et si je n’ai pas l’impression de m’intégrer ?",
+    "a": "Dieu regarde au cœur. Tu n’as pas besoin d’être comme tout le monde pour avoir ta place. Cherche des personnes bienveillantes et montre-leur de l’intérêt. S’intégrer ne veut pas dire être pareil. C’est trouver où tu peux donner et recevoir de la gentillesse.",
+    "th": "Où te sens-tu le plus toi-même ?",
+    "tr": "Commence une vraie conversation avec quelqu’un aujourd’hui."
+   }
+  },
+  {
+   "n": 33,
+   "cat": "feelings",
+   "ref": "Doctrine and Covenants 6:36",
+   "en": {
+    "q": "What if I feel anxious or afraid?",
+    "a": "God said, “Look unto me in every thought; doubt not, fear not.” Pray, breathe slowly, and take one small step. Talk to a parent or a trusted adult about what you feel. If worry stays heavy or does not go away, a doctor or counselor can help, and asking for help is wise.",
+    "th": "What is one worry you can hand to God?",
+    "tr": "Take three slow breaths and say a short prayer."
+   },
+   "fr": {
+    "q": "Et si je me sens anxieux ou effrayé ?",
+    "a": "Dieu a dit : « Tournez-vous vers moi dans chacune de vos pensées ; ne doutez pas, ne craignez pas. » Prie, respire lentement et fais un petit pas. Parle à un parent ou à un adulte de confiance de ce que tu ressens. Si l’inquiétude reste lourde ou ne part pas, un médecin ou un conseiller peut aider, et demander de l’aide est sage.",
+    "th": "Quelle inquiétude peux-tu confier à Dieu ?",
+    "tr": "Respire lentement trois fois et fais une courte prière."
+   }
+  },
+  {
+   "n": 34,
+   "cat": "feelings",
+   "ref": "Psalm 34:18",
+   "en": {
+    "q": "What can I do when I feel sad for a long time?",
+    "a": "The Lord is near to those with a broken heart. Sadness is real, and you do not have to carry it alone. Tell a parent or a trusted adult, rest, get outside, and do small kind things. If sadness lasts, speak with a parent about seeing a doctor or counselor. That is a sign of strength.",
+    "th": "Who can you tell how you feel?",
+    "tr": "Tell one trusted person how you really feel this week."
+   },
+   "fr": {
+    "q": "Que faire quand je suis triste pendant longtemps ?",
+    "a": "L’Éternel est près de ceux qui ont le cœur brisé. La tristesse est réelle et tu n’as pas à la porter seul. Parles-en à un parent ou à un adulte de confiance, repose-toi, sors prendre l’air et fais de petites gentillesses. Si la tristesse dure, demande à un parent de voir un médecin ou un conseiller. C’est un signe de force.",
+    "th": "À qui peux-tu dire ce que tu ressens ?",
+    "tr": "Dis à une personne de confiance ce que tu ressens vraiment cette semaine."
+   }
+  },
+  {
+   "n": 35,
+   "cat": "future",
+   "ref": "Psalm 24:3-4",
+   "en": {
+    "q": "How do I prepare to go to the temple?",
+    "a": "Those who go up to the Lord’s house have clean hands and a pure heart. You prepare by living the gospel, keeping your covenants, and learning about the temple. Baptisms for the dead are a way to start now. Temple covenants are sacred and personal between you and God.",
+    "th": "What helps you feel close to God?",
+    "tr": "Ask your leader about doing baptisms for the dead."
+   },
+   "fr": {
+    "q": "Comment me préparer à aller au temple ?",
+    "a": "Ceux qui montent à la maison de l’Éternel ont les mains nettes et le cœur pur. Tu te prépares en vivant l’Évangile, en gardant tes alliances et en apprenant ce qui concerne le temple. Les baptêmes pour les morts sont une façon de commencer dès maintenant. Les alliances du temple sont sacrées et personnelles entre toi et Dieu.",
+    "th": "Qu’est-ce qui t’aide à te sentir proche de Dieu ?",
+    "tr": "Demande à ton dirigeant de faire des baptêmes pour les morts."
+   }
+  },
+  {
+   "n": 36,
+   "cat": "future",
+   "ref": "James 1:5",
+   "en": {
+    "q": "How do I choose what to study or do for work?",
+    "a": "Ask God. He promised wisdom to those who ask in faith. Pray about what you enjoy and what you are good at, then work and learn. Talk with your parents and others you trust. Direction often comes as you move, step by step.",
+    "th": "What do you enjoy that helps other people?",
+    "tr": "Talk with one adult about their work and how they chose it."
+   },
+   "fr": {
+    "q": "Comment choisir mes études ou mon travail ?",
+    "a": "Demande à Dieu. Il a promis la sagesse à ceux qui demandent avec foi. Prie au sujet de ce que tu aimes et de ce pour quoi tu es doué, puis travaille et apprends. Parles-en à tes parents et à d’autres personnes de confiance. La direction vient souvent en avançant, pas à pas.",
+    "th": "Qu’aimes-tu faire qui aide les autres ?",
+    "tr": "Parle avec un adulte de son travail et de la façon dont il l’a choisi."
+   }
+  }
+ ]
+}
