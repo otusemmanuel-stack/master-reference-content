@@ -1,12 +1,957 @@
 {
-  "v": 1,
-  "items": [
-    {
-      "match": "Does God Have a Body? Understanding the Bible's description of God.",
-      "setup": "If God has a body of flesh and bones, then having a body is not a punishment.",
-      "setup_fr": "Si Dieu a un corps de chair et d'os, alors avoir un corps n'est pas une punition.",
-      "sting": "So how are you treating the one He gave you?",
-      "sting_fr": "Alors, comment traitez-vous celui qu'Il vous a donné ?"
-    }
-  ]
+ "v": 1,
+ "items": [
+  {
+   "match": "Joseph Smith's First Vision: The Foundation of the Restoration",
+   "setup": "Joseph did not find his answer by collecting more opinions. He found it by asking.",
+   "sting": "What question are you still asking everyone except God?",
+   "setup_fr": "Joseph n'a pas trouvé sa réponse en collectant d'autres opinions. Il l'a trouvée en demandant.",
+   "sting_fr": "Quelle question posez-vous encore à tout le monde, sauf à Dieu ?"
+  },
+  {
+   "match": "The Family: A Proclamation to the World",
+   "setup": "A home is not held together by its walls.",
+   "sting": "What does it feel like to walk into yours when someone is tired, afraid, or ashamed?",
+   "setup_fr": "Un foyer n'est pas tenu debout par ses murs.",
+   "sting_fr": "Que ressent-on en entrant chez vous quand on est fatigué, effrayé ou honteux ?"
+  },
+  {
+   "match": "Our Divine Potential: Can We Become Like God?",
+   "setup": "If God calls you His child, then your lowest opinion of yourself is an opinion He does not share.",
+   "sting": "Who taught you to aim lower than He does?",
+   "setup_fr": "Si Dieu vous appelle Son enfant, alors votre plus mauvaise opinion de vous-même n'est pas la Sienne.",
+   "sting_fr": "Qui vous a appris à viser plus bas que Lui ?"
+  },
+  {
+   "match": "Are Jesus Christ and Satan brothers? How is that possible?",
+   "setup": "Both heard the same Father's voice before they were born. One chose to follow. One chose to rule.",
+   "sting": "Which voice are you obeying when no one is watching?",
+   "setup_fr": "Tous deux ont entendu la voix du même Père avant de naître. L'un a choisi de suivre. L'autre a choisi de régner.",
+   "sting_fr": "Quelle voix suivez-vous quand personne ne vous regarde ?"
+  },
+  {
+   "match": "Does God Have a Body? Understanding the Bible's Description of God.",
+   "setup": "If God has a body of flesh and bones, then having a body is not a punishment.",
+   "sting": "So how are you treating the one He gave you?",
+   "setup_fr": "Si Dieu a un corps de chair et d'os, alors avoir un corps n'est pas une punition.",
+   "sting_fr": "Alors, comment traitez-vous celui qu'Il vous a donné ?"
+  },
+  {
+   "match": "Are there three separate Gods? Isn't that polytheism?",
+   "setup": "Two people can be completely one in purpose and still be two people.",
+   "sting": "Is that kind of oneness present in your marriage, your family, or your ward or branch?",
+   "setup_fr": "Deux personnes peuvent être parfaitement unies dans un même but et rester deux personnes.",
+   "sting_fr": "Ce genre d'unité existe-t-il dans votre mariage, votre famille, ou votre paroisse ou branche ?"
+  },
+  {
+   "match": "Why Pray to Heavenly Father Instead of Praying to Jesus Christ?",
+   "setup": "You will probably pray tonight with the same words you used last night.",
+   "sting": "When did you last tell God something you have never told anyone?",
+   "setup_fr": "Vous prierez probablement ce soir avec les mêmes mots qu'hier soir.",
+   "sting_fr": "Quand avez-vous dit à Dieu, pour la dernière fois, quelque chose que vous n'avez jamais dit à personne ?"
+  },
+  {
+   "match": "Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?",
+   "setup": "Perfect unity is not announced once. It is chosen every day.",
+   "sting": "Who are you waiting on to change before you will be one with them?",
+   "setup_fr": "L'unité parfaite ne s'annonce pas une fois. Elle se choisit chaque jour.",
+   "sting_fr": "Qui attendez-vous de voir changer avant d'être un avec cette personne ?"
+  },
+  {
+   "match": "Is God Eternal? Understanding Teachings About God's Past.",
+   "setup": "Everything around you will end. The God who made it will not.",
+   "sting": "What are you building this week that will still matter then?",
+   "setup_fr": "Tout ce qui vous entoure prendra fin. Le Dieu qui l'a fait, non.",
+   "sting_fr": "Que bâtissez-vous cette semaine qui comptera encore alors ?"
+  },
+  {
+   "match": "Is the Holy Ghost a Person or Just an Influence?",
+   "setup": "A person can be ignored, grieved, and driven away. A force cannot.",
+   "sting": "What have you done lately that would make a quiet guest leave the room?",
+   "setup_fr": "Une personne peut être ignorée, attristée et chassée. Une force, non.",
+   "sting_fr": "Qu'avez-vous fait récemment qui ferait partir un invité discret ?"
+  },
+  {
+   "match": "Was Jesus Christ Jehovah in the Old Testament?",
+   "setup": "If the Lord who gave Israel the commandments is the One who gave His life for you, His commandments are not the rules of a stranger.",
+   "sting": "Which of them have you been treating like a stranger's?",
+   "setup_fr": "Si le Seigneur qui a donné les commandements à Israël est Celui qui a donné Sa vie pour vous, Ses commandements ne sont pas les règles d'un étranger.",
+   "sting_fr": "Lesquels traitez-vous comme ceux d'un étranger ?"
+  },
+  {
+   "match": "Can God Weep? What Enoch's Vision Teaches Us.",
+   "setup": "Somewhere tonight, someone is making choices that are breaking a heart that loves them.",
+   "sting": "What would it cost you to stop being the reason?",
+   "setup_fr": "Quelque part ce soir, quelqu'un fait des choix qui brisent un cœur qui l'aime.",
+   "sting_fr": "Que vous en coûterait-il de cesser d'en être la cause ?"
+  },
+  {
+   "match": "Is Jesus Christ the Literal Son of God?",
+   "setup": "He did not have to come.",
+   "sting": "What are you still holding back from the One who came anyway?",
+   "setup_fr": "Il n'était pas obligé de venir.",
+   "sting_fr": "Que retenez-vous encore de Celui qui est venu malgré tout ?"
+  },
+  {
+   "match": "Exaltation: Does Becoming Like God Mean Receiving a Planet?",
+   "setup": "If becoming like God means loving as He loves, then your future is being shaped by how you treat people today.",
+   "sting": "Who is the hardest person for you to love, and what does that say about where you are on the path?",
+   "setup_fr": "Si devenir semblable à Dieu signifie aimer comme Il aime, alors votre avenir se façonne par la façon dont vous traitez les autres aujourd'hui.",
+   "sting_fr": "Qui est la personne la plus difficile à aimer pour vous, et que cela dit-il de l'endroit où vous en êtes sur le chemin ?"
+  },
+  {
+   "match": "How Can God Hear Every Prayer If He Has a Body?",
+   "setup": "You have never once reached God at a bad time.",
+   "sting": "Then why do you wait until you are desperate?",
+   "setup_fr": "Vous n'avez jamais joint Dieu au mauvais moment, pas une seule fois.",
+   "sting_fr": "Alors pourquoi attendez-vous d'être désespéré ?"
+  },
+  {
+   "match": "Was Jesus Christ Really Born of a Virgin?",
+   "setup": "Mary asked how it could be. Then she said, \"Be it unto me according to thy word.\"",
+   "sting": "What impossible thing has God asked of you that you answered with a reason instead of a yes?",
+   "setup_fr": "Marie a demandé comment cela serait possible. Puis elle a dit : « Qu'il me soit fait selon ta parole. »",
+   "sting_fr": "Quelle chose impossible Dieu vous a-t-Il demandée, à laquelle vous avez répondu par une excuse plutôt que par un oui ?"
+  },
+  {
+   "match": "What Is the Light of Christ, and How Is It Different from the Holy Ghost?",
+   "setup": "Every person on earth was born able to tell right from wrong.",
+   "sting": "So what are you doing with the voice you have already heard?",
+   "setup_fr": "Toute personne née sur terre sait distinguer le bien du mal.",
+   "sting_fr": "Alors que faites-vous de la voix que vous avez déjà entendue ?"
+  },
+  {
+   "match": "Is there a pre-mortal life? Where is that in the Bible?",
+   "setup": "If you lived before you were born, you did not begin as a stranger to God.",
+   "sting": "Then why does He feel far away, and what have you done to draw near?",
+   "setup_fr": "Si vous avez vécu avant de naître, vous n'avez pas commencé comme un étranger pour Dieu.",
+   "sting_fr": "Alors pourquoi vous paraît-Il loin, et qu'avez-vous fait pour vous approcher ?"
+  },
+  {
+   "match": "Is the gathering of Israel literal? Isn't that symbolic?",
+   "setup": "Gathering is not only about places. It is about a person deciding to come home.",
+   "sting": "What are you still holding onto that you promised to leave behind?",
+   "setup_fr": "Le rassemblement ne concerne pas seulement des lieux. Il s'agit d'une personne qui décide de rentrer chez elle.",
+   "sting_fr": "À quoi vous accrochez-vous encore alors que vous aviez promis de le laisser ?"
+  },
+  {
+   "match": "Is there free agency when God already knows what we will do?",
+   "setup": "Every excuse you have ever made rests on the idea that you had no choice.",
+   "sting": "Which of your excuses would survive if you admitted you did?",
+   "setup_fr": "Chaque excuse que vous avez faite repose sur l'idée que vous n'aviez pas le choix.",
+   "sting_fr": "Lesquelles de vos excuses resteraient debout si vous admettiez que vous l'aviez ?"
+  },
+  {
+   "match": "Did God choose us before we were born? Doesn't that destroy equality?",
+   "setup": "There may be someone God meant you to reach, in a place no one else stands.",
+   "sting": "What would be left undone if you simply refused?",
+   "setup_fr": "Il y a peut-être quelqu'un que Dieu voulait que vous atteigniez, à un endroit où personne d'autre ne se tient.",
+   "sting_fr": "Que resterait-il d'inachevé si vous refusiez tout simplement ?"
+  },
+  {
+   "match": "Was there a Council in Heaven before this world was created?",
+   "setup": "The scriptures say all the sons of God shouted for joy at the chance to come here.",
+   "sting": "When did you last remember why you wanted this life, pain and all?",
+   "setup_fr": "Les Écritures disent que tous les fils de Dieu ont poussé des cris de joie à l'idée de venir ici.",
+   "sting_fr": "Quand vous êtes-vous rappelé pour la dernière fois pourquoi vous avez voulu cette vie, avec ses douleurs ?"
+  },
+  {
+   "match": "Was there a literal war in heaven before this world began?",
+   "setup": "The war did not end. It moved here, and it is fought in small moments.",
+   "sting": "What small thing did you give up to it today?",
+   "setup_fr": "La guerre n'a pas pris fin. Elle s'est déplacée ici, et elle se livre dans de petits moments.",
+   "sting_fr": "Quelle petite chose lui avez-vous cédée aujourd'hui ?"
+  },
+  {
+   "match": "Must moral agency be preserved at all costs, even allowing wickedness?",
+   "setup": "The freedom to choose is only as valuable as what you choose with it.",
+   "sting": "What did you do with yours today?",
+   "setup_fr": "La liberté de choisir ne vaut que par ce que vous choisissez avec elle.",
+   "sting_fr": "Qu'avez-vous fait de la vôtre aujourd'hui ?"
+  },
+  {
+   "match": "Grace and Works: What Does Salvation Actually Require?",
+   "setup": "Nobody has ever earned a gift by working harder for it.",
+   "sting": "Are you trying to earn something He has already offered you?",
+   "setup_fr": "Personne n'a jamais mérité un don en travaillant plus dur pour l'obtenir.",
+   "sting_fr": "Essayez-vous de gagner quelque chose qu'Il vous a déjà offert ?"
+  },
+  {
+   "match": "The Fall of Adam: Why Was It Necessary in God's Plan?",
+   "setup": "You may be treating your hardest season as a mistake.",
+   "sting": "What if it is the exact thing you came here to learn?",
+   "setup_fr": "Vous traitez peut-être votre saison la plus difficile comme une erreur.",
+   "sting_fr": "Et si c'était précisément ce que vous êtes venu apprendre ici ?"
+  },
+  {
+   "match": "Can Sin Separate Us from God's Presence Forever?",
+   "setup": "God has never been the first to walk away.",
+   "sting": "Then what are you waiting for before you turn back?",
+   "setup_fr": "Dieu n'a jamais été le premier à s'éloigner.",
+   "sting_fr": "Alors qu'attendez-vous pour revenir ?"
+  },
+  {
+   "match": "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
+   "setup": "Believing in a path is not the same as walking it.",
+   "sting": "What have you believed for years but never once acted on?",
+   "setup_fr": "Croire en un chemin n'est pas la même chose que le parcourir.",
+   "sting_fr": "Qu'avez-vous cru pendant des années sans jamais agir en conséquence ?"
+  },
+  {
+   "match": "The Two Deaths of the Fall: Physical Death and Spiritual Death",
+   "setup": "You cannot avoid the first death. The second one depends on what you do now.",
+   "sting": "What are you doing to stay close to God this week, not someday?",
+   "setup_fr": "Vous ne pouvez pas éviter la première mort. La seconde dépend de ce que vous faites maintenant.",
+   "sting_fr": "Que faites-vous pour rester près de Dieu cette semaine, et non un jour lointain ?"
+  },
+  {
+   "match": "The Infinite Atonement of Jesus Christ: What Does Infinite Mean?",
+   "setup": "If His sacrifice had no limit, then neither does your list of what disqualifies you.",
+   "sting": "Whose limits are you trusting, His or yours?",
+   "setup_fr": "Si Son sacrifice n'a pas de limite, votre liste de ce qui vous disqualifie n'en a pas non plus.",
+   "sting_fr": "Faites-vous confiance à Ses limites ou aux vôtres ?"
+  },
+  {
+   "match": "Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
+   "setup": "Faith is the step you take before the light comes on.",
+   "sting": "What are you waiting to see before you take it?",
+   "setup_fr": "La foi est le pas que l'on fait avant que la lumière ne s'allume.",
+   "sting_fr": "Qu'attendez-vous de voir avant de le faire ?"
+  },
+  {
+   "match": "Can God Look upon Sin with the Least Degree of Allowance?",
+   "setup": "God does not lower the standard to make you comfortable. He lifts you to meet it.",
+   "sting": "Which standard have you quietly lowered so it would stop hurting?",
+   "setup_fr": "Dieu n'abaisse pas la norme pour votre confort. Il vous élève pour l'atteindre.",
+   "sting_fr": "Quelle norme avez-vous discrètement abaissée pour qu'elle cesse de faire mal ?"
+  },
+  {
+   "match": "Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
+   "setup": "He felt your pain before you did.",
+   "sting": "What are you carrying alone that He has already carried?",
+   "setup_fr": "Il a ressenti votre douleur avant vous.",
+   "sting_fr": "Que portez-vous seul alors qu'Il l'a déjà porté ?"
+  },
+  {
+   "match": "Will We Be Judged by Our Works? Understanding Faith, Grace and Judgment",
+   "setup": "On that day, your works and the desires of your heart will both be known.",
+   "sting": "What do your desires say about you that your works do not?",
+   "setup_fr": "Ce jour-là, vos œuvres et les désirs de votre cœur seront connus.",
+   "sting_fr": "Que disent vos désirs de vous que vos œuvres ne disent pas ?"
+  },
+  {
+   "match": "Pride: Why Is It One of the Greatest Enemies of the Soul?",
+   "setup": "Pride rarely looks like pride. It looks like being right.",
+   "sting": "What argument are you winning that is costing you someone?",
+   "setup_fr": "L'orgueil ressemble rarement à de l'orgueil. Il ressemble à avoir raison.",
+   "sting_fr": "Quelle dispute êtes-vous en train de gagner qui vous coûte quelqu'un ?"
+  },
+  {
+   "match": "Can Those Who Never Heard the Gospel Be Saved?",
+   "setup": "You have heard what millions have not.",
+   "sting": "What are you doing with what you have been given?",
+   "setup_fr": "Vous avez entendu ce que des millions de personnes n'ont pas entendu.",
+   "sting_fr": "Que faites-vous de ce qui vous a été donné ?"
+  },
+  {
+   "match": "Is Having a Wrong Thought a Sin? Understanding Temptation and Intent",
+   "setup": "What you replay in your mind is slowly becoming who you are.",
+   "sting": "What would you stop replaying if someone could hear it?",
+   "setup_fr": "Ce que vous rejouez dans votre esprit devient peu à peu ce que vous êtes.",
+   "sting_fr": "Qu'arrêteriez-vous de rejouer si quelqu'un pouvait l'entendre ?"
+  },
+  {
+   "match": "Overcoming the Natural Man: How Does Christ Change Our Nature?",
+   "setup": "You have already tried to change by willpower, and you know how long it lasts.",
+   "sting": "What would happen if you stopped fighting alone?",
+   "setup_fr": "Vous avez déjà essayé de changer par la seule volonté, et vous savez combien de temps cela dure.",
+   "sting_fr": "Que se passerait-il si vous cessiez de vous battre seul ?"
+  },
+  {
+   "match": "What Is the Difference Between Immortality and Eternal Life?",
+   "setup": "Everyone will live forever. Not everyone will live like God.",
+   "sting": "What kind of forever are you rehearsing today?",
+   "setup_fr": "Tout le monde vivra pour toujours. Tout le monde ne vivra pas comme Dieu.",
+   "sting_fr": "Quelle sorte d'éternité répétez-vous aujourd'hui ?"
+  },
+  {
+   "match": "Why Is Death Part of God's Plan?",
+   "setup": "Death will take everything you can hold, and nothing you have become.",
+   "sting": "What are you becoming that you would be glad to carry through it?",
+   "setup_fr": "La mort emportera tout ce que vous pouvez tenir, mais rien de ce que vous êtes devenu.",
+   "sting_fr": "Que devenez-vous qui vous réjouirait de l'emporter avec vous ?"
+  },
+  {
+   "match": "Why is the sacrament taken every Sunday? Isn't that too frequent?",
+   "setup": "You renew a promise every week because you forget it every week.",
+   "sting": "What did you promise last Sunday that you have already let slip?",
+   "setup_fr": "Vous renouvelez une promesse chaque semaine parce que vous l'oubliez chaque semaine.",
+   "sting_fr": "Qu'avez-vous promis dimanche dernier que vous avez déjà laissé tomber ?"
+  },
+  {
+   "match": "Why is Fast Sunday held once a month? Where is that in the Bible?",
+   "setup": "Going without food for a day humbles a person in a way that no speech can.",
+   "sting": "What would you ask God for if you could not eat until He answered?",
+   "setup_fr": "Se priver de nourriture pendant un jour rend humble comme aucun discours ne peut le faire.",
+   "sting_fr": "Que demanderiez-vous à Dieu si vous ne pouviez pas manger avant qu'Il réponde ?"
+  },
+  {
+   "match": "Why is the Sabbath kept on Sunday when the commandment says the seventh day?",
+   "setup": "This week you will give an hour to what matters most to you without being asked.",
+   "sting": "What do your Sundays say about what that is?",
+   "setup_fr": "Cette semaine, vous donnerez une heure à ce qui compte le plus pour vous sans qu'on vous le demande.",
+   "sting_fr": "Que disent vos dimanches de ce que c'est ?"
+  },
+  {
+   "match": "Was the Lord's Prayer meant to be repeated word for word?",
+   "setup": "Words repeated a thousand times can pass through you without touching you.",
+   "sting": "When did you last pray something that cost you to say?",
+   "setup_fr": "Des mots répétés mille fois peuvent vous traverser sans vous toucher.",
+   "sting_fr": "Quand avez-vous prié pour la dernière fois en disant quelque chose qui vous coûtait ?"
+  },
+  {
+   "match": "Why Did Jesus Christ Wash His Disciples' Feet?",
+   "setup": "Everyone admires the washing of feet. Few volunteer for it.",
+   "sting": "What service have you avoided because no one would notice?",
+   "setup_fr": "Tout le monde admire le lavement des pieds. Peu de gens se portent volontaires.",
+   "sting_fr": "Quel service avez-vous évité parce que personne ne le remarquerait ?"
+  },
+  {
+   "match": "Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
+   "setup": "If love is meant to last forever, then the way you love today is a rehearsal.",
+   "sting": "Would you want to live forever with how you speak to your family when you are tired?",
+   "setup_fr": "Si l'amour est fait pour durer toujours, la façon dont vous aimez aujourd'hui est une répétition.",
+   "sting_fr": "Voudriez-vous vivre éternellement avec la façon dont vous parlez à votre famille quand vous êtes fatigué ?"
+  },
+  {
+   "match": "Does the Bible Support the Doctrine That Families Can Be Together Forever?",
+   "setup": "If your family is meant to last forever, today is not a small day.",
+   "sting": "What are you saving to say to them later?",
+   "setup_fr": "Si votre famille est faite pour durer toujours, aujourd'hui n'est pas un petit jour.",
+   "sting_fr": "Qu'attendez-vous pour leur dire plus tard ?"
+  },
+  {
+   "match": "What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?",
+   "setup": "Someone in your family line is waiting for a work that only you can do.",
+   "sting": "How long will they wait?",
+   "setup_fr": "Quelqu'un dans votre lignée attend une œuvre que vous seul pouvez accomplir.",
+   "sting_fr": "Combien de temps attendra-t-il ?"
+  },
+  {
+   "match": "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?",
+   "setup": "A promise made before God asks more of you than a promise made before friends.",
+   "sting": "Which of your promises would change if God were the only one listening?",
+   "setup_fr": "Une promesse faite devant Dieu exige plus de vous qu'une promesse faite devant des amis.",
+   "sting_fr": "Laquelle de vos promesses changerait si Dieu était le seul à écouter ?"
+  },
+  {
+   "match": "How Are Children Connected to the Eternal Family Through Temple Sealing?",
+   "setup": "Your children are watching which promises you keep.",
+   "sting": "What are they learning about God from how you keep yours?",
+   "setup_fr": "Vos enfants regardent quelles promesses vous tenez.",
+   "sting_fr": "Que découvrent-ils de Dieu à travers la façon dont vous tenez les vôtres ?"
+  },
+  {
+   "match": "How Does Priesthood Power Bring Healing?",
+   "setup": "People ask for healing with great faith, then judge God by the result.",
+   "sting": "Would your faith survive an answer different from the one you asked for?",
+   "setup_fr": "Les gens demandent la guérison avec beaucoup de foi, puis jugent Dieu d'après le résultat.",
+   "sting_fr": "Votre foi survivrait-elle à une réponse différente de celle que vous avez demandée ?"
+  },
+  {
+   "match": "What Does It Mean to Receive the Holy Ghost as a Constant Companion?",
+   "setup": "A constant companion notices everything and says nothing until you listen.",
+   "sting": "What is He quietly telling you right now that you keep turning down?",
+   "setup_fr": "Un compagnon constant remarque tout et ne dit rien tant que vous n'écoutez pas.",
+   "sting_fr": "Que vous dit-Il discrètement en ce moment que vous continuez à refuser ?"
+  },
+  {
+   "match": "How Did Elijah Fulfill Malachi's Prophecy?",
+   "setup": "Hearts do not turn until someone goes first.",
+   "sting": "Which relationship in your family is waiting for you to turn first?",
+   "setup_fr": "Les cœurs ne se tournent pas tant que quelqu'un ne fait pas le premier pas.",
+   "sting_fr": "Quelle relation dans votre famille attend que vous fassiez le premier pas ?"
+  },
+  {
+   "match": "How Do We Continue Following Christ After Baptism?",
+   "setup": "Beginning well is easy. The beginning is when everyone is watching.",
+   "sting": "What did you do in the first weeks that you have quietly stopped doing?",
+   "setup_fr": "Bien commencer est facile. Au début, tout le monde vous regarde.",
+   "sting_fr": "Qu'avez-vous fait au début que vous avez discrètement cessé de faire ?"
+  },
+  {
+   "match": "Why Was Jesus Christ Baptized When He Had No Sin?",
+   "setup": "He had nothing to repent of, and still He went down into the water.",
+   "sting": "What step are you skipping because you feel you do not need it?",
+   "setup_fr": "Il n'avait rien dont se repentir, et pourtant Il est descendu dans l'eau.",
+   "sting_fr": "Quelle étape sautez-vous parce que vous pensez ne pas en avoir besoin ?"
+  },
+  {
+   "match": "Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?",
+   "setup": "Someone gave your family their Saturday and never mentioned it.",
+   "sting": "When did you last tell them it mattered?",
+   "setup_fr": "Quelqu'un a donné son samedi à votre famille sans jamais en parler.",
+   "sting_fr": "Quand lui avez-vous dit pour la dernière fois que cela comptait ?"
+  },
+  {
+   "match": "What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
+   "setup": "The most binding promises are the ones no one else can check.",
+   "sting": "Which of your promises is held up by you alone?",
+   "setup_fr": "Les promesses les plus contraignantes sont celles que personne d'autre ne peut vérifier.",
+   "sting_fr": "Laquelle de vos promesses ne tient que grâce à vous seul ?"
+  },
+  {
+   "match": "Why Does God Still Call Living Prophets When We Already Have the Bible?",
+   "setup": "You do not need a prophet for what you already know. You need one for what you do not.",
+   "sting": "What are you facing right now that no old book speaks to by name?",
+   "setup_fr": "Vous n'avez pas besoin d'un prophète pour ce que vous savez déjà. Vous en avez besoin pour ce que vous ignorez.",
+   "sting_fr": "Que traversez-vous en ce moment dont aucun vieux livre ne parle nommément ?"
+  },
+  {
+   "match": "If God Never Changes, Why Does He Continue to Give New Revelation?",
+   "setup": "God does not change. You do.",
+   "sting": "Which of your changes has moved you closer to Him, and which has moved you away?",
+   "setup_fr": "Dieu ne change pas. Vous, si.",
+   "sting_fr": "Lequel de vos changements vous a rapproché de Lui, et lequel vous en a éloigné ?"
+  },
+  {
+   "match": "Does God Still Speak Through Dreams, Visions and Personal Revelation?",
+   "setup": "God has spoken to you more often than you have noticed.",
+   "sting": "What did you call a coincidence last week?",
+   "setup_fr": "Dieu vous a parlé plus souvent que vous ne l'avez remarqué.",
+   "sting_fr": "Qu'avez-vous appelé une coïncidence la semaine dernière ?"
+  },
+  {
+   "match": "Is a Spiritual Witness from God or Simply an Emotional Feeling?",
+   "setup": "A feeling can be a mood. It can also be an answer.",
+   "sting": "What have you dismissed as only a feeling that later proved true?",
+   "setup_fr": "Un sentiment peut être une humeur. Il peut aussi être une réponse.",
+   "sting_fr": "Qu'avez-vous écarté comme n'étant qu'un sentiment, alors que cela s'est révélé vrai ?"
+  },
+  {
+   "match": "Should We Follow the Prophet Without Questioning or Thinking for Ourselves?",
+   "setup": "Thinking for yourself and following are not opposites.",
+   "sting": "Is your obedience a decision you made, or a habit you inherited?",
+   "setup_fr": "Penser par soi-même et suivre ne s'opposent pas.",
+   "sting_fr": "Votre obéissance est-elle une décision que vous avez prise, ou une habitude héritée ?"
+  },
+  {
+   "match": "Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?",
+   "setup": "No one knows the day, so the only day that matters is the one you are in.",
+   "sting": "What would you finish today if you knew it was the last ordinary one?",
+   "setup_fr": "Personne ne connaît le jour, alors le seul jour qui compte est celui où vous êtes.",
+   "sting_fr": "Que termineriez-vous aujourd'hui si vous saviez que c'est le dernier jour ordinaire ?"
+  },
+  {
+   "match": "Why Does God Reveal His Truth Gradually, Line upon Line?",
+   "setup": "You are not behind. You are being taught at the speed you can carry.",
+   "sting": "Which line are you refusing to learn because it asks something of you?",
+   "setup_fr": "Vous n'êtes pas en retard. On vous enseigne à la vitesse que vous pouvez porter.",
+   "sting_fr": "Quelle ligne refusez-vous d'apprendre parce qu'elle exige quelque chose de vous ?"
+  },
+  {
+   "match": "Why Do I Need My Own Testimony When the Church Already Has One?",
+   "setup": "A borrowed light lasts only until the person lending it leaves the room.",
+   "sting": "If everyone you rely on stopped believing tomorrow, what would you still know?",
+   "setup_fr": "Une lumière empruntée ne dure que jusqu'à ce que celui qui la prête quitte la pièce.",
+   "sting_fr": "Si tous ceux sur qui vous vous appuyez cessaient de croire demain, que sauriez-vous encore ?"
+  },
+  {
+   "match": "What Does It Really Mean to Know That the Church Is True?",
+   "setup": "Knowing something and living it are two separate things.",
+   "sting": "What do you know that you have not yet lived?",
+   "setup_fr": "Savoir quelque chose et le vivre sont deux choses distinctes.",
+   "sting_fr": "Que savez-vous que vous n'avez pas encore vécu ?"
+  },
+  {
+   "match": "How Can I Pray and Receive a Personal Witness of the Truth?",
+   "setup": "Most people do not stop praying. They stop waiting for the answer.",
+   "sting": "When did you last stay on your knees after the last word?",
+   "setup_fr": "La plupart des gens ne cessent pas de prier. Ils cessent d'attendre la réponse.",
+   "sting_fr": "Quand êtes-vous resté à genoux pour la dernière fois après le dernier mot ?"
+  },
+  {
+   "match": "Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?",
+   "setup": "Death does not make a person new. It only reveals who they were becoming.",
+   "sting": "Who are you becoming on ordinary days, when nothing is at stake?",
+   "setup_fr": "La mort ne rend pas une personne nouvelle. Elle révèle seulement ce qu'elle était en train de devenir.",
+   "sting_fr": "Qui devenez-vous les jours ordinaires, quand rien n'est en jeu ?"
+  },
+  {
+   "match": "Is the resurrection literal and physical? Don't we rise as spirits?",
+   "setup": "You will have a body forever.",
+   "sting": "What are you teaching it to want?",
+   "setup_fr": "Vous aurez un corps pour toujours.",
+   "sting_fr": "Qu'êtes-vous en train de lui apprendre à désirer ?"
+  },
+  {
+   "match": "Is there eternal progression? Can a person keep growing after this life?",
+   "setup": "You have already grown more than you expected, and you are not finished.",
+   "sting": "What are you still telling yourself you are too old, too late, or too broken to learn?",
+   "setup_fr": "Vous avez déjà grandi plus que prévu, et vous n'avez pas fini.",
+   "sting_fr": "Que vous répétez-vous encore être trop vieux, trop tard ou trop brisé pour l'apprendre ?"
+  },
+  {
+   "match": "Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+   "setup": "Peace under Christ will not arrive by itself. It will be made of people who practised it first.",
+   "sting": "Are you practising it in your own house?",
+   "setup_fr": "La paix sous le Christ n'arrivera pas toute seule. Elle sera faite de personnes qui l'auront pratiquée d'abord.",
+   "sting_fr": "La pratiquez-vous dans votre propre maison ?"
+  },
+  {
+   "match": "Is Spirit Prison a literal place or a state of mind?",
+   "setup": "Whatever prison is, no one is kept there by being forgotten.",
+   "sting": "Who is waiting on you for a word of forgiveness?",
+   "setup_fr": "Quelle que soit la prison, personne n'y reste parce qu'on l'a oublié.",
+   "sting_fr": "Qui attend de vous une parole de pardon ?"
+  },
+  {
+   "match": "Can someone eventually move from the Telestial Kingdom to the Celestial Kingdom over eternity?",
+   "setup": "You have no right to decide where another person ends up, and no right to decide it for yourself.",
+   "sting": "What would change in how you treat people if you left that decision to God?",
+   "setup_fr": "Vous n'avez pas le droit de décider où quelqu'un d'autre finira, ni de le décider pour vous-même.",
+   "sting_fr": "Qu'est-ce qui changerait dans votre façon de traiter les gens si vous laissiez cette décision à Dieu ?"
+  },
+  {
+   "match": "Does the Book of Mormon Violate the Bible's Warning Against Adding to Scripture?",
+   "setup": "A book you will not read cannot be fairly judged.",
+   "sting": "What have you rejected without ever opening it?",
+   "setup_fr": "Un livre que vous ne lirez pas ne peut pas être jugé équitablement.",
+   "sting_fr": "Qu'avez-vous rejeté sans jamais l'ouvrir ?"
+  },
+  {
+   "match": "If the Bible Is Complete, Why Does God Continue to Reveal His Word?",
+   "setup": "God has not changed His mind about speaking to you.",
+   "sting": "What if the silence you feel is coming from your side?",
+   "setup_fr": "Dieu n'a pas changé d'avis sur le fait de vous parler.",
+   "sting_fr": "Et si le silence que vous ressentez venait de votre côté ?"
+  },
+  {
+   "match": "Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+   "setup": "Christ said He had other sheep and that He would call them.",
+   "sting": "Whose voice are you listening to more closely than His?",
+   "setup_fr": "Le Christ a dit qu'Il avait d'autres brebis et qu'Il les appellerait.",
+   "sting_fr": "À la voix de qui prêtez-vous plus attention qu'à la Sienne ?"
+  },
+  {
+   "match": "Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
+   "setup": "One witness can be doubted. Two are harder to ignore.",
+   "sting": "What are you doing with the witnesses you already have?",
+   "setup_fr": "On peut douter d'un témoin. Deux sont plus difficiles à ignorer.",
+   "sting_fr": "Que faites-vous des témoins que vous avez déjà ?"
+  },
+  {
+   "match": "Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+   "setup": "Blessed are they who have not seen, and yet have believed.",
+   "sting": "What would you do differently this week if you trusted without needing proof?",
+   "setup_fr": "Heureux ceux qui n'ont pas vu, et qui ont cru.",
+   "sting_fr": "Que feriez-vous différemment cette semaine si vous faisiez confiance sans avoir besoin de preuve ?"
+  },
+  {
+   "match": "Did Horses, Steel and Silk Exist in Ancient America? Understanding the Book of Mormon's References",
+   "setup": "Some questions wait. Some people stop living while they wait for the answer.",
+   "sting": "What are you refusing to do until every question is answered?",
+   "setup_fr": "Certaines questions attendent. Certaines personnes cessent de vivre en attendant la réponse.",
+   "sting_fr": "Que refusez-vous de faire tant que toutes les questions n'ont pas de réponse ?"
+  },
+  {
+   "match": "If God speaks to prophets, why doesn't He reveal everything clearly to everyone?",
+   "setup": "God is not hiding anything. He is waiting for you to ask.",
+   "sting": "What have you not asked Him because you were afraid of the answer?",
+   "setup_fr": "Dieu ne cache rien. Il attend que vous demandiez.",
+   "sting_fr": "Que ne Lui avez-vous pas demandé parce que vous aviez peur de la réponse ?"
+  },
+  {
+   "match": "Why believe in a prophet who receives revelation that cannot be verified?",
+   "setup": "Nobody has to take this on another person's word.",
+   "sting": "Whose word have you taken for something you could have asked God yourself?",
+   "setup_fr": "Personne n'est obligé de croire cela sur la parole d'un autre.",
+   "sting_fr": "Sur la parole de qui avez-vous cru quelque chose que vous auriez pu demander vous-même à Dieu ?"
+  },
+  {
+   "match": "Can the devil deceive even good people? Doesn't God protect the faithful?",
+   "setup": "Good people are rarely taken down by one big lie. They are led away by small ones.",
+   "sting": "What small thing are you letting slide because it seems harmless?",
+   "setup_fr": "Les gens bons ne sont que rarement renversés par un seul grand mensonge. Ils sont éloignés par de petits.",
+   "sting_fr": "Quelle petite chose laissez-vous passer parce qu'elle semble inoffensive ?"
+  },
+  {
+   "match": "Is Satan a real being with real power? Isn't evil just an absence of good?",
+   "setup": "Evil does not need to be loud. It only needs to be believed.",
+   "sting": "What lie have you believed so long that it now sounds like your own voice?",
+   "setup_fr": "Le mal n'a pas besoin d'être bruyant. Il a seulement besoin d'être cru.",
+   "sting_fr": "Quel mensonge croyez-vous depuis si longtemps qu'il ressemble maintenant à votre propre voix ?"
+  },
+  {
+   "match": "Does man have a spirit that is separate from the body?",
+   "setup": "Your body can be tired and your spirit still wide awake.",
+   "sting": "Which one have you been feeding more this week?",
+   "setup_fr": "Votre corps peut être fatigué et votre esprit parfaitement éveillé.",
+   "sting_fr": "Lequel des deux avez-vous le plus nourri cette semaine ?"
+  },
+  {
+   "match": "Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
+   "setup": "The sermon was not a list of ideals. It was a way to live on a Tuesday.",
+   "sting": "Which line would change your Tuesday if you actually did it?",
+   "setup_fr": "Le sermon n'était pas une liste d'idéaux. C'était une manière de vivre un mardi.",
+   "sting_fr": "Quelle ligne changerait votre mardi si vous la mettiez vraiment en pratique ?"
+  },
+  {
+   "match": "Was the gospel preached to Adam? Isn't the gospel a New Testament concept?",
+   "setup": "The gospel did not begin in Bethlehem. It began with a Father who did not want to lose anyone.",
+   "sting": "Who in your life have you stopped trying to bring back?",
+   "setup_fr": "L'Évangile n'a pas commencé à Bethléem. Il a commencé avec un Père qui ne voulait perdre personne.",
+   "sting_fr": "Qui, dans votre vie, avez-vous cessé d'essayer de ramener ?"
+  },
+  {
+   "match": "Is God just if He punishes the children of Israel for the sins of their ancestors?",
+   "setup": "You are not defined by what the generation before you did.",
+   "sting": "What are you using your family history to excuse?",
+   "setup_fr": "Vous n'êtes pas défini par ce qu'a fait la génération avant vous.",
+   "sting_fr": "Qu'utilisez-vous de votre histoire familiale pour vous excuser ?"
+  },
+  {
+   "match": "Is the Jesus Christ of the restored gospel the same as the Jesus Christ of other Christians?",
+   "setup": "It is possible to speak the right name and not know the person.",
+   "sting": "How well do you know the One you say you follow?",
+   "setup_fr": "On peut prononcer le bon nom sans connaître la personne.",
+   "sting_fr": "Dans quelle mesure connaissez-vous Celui que vous dites suivre ?"
+  },
+  {
+   "match": "Why Did Jesus Christ Teach in Parables?",
+   "setup": "Some people leave a parable with a story. Some leave changed.",
+   "sting": "What did the last truth you heard ask you to do?",
+   "setup_fr": "Certains quittent une parabole avec une histoire. D'autres en sortent changés.",
+   "sting_fr": "Que vous a demandé de faire la dernière vérité que vous avez entendue ?"
+  },
+  {
+   "match": "Why Does Scripture Require Two or Three Witnesses?",
+   "setup": "Truth does not ask to be believed because you were told. It invites you to find out.",
+   "sting": "What would you do if you asked God and got an answer you did not want?",
+   "setup_fr": "La vérité ne demande pas d'être crue parce qu'on vous l'a dit. Elle vous invite à vérifier.",
+   "sting_fr": "Que feriez-vous si vous demandiez à Dieu et receviez une réponse que vous ne voulez pas ?"
+  },
+  {
+   "match": "If Christ Established One Church, Why Are There So Many Churches Today?",
+   "setup": "Division rarely begins with doctrine. It begins with someone who needs to be right.",
+   "sting": "What division in your own life began that way?",
+   "setup_fr": "La division commence rarement par la doctrine. Elle commence par quelqu'un qui a besoin d'avoir raison.",
+   "sting_fr": "Quelle division dans votre propre vie a commencé ainsi ?"
+  },
+  {
+   "match": "Why Does the Church Claim to Be the Only True and Living Church?",
+   "setup": "Standing on the truth gives you no right to look down on anyone.",
+   "sting": "Does your certainty make you kinder or colder?",
+   "setup_fr": "Se tenir sur la vérité ne vous donne pas le droit de mépriser qui que ce soit.",
+   "sting_fr": "Votre certitude vous rend-elle plus bon ou plus froid ?"
+  },
+  {
+   "match": "Did Jesus Christ Establish an Organized Church, or Is Personal Faith Enough?",
+   "setup": "A faith that asks nothing of you is easy to keep.",
+   "sting": "What does your faith require of you this week that you cannot do alone?",
+   "setup_fr": "Une foi qui ne vous demande rien est facile à garder.",
+   "sting_fr": "Que votre foi exige-t-elle de vous cette semaine que vous ne puissiez pas faire seul ?"
+  },
+  {
+   "match": "Why Is the Name Mormon Used When the Church Belongs to Jesus Christ?",
+   "setup": "A name is a promise about whose you are.",
+   "sting": "Whose name are you wearing in the places where no one knows you?",
+   "setup_fr": "Un nom est une promesse sur ceux à qui vous appartenez.",
+   "sting_fr": "De qui portez-vous le nom dans les endroits où personne ne vous connaît ?"
+  },
+  {
+   "match": "If Other Churches Teach Truth, Why Is the Fullness of the Gospel Found in One Church?",
+   "setup": "Having part of the truth can feel like having all of it.",
+   "sting": "What have you stopped looking for because you already feel satisfied?",
+   "setup_fr": "Avoir une partie de la vérité peut donner l'impression de l'avoir tout entière.",
+   "sting_fr": "Qu'avez-vous cessé de chercher parce que vous vous sentez déjà satisfait ?"
+  },
+  {
+   "match": "Why do missionaries focus on conversion and not only on helping people?",
+   "setup": "You can help someone for years and never tell them what matters most.",
+   "sting": "Who in your life have you served a hundred times but never told what you know?",
+   "setup_fr": "On peut aider quelqu'un pendant des années sans jamais lui dire ce qui compte le plus.",
+   "sting_fr": "À qui, dans votre vie, avez-vous rendu cent services sans jamais dire ce que vous savez ?"
+  },
+  {
+   "match": "Why are records and genealogies kept so carefully?",
+   "setup": "Your name was carried to you by people you will never meet.",
+   "sting": "Who is carrying yours forward?",
+   "setup_fr": "Votre nom vous a été transmis par des personnes que vous ne rencontrerez jamais.",
+   "sting_fr": "Qui portera le vôtre vers l'avenir ?"
+  },
+  {
+   "match": "Is tithing an Old Testament law that was done away? Why is it a tenth?",
+   "setup": "What you give first shows what you trust.",
+   "sting": "What do you trust more than God with your first and best?",
+   "setup_fr": "Ce que vous donnez en premier montre ce en quoi vous avez confiance.",
+   "sting_fr": "À quoi faites-vous plus confiance qu'à Dieu pour votre premier et votre meilleur ?"
+  },
+  {
+   "match": "Why do missionaries travel in pairs?",
+   "setup": "No one can see their own blind spots.",
+   "sting": "Who has permission to tell you what you cannot see?",
+   "setup_fr": "Personne ne peut voir ses propres angles morts.",
+   "sting_fr": "Qui a la permission de vous dire ce que vous ne voyez pas ?"
+  },
+  {
+   "match": "Why do missionaries give so much of their time to this work? Is it extreme?",
+   "setup": "People give years to what they believe is worth it.",
+   "sting": "What have you given years to that you could not defend?",
+   "setup_fr": "Les gens donnent des années à ce qu'ils croient digne.",
+   "sting_fr": "À quoi avez-vous donné des années sans pouvoir le défendre ?"
+  },
+  {
+   "match": "What is the law of consecration? Is it the same as Communism?",
+   "setup": "Things are easy to give away when they cost you nothing.",
+   "sting": "What do you own that you would not share if someone you love needed it?",
+   "setup_fr": "Il est facile de donner ce qui ne vous coûte rien.",
+   "sting_fr": "Que possédez-vous que vous ne partageriez pas si quelqu'un que vous aimez en avait besoin ?"
+  },
+  {
+   "match": "What is ministering? Is Sunday worship enough?",
+   "setup": "Someone in your ward or branch is carrying a burden and has told no one.",
+   "sting": "Who will notice if you do not?",
+   "setup_fr": "Quelqu'un dans votre paroisse ou votre branche porte un fardeau et n'en a parlé à personne.",
+   "sting_fr": "Qui le remarquera si vous ne le faites pas ?"
+  },
+  {
+   "match": "Do social standing, wealth, or education affect a person's standing before God?",
+   "setup": "In the end, no one is measured by their title.",
+   "sting": "Whom do you treat better because of what they have?",
+   "setup_fr": "À la fin, personne n'est mesuré à son titre.",
+   "sting_fr": "Qui traitez-vous mieux à cause de ce qu'il possède ?"
+  },
+  {
+   "match": "Why is education emphasized? Doesn't the Spirit teach all we need to know?",
+   "setup": "Faith does not excuse you from learning.",
+   "sting": "What have you called trust in God that was really unwillingness to study?",
+   "setup_fr": "La foi ne vous dispense pas d'apprendre.",
+   "sting_fr": "Qu'avez-vous appelé confiance en Dieu alors que c'était un refus d'étudier ?"
+  },
+  {
+   "match": "Why is missionary work usually done one person at a time and not through crusades or street preaching?",
+   "setup": "Crowds applaud. One person changes.",
+   "sting": "Who is the one person you have been meaning to reach?",
+   "setup_fr": "Les foules applaudissent. Une seule personne change.",
+   "sting_fr": "Qui est la personne que vous avez l'intention d'atteindre depuis longtemps ?"
+  },
+  {
+   "match": "Why confess serious sins to a bishop and not only to God?",
+   "setup": "Admitting something to God costs little if no one else ever knows.",
+   "sting": "What have you confessed only in the dark?",
+   "setup_fr": "Avouer quelque chose à Dieu coûte peu si personne d'autre ne le saura jamais.",
+   "sting_fr": "Qu'avez-vous avoué seulement dans l'ombre ?"
+  },
+  {
+   "match": "What do the scriptures say about gambling?",
+   "setup": "Anything that depends on someone else losing is hard to call a gift.",
+   "sting": "What are you hoping to gain at someone else's expense?",
+   "setup_fr": "Tout ce qui dépend de la perte d'un autre est difficile à appeler un don.",
+   "sting_fr": "Qu'espérez-vous gagner aux dépens de quelqu'un d'autre ?"
+  },
+  {
+   "match": "What is asked in a temple recommend interview?",
+   "setup": "An honest answer is worth more than a perfect record.",
+   "sting": "Which question would you struggle to answer honestly?",
+   "setup_fr": "Une réponse honnête vaut plus qu'un dossier parfait.",
+   "sting_fr": "À quelle question auriez-vous du mal à répondre honnêtement ?"
+  },
+  {
+   "match": "How are callings given and released in the Church?",
+   "setup": "Being released is harder than being called, because you lose the thing that made you feel needed.",
+   "sting": "Who are you when no one needs you?",
+   "setup_fr": "Être relevé est plus difficile qu'être appelé, parce que vous perdez ce qui vous faisait sentir nécessaire.",
+   "sting_fr": "Qui êtes-vous quand personne n'a besoin de vous ?"
+  },
+  {
+   "match": "Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
+   "setup": "Being chosen is not the same as having agreed.",
+   "sting": "What were you called to do that you have not yet said yes to?",
+   "setup_fr": "Être choisi n'est pas la même chose qu'avoir accepté.",
+   "sting_fr": "À quoi avez-vous été appelé sans y avoir encore dit oui ?"
+  },
+  {
+   "match": "What is the purpose of Church discipline?",
+   "setup": "Correction that comes from love is meant to bring you back, not push you out.",
+   "sting": "Whose correction have you rejected because of how it felt, not what it said?",
+   "setup_fr": "La correction qui vient de l'amour vise à vous ramener, non à vous exclure.",
+   "sting_fr": "La correction de qui avez-vous rejetée à cause de ce qu'elle vous a fait ressentir, et non de ce qu'elle disait ?"
+  },
+  {
+   "match": "Why do some churches not use the title Reverend for their clergy?",
+   "setup": "A title can make a person feel important. A task makes them useful.",
+   "sting": "Which one are you chasing?",
+   "setup_fr": "Un titre peut faire sentir quelqu'un important. Une tâche le rend utile.",
+   "sting_fr": "Lequel des deux poursuivez-vous ?"
+  },
+  {
+   "match": "How did sprinkling and pouring come to replace immersion in Christian baptism?",
+   "setup": "Going under the water cannot be done halfway.",
+   "sting": "What are you still doing halfway?",
+   "setup_fr": "On ne peut pas descendre dans l'eau à moitié.",
+   "sting_fr": "Qu'êtes-vous encore en train de faire à moitié ?"
+  },
+  {
+   "match": "Did Jesus Christ really rise physically from the dead? What is the evidence?",
+   "setup": "The first witnesses had everything to lose by saying it.",
+   "sting": "What are you unwilling to risk for something you say you know?",
+   "setup_fr": "Les premiers témoins avaient tout à perdre en le disant.",
+   "sting_fr": "Que refusez-vous de risquer pour quelque chose que vous dites savoir ?"
+  },
+  {
+   "match": "Who wrote the Bible, and how was it assembled?",
+   "setup": "Someone copied these words by hand so that you could read them.",
+   "sting": "When did you last read them for more than a minute?",
+   "setup_fr": "Quelqu'un a copié ces mots à la main pour que vous puissiez les lire.",
+   "sting_fr": "Quand les avez-vous lus pour la dernière fois plus d'une minute ?"
+  },
+  {
+   "match": "Did Jesus Christ really exist? What is the evidence?",
+   "setup": "Even people who opposed Him wrote about Him.",
+   "sting": "What would people who disagree with you write about how you live?",
+   "setup_fr": "Même ceux qui s'opposaient à Lui ont écrit sur Lui.",
+   "sting_fr": "Qu'écriraient ceux qui ne sont pas d'accord avec vous sur votre façon de vivre ?"
+  },
+  {
+   "match": "What does the Bible teach about Satan, and how much power does he actually have?",
+   "setup": "He does not need your obedience. He only needs your attention.",
+   "sting": "What has had your attention more than God today?",
+   "setup_fr": "Il n'a pas besoin de votre obéissance. Il a seulement besoin de votre attention.",
+   "sting_fr": "Qu'est-ce qui a eu plus votre attention que Dieu aujourd'hui ?"
+  },
+  {
+   "match": "What does the Bible say about wealth, and is the prosperity gospel scriptural?",
+   "setup": "Comfort is not proof of favor, and hardship is not proof of its absence.",
+   "sting": "What would your faith look like if you lost everything you own?",
+   "setup_fr": "Le confort n'est pas la preuve d'une faveur, et la difficulté n'est pas la preuve de son absence.",
+   "sting_fr": "À quoi ressemblerait votre foi si vous perdiez tout ce que vous possédez ?"
+  },
+  {
+   "match": "What were the Crusades, and what do they mean for Christians today?",
+   "setup": "Wars were fought in His name that He never asked for.",
+   "sting": "What have you done for God that He never asked of you?",
+   "setup_fr": "Des guerres ont été menées en Son nom, qu'Il n'a jamais demandées.",
+   "sting_fr": "Qu'avez-vous fait pour Dieu que Dieu ne vous a jamais demandé ?"
+  },
+  {
+   "match": "Why Was Reading Scripture Forbidden to Ordinary People for Centuries?",
+   "setup": "For centuries people were told not to read what you can open in a second.",
+   "sting": "Why do you reach for your phone before your scriptures?",
+   "setup_fr": "Pendant des siècles, on a dit aux gens de ne pas lire ce que vous pouvez ouvrir en une seconde.",
+   "sting_fr": "Pourquoi prenez-vous votre téléphone avant vos Écritures ?"
+  },
+  {
+   "match": "What is truth, and how can anyone know it?",
+   "setup": "Some people want truth until it asks something of them.",
+   "sting": "What truth have you been walking around?",
+   "setup_fr": "Certaines personnes veulent la vérité jusqu'à ce qu'elle leur demande quelque chose.",
+   "sting_fr": "Quelle vérité contournez-vous ?"
+  },
+  {
+   "match": "What is the purpose of life on earth?",
+   "setup": "Most of what you worried about last year no longer matters.",
+   "sting": "What would you have done with that time if you had known?",
+   "setup_fr": "La plupart de ce qui vous inquiétait l'an dernier n'a plus d'importance.",
+   "sting_fr": "Qu'auriez-vous fait de ce temps si vous l'aviez su ?"
+  },
+  {
+   "match": "How is faith different from belief?",
+   "setup": "Belief agrees. Faith moves.",
+   "sting": "What has your belief never cost you?",
+   "setup_fr": "La croyance acquiesce. La foi avance.",
+   "sting_fr": "Qu'est-ce que votre croyance ne vous a jamais coûté ?"
+  },
+  {
+   "match": "Why should repentance not be put off?",
+   "setup": "The right time to change has never arrived for anyone.",
+   "sting": "What are you calling timing that is really fear?",
+   "setup_fr": "Le moment idéal pour changer n'est jamais arrivé pour personne.",
+   "sting_fr": "Qu'appelez-vous le bon moment alors que c'est de la peur ?"
+  },
+  {
+   "match": "Why does God give commandments?",
+   "setup": "A commandment feels like a wall only to someone who wants to be somewhere else.",
+   "sting": "Which one feels like a wall to you, and what are you trying to reach on the other side?",
+   "setup_fr": "Un commandement ressemble à un mur seulement pour quelqu'un qui veut être ailleurs.",
+   "sting_fr": "Lequel vous semble être un mur, et que cherchez-vous à atteindre de l'autre côté ?"
+  },
+  {
+   "match": "What does it mean to be born again?",
+   "setup": "A new life is not announced. It is noticed by the people around you.",
+   "sting": "What have they noticed lately?",
+   "setup_fr": "Une vie nouvelle ne s'annonce pas. Elle se remarque chez ceux qui vous entourent.",
+   "sting_fr": "Qu'ont-ils remarqué dernièrement ?"
+  },
+  {
+   "match": "Why did God ordain marriage and family?",
+   "setup": "Nobody has ever built a home by being right.",
+   "sting": "How many arguments have you won that left the house colder?",
+   "setup_fr": "Personne n'a jamais bâti un foyer en ayant raison.",
+   "sting_fr": "Combien de disputes avez-vous gagnées qui ont refroidi la maison ?"
+  },
+  {
+   "match": "What are the duties of husbands and wives?",
+   "setup": "Love is mostly small acts that nobody applauds.",
+   "sting": "What did you do for your spouse this week that they never saw?",
+   "setup_fr": "L'amour est surtout fait de petits gestes que personne n'applaudit.",
+   "sting_fr": "Qu'avez-vous fait pour votre conjoint cette semaine, sans qu'il le voie ?"
+  },
+  {
+   "match": "How should parents teach and discipline children?",
+   "setup": "Children learn more from what you do when you are angry than from what you say when you are calm.",
+   "sting": "What did they learn from you this week?",
+   "setup_fr": "Les enfants apprennent plus de ce que vous faites quand vous êtes en colère que de ce que vous dites quand vous êtes calme.",
+   "sting_fr": "Qu'ont-ils appris de vous cette semaine ?"
+  },
+  {
+   "match": "Why should children honour their parents?",
+   "setup": "Your parents were once as uncertain as you are now.",
+   "sting": "What have you not forgiven them for that they were never taught to do better?",
+   "setup_fr": "Vos parents ont été un jour aussi incertains que vous l'êtes maintenant.",
+   "sting_fr": "Que ne leur avez-vous pas pardonné, alors qu'on ne leur avait jamais appris à mieux faire ?"
+  },
+  {
+   "match": "What are Babylon and Zion?",
+   "setup": "You can live in Babylon without ever leaving your own house.",
+   "sting": "What from it have you let in?",
+   "setup_fr": "On peut vivre à Babylone sans jamais quitter sa propre maison.",
+   "sting_fr": "Qu'en avez-vous laissé entrer ?"
+  },
+  {
+   "match": "Why are movies, music and online content a spiritual concern?",
+   "setup": "What you watch becomes the furniture of your thoughts.",
+   "sting": "What have you moved in this month?",
+   "setup_fr": "Ce que vous regardez devient le mobilier de vos pensées.",
+   "sting_fr": "Qu'avez-vous fait entrer ce mois-ci ?"
+  },
+  {
+   "match": "What is the right way to handle money in marriage, and why avoid debt?",
+   "setup": "A budget is a list of what you worship.",
+   "sting": "Does yours say what you would say it does?",
+   "setup_fr": "Un budget est la liste de ce que vous adorez.",
+   "sting_fr": "Le vôtre dit-il ce que vous diriez qu'il dit ?"
+  },
+  {
+   "match": "How can couples resolve disagreements and communicate well?",
+   "setup": "Most arguments are not about what they appear to be about.",
+   "sting": "What are you really asking for when you raise your voice?",
+   "setup_fr": "La plupart des disputes ne portent pas sur ce qu'elles semblent porter.",
+   "sting_fr": "Que demandez-vous vraiment quand vous élevez la voix ?"
+  },
+  {
+   "match": "What does forgiveness require in a marriage that has been hurt?",
+   "setup": "Holding a grudge feels like holding power.",
+   "sting": "Who is actually being held?",
+   "setup_fr": "Garder rancune donne l'impression de détenir du pouvoir.",
+   "sting_fr": "Qui est réellement retenu ?"
+  },
+  {
+   "match": "Why does the Lord warn so strongly against anger and a violent temper?",
+   "setup": "Anger is a decision made fast.",
+   "sting": "Who pays for yours at home?",
+   "setup_fr": "La colère est une décision prise vite.",
+   "sting_fr": "Qui paie la vôtre à la maison ?"
+  }
+ ]
 }
