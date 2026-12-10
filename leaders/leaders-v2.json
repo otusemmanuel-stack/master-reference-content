@@ -12,8 +12,8 @@
       "bornPlace": "Provo, Utah",
       "before": "Attorney and law professor in Chicago, president of Brigham Young University, and justice of the Utah Supreme Court",
       "beforeFr": "Avocat et professeur de droit à Chicago, président de l’université Brigham Young et juge à la Cour suprême de l’Utah",
-      "education": "Brigham Young University (1954); University of Chicago Law School (1957)",
-      "educationFr": "Université Brigham Young (1954) ; faculté de droit de l’Université de Chicago (1957)",
+      "education": "Brigham Young University; University of Chicago Law School",
+      "educationFr": "Université Brigham Young ; faculté de droit de l’Université de Chicago",
       "apostleSince": "1984-04-07",
       "family": "Married to Kristen M. McMain; father of six children",
       "familyFr": "Marié à Kristen M. McMain ; père de six enfants"
@@ -64,8 +64,8 @@
       "bornPlace": "Ostrava, Czech Republic",
       "before": "Fighter pilot in the German Air Force, then pilot and executive at Lufthansa German Airlines, ending as senior vice president of flight operations and chief pilot",
       "beforeFr": "Pilote de chasse dans l’armée de l’air allemande, puis pilote et cadre chez Lufthansa, où il a fini comme vice-président principal des opérations aériennes et pilote en chef",
-      "education": "Engineering, then business administration and international management",
-      "educationFr": "Ingénierie, puis administration des affaires et gestion internationale",
+      "education": "Mechanical engineering (Frankfurt)",
+      "educationFr": "Génie mécanique (Francfort)",
       "family": "Married to Harriet Reich; father of two children",
       "familyFr": "Marié à Harriet Reich ; père de deux enfants",
       "bornPlaceFr": "Ostrava (République tchèque)"
@@ -138,8 +138,8 @@
       "called": "2015-10-03",
       "bornDate": "1955-08-06",
       "bornPlace": "Ogden, Utah",
-      "before": "Business executive; president of the Japan Nagoya Mission; Presiding Bishop of the Church (2012–2015)",
-      "beforeFr": "Chef d’entreprise ; président de la mission Japon Nagoya ; évêque président de l’Église (2012–2015)",
+      "before": "Co-founder of ICON Health & Fitness, president and chief operating officer; president of the Japan Nagoya Mission; Presiding Bishop of the Church (2012–2015)",
+      "beforeFr": "Cofondateur d’ICON Health & Fitness, président et directeur de l’exploitation ; président de la mission Japon Nagoya ; évêque président de l’Église (2012–2015)",
       "education": "Utah State University (business administration)",
       "educationFr": "Université d’État de l’Utah (administration des affaires)",
       "family": "Married to Lesa Jean Higley; father of four sons",
@@ -153,10 +153,10 @@
       "called": "2015-10-03",
       "bornDate": "1952-11-13",
       "bornPlace": "Salt Lake City, Utah",
-      "before": "Cardiologist, specializing in heart failure and heart transplantation; General Authority Seventy from 2009",
-      "beforeFr": "Cardiologue, spécialisé dans l’insuffisance cardiaque et la greffe du cœur ; soixante-dix Autorité générale à partir de 2009",
-      "education": "University of Utah (bachelor’s and medical degrees)",
-      "educationFr": "Université de l’Utah (licence et diplôme de médecine)",
+      "before": "Professor of medicine at the University of Utah and medical director of its cardiac transplant program; General Authority Seventy from 2009",
+      "beforeFr": "Professeur de médecine à l’Université de l’Utah et directeur médical de son programme de transplantation cardiaque ; soixante-dix Autorité générale à partir de 2009",
+      "education": "University of Utah (BA and MD); further training at Johns Hopkins Hospital",
+      "educationFr": "Université de l’Utah (licence et doctorat en médecine) ; formation complémentaire à l’hôpital Johns Hopkins",
       "family": "Married to Ruth Lybbert; father of one daughter",
       "familyFr": "Marié à Ruth Lybbert ; père d’une fille"
     },
@@ -187,8 +187,8 @@
       "beforeFr": "Comptable et auditeur dans des multinationales au Brésil ; directeur des affaires temporelles de l’Église au Brésil",
       "education": "Pontifical Catholic University of São Paulo (accounting and economics, 1985); master’s in business administration",
       "educationFr": "Université pontificale catholique de São Paulo (comptabilité et économie, 1985) ; maîtrise en administration des affaires",
-      "family": "Married to Rosana Fernandes; father of three children",
-      "familyFr": "Marié à Rosana Fernandes ; père de trois enfants",
+      "family": "Married to Rosana; father of three children",
+      "familyFr": "Marié à Rosana ; père de trois enfants",
       "bornPlaceFr": "São Paulo, Brésil"
     },
     {
@@ -230,10 +230,10 @@
       "called": "2026-02-11",
       "bornDate": "1970-06-18",
       "bornPlace": "Oakland, California",
-      "before": "Professor at Harvard Business School; president of BYU–Idaho and BYU–Pathway Worldwide; Commissioner of Church Education",
-      "beforeFr": "Professeur à la Harvard Business School ; président de BYU–Idaho et de BYU–Pathway Worldwide ; commissaire à l’éducation de l’Église",
-      "education": "Brigham Young University (international relations, 1994); Stanford University (master’s in Asian studies, 1995); Harvard University (doctorate in business administration, 2001)",
-      "educationFr": "Université Brigham Young (relations internationales, 1994) ; université Stanford (maîtrise en études asiatiques, 1995) ; université Harvard (doctorat en administration des affaires, 2001)",
+      "before": "Professor of entrepreneurial management at Harvard; chief executive of Deseret News; president of BYU–Idaho and BYU–Pathway Worldwide; Commissioner of Church Education",
+      "beforeFr": "Professeur de gestion entrepreneuriale à Harvard ; directeur général de Deseret News ; président de BYU–Idaho et de BYU–Pathway Worldwide ; commissaire à l’Éducation de l’Église",
+      "education": "Brigham Young University (bachelor’s degree); Stanford University (master’s degree); Harvard University (doctorate)",
+      "educationFr": "Université Brigham Young (licence) ; Université Stanford (maîtrise) ; Université Harvard (doctorat)",
       "family": "Married to Christine Calder; father of eight children",
       "familyFr": "Marié à Christine Calder ; père de huit enfants"
     }
@@ -270,12 +270,12 @@
       "summaryFr": "A été président de la mission Ghana Cape Coast avant son appel comme soixante-dix Autorité générale.",
       "url": "https://www.churchofjesuschrist.org/learn/isaac-k-morrison",
       "bornDate": "1977-11-25",
-      "before": "Worked for the Church from 2004, most recently as leader and member support manager for West Africa; president of the Ghana Cape Coast Mission",
-      "beforeFr": "A travaillé pour l’Église à partir de 2004, dernièrement comme responsable du soutien aux dirigeants et aux membres pour l’Afrique de l’Ouest ; président de la mission Ghana Cape Coast",
-      "education": "Takoradi Technical University (diploma in building construction, 2000); Ghana Institute of Management and Public Administration (bachelor’s degree in operations and project management, 2009)",
-      "educationFr": "Université technique de Takoradi (diplôme en construction de bâtiments, 2000) ; Ghana Institute of Management and Public Administration (licence en gestion des opérations et de projets, 2009)",
-      "family": "Married to Hannah Nyarko; father of three sons",
-      "familyFr": "Marié à Hannah Nyarko ; père de trois fils"
+      "before": "Worked for the Church from 2004, most recently in Africa West Area leader and member support; president of the Ghana Cape Coast Mission",
+      "beforeFr": "A travaillé pour l’Église à partir de 2004, plus récemment au soutien des dirigeants et des membres de l’interrégion Afrique de l’Ouest ; président de la mission Ghana Cape Coast",
+      "education": "Takoradi Technical University (higher national diploma, building construction, 2000); GIMPA (bachelor’s degree, operations and project management, 2009); KNUST (master’s degree, strategic management and leadership, 2018)",
+      "educationFr": "Takoradi Technical University (diplôme national supérieur, construction, 2000) ; GIMPA (licence, gestion des opérations et de projets, 2009) ; KNUST (maîtrise, gestion stratégique et leadership, 2018)",
+      "family": "Married to Hannah Nyarko; father of three children",
+      "familyFr": "Marié à Hannah Nyarko ; père de trois enfants"
     },
     {
       "id": "goury",
@@ -325,10 +325,10 @@
       "called": "2011-04-02",
       "bornDate": "1957-10-15",
       "bornPlace": "Ogden, Utah",
-      "before": "Career at Xerox, then partner at The Boyer Company in commercial real estate development",
-      "beforeFr": "Carrière chez Xerox, puis associé de The Boyer Company dans le développement immobilier commercial",
-      "education": "Weber State College (bachelor’s degree in business marketing); Utah State University (master’s in business administration)",
-      "educationFr": "Weber State College (licence en marketing commercial) ; université d’État de l’Utah (maîtrise en administration des affaires)",
+      "before": "Commercial real estate development",
+      "beforeFr": "Développement immobilier commercial",
+      "education": "Weber State College and Utah State University (degrees)",
+      "educationFr": "Weber State College et Utah State University (diplômes)",
       "family": "Married to Lynette Hansen; father of five children",
       "familyFr": "Marié à Lynette Hansen ; père de cinq enfants"
     },
@@ -416,10 +416,10 @@
       "bornPlace": "Hong Kong",
       "before": "Career in investment banking and real estate development",
       "beforeFr": "Carrière dans la banque d’investissement et le développement immobilier",
-      "education": "Brigham Young University (bachelor of science); UCLA Anderson School of Management (master’s in business administration)",
-      "educationFr": "Université Brigham Young (licence en sciences) ; UCLA Anderson School of Management (maîtrise en administration des affaires)",
-      "family": "Married to Naomi Toma; father of six children",
-      "familyFr": "Marié à Naomi Toma ; père de six enfants"
+      "education": "Brigham Young University (bachelor of science); University of California at Los Angeles (master of business administration)",
+      "educationFr": "Université Brigham Young (licence en sciences) ; Université de Californie à Los Angeles (maîtrise en administration des affaires)",
+      "family": "Married to Naomi Toma",
+      "familyFr": "Marié à Naomi Toma"
     }
   ]
 }
