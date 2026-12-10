@@ -1,0 +1,109 @@
+{
+ "v": 1,
+ "en": {
+  "title": "From a simple act to a long ceremony",
+  "intro": "The earliest Christian writings show baptism as a simple act of faith. Over the next centuries, fasting, vigils, exorcism, anointing and white garments were added, and the ordinance became a long ceremony.",
+  "pointsLabel": "KEY POINTS",
+  "points": [
+   {
+    "label": "NEW TESTAMENT",
+    "text": "A person believed, repented, went down into the water and came up."
+   },
+   {
+    "label": "AROUND AD 100–200",
+    "text": "Fasting before baptism, and only the baptized shared the Eucharist. Anointing and the laying on of hands followed the water."
+   },
+   {
+    "label": "AROUND AD 350–390",
+    "text": "Renouncing Satan, exorcised oil, a stripped candidate and a white garment became part of the rite."
+   },
+   {
+    "label": "WHY IT MATTERS",
+    "text": "Scripture presents baptism as a covenant made in the name of Jesus Christ, complete as the Lord gave it."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Acts 2:38",
+    "note": "New Testament"
+   },
+   {
+    "label": "Acts 8:36–39",
+    "note": "New Testament"
+   },
+   {
+    "label": "Mosiah 18:10",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Didache 7:4; 9:5",
+    "note": "Early Christian manual, 1st–2nd century"
+   },
+   {
+    "label": "Tertullian, On Baptism 7, 8, 20",
+    "note": "c. AD 200"
+   },
+   {
+    "label": "Cyril of Jerusalem, Mystagogical Catechesis 1",
+    "note": "c. AD 350"
+   },
+   {
+    "label": "Ignatius, Letter to the Ephesians 18:2",
+    "note": "Early 2nd century"
+   }
+  ]
+ },
+ "fr": {
+  "title": "D’un acte simple à une longue cérémonie",
+  "intro": "Les plus anciens écrits chrétiens montrent le baptême comme un simple acte de foi. Au fil des siècles, le jeûne, les veillées, l’exorcisme, l’onction et les vêtements blancs ont été ajoutés, et l’ordonnance est devenue une longue cérémonie.",
+  "pointsLabel": "POINTS CLÉS",
+  "points": [
+   {
+    "label": "NOUVEAU TESTAMENT",
+    "text": "Une personne croyait, se repentait, descendait dans l’eau et en ressortait."
+   },
+   {
+    "label": "VERS 100–200 APR. J.-C.",
+    "text": "Jeûne avant le baptême, et seuls les baptisés partageaient l’eucharistie. L’onction et l’imposition des mains suivaient l’eau."
+   },
+   {
+    "label": "VERS 350–390 APR. J.-C.",
+    "text": "Renoncement à Satan, huile exorcisée, candidat dévêtu et vêtement blanc ont fait partie du rite."
+   },
+   {
+    "label": "POURQUOI C’EST IMPORTANT",
+    "text": "Les Écritures présentent le baptême comme une alliance conclue au nom de Jésus-Christ, complète telle que le Seigneur l’a donnée."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Actes 2:38",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Actes 8:36–39",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Mosiah 18:10",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Didachè 7:4 ; 9:5",
+    "note": "Manuel chrétien ancien, 1er–2e siècle"
+   },
+   {
+    "label": "Tertullien, Du baptême 7, 8, 20",
+    "note": "vers 200 apr. J.-C."
+   },
+   {
+    "label": "Cyrille de Jérusalem, Catéchèse mystagogique 1",
+    "note": "vers 350 apr. J.-C."
+   },
+   {
+    "label": "Ignace, Lettre aux Éphésiens 18:2",
+    "note": "Début du 2e siècle"
+   }
+  ]
+ }
+}
