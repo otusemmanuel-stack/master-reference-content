@@ -1,55 +1,69 @@
 {
- "v": 1,
+ "v": 2,
  "jobs": [
   {
    "id": "retail",
    "emoji": "🛍️",
    "en": "Shop and sales",
    "fr": "Boutique et vente",
+   "kw": {
+    "en": "shop store sales assistant seller cashier market",
+    "fr": "boutique magasin vendeur caissier marché"
+   },
    "experience": {
     "en": [
-     "Greeted customers and helped them find what they needed",
-     "Handled cash and mobile payments and gave the right change",
-     "Kept shelves full, clean and in order",
-     "Counted stock and told the manager when items ran low",
-     "Answered questions about prices and products",
-     "Dealt with complaints calmly and found a fair answer"
+     "Greeted customers warmly and helped them find the products they were looking for",
+     "Handled cash and mobile payments, gave the right change and counted the till at the end of each shift",
+     "Kept shelves full, clean and well arranged so customers could find items quickly",
+     "Counted stock each week and told the manager when items were running low",
+     "Answered customer questions about prices, sizes and products clearly and honestly",
+     "Dealt with complaints calmly and found a fair answer that kept the customer happy",
+     "Set up displays and marked the correct prices on new goods as they arrived",
+     "Opened and closed the shop on time and kept the shop safe and tidy"
     ],
     "fr": [
-     "A accueilli les clients et les a aidés à trouver ce qu’il leur fallait",
-     "A géré les paiements en espèces et mobiles et rendu la bonne monnaie",
-     "A gardé les rayons pleins, propres et en ordre",
-     "A compté le stock et prévenu le responsable quand un article manquait",
-     "A répondu aux questions sur les prix et les produits",
-     "A traité les plaintes avec calme et trouvé une solution juste"
+     "A accueilli les clients chaleureusement et les a aidés à trouver les produits qu’ils cherchaient",
+     "A géré les paiements en espèces et mobiles, rendu la bonne monnaie et compté la caisse à la fin de chaque service",
+     "A gardé les rayons pleins, propres et bien rangés pour que les clients trouvent vite les articles",
+     "A compté le stock chaque semaine et prévenu le responsable quand des articles venaient à manquer",
+     "A répondu clairement et honnêtement aux questions des clients sur les prix, les tailles et les produits",
+     "A traité les plaintes calmement et trouvé une solution juste qui satisfaisait le client",
+     "A préparé les présentoirs et affiché les bons prix sur les nouveaux articles dès leur arrivée",
+     "A ouvert et fermé la boutique à l’heure et gardé les lieux sûrs et propres"
     ]
    },
    "skills": {
     "en": [
      "Customer service",
      "Cash handling",
+     "Mobile payments",
      "Stock counting",
      "Product knowledge",
      "Honesty",
-     "Teamwork"
+     "Teamwork",
+     "Working long hours"
     ],
     "fr": [
      "Service client",
      "Gestion de caisse",
+     "Paiements mobiles",
      "Comptage de stock",
      "Connaissance des produits",
      "Honnêteté",
-     "Travail d’équipe"
+     "Travail d’équipe",
+     "Capacité à travailler de longues heures"
     ]
    },
    "summary": {
     "en": [
-     "Friendly and honest sales assistant who treats every customer with respect. Careful with money and stock.",
-     "Reliable and quick to learn. Happy to work long hours on the shop floor."
+     "Friendly and honest sales assistant who treats every customer with respect. Careful with money and stock, and always on time. Ready to learn new products quickly and help the shop grow.",
+     "Reliable shop worker with experience serving customers, handling cash and keeping shelves in order. Stays calm when the shop is busy and works well as part of a team.",
+     "Hard-working and polite seller who enjoys helping people find what they need. Good with numbers, quick to learn, and happy to work long hours and weekends when the shop needs it."
     ],
     "fr": [
-     "Vendeur aimable et honnête qui traite chaque client avec respect. Soigneux avec l’argent et le stock.",
-     "Sérieux et rapide à apprendre. Prêt à travailler de longues heures en magasin."
+     "Vendeur aimable et honnête qui traite chaque client avec respect. Soigneux avec l’argent et le stock, et toujours à l’heure. Prêt à apprendre vite les nouveaux produits et à aider la boutique à se développer.",
+     "Employé de boutique fiable, habitué à servir les clients, gérer la caisse et garder les rayons en ordre. Reste calme quand il y a du monde et travaille bien en équipe.",
+     "Vendeur travailleur et poli qui aime aider les gens à trouver ce dont ils ont besoin. À l’aise avec les chiffres, rapide à apprendre, et prêt à travailler de longues heures et le week-end quand la boutique en a besoin."
     ]
    }
   },
@@ -58,22 +72,30 @@
    "emoji": "🎧",
    "en": "Customer support and remote work",
    "fr": "Support client et travail à distance",
+   "kw": {
+    "en": "customer service call centre chat email remote agent support",
+    "fr": "service client centre d’appels chat e-mail à distance agent assistance"
+   },
    "experience": {
     "en": [
-     "Answered customer questions by phone, chat and email",
-     "Wrote clear replies that solved the problem the first time",
-     "Kept notes on each case so the next person could continue",
-     "Followed company steps and passed hard cases to the right team",
-     "Stayed calm and polite with upset customers",
-     "Worked on my own and met my deadlines from home"
+     "Answered customer questions by phone, chat and email and solved most problems on the first contact",
+     "Wrote clear, polite replies that explained each step so the customer knew what to do next",
+     "Kept notes on every case so the next person could continue without asking the customer again",
+     "Followed company steps and passed difficult cases to the right team with all the details",
+     "Stayed calm and respectful with upset customers and turned many complaints into thanks",
+     "Worked on my own from home, met my deadlines and stayed in touch with my team",
+     "Learned new software and company products quickly and used them to help customers",
+     "Worked night or weekend shifts when the team needed cover and arrived on time"
     ],
     "fr": [
-     "A répondu aux questions des clients par téléphone, chat et e-mail",
-     "A rédigé des réponses claires qui réglaient le problème du premier coup",
-     "A tenu des notes sur chaque dossier pour que le suivant puisse continuer",
-     "A suivi les étapes de l’entreprise et transmis les cas difficiles à la bonne équipe",
-     "Est resté calme et poli avec les clients mécontents",
-     "A travaillé seul et respecté ses délais depuis la maison"
+     "A répondu aux questions des clients par téléphone, chat et e-mail et réglé la plupart des problèmes dès le premier contact",
+     "A rédigé des réponses claires et polies qui expliquaient chaque étape pour que le client sache quoi faire ensuite",
+     "A tenu des notes sur chaque dossier pour que la personne suivante continue sans redemander au client",
+     "A suivi les procédures de l’entreprise et transmis les cas difficiles à la bonne équipe avec tous les détails",
+     "Est resté calme et respectueux avec les clients mécontents et a transformé de nombreuses plaintes en remerciements",
+     "A travaillé seul depuis la maison, respecté les délais et gardé le contact avec l’équipe",
+     "A appris vite de nouveaux logiciels et produits de l’entreprise et les a utilisés pour aider les clients",
+     "A travaillé de nuit ou le week-end quand l’équipe avait besoin de renfort, toujours à l’heure"
     ]
    },
    "skills": {
@@ -81,29 +103,33 @@
      "Clear written English",
      "Active listening",
      "Patience",
-     "Typing",
+     "Fast typing",
      "Problem solving",
      "Working alone",
-     "Time management"
+     "Time management",
+     "Stable internet and quiet workspace"
     ],
     "fr": [
      "Écriture claire",
      "Écoute active",
      "Patience",
-     "Saisie au clavier",
+     "Saisie rapide",
      "Résolution de problèmes",
      "Autonomie",
-     "Gestion du temps"
+     "Gestion du temps",
+     "Connexion stable et lieu calme"
     ]
    },
    "summary": {
     "en": [
-     "Patient and clear communicator with a stable internet connection and a quiet place to work. Used to working without close supervision.",
-     "Careful listener who solves problems step by step and writes clear replies."
+     "Patient and clear communicator with a stable internet connection and a quiet place to work. Used to working without close supervision and meeting deadlines.",
+     "Careful listener who solves problems step by step and writes clear replies. Stays polite with difficult customers and learns new software quickly.",
+     "Organised and reliable support worker ready for remote work. Good typing speed, clear written English and the patience to help every customer until the problem is solved."
     ],
     "fr": [
-     "Communicant patient et clair, avec une connexion internet stable et un endroit calme pour travailler. Habitué à travailler sans surveillance étroite.",
-     "Bon auditeur qui résout les problèmes étape par étape et écrit des réponses claires."
+     "Communicant patient et clair, avec une connexion internet stable et un endroit calme pour travailler. Habitué à travailler sans surveillance étroite et à respecter les délais.",
+     "Bon auditeur qui résout les problèmes étape par étape et écrit des réponses claires. Reste poli avec les clients difficiles et apprend vite les nouveaux logiciels.",
+     "Agent de support organisé et fiable, prêt pour le travail à distance. Bonne vitesse de frappe, écriture claire et patience pour aider chaque client jusqu’à la solution."
     ]
    }
   },
@@ -112,52 +138,64 @@
    "emoji": "🗂️",
    "en": "Office and admin",
    "fr": "Bureau et administration",
+   "kw": {
+    "en": "office admin secretary clerk receptionist assistant data entry",
+    "fr": "bureau administration secrétaire employé réceptionniste assistant saisie"
+   },
    "experience": {
     "en": [
-     "Answered phones and greeted visitors",
-     "Typed letters, reports and emails",
-     "Filed papers and kept records in order",
-     "Entered data into spreadsheets and checked it for mistakes",
-     "Booked appointments and kept the diary up to date",
-     "Prepared invoices and receipts"
+     "Answered phones and greeted visitors politely and sent each one to the right person",
+     "Typed letters, reports and emails quickly and checked them carefully for mistakes",
+     "Filed papers and kept records in order so any document could be found in minutes",
+     "Entered data into spreadsheets and checked the figures against the original papers",
+     "Booked appointments and kept the diary up to date for my manager",
+     "Prepared invoices, receipts and simple reports and handed them in on time",
+     "Kept private information safe and shared it only with the right people",
+     "Ordered office supplies and kept the office clean, tidy and well stocked"
     ],
     "fr": [
-     "A répondu au téléphone et accueilli les visiteurs",
-     "A saisi des lettres, des rapports et des e-mails",
-     "A classé les documents et tenu les dossiers en ordre",
-     "A saisi des données dans des tableurs et les a vérifiées",
-     "A pris les rendez-vous et tenu l’agenda à jour",
-     "A préparé des factures et des reçus"
+     "A répondu au téléphone et accueilli poliment les visiteurs en les orientant vers la bonne personne",
+     "A saisi rapidement des lettres, rapports et e-mails et les a vérifiés avec soin",
+     "A classé les documents et tenu les dossiers en ordre pour retrouver n’importe quel document en quelques minutes",
+     "A saisi des données dans des tableurs et vérifié les chiffres avec les documents d’origine",
+     "A pris les rendez-vous et tenu à jour l’agenda de mon responsable",
+     "A préparé des factures, des reçus et de simples rapports et les a remis à temps",
+     "A protégé les informations privées et ne les a partagées qu’avec les bonnes personnes",
+     "A commandé les fournitures de bureau et gardé le bureau propre, rangé et bien approvisionné"
     ]
    },
    "skills": {
     "en": [
      "Microsoft Word",
      "Microsoft Excel",
-     "Email",
+     "Email and calendar",
      "Filing and records",
      "Data entry",
      "Attention to detail",
-     "Confidentiality"
+     "Confidentiality",
+     "Good phone manner"
     ],
     "fr": [
      "Microsoft Word",
      "Microsoft Excel",
-     "E-mail",
+     "E-mail et agenda",
      "Classement et dossiers",
      "Saisie de données",
      "Souci du détail",
-     "Confidentialité"
+     "Confidentialité",
+     "Bonne présentation au téléphone"
     ]
    },
    "summary": {
     "en": [
-     "Organised and careful office assistant. Keeps records neat and treats private information with respect.",
-     "Quick, accurate typist who is comfortable with Word and Excel."
+     "Organised and careful office assistant who keeps records neat and treats private information with respect. Quick, accurate typist, comfortable with Word and Excel.",
+     "Dependable administrator with experience in filing, data entry and answering phones. Pays attention to detail, meets deadlines and works well with managers and visitors.",
+     "Polite, punctual and well organised. Learns new office tools quickly and keeps the workplace running smoothly by finishing every task carefully and on time."
     ],
     "fr": [
-     "Assistant de bureau organisé et soigneux. Garde les dossiers propres et respecte les informations privées.",
-     "Dactylo rapide et précis, à l’aise avec Word et Excel."
+     "Assistant de bureau organisé et soigneux qui garde les dossiers propres et respecte les informations privées. Dactylo rapide et précis, à l’aise avec Word et Excel.",
+     "Employé administratif fiable, expérimenté en classement, saisie de données et accueil téléphonique. Attentif aux détails, respecte les délais et travaille bien avec les responsables et les visiteurs.",
+     "Poli, ponctuel et bien organisé. Apprend vite les nouveaux outils de bureau et fait tourner le lieu de travail en terminant chaque tâche avec soin et à temps."
     ]
    }
   },
@@ -166,22 +204,30 @@
    "emoji": "📚",
    "en": "Teaching and tutoring",
    "fr": "Enseignement et soutien scolaire",
+   "kw": {
+    "en": "teacher tutor school class lessons trainer instructor",
+    "fr": "enseignant professeur tuteur école classe cours formateur"
+   },
    "experience": {
     "en": [
-     "Taught lessons and explained hard ideas in simple words",
-     "Prepared lesson plans and activities",
-     "Marked work and gave helpful feedback",
-     "Helped slower learners with extra time",
-     "Kept the class calm and the students active",
-     "Spoke with parents about how their children were doing"
+     "Taught lessons and explained hard ideas in simple words so every student could follow",
+     "Prepared lesson plans and activities for each week and updated them when students needed more help",
+     "Marked homework and tests fairly and gave feedback that showed students how to improve",
+     "Gave extra time to slower learners until they understood the lesson",
+     "Kept the class calm, respectful and busy with clear rules and kind correction",
+     "Spoke with parents about how their children were doing and how to help at home",
+     "Kept attendance and score records neat and handed them in on time",
+     "Led after-school clubs or reading groups and encouraged shy students to take part"
     ],
     "fr": [
-     "A donné des cours et expliqué les idées difficiles avec des mots simples",
-     "A préparé des plans de leçon et des activités",
-     "A corrigé les devoirs et donné des conseils utiles",
-     "A aidé les élèves plus lents avec du temps en plus",
-     "A gardé la classe calme et les élèves actifs",
-     "A parlé aux parents des progrès de leurs enfants"
+     "A donné des cours et expliqué les idées difficiles avec des mots simples pour que chaque élève suive",
+     "A préparé des plans de leçon et des activités chaque semaine et les a adaptés quand les élèves avaient besoin d’aide",
+     "A corrigé les devoirs et les tests avec justice et donné des conseils montrant aux élèves comment progresser",
+     "A donné du temps supplémentaire aux élèves plus lents jusqu’à ce qu’ils comprennent la leçon",
+     "A gardé la classe calme, respectueuse et active avec des règles claires et une correction bienveillante",
+     "A parlé aux parents des progrès de leurs enfants et de la manière de les aider à la maison",
+     "A tenu les registres de présence et de notes en ordre et les a remis à temps",
+     "A animé des clubs après l’école ou des groupes de lecture et encouragé les élèves timides à participer"
     ]
    },
    "skills": {
@@ -191,7 +237,9 @@
      "Patience",
      "Marking and feedback",
      "Classroom control",
-     "Working with parents"
+     "Working with parents",
+     "Record keeping",
+     "Encouraging others"
     ],
     "fr": [
      "Préparation de cours",
@@ -199,17 +247,21 @@
      "Patience",
      "Correction et retour",
      "Gestion de classe",
-     "Travail avec les parents"
+     "Travail avec les parents",
+     "Tenue de registres",
+     "Encouragement des autres"
     ]
    },
    "summary": {
     "en": [
-     "Patient teacher who explains things simply and cares about each student’s progress.",
-     "Calm and prepared. Enjoys helping young people learn."
+     "Patient teacher who explains things simply and cares about each student’s progress. Prepares lessons well and keeps the classroom calm and respectful.",
+     "Caring tutor with experience helping students understand hard subjects step by step. Listens to each learner and gives clear, kind feedback.",
+     "Prepared and dependable educator who enjoys helping young people learn. Works well with parents and colleagues and is always on time for class."
     ],
     "fr": [
-     "Enseignant patient qui explique simplement et se soucie des progrès de chaque élève.",
-     "Calme et préparé. Aime aider les jeunes à apprendre."
+     "Enseignant patient qui explique simplement et se soucie des progrès de chaque élève. Prépare bien ses cours et garde une classe calme et respectueuse.",
+     "Tuteur attentionné, habitué à aider les élèves à comprendre des matières difficiles pas à pas. Écoute chaque élève et donne des conseils clairs et bienveillants.",
+     "Éducateur préparé et fiable qui aime aider les jeunes à apprendre. Travaille bien avec les parents et les collègues et arrive toujours à l’heure en classe."
     ]
    }
   },
@@ -218,22 +270,30 @@
    "emoji": "🛡️",
    "en": "Security and safety",
    "fr": "Sécurité et protection",
+   "kw": {
+    "en": "security guard watchman patrol gate safety officer",
+    "fr": "agent de sécurité gardien ronde portail surveillance"
+   },
    "experience": {
     "en": [
-     "Watched the site and checked doors, gates and fences",
-     "Checked visitors and vehicles in and out",
-     "Wrote a short report at the end of each shift",
-     "Stayed alert during night shifts",
-     "Reported problems to the supervisor at once",
-     "Followed safety rules and helped keep people calm in an emergency"
+     "Watched the site and checked doors, gates and fences on every round to keep people and property safe",
+     "Checked visitors and vehicles in and out and wrote down names, times and plate numbers",
+     "Wrote a short, clear report at the end of each shift for the supervisor",
+     "Stayed alert during long night shifts and never left my post without permission",
+     "Reported problems to the supervisor at once and followed the right steps in an emergency",
+     "Helped keep people calm and gave simple directions during fire drills and other emergencies",
+     "Used a radio, torch and alarm correctly and kept the equipment in good order",
+     "Treated staff, visitors and neighbours politely, even when refusing entry"
     ],
     "fr": [
-     "A surveillé le site et vérifié les portes, portails et clôtures",
-     "A contrôlé l’entrée et la sortie des visiteurs et des véhicules",
-     "A rédigé un court rapport à la fin de chaque service",
-     "Est resté vigilant pendant les services de nuit",
-     "A signalé les problèmes au superviseur immédiatement",
-     "A suivi les règles de sécurité et aidé à garder le calme en cas d’urgence"
+     "A surveillé le site et vérifié portes, portails et clôtures à chaque ronde pour protéger les personnes et les biens",
+     "A contrôlé l’entrée et la sortie des visiteurs et des véhicules et noté les noms, les heures et les plaques",
+     "A rédigé un rapport court et clair à la fin de chaque service pour le superviseur",
+     "Est resté vigilant pendant les longs services de nuit et n’a jamais quitté son poste sans autorisation",
+     "A signalé les problèmes au superviseur immédiatement et suivi les bonnes étapes en cas d’urgence",
+     "A aidé à garder le calme et donné des instructions simples lors d’exercices d’incendie et d’autres urgences",
+     "A utilisé correctement la radio, la lampe torche et l’alarme et gardé le matériel en bon état",
+     "A traité le personnel, les visiteurs et les voisins avec politesse, même en refusant l’accès"
     ]
    },
    "skills": {
@@ -242,6 +302,7 @@
      "Report writing",
      "Access control",
      "First aid basics",
+     "Fire safety",
      "Calm under pressure",
      "Honesty",
      "Punctuality"
@@ -251,6 +312,7 @@
      "Rédaction de rapports",
      "Contrôle d’accès",
      "Notions de premiers secours",
+     "Sécurité incendie",
      "Calme sous pression",
      "Honnêteté",
      "Ponctualité"
@@ -258,12 +320,14 @@
    },
    "summary": {
     "en": [
-     "Honest and alert security guard who is always on time and writes clear reports.",
-     "Calm in difficult situations. Takes safety rules seriously."
+     "Honest and alert security guard who is always on time and writes clear reports. Calm in difficult situations and serious about safety rules.",
+     "Experienced in guarding sites, checking visitors and doing patrols day and night. Trusted to follow instructions and to report problems quickly and truthfully.",
+     "Disciplined and respectful security worker. Stays awake and focused on long shifts, treats people politely and acts quickly to keep everyone safe."
     ],
     "fr": [
-     "Agent de sécurité honnête et vigilant, toujours à l’heure, qui écrit des rapports clairs.",
-     "Calme dans les situations difficiles. Prend les règles de sécurité au sérieux."
+     "Agent de sécurité honnête et vigilant, toujours à l’heure, qui écrit des rapports clairs. Calme dans les situations difficiles et rigoureux avec les règles de sécurité.",
+     "Expérimenté dans la garde de sites, le contrôle des visiteurs et les rondes de jour comme de nuit. Digne de confiance pour suivre les consignes et signaler les problèmes vite et avec vérité.",
+     "Agent de sécurité discipliné et respectueux. Reste éveillé et concentré pendant les longs services, traite les gens avec politesse et agit vite pour protéger tout le monde."
     ]
    }
   },
@@ -272,22 +336,30 @@
    "emoji": "🚚",
    "en": "Delivery and driving",
    "fr": "Livraison et conduite",
+   "kw": {
+    "en": "driver delivery rider dispatch courier motorbike truck taxi",
+    "fr": "chauffeur livraison coursier moto camion taxi"
+   },
    "experience": {
     "en": [
-     "Delivered goods on time to customers and shops",
-     "Planned the best route for each trip",
-     "Checked the vehicle for oil, tyres and lights before each trip",
-     "Kept a record of deliveries and payments collected",
-     "Loaded and unloaded goods with care",
-     "Followed traffic laws and drove safely"
+     "Delivered goods to customers and shops on time and in good condition",
+     "Planned the best route for each trip to save time and fuel",
+     "Checked oil, tyres, brakes and lights before every trip and reported faults at once",
+     "Kept a record of deliveries and payments collected and handed in the money in full",
+     "Loaded and unloaded goods with care so nothing was damaged or lost",
+     "Followed traffic laws and drove safely in heavy traffic and bad weather",
+     "Spoke politely with customers and called ahead when I was going to be late",
+     "Kept the vehicle clean and in good working order"
     ],
     "fr": [
-     "A livré des marchandises à temps aux clients et aux magasins",
-     "A planifié le meilleur itinéraire pour chaque trajet",
-     "A vérifié l’huile, les pneus et les feux du véhicule avant chaque trajet",
-     "A tenu un registre des livraisons et des paiements encaissés",
-     "A chargé et déchargé les marchandises avec soin",
-     "A respecté le code de la route et conduit en sécurité"
+     "A livré des marchandises aux clients et aux magasins à temps et en bon état",
+     "A planifié le meilleur itinéraire pour chaque trajet afin de gagner du temps et du carburant",
+     "A vérifié l’huile, les pneus, les freins et les feux avant chaque trajet et signalé les pannes immédiatement",
+     "A tenu un registre des livraisons et des paiements encaissés et remis tout l’argent",
+     "A chargé et déchargé les marchandises avec soin pour que rien ne soit abîmé ni perdu",
+     "A respecté le code de la route et conduit en sécurité dans la circulation dense et par mauvais temps",
+     "A parlé poliment aux clients et appelé à l’avance quand j’allais être en retard",
+     "A gardé le véhicule propre et en bon état de marche"
     ]
    },
    "skills": {
@@ -297,7 +369,9 @@
      "Vehicle checks",
      "Time keeping",
      "Record keeping",
-     "Honesty with money"
+     "Honesty with money",
+     "Knowledge of local roads",
+     "Polite with customers"
     ],
     "fr": [
      "Conduite sûre",
@@ -305,17 +379,21 @@
      "Vérification du véhicule",
      "Respect des horaires",
      "Tenue de registres",
-     "Honnêteté avec l’argent"
+     "Honnêteté avec l’argent",
+     "Connaissance des routes locales",
+     "Politesse avec les clients"
     ]
    },
    "summary": {
     "en": [
-     "Reliable driver who knows the local roads and delivers on time.",
-     "Careful with the vehicle and with other people’s goods."
+     "Reliable driver who knows the local roads and delivers on time. Careful with the vehicle and with other people’s goods, and honest with money.",
+     "Safe and punctual driver with experience in deliveries. Checks the vehicle before every trip, keeps clear records and treats customers politely.",
+     "Hard-working delivery rider who plans routes well, handles goods with care and stays calm in heavy traffic. Ready to work early mornings, evenings and weekends."
     ],
     "fr": [
-     "Chauffeur fiable qui connaît les routes locales et livre à temps.",
-     "Soigneux avec le véhicule et avec les marchandises des autres."
+     "Chauffeur fiable qui connaît les routes locales et livre à temps. Soigneux avec le véhicule et les marchandises des autres, et honnête avec l’argent.",
+     "Chauffeur prudent et ponctuel, expérimenté en livraisons. Vérifie le véhicule avant chaque trajet, tient des registres clairs et traite les clients avec politesse.",
+     "Livreur travailleur qui planifie bien ses itinéraires, manipule les marchandises avec soin et reste calme dans la circulation dense. Prêt à travailler tôt le matin, le soir et le week-end."
     ]
    }
   },
@@ -324,22 +402,30 @@
    "emoji": "🩺",
    "en": "Health and care",
    "fr": "Santé et soins",
+   "kw": {
+    "en": "nurse nursing assistant caregiver hospital clinic patient health care",
+    "fr": "infirmier aide-soignant soignant hôpital clinique patient santé soins"
+   },
    "experience": {
     "en": [
-     "Helped patients with daily needs such as eating and washing",
-     "Took and wrote down temperature and other basic checks",
-     "Kept the ward or room clean and tidy",
-     "Spoke kindly with patients and their families",
-     "Reported changes in a patient’s condition to the nurse",
-     "Followed hygiene and safety rules"
+     "Helped patients with daily needs such as eating, washing and moving safely",
+     "Took and wrote down temperature, pulse and other basic checks accurately",
+     "Kept the ward or room clean and tidy and followed hygiene rules at every step",
+     "Spoke kindly with patients and their families and listened to their worries",
+     "Told the nurse at once about any change in a patient’s condition",
+     "Helped prepare patients and rooms for treatment and cleaned equipment after use",
+     "Kept patient records neat and private and handed over clearly at the end of each shift",
+     "Worked night and weekend shifts and stayed patient during busy and stressful times"
     ],
     "fr": [
-     "A aidé les patients dans leurs besoins quotidiens comme manger et se laver",
-     "A pris et noté la température et d’autres contrôles de base",
-     "A gardé la salle ou la chambre propre et en ordre",
-     "A parlé avec gentillesse aux patients et à leurs familles",
-     "A signalé à l’infirmier tout changement dans l’état d’un patient",
-     "A suivi les règles d’hygiène et de sécurité"
+     "A aidé les patients dans leurs besoins quotidiens comme manger, se laver et se déplacer en sécurité",
+     "A pris et noté avec exactitude la température, le pouls et d’autres contrôles de base",
+     "A gardé la salle ou la chambre propre et rangée et suivi les règles d’hygiène à chaque étape",
+     "A parlé avec gentillesse aux patients et à leurs familles et écouté leurs inquiétudes",
+     "A informé immédiatement l’infirmier de tout changement dans l’état d’un patient",
+     "A aidé à préparer les patients et les salles pour les soins et nettoyé le matériel après usage",
+     "A tenu les dossiers des patients en ordre et confidentiels et fait une passation claire à la fin de chaque service",
+     "A travaillé de nuit et le week-end et gardé sa patience aux moments chargés et stressants"
     ]
    },
    "skills": {
@@ -347,27 +433,33 @@
      "Patient care",
      "Hygiene",
      "Compassion",
+     "Taking vital signs",
      "Record keeping",
      "First aid",
-     "Teamwork"
+     "Teamwork",
+     "Confidentiality"
     ],
     "fr": [
      "Soins aux patients",
      "Hygiène",
      "Compassion",
+     "Prise des constantes",
      "Tenue de dossiers",
      "Premiers secours",
-     "Travail d’équipe"
+     "Travail d’équipe",
+     "Confidentialité"
     ]
    },
    "summary": {
     "en": [
-     "Kind and careful care worker who treats every person with respect.",
-     "Calm and observant. Follows hygiene and safety rules closely."
+     "Kind and careful care worker who treats every person with respect. Calm and observant, follows hygiene and safety rules closely and keeps patient information private.",
+     "Compassionate health worker with experience helping patients with daily needs and basic checks. Works well in a team and reports changes quickly.",
+     "Patient and dependable, ready to work shifts, nights and weekends. Cares about comfort and dignity and keeps a clean, safe place for patients."
     ],
     "fr": [
-     "Aide-soignant bienveillant et soigneux qui traite chaque personne avec respect.",
-     "Calme et attentif. Suit de près les règles d’hygiène et de sécurité."
+     "Soignant bienveillant et soigneux qui traite chaque personne avec respect. Calme et attentif, suit de près les règles d’hygiène et de sécurité et garde les informations des patients confidentielles.",
+     "Professionnel de santé compatissant, expérimenté dans l’aide aux besoins quotidiens et les contrôles de base. Travaille bien en équipe et signale vite les changements.",
+     "Patient et fiable, prêt à travailler en équipes, la nuit et le week-end. Soucieux du confort et de la dignité et garde un lieu propre et sûr pour les patients."
     ]
    }
   },
@@ -376,22 +468,30 @@
    "emoji": "💻",
    "en": "Computer and IT",
    "fr": "Informatique",
+   "kw": {
+    "en": "computer IT technician developer web software repair network phone",
+    "fr": "informatique technicien développeur web logiciel réparation réseau téléphone"
+   },
    "experience": {
     "en": [
-     "Set up and fixed computers, phones and printers",
-     "Installed and updated programs",
-     "Helped staff with computer problems",
-     "Kept files backed up and organised",
-     "Built and updated simple web pages",
-     "Tested apps and wrote down the bugs I found"
+     "Set up and repaired computers, phones and printers and got them working again quickly",
+     "Installed and updated programs and kept antivirus protection current",
+     "Helped staff and customers with computer problems and explained the fix in simple words",
+     "Backed up important files and kept folders organised so nothing was lost",
+     "Built and updated simple web pages and checked they worked on phones and computers",
+     "Tested apps, wrote down each bug I found and checked the fix afterwards",
+     "Set up Wi-Fi and cables and fixed slow or broken internet connections",
+     "Kept a list of equipment and repairs so the team always knew what was working"
     ],
     "fr": [
-     "A installé et réparé des ordinateurs, téléphones et imprimantes",
-     "A installé et mis à jour des programmes",
-     "A aidé le personnel avec leurs problèmes informatiques",
-     "A gardé les fichiers sauvegardés et organisés",
-     "A créé et mis à jour des pages web simples",
-     "A testé des applications et noté les bogues trouvés"
+     "A installé et réparé des ordinateurs, téléphones et imprimantes et les a vite remis en marche",
+     "A installé et mis à jour des programmes et gardé la protection antivirus à jour",
+     "A aidé le personnel et les clients avec leurs problèmes informatiques et expliqué la solution simplement",
+     "A sauvegardé les fichiers importants et gardé les dossiers organisés pour que rien ne se perde",
+     "A créé et mis à jour des pages web simples et vérifié qu’elles fonctionnaient sur téléphone et ordinateur",
+     "A testé des applications, noté chaque bogue trouvé et vérifié la correction ensuite",
+     "A installé le Wi-Fi et les câbles et réparé les connexions internet lentes ou en panne",
+     "A tenu une liste du matériel et des réparations pour que l’équipe sache toujours ce qui fonctionnait"
     ]
    },
    "skills": {
@@ -399,7 +499,9 @@
      "Computer repair",
      "Troubleshooting",
      "Microsoft Office",
-     "Internet and networks",
+     "Internet and Wi-Fi setup",
+     "Phone repair",
+     "Basic web pages",
      "Learning quickly",
      "Explaining in simple words"
     ],
@@ -407,19 +509,23 @@
      "Réparation d’ordinateurs",
      "Dépannage",
      "Microsoft Office",
-     "Internet et réseaux",
+     "Internet et installation Wi-Fi",
+     "Réparation de téléphones",
+     "Pages web simples",
      "Apprentissage rapide",
      "Explications simples"
     ]
    },
    "summary": {
     "en": [
-     "Practical and curious. Fixes problems step by step and explains them in plain words.",
-     "Learns new tools quickly and keeps working until the problem is solved."
+     "Practical and curious technician who fixes problems step by step and explains them in plain words. Learns new tools quickly and keeps working until the problem is solved.",
+     "Experienced in repairing computers and phones and helping people with everyday technology problems. Patient with beginners and careful with customers’ data.",
+     "Self-taught and eager to grow in technology. Comfortable with Windows, Android and the internet, and ready to learn the tools your team uses."
     ],
     "fr": [
-     "Pratique et curieux. Résout les problèmes étape par étape et les explique avec des mots simples.",
-     "Apprend vite les nouveaux outils et continue jusqu’à ce que le problème soit résolu."
+     "Technicien pratique et curieux qui résout les problèmes étape par étape et les explique en mots simples. Apprend vite de nouveaux outils et continue jusqu’à la solution.",
+     "Expérimenté en réparation d’ordinateurs et de téléphones et en aide aux problèmes informatiques du quotidien. Patient avec les débutants et soigneux avec les données des clients.",
+     "Autodidacte et désireux de progresser en technologie. À l’aise avec Windows, Android et internet, et prêt à apprendre les outils de votre équipe."
     ]
    }
   },
@@ -428,50 +534,64 @@
    "emoji": "🍽️",
    "en": "Food and hospitality",
    "fr": "Restauration et accueil",
+   "kw": {
+    "en": "restaurant cook chef waiter waitress kitchen cafe hotel bakery catering",
+    "fr": "restaurant cuisinier chef serveur cuisine café hôtel boulangerie traiteur"
+   },
    "experience": {
     "en": [
-     "Took orders and served food and drinks politely",
-     "Prepared food following hygiene rules",
-     "Kept the kitchen, tables and floor clean",
-     "Handled cash and card payments",
-     "Worked fast during busy hours",
-     "Welcomed guests and answered their questions"
+     "Took orders and served food and drinks politely and made sure each table had what it needed",
+     "Prepared food following hygiene rules and the same recipe every time",
+     "Kept the kitchen, tables and floor clean and washed dishes and equipment after use",
+     "Handled cash and card payments and counted the money correctly at closing time",
+     "Worked fast and stayed calm during busy hours and kept orders correct",
+     "Welcomed guests warmly and answered their questions about the menu",
+     "Checked deliveries, stored food safely and told the manager when stock was low",
+     "Worked evenings, weekends and holidays as the business needed"
     ],
     "fr": [
-     "A pris les commandes et servi les plats et boissons avec politesse",
-     "A préparé les plats en suivant les règles d’hygiène",
-     "A gardé la cuisine, les tables et le sol propres",
-     "A géré les paiements en espèces et par carte",
-     "A travaillé vite aux heures de pointe",
-     "A accueilli les clients et répondu à leurs questions"
+     "A pris les commandes et servi plats et boissons avec politesse en veillant à ce que chaque table ait ce qu’il lui fallait",
+     "A préparé les plats en suivant les règles d’hygiène et la même recette à chaque fois",
+     "A gardé la cuisine, les tables et le sol propres et lavé la vaisselle et le matériel après usage",
+     "A géré les paiements en espèces et par carte et compté correctement l’argent à la fermeture",
+     "A travaillé vite et gardé son calme aux heures de pointe en veillant à la justesse des commandes",
+     "A accueilli chaleureusement les clients et répondu à leurs questions sur le menu",
+     "A vérifié les livraisons, rangé les aliments en sécurité et prévenu le responsable quand le stock baissait",
+     "A travaillé le soir, le week-end et les jours fériés selon les besoins de l’établissement"
     ]
    },
    "skills": {
     "en": [
      "Food hygiene",
      "Customer service",
+     "Cooking",
      "Working fast",
      "Cash handling",
      "Teamwork",
-     "Cleanliness"
+     "Cleanliness",
+     "Flexible hours"
     ],
     "fr": [
      "Hygiène alimentaire",
      "Service client",
+     "Cuisine",
      "Rapidité",
      "Gestion de caisse",
      "Travail d’équipe",
-     "Propreté"
+     "Propreté",
+     "Horaires flexibles"
     ]
    },
    "summary": {
     "en": [
-     "Friendly and hard-working team member who keeps a clean workplace and stays calm when it is busy.",
-     "Quick, polite and on time."
+     "Friendly and hard-working team member who keeps a clean workplace and stays calm when it is busy. Quick, polite and on time.",
+     "Experienced in serving customers and preparing food safely. Follows hygiene rules, works well in a team and keeps orders correct under pressure.",
+     "Welcoming and dependable hospitality worker who enjoys making guests feel at home. Ready for evenings, weekends and holidays."
     ],
     "fr": [
-     "Membre d’équipe aimable et travailleur qui garde un lieu propre et reste calme quand il y a du monde.",
-     "Rapide, poli et ponctuel."
+     "Membre d’équipe aimable et travailleur qui garde un lieu propre et reste calme quand il y a du monde. Rapide, poli et ponctuel.",
+     "Expérimenté dans le service aux clients et la préparation sûre des aliments. Suit les règles d’hygiène, travaille bien en équipe et garde des commandes justes sous pression.",
+     "Employé d’accueil chaleureux et fiable qui aime mettre les clients à l’aise. Prêt à travailler le soir, le week-end et les jours fériés."
     ]
    }
   },
@@ -480,22 +600,30 @@
    "emoji": "🌱",
    "en": "First job or student",
    "fr": "Premier emploi ou étudiant",
+   "kw": {
+    "en": "student graduate first job no experience school volunteer intern",
+    "fr": "étudiant diplômé premier emploi sans expérience école bénévole stagiaire"
+   },
    "experience": {
     "en": [
-     "Helped organise a school or youth event",
-     "Led a small group and made sure everyone had a part",
-     "Helped family or neighbours with a small business",
-     "Kept my own records and handled money honestly",
-     "Took part in a school project and finished it on time",
-     "Volunteered to help with cleaning and setting up"
+     "Helped organise a school or youth event and made sure everything was ready on time",
+     "Led a small group project and made sure everyone had a part to do",
+     "Helped family or neighbours in a small business and served customers politely",
+     "Kept my own records and handled money honestly and carefully",
+     "Took part in a school project, shared the work fairly and finished it on time",
+     "Volunteered to help clean, set up and look after others at community events",
+     "Learned to use a computer for typing, research and simple presentations",
+     "Helped younger students with reading and homework and was trusted to help"
     ],
     "fr": [
-     "A aidé à organiser un événement scolaire ou de jeunes",
-     "A dirigé un petit groupe et veillé à ce que chacun ait un rôle",
-     "A aidé la famille ou les voisins dans un petit commerce",
-     "A tenu ses propres comptes et géré l’argent avec honnêteté",
-     "A participé à un projet scolaire et l’a terminé à temps",
-     "S’est porté volontaire pour nettoyer et préparer les lieux"
+     "A aidé à organiser un événement scolaire ou de jeunes et veillé à ce que tout soit prêt à l’heure",
+     "A dirigé un petit projet de groupe et veillé à ce que chacun ait une tâche",
+     "A aidé la famille ou les voisins dans un petit commerce et servi les clients avec politesse",
+     "A tenu ses propres comptes et géré l’argent avec honnêteté et soin",
+     "A participé à un projet scolaire, partagé le travail équitablement et l’a terminé à temps",
+     "S’est porté volontaire pour nettoyer, installer et s’occuper des autres lors d’événements communautaires",
+     "A appris à utiliser l’ordinateur pour la saisie, la recherche et de simples présentations",
+     "A aidé des plus jeunes avec la lecture et les devoirs et a mérité leur confiance"
     ]
    },
    "skills": {
@@ -505,7 +633,9 @@
      "Teamwork",
      "Respectful",
      "Basic computer use",
-     "Good with people"
+     "Good with people",
+     "Honest",
+     "Willing to work hard"
     ],
     "fr": [
      "Fiable",
@@ -513,17 +643,417 @@
      "Travail d’équipe",
      "Respectueux",
      "Informatique de base",
-     "À l’aise avec les gens"
+     "À l’aise avec les gens",
+     "Honnête",
+     "Prêt à travailler dur"
     ]
    },
    "summary": {
     "en": [
-     "Reliable and eager to learn. Ready to work hard and grow in my first job.",
-     "Respectful and on time. Comfortable working with a team and learning from others."
+     "Reliable and eager to learn. Ready to work hard and grow in my first job. Respectful, on time and comfortable taking instructions.",
+     "Recent school leaver with good computer basics and experience leading small groups and helping others. Honest, polite and quick to learn new tasks.",
+     "Motivated student looking for a first job. Works well in a team, keeps promises and is ready to learn from experienced colleagues and do each task carefully."
     ],
     "fr": [
-     "Sérieux et désireux d’apprendre. Prêt à travailler dur et à progresser dans mon premier emploi.",
-     "Respectueux et ponctuel. À l’aise en équipe et prêt à apprendre des autres."
+     "Sérieux et désireux d’apprendre. Prêt à travailler dur et à progresser dans mon premier emploi. Respectueux, ponctuel et à l’aise pour suivre les consignes.",
+     "Jeune diplômé avec de bonnes bases en informatique et une expérience de direction de petits groupes et d’aide aux autres. Honnête, poli et rapide à apprendre de nouvelles tâches.",
+     "Étudiant motivé qui cherche un premier emploi. Travaille bien en équipe, tient ses promesses et est prêt à apprendre de collègues expérimentés et à faire chaque tâche avec soin."
+    ]
+   }
+  },
+  {
+   "id": "trades",
+   "emoji": "🔧",
+   "en": "Building and trades",
+   "fr": "Bâtiment et métiers",
+   "kw": {
+    "en": "builder construction electrician plumber welder carpenter mechanic painter mason",
+    "fr": "maçon construction électricien plombier soudeur menuisier mécanicien peintre"
+   },
+   "experience": {
+    "en": [
+     "Measured, cut and fitted materials accurately and checked the work against the plan",
+     "Worked safely with tools and machines and wore protective clothing at all times",
+     "Read simple drawings and followed the foreman’s instructions to finish jobs on time",
+     "Repaired faults, found the cause of the problem and tested the work before handing it over",
+     "Kept tools and the work area clean and put everything back in its place",
+     "Worked as part of a team and helped others when a job needed more hands",
+     "Gave customers honest advice and fair prices and explained the work before starting",
+     "Trained helpers and apprentices and showed them the right and safe way to do the work"
+    ],
+    "fr": [
+     "A mesuré, coupé et posé les matériaux avec précision et vérifié le travail par rapport au plan",
+     "A travaillé en sécurité avec les outils et les machines et porté des protections en permanence",
+     "A lu des plans simples et suivi les instructions du chef de chantier pour terminer les travaux à temps",
+     "A réparé des pannes, trouvé la cause du problème et testé le travail avant de le remettre",
+     "A gardé les outils et la zone de travail propres et tout remis à sa place",
+     "A travaillé en équipe et aidé les autres quand un chantier demandait plus de bras",
+     "A donné aux clients des conseils honnêtes et des prix justes et expliqué le travail avant de commencer",
+     "A formé des aides et des apprentis et leur a montré la bonne façon de travailler en sécurité"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Safe use of tools",
+     "Measuring",
+     "Reading plans",
+     "Repair and fault finding",
+     "Physical strength",
+     "Teamwork",
+     "Quality of work",
+     "Honest pricing"
+    ],
+    "fr": [
+     "Usage sûr des outils",
+     "Mesure",
+     "Lecture de plans",
+     "Réparation et diagnostic",
+     "Endurance physique",
+     "Travail d’équipe",
+     "Qualité du travail",
+     "Prix honnêtes"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Skilled and hard-working tradesperson who takes pride in careful, safe work. Follows plans, finishes jobs on time and treats customers honestly.",
+     "Experienced in building and repair work with a good eye for detail. Works safely, keeps the site tidy and is happy to teach and learn from others.",
+     "Strong, reliable and quick to learn on the job. Ready to work long hours outdoors and to follow safety rules on every site."
+    ],
+    "fr": [
+     "Artisan qualifié et travailleur qui est fier d’un travail soigné et sûr. Suit les plans, termine les travaux à temps et traite les clients honnêtement.",
+     "Expérimenté en construction et réparation avec un bon sens du détail. Travaille en sécurité, garde le chantier propre et aime enseigner et apprendre des autres.",
+     "Fort, fiable et rapide à apprendre sur le terrain. Prêt à travailler de longues heures en extérieur et à respecter les règles de sécurité sur chaque chantier."
+    ]
+   }
+  },
+  {
+   "id": "warehouse",
+   "emoji": "📦",
+   "en": "Warehouse and stores",
+   "fr": "Entrepôt et magasin de stockage",
+   "kw": {
+    "en": "warehouse storekeeper stock packer loader inventory logistics supply",
+    "fr": "entrepôt magasinier stock emballeur chargeur inventaire logistique"
+   },
+   "experience": {
+    "en": [
+     "Received deliveries, checked them against the list and wrote down anything missing or damaged",
+     "Stored goods in the right place and labelled shelves so items could be found quickly",
+     "Counted stock every week and kept the records correct",
+     "Packed and prepared orders carefully and checked each one before it left",
+     "Loaded and unloaded trucks safely and lifted heavy items the correct way",
+     "Used a pallet truck or trolley safely and kept walkways clear",
+     "Reported shortages and mistakes to the manager early so they could be fixed",
+     "Kept the store clean, dry and secure and locked it properly each day"
+    ],
+    "fr": [
+     "A reçu les livraisons, les a vérifiées avec la liste et noté tout ce qui manquait ou était abîmé",
+     "A rangé les marchandises au bon endroit et étiqueté les étagères pour retrouver vite les articles",
+     "A compté le stock chaque semaine et tenu les registres exacts",
+     "A emballé et préparé les commandes avec soin et vérifié chacune avant son départ",
+     "A chargé et déchargé les camions en sécurité et soulevé les charges lourdes de la bonne manière",
+     "A utilisé un transpalette ou un chariot en sécurité et gardé les passages dégagés",
+     "A signalé tôt les manques et les erreurs au responsable pour qu’ils soient corrigés",
+     "A gardé le magasin propre, sec et sécurisé et l’a fermé correctement chaque jour"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Stock counting",
+     "Record keeping",
+     "Packing",
+     "Safe lifting",
+     "Organising goods",
+     "Attention to detail",
+     "Honesty",
+     "Teamwork"
+    ],
+    "fr": [
+     "Comptage de stock",
+     "Tenue de registres",
+     "Emballage",
+     "Port de charges en sécurité",
+     "Organisation des marchandises",
+     "Souci du détail",
+     "Honnêteté",
+     "Travail d’équipe"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Careful and honest storekeeper who keeps stock records correct and the store in good order. Strong, punctual and ready to work long hours.",
+     "Experienced in receiving, storing and packing goods. Checks every item, reports problems early and follows safety rules when lifting and moving loads.",
+     "Organised and dependable team member who works quickly without losing accuracy. Keeps the workplace clean and learns new systems fast."
+    ],
+    "fr": [
+     "Magasinier soigneux et honnête qui garde des registres de stock exacts et un magasin en bon ordre. Fort, ponctuel et prêt à travailler de longues heures.",
+     "Expérimenté dans la réception, le stockage et l’emballage des marchandises. Vérifie chaque article, signale tôt les problèmes et respecte les règles de sécurité pour soulever et déplacer les charges.",
+     "Membre d’équipe organisé et fiable qui travaille vite sans perdre en précision. Garde le lieu de travail propre et apprend vite les nouveaux systèmes."
+    ]
+   }
+  },
+  {
+   "id": "cleaning",
+   "emoji": "🧹",
+   "en": "Cleaning and housekeeping",
+   "fr": "Nettoyage et entretien",
+   "kw": {
+    "en": "cleaner housekeeper janitor laundry maid caretaker",
+    "fr": "agent d’entretien femme de ménage nettoyeur blanchisserie gardien"
+   },
+   "experience": {
+    "en": [
+     "Cleaned rooms, floors, toilets and kitchens to a high standard and on schedule",
+     "Used cleaning products safely and followed the instructions on each one",
+     "Made beds, changed linen and prepared rooms for new guests",
+     "Emptied bins, sorted waste and kept the area free from bad smells and pests",
+     "Reported broken items and safety problems to the supervisor straight away",
+     "Handled other people’s belongings with care and never took what was not mine",
+     "Washed, dried and ironed clothes and linen neatly",
+     "Worked early mornings or evenings and finished each task without being reminded"
+    ],
+    "fr": [
+     "A nettoyé chambres, sols, toilettes et cuisines avec soin et selon le planning",
+     "A utilisé les produits d’entretien en sécurité en suivant les instructions de chacun",
+     "A fait les lits, changé le linge et préparé les chambres pour les nouveaux clients",
+     "A vidé les poubelles, trié les déchets et gardé les lieux sans mauvaises odeurs ni nuisibles",
+     "A signalé immédiatement au superviseur les objets cassés et les problèmes de sécurité",
+     "A manipulé les affaires des autres avec soin et n’a jamais pris ce qui ne lui appartenait pas",
+     "A lavé, séché et repassé vêtements et linge avec soin",
+     "A travaillé tôt le matin ou le soir et terminé chaque tâche sans qu’on ait à le rappeler"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Thorough cleaning",
+     "Safe use of chemicals",
+     "Honesty and trust",
+     "Working alone",
+     "Time management",
+     "Laundry and ironing",
+     "Physical stamina",
+     "Attention to detail"
+    ],
+    "fr": [
+     "Nettoyage minutieux",
+     "Usage sûr des produits",
+     "Honnêteté et confiance",
+     "Autonomie",
+     "Gestion du temps",
+     "Lessive et repassage",
+     "Endurance physique",
+     "Souci du détail"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Honest and hard-working cleaner who is trusted with keys and other people’s belongings. Thorough, punctual and proud of a clean workplace.",
+     "Experienced in cleaning homes, offices and rooms to a high standard. Follows safety rules for products, works well alone and finishes on schedule.",
+     "Reliable and careful, ready for early or late shifts. Pays attention to the small details that make a place look and feel clean."
+    ],
+    "fr": [
+     "Agent d’entretien honnête et travailleur à qui l’on confie clés et affaires d’autrui. Minutieux, ponctuel et fier d’un lieu de travail propre.",
+     "Expérimenté dans le nettoyage de maisons, bureaux et chambres selon une exigence élevée. Respecte les règles de sécurité des produits, travaille bien seul et termine dans les délais.",
+     "Fiable et soigneux, prêt pour les services tôt ou tard. Attentif aux petits détails qui rendent un lieu propre et agréable."
+    ]
+   }
+  },
+  {
+   "id": "sales",
+   "emoji": "📣",
+   "en": "Sales and marketing",
+   "fr": "Vente et marketing",
+   "kw": {
+    "en": "sales marketing agent promoter business development field social media",
+    "fr": "commercial marketing agent promoteur développement prospection réseaux sociaux"
+   },
+   "experience": {
+    "en": [
+     "Visited or called customers, explained our products clearly and answered their questions honestly",
+     "Found new customers through referrals, social media and visits to local businesses",
+     "Kept a list of customers and followed up with them so they came back",
+     "Collected payments and handed the money in on time with a clear record",
+     "Posted pictures and short messages about our products and answered people’s messages",
+     "Gave out flyers and ran small promotions in markets and public places",
+     "Worked to targets set by my manager and told the team what customers were asking for",
+     "Negotiated fair prices and kept good relations with customers after the sale"
+    ],
+    "fr": [
+     "A rendu visite ou téléphoné aux clients, expliqué clairement nos produits et répondu honnêtement à leurs questions",
+     "A trouvé de nouveaux clients grâce aux recommandations, aux réseaux sociaux et aux visites chez des commerçants",
+     "A tenu une liste de clients et les a recontactés pour qu’ils reviennent",
+     "A encaissé les paiements et remis l’argent à temps avec un registre clair",
+     "A publié des photos et de courts messages sur nos produits et répondu aux messages des gens",
+     "A distribué des prospectus et mené de petites promotions sur les marchés et dans les lieux publics",
+     "A travaillé selon les objectifs fixés par mon responsable et informé l’équipe de ce que les clients demandaient",
+     "A négocié des prix justes et gardé de bonnes relations avec les clients après la vente"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Talking with customers",
+     "Persuading honestly",
+     "Social media",
+     "Follow-up",
+     "Negotiation",
+     "Record keeping",
+     "Meeting targets",
+     "Self-motivation"
+    ],
+    "fr": [
+     "Dialogue avec les clients",
+     "Persuasion honnête",
+     "Réseaux sociaux",
+     "Suivi des clients",
+     "Négociation",
+     "Tenue de registres",
+     "Atteinte des objectifs",
+     "Motivation personnelle"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Friendly and persistent sales representative who builds trust with customers and sells honestly. Keeps good records and follows up after every sale.",
+     "Experienced in finding customers, explaining products and closing sales. Comfortable using social media and phone calls to reach new people.",
+     "Motivated and well-spoken, works hard to reach targets and keeps learning what customers really need. Honest with people and with money."
+    ],
+    "fr": [
+     "Commercial aimable et persévérant qui bâtit la confiance avec les clients et vend honnêtement. Tient de bons registres et assure le suivi après chaque vente.",
+     "Expérimenté dans la recherche de clients, la présentation des produits et la conclusion des ventes. À l’aise avec les réseaux sociaux et le téléphone pour joindre de nouvelles personnes.",
+     "Motivé et à l’aise à l’oral, travaille dur pour atteindre ses objectifs et apprend toujours ce dont les clients ont vraiment besoin. Honnête avec les gens et avec l’argent."
+    ]
+   }
+  },
+  {
+   "id": "tailor",
+   "emoji": "✂️",
+   "en": "Tailoring and beauty",
+   "fr": "Couture et beauté",
+   "kw": {
+    "en": "tailor seamstress fashion designer hair barber salon makeup beauty braids",
+    "fr": "couturier couturière styliste coiffeur barbier salon maquillage beauté tresses"
+   },
+   "experience": {
+    "en": [
+     "Took customers’ measurements carefully and made clothes that fit well and were ready on the promised day",
+     "Cut, sewed and finished clothes neatly and repaired or altered others on request",
+     "Listened to what each customer wanted and suggested styles that suited them",
+     "Washed, cut and styled hair and kept tools clean between customers",
+     "Kept the shop or salon clean, welcoming and well arranged",
+     "Kept records of orders and payments and managed money honestly",
+     "Built a loyal group of customers through good work and fair prices",
+     "Taught apprentices and helped them improve their skills"
+    ],
+    "fr": [
+     "A pris les mesures des clients avec soin et confectionné des vêtements bien ajustés, prêts au jour promis",
+     "A coupé, cousu et fini des vêtements avec soin et réparé ou retouché d’autres sur demande",
+     "A écouté ce que voulait chaque client et proposé des modèles qui lui convenaient",
+     "A lavé, coupé et coiffé les cheveux et gardé les outils propres entre les clients",
+     "A gardé la boutique ou le salon propre, accueillant et bien rangé",
+     "A tenu des registres des commandes et paiements et géré l’argent honnêtement",
+     "A bâti une clientèle fidèle grâce à un bon travail et des prix justes",
+     "A formé des apprentis et les a aidés à améliorer leurs compétences"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Measuring and cutting",
+     "Sewing",
+     "Hair styling",
+     "Creativity",
+     "Customer care",
+     "Meeting deadlines",
+     "Cleanliness",
+     "Running a small business"
+    ],
+    "fr": [
+     "Mesure et coupe",
+     "Couture",
+     "Coiffure",
+     "Créativité",
+     "Soin de la clientèle",
+     "Respect des délais",
+     "Propreté",
+     "Gestion d’une petite entreprise"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Skilled and creative tailor who makes clothes that fit well and finishes orders on the promised day. Listens to customers and charges fair prices.",
+     "Experienced hairdresser who keeps a clean salon and treats every customer with care. Known for neat work and for customers who come back.",
+     "Creative and hard-working craftsperson who takes pride in quality. Reliable with deadlines, honest with money and ready to teach apprentices."
+    ],
+    "fr": [
+     "Couturier habile et créatif qui confectionne des vêtements bien ajustés et termine les commandes au jour promis. Écoute les clients et pratique des prix justes.",
+     "Coiffeur expérimenté qui garde un salon propre et traite chaque client avec soin. Connu pour un travail soigné et des clients qui reviennent.",
+     "Artisan créatif et travailleur fier de la qualité. Fiable pour les délais, honnête avec l’argent et prêt à former des apprentis."
+    ]
+   }
+  },
+  {
+   "id": "farming",
+   "emoji": "🌾",
+   "en": "Farming and agriculture",
+   "fr": "Agriculture et élevage",
+   "kw": {
+    "en": "farm farmer agriculture crops animals livestock poultry fish garden",
+    "fr": "ferme agriculteur agriculture cultures animaux élevage volaille poisson jardin"
+   },
+   "experience": {
+    "en": [
+     "Prepared the land, planted seeds and looked after the crops until harvest",
+     "Fed, cleaned and checked animals every day and noticed early when one was sick",
+     "Used tools and simple machines safely and kept them clean and in good order",
+     "Harvested, sorted and packed produce and took it to market",
+     "Kept simple records of costs, sales and harvests",
+     "Used water and fertiliser carefully and followed good farming advice",
+     "Led and trained workers on the farm and shared the tasks fairly",
+     "Sold to customers fairly and built good relations with buyers"
+    ],
+    "fr": [
+     "A préparé la terre, semé et soigné les cultures jusqu’à la récolte",
+     "A nourri, nettoyé et surveillé les animaux chaque jour et remarqué tôt quand l’un d’eux était malade",
+     "A utilisé les outils et des machines simples en sécurité et les a gardés propres et en bon état",
+     "A récolté, trié et emballé les produits et les a portés au marché",
+     "A tenu des registres simples des coûts, des ventes et des récoltes",
+     "A utilisé l’eau et les engrais avec soin et suivi de bons conseils agricoles",
+     "A dirigé et formé des ouvriers agricoles et réparti les tâches équitablement",
+     "A vendu aux clients équitablement et bâti de bonnes relations avec les acheteurs"
+    ]
+   },
+   "skills": {
+    "en": [
+     "Crop growing",
+     "Animal care",
+     "Harvesting and packing",
+     "Using farm tools",
+     "Record keeping",
+     "Physical strength",
+     "Early mornings",
+     "Selling produce"
+    ],
+    "fr": [
+     "Culture des plantes",
+     "Soin des animaux",
+     "Récolte et emballage",
+     "Usage des outils agricoles",
+     "Tenue de registres",
+     "Endurance physique",
+     "Lever matinal",
+     "Vente des produits"
+    ]
+   },
+   "summary": {
+    "en": [
+     "Hard-working farmer who knows how to grow crops and care for animals. Reliable, up early and careful with tools, water and money.",
+     "Experienced in farm work from planting to selling at market. Keeps simple records, works safely and leads other workers fairly.",
+     "Strong and patient, comfortable with long days outdoors. Eager to learn better farming methods and to help the farm grow."
+    ],
+    "fr": [
+     "Agriculteur travailleur qui sait cultiver et soigner les animaux. Fiable, debout tôt et soigneux avec les outils, l’eau et l’argent.",
+     "Expérimenté dans le travail agricole, de la plantation à la vente au marché. Tient des registres simples, travaille en sécurité et dirige les autres ouvriers avec justice.",
+     "Fort et patient, à l’aise avec les longues journées en plein air. Désireux d’apprendre de meilleures méthodes agricoles et d’aider la ferme à se développer."
     ]
    }
   }
@@ -533,26 +1063,34 @@
   "emoji": "🕊️",
   "en": "Mission and church service",
   "fr": "Mission et service dans l’Église",
+  "kw": {
+   "en": "mission church volunteer service",
+   "fr": "mission église bénévole service"
+  },
   "service": {
    "en": [
-    "Taught people each day and answered their questions with care",
-    "Learned a new language and a new culture",
-    "Planned each day and set goals with my companion",
-    "Served the community through volunteer projects",
-    "Led and trained other missionaries or members",
-    "Spoke with people I did not know and built trust with them",
-    "Managed my time and my money with care",
-    "Worked long hours away from home and kept a good attitude"
+    "Taught people every day, listened to their questions and answered them with care and respect",
+    "Learned a new language and a new culture and used them to speak with people from many backgrounds",
+    "Planned each day, set clear goals with my companion and checked our progress every week",
+    "Served the community through volunteer projects such as cleaning, repairs and helping the elderly",
+    "Led and trained other missionaries or members and helped them reach their goals",
+    "Talked with people I did not know and built their trust with honesty and kindness",
+    "Managed my own time and money with care and kept to a daily schedule",
+    "Worked long hours away from home and kept a positive attitude through hard times",
+    "Organised meetings and activities for a group and made sure everyone felt welcome",
+    "Taught classes or gave talks to groups and prepared each one in advance"
    ],
    "fr": [
-    "A enseigné chaque jour et répondu aux questions avec soin",
-    "A appris une nouvelle langue et une nouvelle culture",
-    "A planifié chaque jour et fixé des objectifs avec son collègue",
-    "A servi la communauté par des projets de bénévolat",
-    "A dirigé et formé d’autres missionnaires ou membres",
-    "A parlé à des inconnus et construit leur confiance",
-    "A géré son temps et son argent avec soin",
-    "A travaillé de longues heures loin de chez lui avec une bonne attitude"
+    "A enseigné chaque jour, écouté les questions des gens et y a répondu avec soin et respect",
+    "A appris une nouvelle langue et une nouvelle culture et s’en est servi pour parler avec des gens de milieux très différents",
+    "A planifié chaque journée, fixé des objectifs clairs avec son collègue et vérifié les progrès chaque semaine",
+    "A servi la communauté par des projets de bénévolat comme le nettoyage, les réparations et l’aide aux personnes âgées",
+    "A dirigé et formé d’autres missionnaires ou membres et les a aidés à atteindre leurs objectifs",
+    "A parlé avec des inconnus et gagné leur confiance par l’honnêteté et la gentillesse",
+    "A géré son temps et son argent avec soin et respecté un emploi du temps quotidien",
+    "A travaillé de longues heures loin de chez lui et gardé une attitude positive dans les moments difficiles",
+    "A organisé des réunions et des activités pour un groupe en veillant à ce que chacun se sente accueilli",
+    "A donné des cours ou des discours devant des groupes et préparé chacun à l’avance"
    ]
   }
  }
