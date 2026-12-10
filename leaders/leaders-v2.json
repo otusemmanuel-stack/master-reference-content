@@ -14,7 +14,7 @@
       "beforeFr": "Avocat et professeur de droit à Chicago, président de l’université Brigham Young et juge à la Cour suprême de l’Utah",
       "education": "Brigham Young University (1954); University of Chicago Law School (1957)",
       "educationFr": "Université Brigham Young (1954) ; faculté de droit de l’Université de Chicago (1957)",
-      "apostleSince": "1984-05-03",
+      "apostleSince": "1984-04-07",
       "family": "Married to Kristen M. McMain; father of six children",
       "familyFr": "Marié à Kristen M. McMain ; père de six enfants"
     },
@@ -24,7 +24,15 @@
       "prefix": "President",
       "role": "first_counselor",
       "summary": "Sustained and set apart as First Counselor in the First Presidency on 14 October 2025.",
-      "summaryFr": "Soutenu et mis à part comme premier conseiller dans la Première Présidence le 14 octobre 2025."
+      "summaryFr": "Soutenu et mis à part comme premier conseiller dans la Première Présidence le 14 octobre 2025.",
+      "bornDate": "1933-05-31",
+      "bornPlace": "Princeton, New Jersey",
+      "before": "Professor at the Stanford Graduate School of Business and president of Ricks College in Rexburg, Idaho",
+      "beforeFr": "Professeur à la Graduate School of Business de l’université de Stanford et président du Ricks College à Rexburg (Idaho)",
+      "education": "University of Utah (physics); Harvard Business School (master’s and doctoral degrees in business administration)",
+      "educationFr": "Université de l’Utah (physique) ; Harvard Business School (maîtrise et doctorat en administration des affaires)",
+      "family": "Father of six children",
+      "familyFr": "Père de six enfants"
     },
     {
       "id": "christofferson",
@@ -32,7 +40,16 @@
       "prefix": "President",
       "role": "second_counselor",
       "summary": "Sustained and set apart as Second Counselor in the First Presidency on 14 October 2025.",
-      "summaryFr": "Soutenu et mis à part comme deuxième conseiller dans la Première Présidence le 14 octobre 2025."
+      "summaryFr": "Soutenu et mis à part comme deuxième conseiller dans la Première Présidence le 14 octobre 2025.",
+      "bornDate": "1945-01-24",
+      "bornPlace": "American Fork, Utah",
+      "before": "Attorney. Served in the Presidency of the Seventy before his call to the Twelve",
+      "beforeFr": "Avocat. A servi dans la présidence des soixante-dix avant son appel au Collège des douze",
+      "education": "Brigham Young University (bachelor’s degree); Duke University (law degree)",
+      "educationFr": "Université Brigham Young (licence) ; université Duke (diplôme de droit)",
+      "apostleSince": "2008-04-05",
+      "family": "Married to Katherine Jacob; father of five children",
+      "familyFr": "Marié à Katherine Jacob ; père de cinq enfants"
     }
   ],
   "twelve": [
@@ -41,84 +58,176 @@
       "name": "Dieter F. Uchtdorf",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2004-10-02"
+      "called": "2004-10-02",
+      "bornDate": "1940-11-06",
+      "bornPlace": "Ostrava, Czech Republic",
+      "before": "Fighter pilot in the German Air Force, then pilot and executive at Lufthansa German Airlines, ending as senior vice president of flight operations and chief pilot",
+      "beforeFr": "Pilote de chasse dans l’armée de l’air allemande, puis pilote et cadre chez Lufthansa, où il a fini comme vice-président principal des opérations aériennes et pilote en chef",
+      "education": "Engineering, then business administration and international management",
+      "educationFr": "Ingénierie, puis administration des affaires et gestion internationale",
+      "family": "Married to Harriet Reich; father of two children",
+      "familyFr": "Marié à Harriet Reich ; père de deux enfants"
     },
     {
       "id": "bednar",
       "name": "David A. Bednar",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2004-10-07"
+      "called": "2004-10-07",
+      "bornDate": "1952-06-15",
+      "bornPlace": "Oakland, California",
+      "before": "Professor of business management at Texas Tech University and the University of Arkansas; president of Ricks College, now BYU–Idaho (1997–2004)",
+      "beforeFr": "Professeur de gestion d’entreprise à l’université Texas Tech et à l’université de l’Arkansas ; président du Ricks College, aujourd’hui BYU–Idaho (1997–2004)",
+      "education": "Brigham Young University (bachelor’s and master’s degrees); Purdue University (doctorate in organizational behavior)",
+      "educationFr": "Université Brigham Young (licence et maîtrise) ; université Purdue (doctorat en comportement organisationnel)",
+      "family": "Married to Susan Kae Robinson; father of three sons",
+      "familyFr": "Marié à Susan Kae Robinson ; père de trois fils"
     },
     {
       "id": "cook",
       "name": "Quentin L. Cook",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2007-10-06"
+      "called": "2007-10-06",
+      "bornDate": "1940-09-08",
+      "bornPlace": "Logan, Utah",
+      "before": "Business lawyer and managing partner of a law firm, then chief executive of a California healthcare system and vice chairman of Sutter Health",
+      "beforeFr": "Avocat d’affaires et associé gérant d’un cabinet, puis directeur général d’un réseau de santé en Californie et vice-président de Sutter Health",
+      "education": "Utah State University (political science); Stanford University (law degree)",
+      "educationFr": "Université d’État de l’Utah (sciences politiques) ; université Stanford (diplôme de droit)",
+      "family": "Married to Mary Gaddie; father of three children",
+      "familyFr": "Marié à Mary Gaddie ; père de trois enfants"
     },
     {
       "id": "andersen",
       "name": "Neil L. Andersen",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2009-04-04"
+      "called": "2009-04-04",
+      "bornDate": "1951-08-09",
+      "bornPlace": "Logan, Utah",
+      "before": "Businessman in Tampa, Florida, in advertising, real estate development and health care",
+      "beforeFr": "Homme d’affaires à Tampa (Floride) dans la publicité, le développement immobilier et la santé",
+      "education": "Brigham Young University; Harvard University (master’s in business administration)",
+      "educationFr": "Université Brigham Young ; université Harvard (maîtrise en administration des affaires)",
+      "family": "Married to Kathy Williams; father of four children",
+      "familyFr": "Marié à Kathy Williams ; père de quatre enfants"
     },
     {
       "id": "rasband",
       "name": "Ronald A. Rasband",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2015-10-03"
+      "called": "2015-10-03",
+      "bornDate": "1951-02-06",
+      "bornPlace": "Salt Lake City, Utah",
+      "before": "Business executive at Huntsman, ending as president and chief operating officer of Huntsman Chemical Corporation; president of the New York New York North Mission (1996–1999)",
+      "beforeFr": "Cadre chez Huntsman, où il a fini comme président et directeur de l’exploitation de Huntsman Chemical Corporation ; président de la mission New York New York Nord (1996–1999)",
+      "education": "University of Utah; honorary doctorate from Utah Valley University (1995)",
+      "educationFr": "Université de l’Utah ; doctorat honorifique de l’université Utah Valley (1995)",
+      "family": "Married to Melanie Twitchell; father of five children",
+      "familyFr": "Marié à Melanie Twitchell ; père de cinq enfants"
     },
     {
       "id": "stevenson",
       "name": "Gary E. Stevenson",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2015-10-03"
+      "called": "2015-10-03",
+      "bornDate": "1955-08-06",
+      "bornPlace": "Ogden, Utah",
+      "before": "Business executive; president of the Japan Nagoya Mission; Presiding Bishop of the Church (2012–2015)",
+      "beforeFr": "Chef d’entreprise ; président de la mission Japon Nagoya ; évêque président de l’Église (2012–2015)",
+      "education": "Utah State University (business administration)",
+      "educationFr": "Université d’État de l’Utah (administration des affaires)",
+      "family": "Married to Lesa Jean Higley; father of four sons",
+      "familyFr": "Marié à Lesa Jean Higley ; père de quatre fils"
     },
     {
       "id": "renlund",
       "name": "Dale G. Renlund",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2015-10-03"
+      "called": "2015-10-03",
+      "bornDate": "1952-11-13",
+      "bornPlace": "Salt Lake City, Utah",
+      "before": "Cardiologist, specializing in heart failure and heart transplantation; General Authority Seventy from 2009",
+      "beforeFr": "Cardiologue, spécialisé dans l’insuffisance cardiaque et la greffe du cœur ; soixante-dix Autorité générale à partir de 2009",
+      "education": "University of Utah (bachelor’s and medical degrees)",
+      "educationFr": "Université de l’Utah (licence et diplôme de médecine)",
+      "family": "Married to Ruth Lybbert; father of one daughter",
+      "familyFr": "Marié à Ruth Lybbert ; père d’une fille"
     },
     {
       "id": "gong",
       "name": "Gerrit W. Gong",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2018-03-31"
+      "called": "2018-03-31",
+      "bornDate": "1953-12-23",
+      "bornPlace": "Redwood City, California",
+      "before": "Worked at the US Department of State; assistant to the president at Brigham Young University; member of the Presidency of the Seventy",
+      "beforeFr": "A travaillé au département d’État des États-Unis ; assistant du président de l’université Brigham Young ; membre de la présidence des soixante-dix",
+      "education": "Brigham Young University (Asian and university studies); Oxford University (master’s and doctorate in international relations, Rhodes Scholar)",
+      "educationFr": "Université Brigham Young (études asiatiques et universitaires) ; université d’Oxford (maîtrise et doctorat en relations internationales, boursier Rhodes)",
+      "family": "Married to Susan Lindsay; father of four children",
+      "familyFr": "Marié à Susan Lindsay ; père de quatre enfants"
     },
     {
       "id": "soares",
       "name": "Ulisses Soares",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2018-03-31"
+      "called": "2018-03-31",
+      "bornDate": "1958-10-02",
+      "bornPlace": "São Paulo, Brazil",
+      "before": "Accountant and auditor for multinational companies in Brazil; director of temporal affairs for the Church in Brazil",
+      "beforeFr": "Comptable et auditeur dans des multinationales au Brésil ; directeur des affaires temporelles de l’Église au Brésil",
+      "education": "Pontifical Catholic University of São Paulo (accounting and economics, 1985); master’s in business administration",
+      "educationFr": "Université pontificale catholique de São Paulo (comptabilité et économie, 1985) ; maîtrise en administration des affaires",
+      "family": "Married to Rosana Fernandes; father of three children",
+      "familyFr": "Marié à Rosana Fernandes ; père de trois enfants"
     },
     {
       "id": "kearon",
       "name": "Patrick Kearon",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2023-12-07"
+      "called": "2023-12-07",
+      "bornDate": "1961-07-18",
+      "bornPlace": "Carlisle, England",
+      "before": "President of the Bristol England Stake and Area Seventy; General Authority Seventy from 2010; Senior President of the Seventy at the time of his call",
+      "beforeFr": "Président du pieu de Bristol (Angleterre) et soixante-dix d’interrégion ; soixante-dix Autorité générale à partir de 2010 ; président principal des soixante-dix au moment de son appel",
+      "family": "Married to Jennifer Carole Hulme; father of four children",
+      "familyFr": "Marié à Jennifer Carole Hulme ; père de quatre enfants"
     },
     {
       "id": "causse",
       "name": "Gérald Caussé",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2025-11-06"
+      "called": "2025-11-06",
+      "bornDate": "1963-05-20",
+      "bornPlace": "Bordeaux, France",
+      "before": "Business executive in France; General Authority Seventy from 2008; Presiding Bishop of the Church",
+      "beforeFr": "Chef d’entreprise en France ; soixante-dix Autorité générale à partir de 2008 ; évêque président de l’Église",
+      "family": "Married to Valérie Babin; father of five children",
+      "familyFr": "Marié à Valérie Babin ; père de cinq enfants"
     },
     {
       "id": "gilbert",
       "name": "Clark G. Gilbert",
       "prefix": "Elder",
       "role": "twelve",
-      "called": "2026-02-11"
+      "called": "2026-02-11",
+      "bornDate": "1970-06-18",
+      "bornPlace": "Oakland, California",
+      "before": "Professor at Harvard Business School; president of BYU–Idaho and BYU–Pathway Worldwide; Commissioner of Church Education",
+      "beforeFr": "Professeur à la Harvard Business School ; président de BYU–Idaho et de BYU–Pathway Worldwide ; commissaire à l’éducation de l’Église",
+      "education": "Brigham Young University (international relations, 1994); Stanford University (master’s in Asian studies, 1995); Harvard University (doctorate in business administration, 2001)",
+      "educationFr": "Université Brigham Young (relations internationales, 1994) ; université Stanford (maîtrise en études asiatiques, 1995) ; université Harvard (doctorat en administration des affaires, 2001)",
+      "family": "Married to Christine Calder; father of eight children",
+      "familyFr": "Marié à Christine Calder ; père de huit enfants"
     }
   ],
   "africaWest": [
