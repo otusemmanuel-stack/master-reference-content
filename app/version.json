@@ -32,6 +32,28 @@
   "groups": [
     {
       "title": {
+        "en": "Home and reminders",
+        "fr": "Accueil et rappels"
+      },
+      "items": {
+        "en": [
+          "A new Home top: a greeting with your name, a bell for your reminders, and your own picture",
+          "Notifications page: every reminder in one place, each with its own switch, split into Daily and Healing",
+          "Quiet Study is now explained on the Notifications page, so you know what it does",
+          "Daily Story: tap Read now, see how long it takes, and save a story with the bookmark. Saved stories are under Saved, in Stories",
+          "Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
+        ],
+        "fr": [
+          "Un nouvel accueil : un message avec votre prénom, une cloche pour vos rappels et votre propre photo",
+          "Page Notifications : tous les rappels au même endroit, chacun avec son interrupteur, répartis entre Quotidien et Guérison",
+          "Étude au calme est maintenant expliquée sur la page Notifications, pour savoir à quoi elle sert",
+          "Histoire du jour : touchez Lire, voyez le temps de lecture et enregistrez une histoire avec le signet. Les histoires enregistrées se trouvent dans Enregistrés, sous Histoires",
+          "Recherche vocale avec le microphone, ou choisissez où chercher : Tout, Questions ou Sections"
+        ]
+      }
+    },
+    {
+      "title": {
         "en": "Bible",
         "fr": "Bible"
       },
@@ -41,14 +63,16 @@
           "My study: your Highlights, Notes and Favorites in one place, with a new My Notes list",
           "Memorize: learn a verse by heart, a few words at a time, with a reminder to practise again after 1, 3, 7 and 14 days",
           "Answers about this verse: see the answers in the app that use the verse you selected",
-          "Continue where you stopped: a card at the top of the Bible book list and the Journal of Discourses list"
+          "Continue where you stopped: a card at the top of the Bible book list and the Journal of Discourses list",
+          "Favorites now also keep verses from the Book of Mormon, Doctrine and Covenants and the Pearl of Great Price"
         ],
         "fr": [
           "Aller à un verset : tapez un livre, un chapitre et un verset, comme Jean 3:16, et ouvrez-le tout de suite",
           "Mon étude : vos surlignages, notes et favoris au même endroit, avec une nouvelle liste Mes notes",
           "Mémoriser : apprenez un verset par cœur, quelques mots à la fois, avec un rappel pour pratiquer de nouveau après 1, 3, 7 et 14 jours",
           "Réponses sur ce verset : voyez les réponses de l'application qui utilisent le verset sélectionné",
-          "Reprendre où vous vous êtes arrêté : une carte en haut de la liste des livres de la Bible et de la liste du Journal of Discourses"
+          "Reprendre où vous vous êtes arrêté : une carte en haut de la liste des livres de la Bible et de la liste du Journal of Discourses",
+          "Les favoris gardent aussi les versets du Livre de Mormon, de Doctrine et Alliances et de la Perle de Grand Prix"
         ]
       }
     },
@@ -144,36 +168,36 @@
   "highlights": [
     {
       "title": {
-        "en": "Memorize a verse",
-        "fr": "Mémoriser un verset"
+        "en": "Talk Assistant",
+        "fr": "Assistant de discours"
       },
       "body": {
-        "en": "Press and hold a verse, tap More, then Memorize. Practise in four steps.",
-        "fr": "Appuyez longuement sur un verset, touchez Plus, puis Mémoriser. Pratiquez en quatre étapes."
+        "en": "Prepare a talk, practise with a timer, record yourself and read from a teleprompter.",
+        "fr": "Préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur."
       },
-      "route": ""
+      "route": "talkAssistant"
     },
     {
       "title": {
-        "en": "Go to a verse",
-        "fr": "Aller à un verset"
+        "en": "All your reminders in one place",
+        "fr": "Tous vos rappels au même endroit"
       },
       "body": {
-        "en": "Type a reference on the Bible screen and open it at once.",
-        "fr": "Tapez une référence sur l'écran de la Bible et ouvrez-la tout de suite."
+        "en": "Open the bell on Home. Turn each reminder on or off, in Daily or Healing.",
+        "fr": "Ouvrez la cloche sur l'accueil. Activez ou désactivez chaque rappel, dans Quotidien ou Guérison."
       },
-      "route": ""
+      "route": "notifications"
     },
     {
       "title": {
-        "en": "Quotes you can save and share",
-        "fr": "Citations à enregistrer et partager"
+        "en": "Save a Daily Story",
+        "fr": "Enregistrer une histoire du jour"
       },
       "body": {
-        "en": "Save a verse, write a note or share it as a picture, right under the quote.",
-        "fr": "Enregistrez un verset, écrivez une note ou partagez-le en image, juste sous la citation."
+        "en": "Tap Read now, then the bookmark to keep a story. Find it under Saved, in Stories.",
+        "fr": "Touchez Lire, puis le signet pour garder une histoire. Retrouvez-la dans Enregistrés, sous Histoires."
       },
-      "route": ""
+      "route": "dailyStory"
     }
   ]
 }
