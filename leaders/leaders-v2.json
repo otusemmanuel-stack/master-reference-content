@@ -340,10 +340,10 @@
       "called": "2006-04-01",
       "bornDate": "1957-03-26",
       "bornPlace": "Seattle, Washington",
-      "before": "Attorney",
-      "beforeFr": "Avocat",
-      "education": "Brigham Young University (bachelor’s and law degrees)",
-      "educationFr": "Université Brigham Young (licence et diplôme de droit)",
+      "before": "Partner in a major Seattle law firm; bishop, stake president and Area Seventy",
+      "beforeFr": "Associé dans un grand cabinet d’avocats de Seattle ; évêque, président de pieu et soixante-dix d’interrégion",
+      "education": "Brigham Young University (international relations); J. Reuben Clark Law School (law degree)",
+      "educationFr": "Université Brigham Young (relations internationales) ; J. Reuben Clark Law School (diplôme de droit)",
       "family": "Married to Shelley Hatch; father of five children",
       "familyFr": "Marié à Shelley Hatch ; père de cinq enfants"
     },
@@ -371,12 +371,10 @@
       "bornDate": "1959-05-04",
       "bornPlace": "Chihuahua, Mexico",
       "bornPlaceFr": "Chihuahua, Mexique",
-      "before": "Manager and executive in international companies in Mexico; Area Seventy",
-      "beforeFr": "Cadre et dirigeant dans des entreprises internationales au Mexique ; soixante-dix d’interrégion",
-      "education": "Universidad de Estudios Contables y Administrativos, Mexico City (bachelor’s degree)",
-      "educationFr": "Universidad de Estudios Contables y Administrativos, Mexico (licence)",
-      "family": "Married to Silvia Pilar Porras; father of three children",
-      "familyFr": "Marié à Silvia Pilar Porras ; père de trois enfants"
+      "before": "Business and marketing executive in Mexico (Honeywell, Sweda, Durman); bishop and Area Seventy",
+      "beforeFr": "Cadre en affaires et marketing au Mexique (Honeywell, Sweda, Durman) ; évêque et soixante-dix d’interrégion",
+      "education": "Universidad de Estudios Contables y Administrativos, Mexico City (administration); IPADE (MBA, 1992)",
+      "educationFr": "Universidad de Estudios Contables y Administrativos, Mexico (administration) ; IPADE (MBA, 1992)"
     },
     {
       "id": "dube",
