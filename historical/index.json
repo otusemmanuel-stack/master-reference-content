@@ -1155,6 +1155,14 @@
   },
   "How Did Baptism Grow from a Simple Act into a Long Ceremony?": {
    "id": "baptism-early-ceremony",
+   "v": 2,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Why Did Early Writers Struggle to Explain the Baptism of a Sinless Jesus?": {
+   "id": "baptism-sinless-jesus",
    "v": 1,
    "langs": [
     "en",

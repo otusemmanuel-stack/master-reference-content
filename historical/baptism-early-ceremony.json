@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "From a simple act to a long ceremony",
   "intro": "The earliest Christian writings show baptism as a simple act of faith. Over the next centuries, fasting, vigils, exorcism, anointing and white garments were added, and the ordinance became a long ceremony.",
@@ -15,7 +15,7 @@
    },
    {
     "label": "AROUND AD 350–390",
-    "text": "Renouncing Satan, exorcised oil, a stripped candidate and a white garment became part of the rite."
+    "text": "Renouncing Satan, exorcised oil, a stripped candidate, Easter Eve baptisms and a white garment became part of the rite."
    },
    {
     "label": "WHY IT MATTERS",
@@ -50,6 +50,14 @@
    {
     "label": "Ignatius, Letter to the Ephesians 18:2",
     "note": "Early 2nd century"
+   },
+   {
+    "label": "John Chrysostom, Instructions to Catechumens 2",
+    "note": "c. AD 388"
+   },
+   {
+    "label": "Ambrose of Milan, On the Mysteries",
+    "note": "c. AD 390"
    }
   ]
  },
@@ -68,7 +76,7 @@
    },
    {
     "label": "VERS 350–390 APR. J.-C.",
-    "text": "Renoncement à Satan, huile exorcisée, candidat dévêtu et vêtement blanc ont fait partie du rite."
+    "text": "Renoncement à Satan, huile exorcisée, candidat dévêtu, baptêmes la veille de Pâques et vêtement blanc ont fait partie du rite."
    },
    {
     "label": "POURQUOI C’EST IMPORTANT",
@@ -103,6 +111,14 @@
    {
     "label": "Ignace, Lettre aux Éphésiens 18:2",
     "note": "Début du 2e siècle"
+   },
+   {
+    "label": "Jean Chrysostome, Instructions aux catéchumènes 2",
+    "note": "vers 388 apr. J.-C."
+   },
+   {
+    "label": "Ambroise de Milan, Sur les mystères",
+    "note": "vers 390 apr. J.-C."
    }
   ]
  }

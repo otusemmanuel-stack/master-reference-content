@@ -1,0 +1,77 @@
+{
+ "v": 1,
+ "en": {
+  "title": "Why a sinless Jesus was baptized",
+  "intro": "Early writers offered different reasons for the baptism of Jesus Christ. Scripture gives the reason He gave Himself: to fulfil all righteousness by obedience and example.",
+  "pointsLabel": "KEY POINTS",
+  "points": [
+   {
+    "label": "EARLY WRITERS",
+    "text": "Justin said He did not need baptism and went for the human race. Ignatius said He purified the water."
+   },
+   {
+    "label": "THE SAVIOR'S WORDS",
+    "text": "\"Suffer it to be so now: for thus it becometh us to fulfil all righteousness.\""
+   },
+   {
+    "label": "WHAT NEPHI SAW",
+    "text": "He witnessed to the Father that He would obey, and called all to follow Him."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Matthew 3:13–17",
+    "note": "New Testament"
+   },
+   {
+    "label": "2 Nephi 31:5–10",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Justin Martyr, Dialogue with Trypho 88",
+    "note": "Mid-2nd century"
+   },
+   {
+    "label": "Ignatius, Letter to the Ephesians 18:2",
+    "note": "Early 2nd century"
+   }
+  ]
+ },
+ "fr": {
+  "title": "Pourquoi un Jésus sans péché a été baptisé",
+  "intro": "Les premiers auteurs ont donné des raisons différentes au baptême de Jésus-Christ. L'Écriture donne la raison qu'il a donnée lui-même : accomplir toute justice par l'obéissance et l'exemple.",
+  "pointsLabel": "POINTS CLÉS",
+  "points": [
+   {
+    "label": "PREMIERS AUTEURS",
+    "text": "Justin disait qu'il n'avait pas besoin du baptême et y allait pour le genre humain. Ignace disait qu'il purifiait l'eau."
+   },
+   {
+    "label": "LES PAROLES DU SAUVEUR",
+    "text": "« Laisse faire maintenant, car il est convenable que nous accomplissions ainsi tout ce qui est juste. »"
+   },
+   {
+    "label": "CE QUE NÉPHI A VU",
+    "text": "Il a témoigné au Père qu'il obéirait, et a appelé tous à le suivre."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Matthieu 3:13–17",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "2 Néphi 31:5–10",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Justin Martyr, Dialogue avec Tryphon 88",
+    "note": "Milieu du 2e siècle"
+   },
+   {
+    "label": "Ignace, Lettre aux Éphésiens 18:2",
+    "note": "Début du 2e siècle"
+   }
+  ]
+ }
+}
