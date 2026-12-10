@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  65,
+  34,
+  61
+ ],
+ "en": {
+  "ask": [
+   "What does the word perfect mean to you?",
+   "Do you think anyone can be perfect on their own?",
+   "What would help you keep trying when you fall short?"
+  ],
+  "why": [
+   "Jesus Christ commanded us to be perfect and included Himself.",
+   "Paul said he had not yet reached perfection.",
+   "Moroni taught that we are made perfect in Christ by His grace."
+  ],
+  "follow": "Next visit, ask how they felt about growing step by step. Then teach about repentance and grace."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie pour vous le mot parfait ?",
+   "Pensez-vous que quelqu'un puisse être parfait par lui-même ?",
+   "Qu'est-ce qui vous aiderait à continuer d'essayer quand vous échouez ?"
+  ],
+  "why": [
+   "Jésus-Christ nous a commandé d'être parfaits et s'est inclus Lui-même.",
+   "Paul a dit qu'il n'avait pas encore atteint la perfection.",
+   "Moroni a enseigné que nous sommes rendus parfaits dans le Christ par sa grâce."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti à propos de la croissance pas à pas. Enseignez ensuite le repentir et la grâce."
+ }
+}

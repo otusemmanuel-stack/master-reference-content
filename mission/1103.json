@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  220,
+  9,
+  179
+ ],
+ "en": {
+  "ask": [
+   "Can you think of a person in the Bible who received a new name?",
+   "What does a name tell us about a person?",
+   "What do you think it means to take the name of Christ upon us?"
+  ],
+  "why": [
+   "Abram became Abraham and Jacob became Israel.",
+   "Jesus Christ promised a new name to those who overcome.",
+   "King Benjamin taught that we take upon us the name of Christ."
+  ],
+  "follow": "Next visit, ask what they felt about taking the name of Christ. Then teach about baptism and covenants."
+ },
+ "fr": {
+  "ask": [
+   "Pouvez-vous penser à une personne de la Bible qui a reçu un nom nouveau ?",
+   "Que nous dit un nom sur une personne ?",
+   "Que signifie prendre sur nous le nom du Christ, selon vous ?"
+  ],
+  "why": [
+   "Abram est devenu Abraham et Jacob est devenu Israël.",
+   "Jésus-Christ a promis un nom nouveau à ceux qui vainquent.",
+   "Le roi Benjamin a enseigné que nous prenons sur nous le nom du Christ."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti à l'idée de prendre le nom du Christ. Enseignez ensuite le baptême et les alliances."
+ }
+}
