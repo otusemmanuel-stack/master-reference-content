@@ -32,7 +32,8 @@
       "education": "University of Utah (physics); Harvard Business School (master’s and doctoral degrees in business administration)",
       "educationFr": "Université de l’Utah (physique) ; Harvard Business School (maîtrise et doctorat en administration des affaires)",
       "family": "Father of six children",
-      "familyFr": "Père de six enfants"
+      "familyFr": "Père de six enfants",
+      "apostleSince": "1995-04-01"
     },
     {
       "id": "christofferson",
@@ -198,11 +199,13 @@
       "called": "2023-12-07",
       "bornDate": "1961-07-18",
       "bornPlace": "Carlisle, England",
-      "before": "President of the Bristol England Stake and Area Seventy; General Authority Seventy from 2010; Senior President of the Seventy at the time of his call",
-      "beforeFr": "Président du pieu de Bristol (Angleterre) et soixante-dix d’interrégion ; soixante-dix Autorité générale à partir de 2010 ; président principal des soixante-dix au moment de son appel",
+      "before": "Ran his own communication consultancy; stake president and Area Seventy; General Authority Seventy from 2010; Senior President of the Seventy at the time of his call",
+      "beforeFr": "A dirigé son propre cabinet de conseil en communication ; président de pieu et soixante-dix d’interrégion ; soixante-dix Autorité générale depuis 2010 ; président principal des soixante-dix au moment de son appel",
       "family": "Married to Jennifer Carole Hulme; father of four children",
       "familyFr": "Marié à Jennifer Carole Hulme ; père de quatre enfants",
-      "bornPlaceFr": "Carlisle, Angleterre"
+      "bornPlaceFr": "Carlisle, Angleterre",
+      "education": "Educated in the Middle East and the United Kingdom",
+      "educationFr": "Études au Moyen-Orient et au Royaume-Uni"
     },
     {
       "id": "causse",
@@ -212,10 +215,12 @@
       "called": "2025-11-06",
       "bornDate": "1963-05-20",
       "bornPlace": "Bordeaux, France",
-      "before": "Business executive in France; General Authority Seventy from 2008; Presiding Bishop of the Church",
-      "beforeFr": "Chef d’entreprise en France ; soixante-dix Autorité générale à partir de 2008 ; évêque président de l’Église",
+      "before": "Strategy consultant and food industry executive (managing director of Pomona, France); General Authority Seventy from 2008; Presiding Bishop from 2015",
+      "beforeFr": "Consultant en stratégie et cadre dans l’industrie agroalimentaire (directeur général de Pomona, France) ; soixante-dix Autorité générale à partir de 2008 ; évêque président à partir de 2015",
       "family": "Married to Valérie Babin; father of five children",
-      "familyFr": "Marié à Valérie Babin ; père de cinq enfants"
+      "familyFr": "Marié à Valérie Babin ; père de cinq enfants",
+      "education": "ESSEC (master’s degree in business, 1987)",
+      "educationFr": "ESSEC (maîtrise en commerce, 1987)"
     },
     {
       "id": "gilbert",
@@ -284,10 +289,12 @@
       "summaryFr": "A été président de la mission Bénin Cotonou avant son appel comme soixante-dix Autorité générale.",
       "url": "https://www.churchofjesuschrist.org/learn/d-martin-goury",
       "bornDate": "1964-01-30",
-      "before": "Engineering and project management professional; president of the Benin Cotonou Mission (2017–2020); Area Seventy in Côte d’Ivoire",
-      "beforeFr": "Professionnel de l’ingénierie et de la gestion de projets ; président de la mission Bénin Cotonou (2017–2020) ; soixante-dix d’interrégion en Côte d’Ivoire",
+      "before": "Primary school teacher, design engineer and senior project manager (Cameron, Schlumberger); bishop and president of the Benin Cotonou Mission",
+      "beforeFr": "Instituteur, ingénieur d’études et chef de projet senior (Cameron, Schlumberger) ; évêque et président de la mission Bénin Cotonou",
       "family": "Married to Ruth Simone Kennington; father of four children",
-      "familyFr": "Marié à Ruth Simone Kennington ; père de quatre enfants"
+      "familyFr": "Marié à Ruth Simone Kennington ; père de quatre enfants",
+      "education": "CAFOP de Man (teaching, 1988); London South Bank University (mechanical engineering, 1997)",
+      "educationFr": "CAFOP de Man (enseignement, 1988) ; London South Bank University (génie mécanique, 1997)"
     },
     {
       "id": "chigbundu",
@@ -304,7 +311,9 @@
       "before": "Audit manager, then country general manager for C&I Leasing (2002–2013); president of the Nigeria Enugu Mission",
       "beforeFr": "Responsable d’audit, puis directeur général national de C&I Leasing (2002–2013) ; président de la mission Nigéria Enugu",
       "family": "Married to Felicia Mgbeodi Ugbor; father of five children",
-      "familyFr": "Marié à Felicia Mgbeodi Ugbor ; père de cinq enfants"
+      "familyFr": "Marié à Felicia Mgbeodi Ugbor ; père de cinq enfants",
+      "education": "Higher national diploma in accounting and finance; master’s degree in marketing; postgraduate degree in international relations",
+      "educationFr": "Higher national diploma en comptabilité et finance ; maîtrise en marketing ; diplôme de troisième cycle en relations internationales"
     }
   ],
   "seventy": [
@@ -349,7 +358,9 @@
       "education": "Brigham Young University (bachelor’s degree in accounting, 1983)",
       "educationFr": "Université Brigham Young (licence en comptabilité, 1983)",
       "family": "Married to Rosalie Nelson; father of five children",
-      "familyFr": "Marié à Rosalie Nelson ; père de cinq enfants"
+      "familyFr": "Marié à Rosalie Nelson ; père de cinq enfants",
+      "before": "Business executive; bishop, stake president and mission president",
+      "beforeFr": "Cadre d’entreprise ; évêque, président de pieu et président de mission"
     },
     {
       "id": "valenzuela",
