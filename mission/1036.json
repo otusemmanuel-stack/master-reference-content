@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1035,
+  1020,
+  1038
+ ],
+ "en": {
+  "ask": [
+   "What do you think is different about marriage and living together?",
+   "What commitment do you hope for in a relationship?",
+   "How could your life be blessed by marriage?"
+  ],
+  "why": [
+   "Genesis teaches that husband and wife become one flesh.",
+   "Jesus Christ taught that what God has joined, no one should separate.",
+   "Paul says marriage is honourable in all."
+  ],
+  "follow": "Next visit, ask what they felt about marriage. Then teach about the plan of happiness."
+ },
+ "fr": {
+  "ask": [
+   "Qu'est-ce qui diffère entre le mariage et la vie commune, selon vous ?",
+   "Quel engagement espérez-vous dans une relation ?",
+   "Comment le mariage pourrait-il bénir votre vie ?"
+  ],
+  "why": [
+   "La Genèse enseigne que mari et femme deviennent une seule chair.",
+   "Jésus-Christ a enseigné que ce que Dieu a uni, l'homme ne doit pas le séparer.",
+   "Paul dit que le mariage est honorable à tous égards."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti à propos du mariage. Enseignez ensuite le plan du bonheur."
+ }
+}

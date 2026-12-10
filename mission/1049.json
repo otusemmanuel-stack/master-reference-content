@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1041,
+  1042,
+  1007
+ ],
+ "en": {
+  "ask": [
+   "What makes you angry?",
+   "What do you do when you feel anger rising?",
+   "What helps you stay calm?"
+  ],
+  "why": [
+   "Jesus Christ taught that anger toward another puts us in danger of judgment.",
+   "Proverbs says that he who rules his spirit is better than he who takes a city.",
+   "James says the wrath of man does not work the righteousness of God."
+  ],
+  "follow": "Next visit, ask what they did when they felt angry. Then teach about forgiveness."
+ },
+ "fr": {
+  "ask": [
+   "Qu'est-ce qui vous met en colère ?",
+   "Que faites-vous quand vous sentez la colère monter ?",
+   "Qu'est-ce qui vous aide à rester calme ?"
+  ],
+  "why": [
+   "Jésus-Christ a enseigné que se mettre en colère contre autrui nous expose au jugement.",
+   "Les Proverbes disent que celui qui est maître de lui vaut mieux que celui qui prend des villes.",
+   "Jacques dit que la colère de l'homme n'accomplit pas la justice de Dieu."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont fait quand ils ont ressenti de la colère. Enseignez ensuite le pardon."
+ }
+}

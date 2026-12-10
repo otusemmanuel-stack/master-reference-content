@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1036,
+  1020,
+  1039
+ ],
+ "en": {
+  "ask": [
+   "What have you been taught about intimacy?",
+   "What do you think makes it sacred?",
+   "How could waiting bring peace?"
+  ],
+  "why": [
+   "Paul says marriage is honourable and the marriage bed is undefiled.",
+   "Genesis teaches that husband and wife become one flesh.",
+   "Jacob says the Lord delights in chastity."
+  ],
+  "follow": "Next visit, ask what they felt about chastity. Then teach about marriage."
+ },
+ "fr": {
+  "ask": [
+   "Qu'avez-vous appris sur l'intimité ?",
+   "Qu'est-ce qui la rend sacrée, selon vous ?",
+   "Comment attendre pourrait-il apporter la paix ?"
+  ],
+  "why": [
+   "Paul dit que le mariage est honorable et que le lit conjugal est sans souillure.",
+   "La Genèse enseigne que mari et femme deviennent une seule chair.",
+   "Jacob dit que le Seigneur se plaît dans la chasteté."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti à propos de la chasteté. Enseignez ensuite le mariage."
+ }
+}

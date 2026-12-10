@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1001,
+  1007,
+  1012
+ ],
+ "en": {
+  "ask": [
+   "What does the word faith mean to you?",
+   "Is believing the same as acting? Why or why not?",
+   "When have you acted on a hope you could not yet see?"
+  ],
+  "why": [
+   "James says even the devils believe and tremble, so belief alone is not enough.",
+   "Paul describes faith as the substance of things hoped for.",
+   "Alma teaches that faith is hope in things not seen that are true."
+  ],
+  "follow": "Next visit, ask what they did to exercise faith this week. Then teach about repentance."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie le mot foi pour vous ?",
+   "Croire, est-ce la même chose qu'agir ? Pourquoi ?",
+   "Quand avez-vous agi selon une espérance que vous ne voyiez pas encore ?"
+  ],
+  "why": [
+   "Jacques dit que même les démons croient et tremblent, donc croire ne suffit pas.",
+   "Paul décrit la foi comme une ferme assurance des choses qu'on espère.",
+   "Alma enseigne que la foi est l'espérance en des choses qu'on ne voit pas et qui sont vraies."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont fait cette semaine pour exercer leur foi. Enseignez ensuite le repentir."
+ }
+}

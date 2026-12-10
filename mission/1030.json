@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1028,
+  1031,
+  1032
+ ],
+ "en": {
+  "ask": [
+   "What does Babylon mean to you?",
+   "Where do you feel peace in your life?",
+   "What does a community of one heart and one mind look like?"
+  ],
+  "why": [
+   "John hears a voice from heaven telling people to come out of Babylon.",
+   "Enoch's people were called Zion because they were of one heart and one mind.",
+   "The Lord says to go out from Babylon."
+  ],
+  "follow": "Next visit, ask what they could leave behind. Then teach about the Millennium."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie Babylone pour vous ?",
+   "Où ressentez-vous de la paix dans votre vie ?",
+   "À quoi ressemble une communauté d'un seul cœur et d'une seule âme ?"
+  ],
+  "why": [
+   "Jean entend une voix du ciel dire aux gens de sortir de Babylone.",
+   "Le peuple d'Hénoc a été appelé Sion parce qu'il était d'un seul cœur et d'une seule volonté.",
+   "Le Seigneur dit de sortir de Babylone."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils pourraient laisser derrière eux. Enseignez ensuite le millénium."
+ }
+}

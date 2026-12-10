@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  47,
+  1026,
+  1015
+ ],
+ "en": {
+  "ask": [
+   "What do you believe happens after death?",
+   "What does the resurrection mean to you?",
+   "How would it feel to know you will see loved ones again?"
+  ],
+  "why": [
+   "Paul says that in Christ all will be made alive.",
+   "Alma teaches that all will be restored to a perfect frame.",
+   "Jesus Christ invited His disciples to handle and see that He has flesh and bones."
+  ],
+  "follow": "Next visit, ask what comfort they found. Then teach about the plan of happiness."
+ },
+ "fr": {
+  "ask": [
+   "Que croyez-vous qu'il se passe après la mort ?",
+   "Que signifie la résurrection pour vous ?",
+   "Que ressentiriez-vous en sachant que vous reverrez vos proches ?"
+  ],
+  "why": [
+   "Paul dit qu'en Christ tous revivront.",
+   "Alma enseigne que tous seront rétablis dans une forme parfaite.",
+   "Jésus-Christ a invité Ses disciples à toucher et à voir qu'Il a de la chair et des os."
+  ],
+  "follow": "À la prochaine visite, demandez quel réconfort ils ont trouvé. Enseignez ensuite le plan du bonheur."
+ }
+}

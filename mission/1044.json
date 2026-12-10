@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1022,
+  1043,
+  1020
+ ],
+ "en": {
+  "ask": [
+   "What do you hope for your home?",
+   "What can you do each day to bring Christ into it?",
+   "Who helps you?"
+  ],
+  "why": [
+   "Isaiah promises that all your children will be taught by the Lord, and great will be their peace.",
+   "Nephi says we talk of Christ and rejoice in Christ.",
+   "James says pure religion is to visit the fatherless and widows."
+  ],
+  "follow": "Next visit, ask what they tried at home. Then teach about family prayer."
+ },
+ "fr": {
+  "ask": [
+   "Qu'espérez-vous pour votre foyer ?",
+   "Que pouvez-vous faire chaque jour pour y apporter le Christ ?",
+   "Qui vous aide ?"
+  ],
+  "why": [
+   "Ésaïe promet que tous vos enfants seront instruits par le Seigneur et que leur paix sera grande.",
+   "Néphi dit que nous parlons du Christ et nous nous réjouissons dans le Christ.",
+   "Jacques dit que la religion pure consiste à visiter les orphelins et les veuves."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont essayé chez eux. Enseignez ensuite la prière en famille."
+ }
+}

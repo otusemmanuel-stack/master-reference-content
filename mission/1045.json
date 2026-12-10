@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1042,
+  1047,
+  1046
+ ],
+ "en": {
+  "ask": [
+   "Do you feel safe at home?",
+   "What would help you feel safe?",
+   "Who can you speak with about this?"
+  ],
+  "why": [
+   "Proverbs says a prudent person sees danger and hides.",
+   "The Lord says the powers of heaven are used only in righteousness, never by control or compulsion.",
+   "The Lord asks us to forgive, but forgiveness does not mean staying in danger."
+  ],
+  "follow": "Next visit, ask whether they are safe. Help them find local help and encourage them to speak with their bishop or branch president."
+ },
+ "fr": {
+  "ask": [
+   "Vous sentez-vous en sécurité chez vous ?",
+   "Qu'est-ce qui vous aiderait à vous sentir en sécurité ?",
+   "À qui pouvez-vous en parler ?"
+  ],
+  "why": [
+   "Les Proverbes disent que l'homme prudent voit le danger et se met à l'abri.",
+   "Le Seigneur dit que les pouvoirs des cieux ne s'exercent que selon la justice, jamais par la contrainte.",
+   "Le Seigneur nous demande de pardonner, mais pardonner ne signifie pas rester en danger."
+  ],
+  "follow": "À la prochaine visite, demandez s'ils sont en sécurité. Aidez-les à trouver de l'aide locale et encouragez-les à parler avec leur évêque ou leur président de branche."
+ }
+}

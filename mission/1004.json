@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1048,
+  1015,
+  1007
+ ],
+ "en": {
+  "ask": [
+   "Why do you think we are here on earth?",
+   "What do you think makes life meaningful?",
+   "What do you hope life will prepare you for?"
+  ],
+  "why": [
+   "The Lord said we are placed here to be proved, to see if we will do all that He commands.",
+   "Lehi taught that people exist so that they might have joy.",
+   "Amulek taught that this life is the time to prepare to meet God."
+  ],
+  "follow": "Next visit, ask what stood out about the purpose of life. Then teach about the plan of happiness."
+ },
+ "fr": {
+  "ask": [
+   "Pourquoi pensez-vous que nous sommes sur terre ?",
+   "Qu'est-ce qui, selon vous, donne un sens à la vie ?",
+   "À quoi espérez-vous que la vie vous prépare ?"
+  ],
+  "why": [
+   "Le Seigneur a dit que nous sommes placés ici pour être mis à l'épreuve, afin de voir si nous ferons tout ce qu'Il commande.",
+   "Léhi a enseigné que les hommes existent pour avoir de la joie.",
+   "Amulek a enseigné que cette vie est le temps de se préparer à rencontrer Dieu."
+  ],
+  "follow": "À la prochaine visite, demandez ce qui les a marqués sur le but de la vie. Enseignez ensuite le plan du bonheur."
+ }
+}

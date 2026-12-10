@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1008,
+  1009,
+  1013
+ ],
+ "en": {
+  "ask": [
+   "What does repentance mean to you?",
+   "How do you feel when you want to make something right?",
+   "What small step could you take this week?"
+  ],
+  "why": [
+   "Paul says godly sorrow leads to repentance.",
+   "The Lord says that those who repent will confess and forsake their sins.",
+   "John says that if we confess our sins, He forgives us."
+  ],
+  "follow": "Next visit, ask how it felt to take that first step. Then teach about baptism."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie le repentir pour vous ?",
+   "Que ressentez-vous quand vous voulez réparer quelque chose ?",
+   "Quel petit pas pourriez-vous faire cette semaine ?"
+  ],
+  "why": [
+   "Paul dit que la tristesse selon Dieu produit la repentance.",
+   "Le Seigneur dit que celui qui se repent confessera et délaissera ses péchés.",
+   "Jean dit que si nous confessons nos péchés, Il nous pardonne."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti en faisant ce premier pas. Enseignez ensuite le baptême."
+ }
+}

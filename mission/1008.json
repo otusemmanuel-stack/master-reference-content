@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1007,
+  1009,
+  1004
+ ],
+ "en": {
+  "ask": [
+   "What happens when we wait to fix something that matters?",
+   "What stops people from changing sooner?",
+   "What would you like to start doing today?"
+  ],
+  "why": [
+   "Amulek urged people not to put off the day of repentance.",
+   "Paul teaches that today is the time to hear the voice of the Lord.",
+   "Jesus Christ taught that heaven rejoices over one sinner who repents."
+  ],
+  "follow": "Next visit, ask what they began to change. Then teach about baptism."
+ },
+ "fr": {
+  "ask": [
+   "Que se passe-t-il quand nous attendons pour réparer quelque chose d'important ?",
+   "Qu'est-ce qui empêche les gens de changer plus tôt ?",
+   "Que voudriez-vous commencer à faire aujourd'hui ?"
+  ],
+  "why": [
+   "Amulek a exhorté à ne pas remettre à plus tard le jour du repentir.",
+   "Paul enseigne qu'aujourd'hui est le moment d'entendre la voix du Seigneur.",
+   "Jésus-Christ a enseigné que le ciel se réjouit pour un seul pécheur qui se repent."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont commencé à changer. Enseignez ensuite le baptême."
+ }
+}

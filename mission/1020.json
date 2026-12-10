@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  998,
+  1021,
+  1048
+ ],
+ "en": {
+  "ask": [
+   "What does family mean to you?",
+   "What do you hope for your family in the future?",
+   "What do you think makes a marriage last?"
+  ],
+  "why": [
+   "Genesis says a man shall leave his father and mother and cleave to his wife.",
+   "Jesus Christ said that what God has joined together no one should separate.",
+   "The Lord says that marriage is ordained of God."
+  ],
+  "follow": "Next visit, ask what they hope for their family. Then teach about the plan of happiness."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie la famille pour vous ?",
+   "Qu'espérez-vous pour votre famille dans l'avenir ?",
+   "Qu'est-ce qui, selon vous, fait durer un mariage ?"
+  ],
+  "why": [
+   "La Genèse dit que l'homme quittera son père et sa mère et s'attachera à sa femme.",
+   "Jésus-Christ a dit que ce que Dieu a uni, l'homme ne doit pas le séparer.",
+   "Le Seigneur dit que le mariage est ordonné de Dieu."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils espèrent pour leur famille. Enseignez ensuite le plan du bonheur."
+ }
+}

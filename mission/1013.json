@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1009,
+  1014,
+  1007
+ ],
+ "en": {
+  "ask": [
+   "What do you think being born again means?",
+   "Have you ever felt a deep change in your heart?",
+   "What would you like to change?"
+  ],
+  "why": [
+   "Jesus Christ told Nicodemus that a person must be born of water and of the Spirit.",
+   "King Benjamin's people said they had no more disposition to do evil.",
+   "Alma taught that all people must be born again."
+  ],
+  "follow": "Next visit, ask how they felt about a change of heart. Then teach about baptism and the Holy Ghost."
+ },
+ "fr": {
+  "ask": [
+   "Que pensez-vous que signifie naître de nouveau ?",
+   "Avez-vous déjà ressenti un profond changement dans votre cœur ?",
+   "Que voudriez-vous changer ?"
+  ],
+  "why": [
+   "Jésus-Christ a dit à Nicodème qu'il faut naître de l'eau et de l'Esprit.",
+   "Le peuple du roi Benjamin a dit n'avoir plus aucune disposition à faire le mal.",
+   "Alma a enseigné que tous les hommes doivent naître de nouveau."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti à propos d'un changement de cœur. Enseignez ensuite le baptême et le Saint-Esprit."
+ }
+}

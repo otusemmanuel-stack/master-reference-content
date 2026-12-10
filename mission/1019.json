@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  73,
+  1018,
+  1020
+ ],
+ "en": {
+  "ask": [
+   "What does Sunday look like in your home?",
+   "What would make it a day of joy?",
+   "How would it help your family to rest and worship?"
+  ],
+  "why": [
+   "God commanded Israel to remember the Sabbath day and keep it holy.",
+   "Jesus Christ taught that the Sabbath was made for man.",
+   "The Lord says we go to the house of prayer to offer our sacraments on the Sabbath day."
+  ],
+  "follow": "Next visit, ask what they changed about their Sunday. Then teach about family."
+ },
+ "fr": {
+  "ask": [
+   "À quoi ressemble le dimanche chez vous ?",
+   "Qu'est-ce qui en ferait un jour de joie ?",
+   "Comment le repos et l'adoration aideraient-ils votre famille ?"
+  ],
+  "why": [
+   "Dieu a commandé à Israël de se souvenir du jour du sabbat pour le sanctifier.",
+   "Jésus-Christ a enseigné que le sabbat a été fait pour l'homme.",
+   "Le Seigneur dit que nous allons à la maison de prière offrir nos sacrements le jour du sabbat."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont changé dans leur dimanche. Enseignez ensuite la famille."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1038,
+  1035,
+  1036
+ ],
+ "en": {
+  "ask": [
+   "What age do you think is right to start dating?",
+   "What do you hope to learn before dating?",
+   "What helps you make wise choices?"
+  ],
+  "why": [
+   "Ecclesiastes teaches that there is a time for every purpose.",
+   "Paul says he put away childish things when he became a man.",
+   "Paul urges us to flee immorality."
+  ],
+  "follow": "Next visit, ask what they decided about dating. Then teach about marriage."
+ },
+ "fr": {
+  "ask": [
+   "À quel âge pensez-vous qu'il est juste de commencer à fréquenter quelqu'un ?",
+   "Qu'espérez-vous apprendre avant de fréquenter quelqu'un ?",
+   "Qu'est-ce qui vous aide à faire des choix sages ?"
+  ],
+  "why": [
+   "L'Ecclésiaste enseigne qu'il y a un temps pour chaque chose.",
+   "Paul dit qu'il a rejeté ce qui était de l'enfant quand il est devenu homme.",
+   "Paul nous exhorte à fuir l'impudicité."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont décidé au sujet des fréquentations. Enseignez ensuite le mariage."
+ }
+}

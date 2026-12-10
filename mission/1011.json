@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1003,
+  1013,
+  1012
+ ],
+ "en": {
+  "ask": [
+   "What gifts have you noticed in people around you?",
+   "Which gift would help your family most?",
+   "How do you think gifts are meant to be used?"
+  ],
+  "why": [
+   "Paul says gifts differ, but they come from the same Spirit.",
+   "Moroni lists many gifts, including faith, wisdom, knowledge and healing.",
+   "The Lord says every person is given at least one gift to benefit all."
+  ],
+  "follow": "Next visit, ask which gift they noticed in themselves. Then teach about service."
+ },
+ "fr": {
+  "ask": [
+   "Quels dons avez-vous remarqués chez les personnes autour de vous ?",
+   "Quel don aiderait le plus votre famille ?",
+   "Comment pensez-vous que les dons doivent être utilisés ?"
+  ],
+  "why": [
+   "Paul dit que les dons sont différents, mais qu'ils viennent du même Esprit.",
+   "Moroni énumère de nombreux dons, dont la foi, la sagesse, la connaissance et la guérison.",
+   "Le Seigneur dit que chaque personne reçoit au moins un don pour le bien de tous."
+  ],
+  "follow": "À la prochaine visite, demandez quel don ils ont remarqué en eux. Enseignez ensuite le service."
+ }
+}

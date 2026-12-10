@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  199,
+  157,
+  1015
+ ],
+ "en": {
+  "ask": [
+   "Who is Jesus Christ to you?",
+   "Which role of Jesus Christ means the most to you right now?",
+   "What would change if you trusted Him more?"
+  ],
+  "why": [
+   "Peter taught that there is no other name by which we can be saved.",
+   "John says that all things were made by Jesus Christ.",
+   "Paul wrote that there is one Mediator between God and men."
+  ],
+  "follow": "Next visit, ask which role of Jesus Christ stood out to them. Then teach about His Atonement."
+ },
+ "fr": {
+  "ask": [
+   "Qui est Jésus-Christ pour vous ?",
+   "Quel rôle de Jésus-Christ compte le plus pour vous en ce moment ?",
+   "Qu'est-ce qui changerait si vous Lui faisiez davantage confiance ?"
+  ],
+  "why": [
+   "Pierre a enseigné qu'il n'y a pas d'autre nom par lequel nous puissions être sauvés.",
+   "Jean dit que toutes choses ont été faites par Jésus-Christ.",
+   "Paul a écrit qu'il y a un seul médiateur entre Dieu et les hommes."
+  ],
+  "follow": "À la prochaine visite, demandez quel rôle de Jésus-Christ les a marqués. Enseignez ensuite Son expiation."
+ }
+}

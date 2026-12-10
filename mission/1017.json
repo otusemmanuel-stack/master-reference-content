@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1018,
+  1019,
+  1009
+ ],
+ "en": {
+  "ask": [
+   "What does the sacrament remind you of?",
+   "What do you think matters most when we take it?",
+   "Why might God care more about our hearts than the elements?"
+  ],
+  "why": [
+   "The Lord told the Prophet that what we eat or drink for the sacrament is not what matters most.",
+   "Jesus Christ told the Nephites to do this in remembrance of His body.",
+   "The sacrament prayer on the cup asks that we remember His blood shed for us."
+  ],
+  "follow": "Next visit, ask what they thought about during the sacrament. Then teach about the Sabbath."
+ },
+ "fr": {
+  "ask": [
+   "À quoi la Sainte-Cène vous fait-elle penser ?",
+   "Qu'est-ce qui compte le plus quand nous la prenons ?",
+   "Pourquoi Dieu se soucierait-il davantage de notre cœur que des éléments ?"
+  ],
+  "why": [
+   "Le Seigneur a dit au prophète que ce que nous mangeons ou buvons pour la Sainte-Cène n'est pas le plus important.",
+   "Jésus-Christ a dit aux Néphites de le faire en souvenir de Son corps.",
+   "La prière sur la coupe demande que nous nous souvenions de Son sang versé pour nous."
+  ],
+  "follow": "À la prochaine visite, demandez à quoi ils ont pensé pendant la Sainte-Cène. Enseignez ensuite le jour du sabbat."
+ }
+}

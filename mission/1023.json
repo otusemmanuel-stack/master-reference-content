@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1022,
+  1024,
+  1020
+ ],
+ "en": {
+  "ask": [
+   "How did your parents help you?",
+   "What does honouring parents look like when you are grown?",
+   "What can you say to a parent this week?"
+  ],
+  "why": [
+   "God gave the commandment to honour father and mother, with a promise.",
+   "Paul repeated this commandment to children and said it is right.",
+   "Luke records that Jesus Christ was subject to His parents."
+  ],
+  "follow": "Next visit, ask how they honoured their parents. Then teach about seeking ancestors."
+ },
+ "fr": {
+  "ask": [
+   "Comment vos parents vous ont-ils aidé ?",
+   "À quoi ressemble l'honneur rendu aux parents quand on est adulte ?",
+   "Que pouvez-vous dire à un parent cette semaine ?"
+  ],
+  "why": [
+   "Dieu a donné le commandement d'honorer son père et sa mère, avec une promesse.",
+   "Paul a répété ce commandement aux enfants et a dit qu'il est juste.",
+   "Luc rapporte que Jésus-Christ leur était soumis."
+  ],
+  "follow": "À la prochaine visite, demandez comment ils ont honoré leurs parents. Enseignez ensuite la recherche des ancêtres."
+ }
+}

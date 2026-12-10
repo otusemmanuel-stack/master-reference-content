@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1042,
+  1046,
+  1020
+ ],
+ "en": {
+  "ask": [
+   "What troubles you most about this situation?",
+   "Where do you find comfort?",
+   "What do you think the Lord wants for you?"
+  ],
+  "why": [
+   "Jesus Christ said Moses allowed divorce because of the hardness of hearts.",
+   "Jesus Christ taught about the seriousness of marriage in the Sermon on the Mount.",
+   "Jesus Christ invites all who labour to come to Him for rest."
+  ],
+  "follow": "Next visit, ask whether they found peace. Then teach about forgiveness."
+ },
+ "fr": {
+  "ask": [
+   "Qu'est-ce qui vous pèse le plus dans cette situation ?",
+   "Où trouvez-vous du réconfort ?",
+   "Que pensez-vous que le Seigneur veut pour vous ?"
+  ],
+  "why": [
+   "Jésus-Christ a dit que Moïse avait permis le divorce à cause de la dureté des cœurs.",
+   "Jésus-Christ a enseigné la gravité du mariage dans le Sermon sur la montagne.",
+   "Jésus-Christ invite tous ceux qui sont fatigués à venir à Lui pour le repos."
+  ],
+  "follow": "À la prochaine visite, demandez s'ils ont trouvé la paix. Enseignez ensuite le pardon."
+ }
+}

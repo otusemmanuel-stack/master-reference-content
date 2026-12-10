@@ -1,6 +1,10 @@
 {
  "v": 2,
- "related": [],
+ "related": [
+  0,
+  999,
+  249
+ ],
  "en": {
   "ask": [
    "What do you think it means to ask God a question and expect an answer?",

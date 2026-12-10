@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1034,
+  1039,
+  1035
+ ],
+ "en": {
+  "ask": [
+   "What do you watch or listen to most?",
+   "How do you feel after you watch it?",
+   "What would you choose if you could choose again?"
+  ],
+  "why": [
+   "Proverbs teaches that as a person thinks in his heart, so is he.",
+   "Paul says to think about what is pure, lovely and of good report.",
+   "The Lord says to let virtue garnish our thoughts."
+  ],
+  "follow": "Next visit, ask what they chose to change. Then teach about prayer."
+ },
+ "fr": {
+  "ask": [
+   "Que regardez-vous ou écoutez-vous le plus ?",
+   "Que ressentez-vous après l'avoir regardé ?",
+   "Que choisiriez-vous si vous pouviez choisir de nouveau ?"
+  ],
+  "why": [
+   "Les Proverbes enseignent que tel qu'un homme pense en son cœur, tel il est.",
+   "Paul dit de penser à ce qui est pur, aimable et digne de louange.",
+   "Le Seigneur dit de laisser la vertu orner nos pensées."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont choisi de changer. Enseignez ensuite la prière."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1009,
+  1013,
+  1011
+ ],
+ "en": {
+  "ask": [
+   "What have you heard about when baptism began?",
+   "What do you think baptism teaches that is true in every age?",
+   "Why would God give the same ordinance to all His children?"
+  ],
+  "why": [
+   "God taught Adam that all must be born of water and of the Spirit.",
+   "Alma baptized people at the waters of Mormon.",
+   "Peter urged people to repent and be baptized."
+  ],
+  "follow": "Next visit, ask what stood out about baptism in every age. Then teach about the gift of the Holy Ghost."
+ },
+ "fr": {
+  "ask": [
+   "Qu'avez-vous entendu sur le début du baptême ?",
+   "Qu'est-ce que le baptême enseigne de vrai à toutes les époques ?",
+   "Pourquoi Dieu donnerait-il la même ordonnance à tous Ses enfants ?"
+  ],
+  "why": [
+   "Dieu a enseigné à Adam que tous doivent naître de l'eau et de l'Esprit.",
+   "Alma a baptisé aux eaux de Mormon.",
+   "Pierre a exhorté à se repentir et à être baptisé."
+  ],
+  "follow": "À la prochaine visite, demandez ce qui les a marqués sur le baptême à toutes les époques. Enseignez ensuite le don du Saint-Esprit."
+ }
+}

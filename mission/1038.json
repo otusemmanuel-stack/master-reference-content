@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1039,
+  1020,
+  1041
+ ],
+ "en": {
+  "ask": [
+   "What do you look for in a spouse?",
+   "How can you know what God wants for you?",
+   "What kind of person do you want to become?"
+  ],
+  "why": [
+   "God said it was not good for the man to be alone.",
+   "The Lord says to study it out in your mind and ask if it is right.",
+   "Alma says to counsel with the Lord in all your doings."
+  ],
+  "follow": "Next visit, ask how they prayed about this choice. Then teach about marriage."
+ },
+ "fr": {
+  "ask": [
+   "Que cherchez-vous chez un conjoint ?",
+   "Comment savoir ce que Dieu veut pour vous ?",
+   "Quel genre de personne voulez-vous devenir ?"
+  ],
+  "why": [
+   "Dieu a dit qu'il n'était pas bon que l'homme soit seul.",
+   "Le Seigneur dit d'y réfléchir et de demander si c'est juste.",
+   "Alma dit de prendre conseil du Seigneur dans tout ce que nous faisons."
+  ],
+  "follow": "À la prochaine visite, demandez comment ils ont prié au sujet de ce choix. Enseignez ensuite le mariage."
+ }
+}

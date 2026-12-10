@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1010,
+  1013,
+  1011
+ ],
+ "en": {
+  "ask": [
+   "What do you know about how baptism is done?",
+   "Why do you think Jesus Christ was baptized?",
+   "What would it mean for you to follow His example?"
+  ],
+  "why": [
+   "Matthew records that Jesus Christ came up straight out of the water.",
+   "Luke records that Philip and the Ethiopian went down into the water.",
+   "Paul compares baptism to being buried and raised to new life with Christ."
+  ],
+  "follow": "Next visit, ask what they thought about baptism by immersion. Then teach about the gift of the Holy Ghost."
+ },
+ "fr": {
+  "ask": [
+   "Que savez-vous de la façon dont on baptise ?",
+   "Pourquoi pensez-vous que Jésus-Christ a été baptisé ?",
+   "Que signifierait pour vous de suivre Son exemple ?"
+  ],
+  "why": [
+   "Matthieu rapporte que Jésus-Christ sortit aussitôt de l'eau.",
+   "Luc rapporte que Philippe et l'Éthiopien descendirent dans l'eau.",
+   "Paul compare le baptême à l'ensevelissement et à la résurrection à une vie nouvelle avec le Christ."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils pensent du baptême par immersion. Enseignez ensuite le don du Saint-Esprit."
+ }
+}

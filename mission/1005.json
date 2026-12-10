@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1004,
+  1048,
+  1003
+ ],
+ "en": {
+  "ask": [
+   "What have you learned about how the earth was made?",
+   "What does it mean to you that God organized and did not simply appear to make it?",
+   "Why might it matter that matter is eternal?"
+  ],
+  "why": [
+   "Genesis describes the earth as without form before God shaped it.",
+   "Abraham saw that the Lord and others took materials and made an earth.",
+   "The Lord teaches that the elements are eternal."
+  ],
+  "follow": "Next visit, ask what they thought about creation as an organizing work. Then teach about the plan of happiness."
+ },
+ "fr": {
+  "ask": [
+   "Qu'avez-vous appris sur la façon dont la terre a été faite ?",
+   "Que signifie pour vous le fait que Dieu l'ait organisée ?",
+   "Pourquoi est-il important que la matière soit éternelle ?"
+  ],
+  "why": [
+   "La Genèse décrit la terre comme informe avant que Dieu ne la façonne.",
+   "Abraham a vu que le Seigneur et d'autres ont pris des matériaux pour faire une terre.",
+   "Le Seigneur enseigne que les éléments sont éternels."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils pensent de la création comme œuvre d'organisation. Enseignez ensuite le plan du bonheur."
+ }
+}

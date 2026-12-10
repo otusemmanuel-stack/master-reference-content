@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1020,
+  1041,
+  1042
+ ],
+ "en": {
+  "ask": [
+   "What do you think makes a good husband or wife?",
+   "How do you show love in your home?",
+   "What could you do this week to serve your spouse?"
+  ],
+  "why": [
+   "Paul says to submit to one another in the fear of God and for husbands to love their wives.",
+   "Paul tells husbands to love their wives and not be bitter.",
+   "Peter says husbands should honour their wives."
+  ],
+  "follow": "Next visit, ask what they did to serve their spouse. Then teach about forgiveness."
+ },
+ "fr": {
+  "ask": [
+   "Qu'est-ce qui fait un bon mari ou une bonne épouse, selon vous ?",
+   "Comment montrez-vous de l'amour chez vous ?",
+   "Que pourriez-vous faire cette semaine pour servir votre conjoint ?"
+  ],
+  "why": [
+   "Paul dit de se soumettre les uns aux autres dans la crainte de Dieu et aux maris d'aimer leurs femmes.",
+   "Paul dit aux maris d'aimer leurs femmes et de ne pas être amers envers elles.",
+   "Pierre dit que les maris doivent honorer leurs femmes."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont fait pour servir leur conjoint. Enseignez ensuite le pardon."
+ }
+}

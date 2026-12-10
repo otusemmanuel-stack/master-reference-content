@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1042,
+  1007,
+  1047
+ ],
+ "en": {
+  "ask": [
+   "What does trust mean to you?",
+   "How can trust be rebuilt?",
+   "What would healing look like?"
+  ],
+  "why": [
+   "God commands that we not commit adultery.",
+   "The Lord says that whoever repents will confess and forsake their sins.",
+   "The Lord says we must forgive all."
+  ],
+  "follow": "Next visit, ask how they are healing. Then teach about repentance and the Atonement."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie la confiance pour vous ?",
+   "Comment la confiance peut-elle être rétablie ?",
+   "À quoi ressemblerait la guérison ?"
+  ],
+  "why": [
+   "Dieu commande de ne pas commettre d'adultère.",
+   "Le Seigneur dit que celui qui se repent confessera et délaissera ses péchés.",
+   "Le Seigneur dit que nous devons pardonner à tous."
+  ],
+  "follow": "À la prochaine visite, demandez comment ils se rétablissent. Enseignez ensuite le repentir et l'expiation."
+ }
+}

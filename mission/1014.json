@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1013,
+  1015,
+  1007
+ ],
+ "en": {
+  "ask": [
+   "How do you feel when you know you are forgiven?",
+   "What do you think it means to become holy?",
+   "Why might forgiveness not be the end of the story?"
+  ],
+  "why": [
+   "Paul says that being justified by faith brings peace with God.",
+   "The Lord teaches that we are justified by the Spirit and sanctified through Jesus Christ.",
+   "Jesus Christ taught that we are sanctified by receiving the Holy Ghost."
+  ],
+  "follow": "Next visit, ask what difference they felt after prayer. Then teach about eternal life."
+ },
+ "fr": {
+  "ask": [
+   "Que ressentez-vous quand vous savez que vous êtes pardonné ?",
+   "Que pensez-vous que signifie devenir saint ?",
+   "Pourquoi le pardon ne serait-il pas la fin de l'histoire ?"
+  ],
+  "why": [
+   "Paul dit que la justification par la foi apporte la paix avec Dieu.",
+   "Le Seigneur enseigne que nous sommes justifiés par l'Esprit et sanctifiés par Jésus-Christ.",
+   "Jésus-Christ a enseigné que nous sommes sanctifiés en recevant le Saint-Esprit."
+  ],
+  "follow": "À la prochaine visite, demandez quelle différence ils ont ressentie après la prière. Enseignez ensuite la vie éternelle."
+ }
+}

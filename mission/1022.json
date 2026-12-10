@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1023,
+  1020,
+  1044
+ ],
+ "en": {
+  "ask": [
+   "How were you taught as a child?",
+   "What do you want your children to know most?",
+   "How can love and patience go together with firm teaching?"
+  ],
+  "why": [
+   "King Benjamin taught parents to teach their children to love and serve each other.",
+   "Moses told Israel to teach the words of God diligently to their children.",
+   "The Lord says parents must teach their children to understand faith, repentance and baptism."
+  ],
+  "follow": "Next visit, ask what they tried with their children. Then teach about family prayer."
+ },
+ "fr": {
+  "ask": [
+   "Comment avez-vous été éduqué enfant ?",
+   "Que voulez-vous que vos enfants sachent avant tout ?",
+   "Comment l'amour et la patience peuvent-ils aller avec un enseignement ferme ?"
+  ],
+  "why": [
+   "Le roi Benjamin a enseigné aux parents à apprendre à leurs enfants à s'aimer et à se servir les uns les autres.",
+   "Moïse a dit à Israël d'enseigner avec soin les paroles de Dieu à ses enfants.",
+   "Le Seigneur dit que les parents doivent enseigner à leurs enfants la foi, le repentir et le baptême."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont essayé avec leurs enfants. Enseignez ensuite la prière en famille."
+ }
+}

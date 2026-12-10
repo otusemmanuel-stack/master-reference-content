@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1019,
+  1006,
+  1004
+ ],
+ "en": {
+  "ask": [
+   "Why do you think parents set rules for children?",
+   "What do you think God hopes we will become?",
+   "How does keeping a commandment show love?"
+  ],
+  "why": [
+   "Moses told Israel to keep the commandments for their own good.",
+   "Jesus Christ said that those who love Him keep His commandments.",
+   "The Lord says that every blessing comes by obedience to the law it is based on."
+  ],
+  "follow": "Next visit, ask which commandment they tried to live this week. Then teach about the Sabbath."
+ },
+ "fr": {
+  "ask": [
+   "Pourquoi, selon vous, les parents fixent-ils des règles à leurs enfants ?",
+   "Que pensez-vous que Dieu espère que nous devenions ?",
+   "Comment le fait de garder un commandement montre-t-il de l'amour ?"
+  ],
+  "why": [
+   "Moïse a dit à Israël de garder les commandements pour son propre bien.",
+   "Jésus-Christ a dit que ceux qui L'aiment gardent Ses commandements.",
+   "Le Seigneur dit que toute bénédiction vient de l'obéissance à la loi sur laquelle elle repose."
+  ],
+  "follow": "À la prochaine visite, demandez quel commandement ils ont essayé de vivre cette semaine. Enseignez ensuite le jour du sabbat."
+ }
+}

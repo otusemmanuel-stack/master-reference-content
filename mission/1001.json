@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  249,
+  131,
+  1006
+ ],
+ "en": {
+  "ask": [
+   "What does truth mean to you?",
+   "Where do you turn when you want to know what is true?",
+   "What would help you feel sure about an answer?"
+  ],
+  "why": [
+   "Jesus Christ said that knowing the truth makes us free.",
+   "The Lord defines truth as things as they are, as they were and as they are to come.",
+   "Moroni invites everyone to ask God with a sincere heart and real intent."
+  ],
+  "follow": "Next visit, ask what they felt as they prayed. Then teach about the Holy Ghost."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie la vérité pour vous ?",
+   "Vers qui ou quoi vous tournez-vous quand vous voulez savoir ce qui est vrai ?",
+   "Qu'est-ce qui vous aiderait à être sûr d'une réponse ?"
+  ],
+  "why": [
+   "Jésus-Christ a dit que connaître la vérité nous rend libres.",
+   "Le Seigneur définit la vérité comme la connaissance des choses telles qu'elles sont, telles qu'elles ont été et telles qu'elles seront.",
+   "Moroni invite chacun à demander à Dieu avec un cœur sincère et une intention réelle."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont ressenti en priant. Enseignez ensuite le Saint-Esprit."
+ }
+}

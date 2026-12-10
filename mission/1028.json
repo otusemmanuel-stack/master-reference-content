@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1029,
+  1030,
+  1031
+ ],
+ "en": {
+  "ask": [
+   "What have you seen or heard about the last days?",
+   "What fears do you have about the future?",
+   "What gives you hope?"
+  ],
+  "why": [
+   "Matthew records the disciples asking what signs will come before Christ returns.",
+   "Jesus Christ taught that there would be wars and rumours of wars.",
+   "Jesus Christ said the gospel will be preached in all the world."
+  ],
+  "follow": "Next visit, ask what comfort they found. Then teach about the Second Coming."
+ },
+ "fr": {
+  "ask": [
+   "Qu'avez-vous vu ou entendu sur les derniers jours ?",
+   "Quelles craintes avez-vous pour l'avenir ?",
+   "Qu'est-ce qui vous donne de l'espérance ?"
+  ],
+  "why": [
+   "Matthieu rapporte que les disciples ont demandé quels signes précéderaient le retour du Christ.",
+   "Jésus-Christ a enseigné qu'il y aurait des guerres et des bruits de guerres.",
+   "Jésus-Christ a dit que l'Évangile sera prêché dans le monde entier."
+  ],
+  "follow": "À la prochaine visite, demandez quel réconfort ils ont trouvé. Enseignez ensuite la seconde venue."
+ }
+}

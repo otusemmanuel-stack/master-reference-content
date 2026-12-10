@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1004,
+  1015,
+  1020
+ ],
+ "en": {
+  "ask": [
+   "Where do you think we came from?",
+   "Why are we here?",
+   "Where do you think we go after this life?"
+  ],
+  "why": [
+   "The Lord says His work and glory is to bring to pass immortality and eternal life.",
+   "Lehi teaches that men are that they might have joy.",
+   "Alma calls this the great plan of happiness."
+  ],
+  "follow": "Next visit, ask what stood out about the plan. Then teach about the Atonement."
+ },
+ "fr": {
+  "ask": [
+   "D'où pensez-vous que nous venons ?",
+   "Pourquoi sommes-nous ici ?",
+   "Où pensez-vous que nous allons après cette vie ?"
+  ],
+  "why": [
+   "Le Seigneur dit que Son œuvre et Sa gloire sont de réaliser l'immortalité et la vie éternelle.",
+   "Léhi enseigne que les hommes existent pour avoir de la joie.",
+   "Alma appelle cela le grand plan du bonheur."
+  ],
+  "follow": "À la prochaine visite, demandez ce qui les a marqués dans le plan. Enseignez ensuite l'expiation."
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  146,
+  1001,
+  1011
+ ],
+ "en": {
+  "ask": [
+   "What do you feel inside when you do something good or wrong?",
+   "Where do you think that feeling comes from?",
+   "Have you ever felt a quiet answer to a prayer?"
+  ],
+  "why": [
+   "Moroni teaches that the Spirit of Christ is given to every person to know good from evil.",
+   "John says that Jesus Christ is the light that lights every person who comes into the world.",
+   "The Lord teaches that the Holy Ghost is a personage of spirit."
+  ],
+  "follow": "Next visit, ask when they felt the Light of Christ guide them. Then teach about the gift of the Holy Ghost."
+ },
+ "fr": {
+  "ask": [
+   "Que ressentez-vous au fond de vous quand vous faites quelque chose de bien ou de mal ?",
+   "D'où pensez-vous que ce sentiment vienne ?",
+   "Avez-vous déjà ressenti une réponse paisible à une prière ?"
+  ],
+  "why": [
+   "Moroni enseigne que l'Esprit du Christ est donné à chaque personne pour discerner le bien du mal.",
+   "Jean dit que Jésus-Christ est la lumière qui éclaire tout homme venant au monde.",
+   "Le Seigneur enseigne que le Saint-Esprit est un personnage d'esprit."
+  ],
+  "follow": "À la prochaine visite, demandez quand ils ont senti la lumière du Christ les guider. Enseignez ensuite le don du Saint-Esprit."
+ }
+}

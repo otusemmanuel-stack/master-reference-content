@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1035,
+  1037,
+  1036
+ ],
+ "en": {
+  "ask": [
+   "What does dressing well mean to you?",
+   "How does what you wear affect how you feel?",
+   "What do you want your appearance to say about you?"
+  ],
+  "why": [
+   "Paul teaches that the body is a temple of the Holy Ghost.",
+   "Paul asks women to dress in modest apparel.",
+   "Peter speaks of the ornament of a meek and quiet spirit."
+  ],
+  "follow": "Next visit, ask what they thought about dress and modesty. Then teach about the law of chastity."
+ },
+ "fr": {
+  "ask": [
+   "Que signifie bien s'habiller pour vous ?",
+   "Comment ce que vous portez influence-t-il ce que vous ressentez ?",
+   "Que voulez-vous que votre apparence dise de vous ?"
+  ],
+  "why": [
+   "Paul enseigne que le corps est le temple du Saint-Esprit.",
+   "Paul demande aux femmes de se vêtir d'une tenue décente.",
+   "Pierre parle de la parure d'un esprit doux et paisible."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils pensent de la tenue et de la pudeur. Enseignez ensuite la loi de chasteté."
+ }
+}

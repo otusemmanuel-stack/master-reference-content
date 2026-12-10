@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1025,
+  1027,
+  47
+ ],
+ "en": {
+  "ask": [
+   "What have you heard about the resurrection?",
+   "Why would God give a different time to different people?",
+   "What does it mean that the righteous rise first?"
+  ],
+  "why": [
+   "John describes the first resurrection and those who reign with Christ.",
+   "Jesus Christ said all who are in the graves will hear His voice.",
+   "Abinadi taught about those who have part in the first resurrection."
+  ],
+  "follow": "Next visit, ask what they thought about the two resurrections. Then teach about judgment."
+ },
+ "fr": {
+  "ask": [
+   "Qu'avez-vous entendu sur la résurrection ?",
+   "Pourquoi Dieu donnerait-Il un moment différent à des personnes différentes ?",
+   "Que signifie le fait que les justes ressuscitent en premier ?"
+  ],
+  "why": [
+   "Jean décrit la première résurrection et ceux qui règnent avec le Christ.",
+   "Jésus-Christ a dit que tous ceux qui sont dans les tombeaux entendront Sa voix.",
+   "Abinadi a enseigné sur ceux qui ont part à la première résurrection."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils pensent des deux résurrections. Enseignez ensuite le jugement."
+ }
+}

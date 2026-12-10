@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  1028,
+  1031,
+  123
+ ],
+ "en": {
+  "ask": [
+   "What do you know about the Savior's return?",
+   "Why might He come to some places before He comes to all?",
+   "How would you want to be ready?"
+  ],
+  "why": [
+   "Daniel saw the Son of Man come to the Ancient of Days.",
+   "Malachi said the Lord will suddenly come to His temple.",
+   "The Lord appeared in the Kirtland Temple and accepted the house."
+  ],
+  "follow": "Next visit, ask how they could prepare. Then teach about temples."
+ },
+ "fr": {
+  "ask": [
+   "Que savez-vous du retour du Sauveur ?",
+   "Pourquoi viendrait-Il à certains endroits avant de venir à tous ?",
+   "Comment voudriez-vous être prêt ?"
+  ],
+  "why": [
+   "Daniel a vu le Fils de l'homme venir vers l'Ancien des jours.",
+   "Malachie a dit que le Seigneur viendra soudain dans Son temple.",
+   "Le Seigneur est apparu dans le temple de Kirtland et a accepté la maison."
+  ],
+  "follow": "À la prochaine visite, demandez comment ils pourraient se préparer. Enseignez ensuite les temples."
+ }
+}

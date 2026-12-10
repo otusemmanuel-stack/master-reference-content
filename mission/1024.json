@@ -1,0 +1,34 @@
+{
+ "v": 2,
+ "related": [
+  198,
+  1010,
+  1025
+ ],
+ "en": {
+  "ask": [
+   "What do you know about your ancestors?",
+   "Why do you think family stories matter?",
+   "What would you like to learn about them?"
+  ],
+  "why": [
+   "Malachi promised that Elijah would turn the hearts of children to their fathers.",
+   "The Lord says Elijah came to the Kirtland Temple to restore this work.",
+   "Peter taught that the gospel was preached to the dead."
+  ],
+  "follow": "Next visit, ask what they learned about their family. Then teach about temples."
+ },
+ "fr": {
+  "ask": [
+   "Que savez-vous de vos ancêtres ?",
+   "Pourquoi pensez-vous que les histoires de famille comptent ?",
+   "Que voudriez-vous apprendre sur eux ?"
+  ],
+  "why": [
+   "Malachie a promis qu'Élie ramènerait le cœur des enfants vers leurs pères.",
+   "Le Seigneur dit qu'Élie est venu au temple de Kirtland pour rétablir cette œuvre.",
+   "Pierre a enseigné que l'Évangile a été annoncé aux morts."
+  ],
+  "follow": "À la prochaine visite, demandez ce qu'ils ont appris sur leur famille. Enseignez ensuite les temples."
+ }
+}
