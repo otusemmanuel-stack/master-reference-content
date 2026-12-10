@@ -66,7 +66,8 @@
       "education": "Engineering, then business administration and international management",
       "educationFr": "Ingénierie, puis administration des affaires et gestion internationale",
       "family": "Married to Harriet Reich; father of two children",
-      "familyFr": "Marié à Harriet Reich ; père de deux enfants"
+      "familyFr": "Marié à Harriet Reich ; père de deux enfants",
+      "bornPlaceFr": "Ostrava (République tchèque)"
     },
     {
       "id": "bednar",
@@ -186,7 +187,8 @@
       "education": "Pontifical Catholic University of São Paulo (accounting and economics, 1985); master’s in business administration",
       "educationFr": "Université pontificale catholique de São Paulo (comptabilité et économie, 1985) ; maîtrise en administration des affaires",
       "family": "Married to Rosana Fernandes; father of three children",
-      "familyFr": "Marié à Rosana Fernandes ; père de trois enfants"
+      "familyFr": "Marié à Rosana Fernandes ; père de trois enfants",
+      "bornPlaceFr": "São Paulo, Brésil"
     },
     {
       "id": "kearon",
@@ -199,7 +201,8 @@
       "before": "President of the Bristol England Stake and Area Seventy; General Authority Seventy from 2010; Senior President of the Seventy at the time of his call",
       "beforeFr": "Président du pieu de Bristol (Angleterre) et soixante-dix d’interrégion ; soixante-dix Autorité générale à partir de 2010 ; président principal des soixante-dix au moment de son appel",
       "family": "Married to Jennifer Carole Hulme; father of four children",
-      "familyFr": "Marié à Jennifer Carole Hulme ; père de quatre enfants"
+      "familyFr": "Marié à Jennifer Carole Hulme ; père de quatre enfants",
+      "bornPlaceFr": "Carlisle, Angleterre"
     },
     {
       "id": "causse",
@@ -241,7 +244,14 @@
       "bornPlace": "Ibadan",
       "summary": "Served as an Area Seventy in the Africa West Area from 2012 before his call as a General Authority Seventy.",
       "summaryFr": "A été soixante-dix d’interrégion en Afrique de l’Ouest à partir de 2012 avant son appel comme soixante-dix Autorité générale.",
-      "url": "https://www.churchofjesuschrist.org/learn/adeyinka-a-ojediran"
+      "url": "https://www.churchofjesuschrist.org/learn/adeyinka-a-ojediran",
+      "bornDate": "1967-04-05",
+      "before": "Business finance manager overseeing the non-operated portfolio of Shell in Nigeria",
+      "beforeFr": "Gestionnaire financier d’entreprise, responsable du portefeuille non opéré de Shell au Nigéria",
+      "education": "University of Ilorin (bachelor’s degree in botany, 1991); master’s in business administration",
+      "educationFr": "Université d’Ilorin (licence en botanique, 1991) ; maîtrise en administration des affaires",
+      "family": "Married to Olufunmilayo Omolola Akinbebije; father of one child",
+      "familyFr": "Marié à Olufunmilayo Omolola Akinbebije ; père d’un enfant"
     },
     {
       "id": "morrison",
@@ -253,7 +263,14 @@
       "bornPlace": "Takoradi",
       "summary": "Served as president of the Ghana Cape Coast Mission before his call as a General Authority Seventy.",
       "summaryFr": "A été président de la mission Ghana Cape Coast avant son appel comme soixante-dix Autorité générale.",
-      "url": "https://www.churchofjesuschrist.org/learn/isaac-k-morrison"
+      "url": "https://www.churchofjesuschrist.org/learn/isaac-k-morrison",
+      "bornDate": "1977-11-25",
+      "before": "Worked for the Church from 2004, most recently as leader and member support manager for West Africa; president of the Ghana Cape Coast Mission",
+      "beforeFr": "A travaillé pour l’Église à partir de 2004, dernièrement comme responsable du soutien aux dirigeants et aux membres pour l’Afrique de l’Ouest ; président de la mission Ghana Cape Coast",
+      "education": "Takoradi Technical University (diploma in building construction, 2000); Ghana Institute of Management and Public Administration (bachelor’s degree in operations and project management, 2009)",
+      "educationFr": "Université technique de Takoradi (diplôme en construction de bâtiments, 2000) ; Ghana Institute of Management and Public Administration (licence en gestion des opérations et de projets, 2009)",
+      "family": "Married to Hannah Nyarko; father of three sons",
+      "familyFr": "Marié à Hannah Nyarko ; père de trois fils"
     },
     {
       "id": "goury",
@@ -265,7 +282,12 @@
       "bornPlace": "Gagnoa",
       "summary": "Served as president of the Benin Cotonou Mission before his call as a General Authority Seventy.",
       "summaryFr": "A été président de la mission Bénin Cotonou avant son appel comme soixante-dix Autorité générale.",
-      "url": "https://www.churchofjesuschrist.org/learn/d-martin-goury"
+      "url": "https://www.churchofjesuschrist.org/learn/d-martin-goury",
+      "bornDate": "1964-01-30",
+      "before": "Engineering and project management professional; president of the Benin Cotonou Mission (2017–2020); Area Seventy in Côte d’Ivoire",
+      "beforeFr": "Professionnel de l’ingénierie et de la gestion de projets ; président de la mission Bénin Cotonou (2017–2020) ; soixante-dix d’interrégion en Côte d’Ivoire",
+      "family": "Married to Ruth Simone Kennington; father of four children",
+      "familyFr": "Marié à Ruth Simone Kennington ; père de quatre enfants"
     },
     {
       "id": "chigbundu",
@@ -277,7 +299,12 @@
       "bornPlace": "Ahiaba Okpuala",
       "summary": "Served as president of the Nigeria Enugu Mission before his call as a General Authority Seventy.",
       "summaryFr": "A été président de la mission Nigéria Enugu avant son appel comme soixante-dix Autorité générale.",
-      "url": "https://www.churchofjesuschrist.org/learn/christian-c-chigbundu"
+      "url": "https://www.churchofjesuschrist.org/learn/christian-c-chigbundu",
+      "bornDate": "1974-11-12",
+      "before": "Audit manager, then country general manager for C&I Leasing (2002–2013); president of the Nigeria Enugu Mission",
+      "beforeFr": "Responsable d’audit, puis directeur général national de C&I Leasing (2002–2013) ; président de la mission Nigéria Enugu",
+      "family": "Married to Felicia Mgbeodi Ugbor; father of five children",
+      "familyFr": "Marié à Felicia Mgbeodi Ugbor ; père de cinq enfants"
     }
   ],
   "seventy": [
@@ -286,49 +313,104 @@
       "name": "Carl B. Cook",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2011-04-02"
+      "called": "2011-04-02",
+      "bornDate": "1957-10-15",
+      "bornPlace": "Ogden, Utah",
+      "before": "Career at Xerox, then partner at The Boyer Company in commercial real estate development",
+      "beforeFr": "Carrière chez Xerox, puis associé de The Boyer Company dans le développement immobilier commercial",
+      "education": "Weber State College (bachelor’s degree in business marketing); Utah State University (master’s in business administration)",
+      "educationFr": "Weber State College (licence en marketing commercial) ; université d’État de l’Utah (maîtrise en administration des affaires)",
+      "family": "Married to Lynette Hansen; father of five children",
+      "familyFr": "Marié à Lynette Hansen ; père de cinq enfants"
     },
     {
       "id": "nash",
       "name": "Marcus B. Nash",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2006-04-01"
+      "called": "2006-04-01",
+      "bornDate": "1957-03-26",
+      "bornPlace": "Seattle, Washington",
+      "before": "Attorney",
+      "beforeFr": "Avocat",
+      "education": "Brigham Young University (bachelor’s and law degrees)",
+      "educationFr": "Université Brigham Young (licence et diplôme de droit)",
+      "family": "Married to Shelley Hatch; father of five children",
+      "familyFr": "Marié à Shelley Hatch ; père de cinq enfants"
     },
     {
       "id": "ringwood",
       "name": "Michael T. Ringwood",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2009-04-04"
+      "called": "2009-04-04",
+      "bornDate": "1958-02-14",
+      "bornPlace": "Provo, Utah",
+      "education": "Brigham Young University (bachelor’s degree in accounting, 1983)",
+      "educationFr": "Université Brigham Young (licence en comptabilité, 1983)",
+      "family": "Married to Rosalie Nelson; father of five children",
+      "familyFr": "Marié à Rosalie Nelson ; père de cinq enfants"
     },
     {
       "id": "valenzuela",
       "name": "Arnulfo Valenzuela",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2013-04-06"
+      "called": "2013-04-06",
+      "bornDate": "1959-05-04",
+      "bornPlace": "Chihuahua, Mexico",
+      "bornPlaceFr": "Chihuahua, Mexique",
+      "before": "Manager and executive in international companies in Mexico; Area Seventy",
+      "beforeFr": "Cadre et dirigeant dans des entreprises internationales au Mexique ; soixante-dix d’interrégion",
+      "education": "Universidad de Estudios Contables y Administrativos, Mexico City (bachelor’s degree)",
+      "educationFr": "Universidad de Estudios Contables y Administrativos, Mexico (licence)",
+      "family": "Married to Silvia Pilar Porras; father of three children",
+      "familyFr": "Marié à Silvia Pilar Porras ; père de trois enfants"
     },
     {
       "id": "dube",
       "name": "Edward Dube",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2013-04-06"
+      "called": "2013-04-06",
+      "bornDate": "1962-05-12",
+      "bornPlace": "Chirumhanzu, Zimbabwe",
+      "before": "Worked for the Church Educational System in Africa for over 15 years; president of the Zimbabwe Harare Mission; Area Seventy",
+      "beforeFr": "A travaillé pour le Département d’éducation de l’Église en Afrique pendant plus de 15 ans ; président de la mission Zimbabwe Harare ; soixante-dix d’interrégion",
+      "education": "Zimbabwe D.E. College (diploma in education, 1992); University of South Africa (entrepreneurship)",
+      "educationFr": "Zimbabwe D.E. College (diplôme en éducation, 1992) ; université d’Afrique du Sud (entrepreneuriat)",
+      "family": "Married to Naume Keresia Salizani; father of four children",
+      "familyFr": "Marié à Naume Keresia Salizani ; père de quatre enfants"
     },
     {
       "id": "duncan",
       "name": "Kevin R. Duncan",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2010-04-03"
+      "called": "2010-04-03",
+      "bornDate": "1960-10-06",
+      "bornPlace": "Ogden, Utah",
+      "before": "Tax attorney in Seattle; founder of CaseData Corporation (1996–2005)",
+      "beforeFr": "Avocat fiscaliste à Seattle ; fondateur de CaseData Corporation (1996–2005)",
+      "education": "Brigham Young University (bachelor’s degree in accounting, master’s degree in taxation and law degree, 1991)",
+      "educationFr": "Université Brigham Young (licence en comptabilité, maîtrise en fiscalité et diplôme de droit, 1991)",
+      "family": "Married to Nancy Elizabeth Smart; father of five children",
+      "familyFr": "Marié à Nancy Elizabeth Smart ; père de cinq enfants"
     },
     {
       "id": "tai",
       "name": "Benjamin M. Z. Tai",
       "prefix": "Elder",
       "role": "seventy",
-      "called": "2019-04-06"
+      "called": "2019-04-06",
+      "bornDate": "1972-05-20",
+      "bornPlace": "Hong Kong",
+      "before": "Career in investment banking and real estate development",
+      "beforeFr": "Carrière dans la banque d’investissement et le développement immobilier",
+      "education": "Brigham Young University (bachelor of science); UCLA Anderson School of Management (master’s in business administration)",
+      "educationFr": "Université Brigham Young (licence en sciences) ; UCLA Anderson School of Management (maîtrise en administration des affaires)",
+      "family": "Married to Naomi Toma; father of six children",
+      "familyFr": "Marié à Naomi Toma ; père de six enfants"
     }
   ]
 }
