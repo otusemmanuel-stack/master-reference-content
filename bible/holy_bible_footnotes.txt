@@ -1,0 +1,2579 @@
+1.1.1|In the beginning|The opening words of the Bible. The Hebrew name for the book, Bereshit, comes from them.
+1.1.1|created|The Hebrew word bara is used in the Old Testament only with God as the doer.
+1.1.2|without form|Hebrew tohu wabohu: empty and unformed. It describes a place not yet ready to live in.
+1.1.2|deep|Hebrew tehom: the great body of water, often pictured as the sea at the start of creation.
+1.1.6|firmament|Hebrew raqia: something hammered out and spread wide, like a dome over the earth.
+1.1.26|dominion|Rule and care. It points to looking after creation, not abusing it.
+1.1.27|image|Hebrew tselem: a likeness. Men and women are made to be like God.
+1.2.2|rested|Hebrew shabat, the root of the word Sabbath. It means to stop.
+1.2.7|breath of life|The Hebrew word for breath and spirit is the same.
+1.2.7|living soul|Hebrew nephesh: a living being. The same word is used of animals in Genesis 1:20.
+1.2.18|help meet|Hebrew ezer kenegdo: a helper who is a match, an equal partner.
+1.2.23|Woman|Hebrew isha. It sounds like ish, "man," and the verse plays on that.
+1.2.24|cleave|To hold fast, to stay joined together.
+1.3.1|serpent|Hebrew nachash. Later scripture names the serpent as Satan. See Revelation 12:9.
+1.3.5|knowing|Hebrew can mean knowing by experience, not only knowing about something.
+1.3.7|aprons|Coverings for the waist, made from fig leaves.
+1.3.15|enmity|Deep hatred between two sides.
+1.3.15|bruise|To crush or strike. The Hebrew verb is used twice, once for the head and once for the heel.
+1.3.20|Eve|Hebrew Chavvah. It is related to the word for "living."
+1.4.1|Cain|Hebrew Qayin. It sounds like the word for "gotten," and Eve says she has gotten a man.
+1.4.25|Seth|Hebrew Shet: "appointed."
+1.5.24|God took him|Enoch was taken up without dying. The Book of Moses, chapter 7, tells more.
+1.5.29|Noah|The name sounds like the Hebrew word for rest or comfort.
+1.6.14|ark|Hebrew tevah: a chest or box. The same word is used for the basket of baby Moses (Exodus 2:3).
+1.6.14|gopher wood|No one knows for sure which wood this was.
+1.6.14|pitch|A tar used to make the boat waterproof.
+1.6.15|cubits|300 cubits is about 135 meters (450 feet).
+1.7.1|ark|The Hebrew word teva means a box or chest. It is also used for the basket baby Moses floated in.
+1.7.11|fountains of the great deep|Underground waters burst out as well as rain falling.
+1.8.4|Ararat|A mountain range in what is now eastern Turkey.
+1.8.11|olive leaf|A sign that trees were growing again. It later became a symbol of peace.
+1.9.13|bow in the cloud|A rainbow. The Hebrew word is the same as for a war bow.
+1.10.8|Nimrod|A mighty hunter and builder, linked with the early cities of Mesopotamia.
+1.10.25|Peleg|The name means division.
+1.11.9|Babel|Hebrew Babel. It sounds like the word balal, "to confuse."
+1.12.1|Abram|"Exalted father."
+1.13.10|garden of the LORD|The Garden of Eden.
+1.14.18|Melchizedek|"King of righteousness." Salem means "peace."
+1.14.20|tithes|A tenth.
+1.15.6|counted|Credited, like money put into an account.
+1.15.17|smoking furnace|A smoking fire pot and a burning torch passed between the halves of the animals. It sealed the covenant.
+1.16.11|Ishmael|"God hears."
+1.17.5|Abraham|"Father of a multitude."
+1.17.19|Isaac|Hebrew Yitzchak: "he laughs."
+1.18.14|too hard|The Hebrew word means too wonderful or too wondrous.
+1.18.27|dust and ashes|Abraham is saying he is small before God.
+1.19.22|Zoar|The name means small.
+1.19.37|Moab|The name sounds like the Hebrew for from the father.
+1.20.2|Abimelech|A title for Philistine kings. It means my father is king.
+1.20.7|prophet|Abraham is the first person the Bible calls a prophet.
+1.21.6|laugh|The name Isaac means he laughs.
+1.21.14|bottle|A skin bag for carrying water.
+1.21.31|Beer-sheba|The name means well of the oath, or well of seven.
+1.22.2|Moriah|The temple in Jerusalem was later built on a hill with this name (2 Chronicles 3:1).
+1.22.2|burnt offering|A sacrifice burned whole on the altar.
+1.22.14|Jehovah-jireh|Hebrew for "the Lord will provide."
+1.23.2|Kirjath-arba|The old name of Hebron.
+1.23.9|Machpelah|The family burial cave. Abraham, Sarah, Isaac, Rebekah, Jacob and Leah were buried there.
+1.23.15|shekels of silver|A shekel was a weight of silver, about 11 grams.
+1.24.22|earring|The Hebrew word nezem means a nose ring.
+1.25.26|Jacob|Hebrew Yaaqov. It sounds like the word for "heel," and it came to mean one who grabs or supplants.
+1.25.29|pottage|A thick stew.
+1.25.30|Edom|"Red."
+1.25.31|birthright|The firstborn son's double share of the inheritance and his place as family leader.
+1.26.18|digged again|Wells meant life in a dry land. The Philistines had stopped them with earth.
+1.26.20|Esek|The name means quarrel.
+1.26.22|Rehoboth|The name means room, or wide places.
+1.27.28|dew of heaven|Dew was a precious source of water in a dry land.
+1.27.36|supplanted|Took the place of. It comes from the same Hebrew root as the name Jacob.
+1.28.12|ladder|Hebrew sullam: more likely a stairway or ramp.
+1.28.19|Beth-el|"House of God."
+1.29.17|tender eyed|Weak, or perhaps gentle. The Hebrew word is unclear.
+1.29.32|Reuben|The name means see, a son.
+1.29.35|Judah|The name means praise.
+1.30.14|mandrakes|A plant people believed would help a woman have children.
+1.30.24|Joseph|The name means may he add.
+1.31.19|images|Small household gods, called teraphim in Hebrew.
+1.32.28|Israel|"He struggles with God."
+1.32.30|Peniel|"Face of God."
+1.33.19|pieces of money|The Hebrew word is qesitah, a unit of weight whose exact value is not known.
+1.33.20|El-elohe-Israel|The name means God, the God of Israel.
+1.34.12|dowry|A gift paid by the groom's family to the bride's family.
+1.35.1|Beth-el|The name means house of God.
+1.35.10|Israel|The name means he strives with God.
+1.35.18|Ben-oni|The name means son of my sorrow.
+1.36.1|Edom|The other name of Esau. It means red.
+1.37.3|coat of many colours|The Hebrew phrase is uncertain. It may mean a long-sleeved or richly made robe.
+1.38.8|raise up seed|When a man died without children, his brother married the widow so the family line could continue.
+1.38.18|signet|A seal worn on a cord, used like a signature.
+1.38.29|Pharez|The name means breach, or a breaking through.
+1.39.1|captain of the guard|The head of Pharaoh's bodyguard.
+1.40.1|butler|A cupbearer, a trusted servant who tasted the king's wine.
+1.40.20|lifted up the head|A figure of speech meaning to call forth, for honor or for judgment.
+1.41.45|Zaphnath-paaneah|An Egyptian name. Its meaning is uncertain.
+1.41.51|Manasseh|"Making to forget."
+1.41.52|Ephraim|"Fruitful."
+1.42.2|corn|In older English, corn means grain.
+1.43.11|balm|A sweet resin used as medicine.
+1.43.32|abomination unto the Egyptians|Egyptians would not eat with foreigners. They saw it as unclean.
+1.44.5|divineth|To look for signs. The steward says so, but it was part of Joseph's test.
+1.45.8|father to Pharaoh|A title of honor for the king's chief adviser.
+1.45.10|Goshen|The fertile area in the eastern Nile delta.
+1.46.27|threescore and ten|Seventy.
+1.46.34|abomination|Egyptians looked down on shepherds.
+1.47.9|pilgrimage|A journey. Jacob calls his whole life a journey.
+1.47.29|under my thigh|A serious form of oath.
+1.48.14|wittingly|Knowingly. Jacob placed his right hand on the younger boy on purpose.
+1.49.10|Shiloh|The meaning of this word is uncertain.
+1.50.2|embalm|An Egyptian practice that preserved the body.
+1.50.20|meant it unto good|Joseph says God turned their evil into good.
+2.1.11|taskmasters|Slave drivers.
+2.1.11|treasure cities|Cities used to store grain and supplies.
+2.2.3|ark|Hebrew tevah: a basket. It is the same word used for Noah's ark.
+2.2.3|slime|Tar.
+2.2.10|Moses|Hebrew Mosheh. It sounds like the word for "draw out."
+2.3.14|I AM THAT I AM|Related to the Hebrew verb "to be." God's name Jehovah (Yahweh) comes from the same root.
+2.4.21|harden his heart|The Bible says both that Pharaoh hardened his own heart and that God hardened it.
+2.5.7|straw|Bricks were made from mud mixed with straw. Now the people had to find the straw themselves.
+2.6.3|Jehovah|The personal name of God in Hebrew, YHWH. Many Bibles print it as LORD in capital letters.
+2.7.11|magicians|Court magicians of Egypt.
+2.8.2|frogs|The Egyptians honored Heqet, a goddess shown with a frog's head.
+2.8.16|lice|The Hebrew word may mean gnats.
+2.9.3|murrain|A deadly disease of livestock.
+2.9.31|bolled|In seed pods.
+2.10.19|Red sea|The Hebrew name is yam suph, meaning sea of reeds.
+2.10.21|darkness which may be felt|A thick darkness over Egypt, perhaps like a dust storm.
+2.11.2|borrow|The Hebrew word means ask.
+2.12.11|passover|Hebrew pesach, from the word "to pass over."
+2.13.2|Sanctify|Set apart for God.
+2.13.16|frontlets|Small boxes holding verses of scripture, worn on the forehead. Later they were called phylacteries.
+2.14.24|morning watch|The last of the night watches, just before dawn.
+2.15.20|prophetess|Miriam is the first woman the Bible calls a prophetess.
+2.15.20|timbrel|A hand drum, like a tambourine.
+2.15.23|Marah|The name means bitter.
+2.16.15|manna|Hebrew man hu: "What is it?" The verse explains that they did not know what it was.
+2.16.16|omer|About 2 liters (just over 2 quarts).
+2.17.7|Massah|The name means testing. Meribah means quarreling.
+2.17.14|book|Moses is told to write it down.
+2.17.15|Jehovah-nissi|The name means the LORD is my banner.
+2.18.1|Jethro|Moses's father in law, a priest of Midian.
+2.18.21|rulers of thousands|Moses set up judges over groups of thousands, hundreds, fifties and tens.
+2.19.4|eagles' wings|A picture of God lifting and carrying Israel.
+2.19.5|peculiar treasure|A people treasured by God as his own.
+2.20.3|before me|The Hebrew can also mean "besides me" or "in my presence."
+2.20.5|jealous|Not wanting to share the loyalty of his people. The word carries the sense of devoted zeal.
+2.20.7|vain|Empty, or to no purpose.
+2.20.8|Remember|To remember here means to keep and to act on it.
+2.20.12|Honour|Hebrew kabad: to treat as weighty and important.
+2.20.17|covet|To want what belongs to another so much that you plan to take it.
+2.21.24|Eye for eye|This law set a limit on revenge. The punishment could not be greater than the harm.
+2.22.18|witch|The Hebrew word means a person who used sorcery.
+2.22.25|usury|Interest on a loan. God forbade charging it to the poor.
+2.23.16|feast of ingathering|The harvest feast, later called the Feast of Tabernacles.
+2.23.19|seethe|Boil. This was probably a pagan ritual.
+2.24.8|blood of the covenant|Moses sprinkled the people with blood to seal the covenant.
+2.25.10|shittim wood|Acacia wood.
+2.25.10|cubits|About 45 centimeters (18 inches) each.
+2.25.17|mercy seat|The gold cover of the ark, where God met with his people.
+2.25.18|cherubims|Winged heavenly beings.
+2.25.30|shewbread|Twelve loaves set out before the Lord each Sabbath.
+2.26.1|tabernacle|A tent. It was the portable temple.
+2.26.1|cherubims|Winged guardians. The Hebrew plural is cherubim.
+2.26.15|shittim wood|Acacia wood, strong and long lasting.
+2.27.2|horns|The four corner points of the altar.
+2.28.6|ephod|A sacred garment worn by the high priest.
+2.28.30|Urim and the Thummim|Objects used to learn God's will. We do not know exactly what they were.
+2.29.1|hallow|Make holy.
+2.29.7|anointing oil|Oil poured on the head to set a person apart. The word Messiah means anointed.
+2.30.13|shekel|About 11 grams of silver.
+2.31.2|Bezaleel|The name means in the shadow of God. He was the chief craftsman of the tabernacle.
+2.31.18|finger of God|A way of saying God himself wrote the commandments.
+2.32.4|molten calf|A calf made of cast metal.
+2.33.7|tabernacle of the congregation|Moses's tent, set outside the camp, where he met with God.
+2.33.11|face to face|Speaking plainly and directly, as with a friend.
+2.34.29|shone|The Hebrew word comes from the word for "horn," and describes rays of light.
+2.35.22|tablets|Small ornaments.
+2.35.35|cunning work|Skilled work.
+2.36.2|wise hearted|Skilled.
+2.37.6|mercy seat|The solid gold lid of the ark.
+2.37.17|candlestick|A lampstand with seven lamps.
+2.38.8|lookingglasses|Polished bronze mirrors.
+2.38.24|talents|A talent was about 75 pounds, or 34 kilograms.
+2.39.2|ephod|A sacred garment worn by the high priest.
+2.39.8|breastplate|A square pouch worn on the chest, set with twelve stones.
+2.39.30|HOLINESS TO THE LORD|Engraved on a gold plate worn on the high priest's turban.
+2.40.20|testimony|The two stone tablets of the law.
+2.40.34|glory of the LORD filled the tabernacle|God's presence came to live among his people.
+3.1.4|atonement|Hebrew kipper: to cover over, to make right.
+3.2.1|meat offering|In older English, meat means food. This was a grain offering.
+3.2.13|salt of the covenant|Salt keeps food from spoiling. It pictures a lasting covenant.
+3.3.1|peace offering|An offering that ended in a shared meal with God.
+3.3.17|fat nor blood|Fat and blood were given to God and were not eaten.
+3.4.2|through ignorance|Without meaning to.
+3.4.3|priest that is anointed|The high priest.
+3.5.1|voice of swearing|A public call to speak under oath.
+3.5.15|trespass|A wrong that needed an offering to put right.
+3.6.9|burnt offering|An offering burned whole on the altar.
+3.6.13|ever be burning|The altar fire was never to go out.
+3.7.20|cut off from his people|Shut out of the community.
+3.7.30|wave offering|Lifted up and moved before God.
+3.8.7|girdle|A belt.
+3.8.8|Urim and the Thummim|Sacred objects used to receive answers from God.
+3.9.22|lifted up his hand|The priest's blessing on the people.
+3.9.24|fire out from before the LORD|God accepted the offering with fire.
+3.10.1|strange fire|Fire the LORD had not commanded.
+3.10.9|strong drink|Priests could not drink wine or strong drink while on duty.
+3.11.22|locust|The law allowed certain kinds of locusts, grasshoppers and crickets as food.
+3.12.2|unclean|Childbirth made a woman ceremonially unclean for a time. It was not a sin.
+3.12.8|two turtles|The poor could offer birds. Mary offered this in Luke 2:24.
+3.13.2|leprosy|A group of skin diseases, not only what is called leprosy today.
+3.13.45|clothes shall be rent|Torn clothes and an uncovered head were signs of mourning.
+3.14.4|hyssop|A small bushy plant used for sprinkling.
+3.14.34|leprosy in a house|Probably mold or mildew.
+3.15.2|issue|A bodily discharge.
+3.15.31|uncleanness|Ceremonial impurity that kept a person from the tabernacle.
+3.16.8|scapegoat|Hebrew azazel. Its exact meaning is uncertain. One goat was offered to the Lord and the other was sent away into the wilderness.
+3.16.29|afflict your souls|Understood to mean fasting.
+3.17.7|devils|The Hebrew word means goat idols.
+3.17.11|life of the flesh is in the blood|The reason blood was used in the offerings for sin.
+3.18.21|Molech|A god of Ammon whose worshippers sacrificed children.
+3.18.25|vomiteth out|The land itself rejects the people who ruin it.
+3.19.18|love thy neighbour as thyself|Jesus Christ quoted this in Matthew 22:39.
+3.20.6|familiar spirits|Spirits that mediums claimed to call up.
+3.20.27|wizard|A man who claimed to know hidden things through spirits.
+3.21.5|baldness|Shaving the head was a pagan mourning rite.
+3.21.10|consecrated|Set apart.
+3.22.14|holy thing|Sacred food belonging to the priests.
+3.22.32|hallowed|Treated as holy.
+3.23.10|sheaf|A bundle of cut grain.
+3.24.5|twelve cakes|Twelve loaves set out each Sabbath, one for each tribe.
+3.24.20|Eye for eye|A law of fair and limited punishment.
+3.25.10|jubile|Every fiftieth year. Land went back to its family and servants were set free.
+3.26.1|graven image|A carved image.
+3.26.10|old store|Last year's harvest.
+3.26.34|enjoy her sabbaths|The land would rest.
+3.27.2|singular vow|A special promise to give a person's worth to the sanctuary.
+3.27.30|tithe|A tenth.
+3.27.32|passeth under the rod|Shepherds counted animals by touching each one with a rod.
+4.1.2|poll|A head. This was a head count.
+4.1.3|able to go forth to war|Men of fighting age.
+4.2.2|standard|A banner for each tribal group.
+4.3.12|firstborn|The Levites took the place of Israel's firstborn sons.
+4.3.47|five shekels|The price to redeem each extra firstborn.
+4.4.3|thirty years old|Levites served from age thirty to fifty.
+4.4.6|badgers' skins|Possibly the hides of sea cows.
+4.5.15|ephah|About 22 liters of grain.
+4.5.18|bitter water|A test for a suspected case of unfaithfulness.
+4.6.2|Nazarite|Someone who made a special vow to be set apart for God.
+4.6.5|razor|A Nazarite did not cut his hair.
+4.6.24|The LORD bless thee|The blessing the priests spoke over Israel.
+4.7.3|covered wagons|Wagons with a roof, the first mentioned in the Bible.
+4.7.89|mercy seat|The place where God spoke to Moses.
+4.8.11|offer the Levites|The Levites were presented to God like a wave offering.
+4.8.25|cease waiting upon the service|Levites retired from the heavy work at age fifty.
+4.9.3|fourteenth day|Passover was held at twilight on this day.
+4.9.11|second month|A person made unclean could keep Passover one month later.
+4.10.2|trumpets of silver|Two silver trumpets used to call the people together and to move the camp.
+4.10.29|Hobab|Moses's brother in law.
+4.11.5|leeks|One of the Egyptian foods the people missed.
+4.11.7|manna|The Hebrew words man hu mean what is it.
+4.11.7|bdellium|A pale resin.
+4.11.26|Eldad|Eldad and Medad prophesied in the camp.
+4.12.1|Ethiopian|Hebrew Cush, a land south of Egypt.
+4.13.33|giants|Hebrew nephilim.
+4.14.6|rent their clothes|A sign of deep grief.
+4.14.24|another spirit|Caleb had a different attitude. He had faith.
+4.14.33|wander|The people would wander for forty years.
+4.15.32|gathered sticks|He broke the Sabbath law.
+4.15.38|fringes|Tassels on the corners of a garment.
+4.15.38|ribband|A cord. The tassels had a blue cord to remind Israel of the commandments.
+4.16.1|Korah|A Levite who challenged Moses and Aaron.
+4.16.46|censer|A pan for burning incense.
+4.17.8|yielded almonds|God confirmed Aaron's priesthood by making his rod grow almonds overnight.
+4.18.8|heave offerings|Gifts lifted up and set apart for the priests.
+4.18.19|covenant of salt|A lasting covenant.
+4.18.21|tenth in Israel|The tithe given to the Levites.
+4.19.2|red heifer|A red cow with no blemish, burned to make water for cleansing.
+4.19.9|water of separation|Water for cleansing a person made unclean by touching the dead.
+4.20.1|Kadesh|An oasis in the desert where Israel camped for a long time.
+4.20.12|believed me not|Moses and Aaron were not allowed to enter the promised land.
+4.20.17|king's high way|An ancient road east of the Jordan.
+4.21.6|fiery serpents|Snakes whose bite burned like fire.
+4.21.9|serpent of brass|In John 3:14, Christ says he would be lifted up as this serpent was.
+4.21.14|book of the wars of the LORD|An old book that has been lost.
+4.22.5|Balaam|A prophet from Pethor, near the Euphrates.
+4.22.22|adversary|The Hebrew word is satan, meaning an opponent.
+4.23.1|seven altars|Balaam asked for seven altars and seven offerings.
+4.23.22|unicorn|The Hebrew word re'em probably means the wild ox.
+4.24.17|Star|A promised king who would rise in Israel.
+4.25.1|Shittim|Israel's camp in Moab, east of the Jordan.
+4.25.3|Baal-peor|A Moabite god.
+4.25.7|Phinehas|Aaron's grandson, praised for his zeal.
+4.25.12|covenant of peace|God promised Phinehas a lasting priesthood.
+4.26.2|Take the sum|A second count of the people.
+4.26.55|by lot|The land was divided by casting lots.
+4.27.1|Zelophehad|A man who had only daughters. Their request changed the law of inheritance.
+4.27.18|lay thine hand upon him|Joshua was set apart by the laying on of hands.
+4.27.21|Urim|Sacred objects used to receive God's answer.
+4.28.3|continual burnt offering|A lamb offered each morning and each evening.
+4.28.11|beginnings of your months|New moon offerings.
+4.29.1|blowing the trumpets|The Feast of Trumpets, later called Rosh Hashanah.
+4.29.7|afflict your souls|To fast. This was the Day of Atonement.
+4.29.12|keep a feast|The Feast of Tabernacles.
+4.30.2|vow unto the LORD|A solemn promise to God. The law required it to be kept.
+4.30.2|bond|A binding promise.
+4.31.2|Avenge|Israel was to punish Midian for leading them into idol worship.
+4.31.8|Balaam also|Balaam was killed with the Midianites.
+4.32.1|Jazer|A land east of the Jordan, good for cattle.
+4.32.23|your sin will find you out|A warning that sin always comes to light.
+4.32.33|half the tribe of Manasseh|Half the tribe settled east of the Jordan.
+4.33.1|journeys|The stages of Israel's travel, forty-two camps in all.
+4.33.52|pictures|Carved stones.
+4.33.55|pricks in your eyes|Painful irritations.
+4.34.3|salt sea|The Dead Sea.
+4.34.6|great sea|The Mediterranean Sea.
+4.35.6|cities for refuge|Cities where a person who killed someone by accident could be safe.
+4.36.6|think best|Zelophehad's daughters were to marry within their own tribe.
+5.1.1|this side Jordan|The east side of the river.
+5.1.2|Horeb|Another name for Mount Sinai.
+5.1.44|bees|The Amorites swarmed out like bees.
+5.2.5|mount Seir|The hill country of Edom, the home of Esau's family.
+5.2.10|Emims|An early people of Moab, known for being tall.
+5.2.23|Caphtorim|A people who came from Caphtor, probably Crete.
+5.3.11|Og king of Bashan|The last king of the Rephaim, a people of great size.
+5.3.11|bedstead of iron|About 13 feet, or 4 meters, long.
+5.4.2|add unto the word|The law was not to be added to or cut down.
+5.4.19|host of heaven|The sun, moon and stars, which Israel's neighbors worshipped.
+5.4.24|jealous God|Jealous here means God wants his people's loyalty, like a faithful marriage.
+5.5.6|house of bondage|Slavery in Egypt.
+5.5.11|in vain|Carelessly or falsely.
+5.5.15|sabbath day|The Hebrew word shabbat means rest.
+5.6.4|Hear, O Israel|Called the Shema, from the Hebrew word for "hear." It is prayed daily by Jews.
+5.6.8|frontlets|Small boxes holding scripture verses, worn on the forehead.
+5.7.5|groves|Wooden poles used to honor the goddess Asherah.
+5.7.9|thousand generations|A way of saying forever.
+5.8.3|doth not live by bread only|Jesus Christ quoted this when he was tempted (Matthew 4:4).
+5.9.2|Anakims|Tall people of Canaan.
+5.9.6|stiffnecked|Stubborn, like an ox that will not take the yoke.
+5.10.1|ark of wood|A chest to hold the tablets.
+5.10.16|foreskin of your heart|A picture of a change of heart.
+5.10.22|threescore and ten|Seventy people went down into Egypt.
+5.11.14|latter rain|The spring rain. The first rain came in autumn.
+5.11.18|frontlets|Small boxes holding verses of scripture, worn on the forehead.
+5.11.29|Gerizim|A mountain near Shechem where blessings were spoken. Ebal was for the curses.
+5.12.3|pillars|Standing stones used for idols.
+5.12.5|the place which the LORD your God shall choose|Later this was Jerusalem.
+5.12.23|the blood is the life|Blood was treated as sacred.
+5.13.1|dreamer of dreams|A false prophet who tries to lead people away from God.
+5.13.13|Belial|Worthless, wicked people.
+5.14.1|cut yourselves|A pagan mourning custom.
+5.14.7|coney|Probably the rock hyrax.
+5.15.1|a release|The year when debts were canceled.
+5.15.17|awl|A pointed tool. A servant who chose to stay with his master had his ear pierced with it.
+5.16.1|Abib|The first month of the year, about March to April. It was later called Nisan.
+5.17.6|two witnesses|At least two were needed to convict.
+5.17.16|multiply horses|Kings were not to build large armies.
+5.17.18|a copy of this law|The king was to copy the law by hand.
+5.18.10|pass through the fire|Child sacrifice.
+5.18.11|necromancer|One who tries to speak with the dead.
+5.18.15|a Prophet|Moses points ahead to Christ. Peter quotes this in Acts 3.
+5.19.2|separate three cities|Cities where a person who killed by accident could be safe.
+5.19.14|landmark|A boundary stone.
+5.20.5|dedicated it|A man with a new house could go home before the battle.
+5.20.19|the tree of the field is man's life|Fruit trees were to be spared.
+5.21.23|hanged|Paul applies this verse to Christ in Galatians 3:13.
+5.22.8|battlement|A low wall around a flat roof to keep people from falling.
+5.23.13|paddle|A small digging tool.
+5.23.24|eat grapes|A hungry traveler could eat from a vineyard but not carry any away.
+5.24.1|bill of divorcement|A legal paper that protected the wife.
+5.24.6|millstone|Taking it as a pledge would take away a family's daily bread.
+5.24.19|sheaf|Forgotten sheaves were left for the poor.
+5.25.4|muzzle|Paul quotes this in 1 Corinthians 9:9.
+5.26.5|Syrian ready to perish|Jacob, whose family came from Aram.
+5.27.2|plaster|Plaster.
+5.27.15|Amen|It means so be it.
+5.28.23|shall be brass|A picture of drought, with no rain from the sky.
+5.28.49|as the eagle flieth|A picture of a swift and fierce invader.
+5.29.5|waxen old|Worn out.
+5.29.18|gall and wormwood|Two bitter and poisonous plants.
+5.29.29|secret things|Things God has not yet revealed.
+5.30.6|circumcise thine heart|A picture of a changed heart.
+5.30.19|life and death|Moses asks Israel to choose.
+5.31.3|Joshua|The name means the LORD saves. It is the same name as Jesus Christ.
+5.31.19|this song|Moses is told to write a song as a witness.
+5.31.26|side of the ark|The book of the law was kept beside the ark.
+5.32.2|drop as the rain|A picture of gentle, life giving teaching.
+5.32.4|He is the Rock|A title for God, meaning steady and safe.
+5.32.10|apple of his eye|The pupil of the eye, something carefully guarded.
+5.32.15|Jeshurun|A poetic name for Israel meaning upright.
+5.33.1|man of God|A title of honor for Moses.
+5.33.8|Thummim|The Urim and Thummim were sacred objects used to receive answers from God.
+5.33.12|beloved of the LORD|A blessing on the tribe of Benjamin.
+5.33.27|everlasting arms|A picture of God holding and carrying his people.
+5.34.1|mountain of Nebo|A mountain east of the Dead Sea, where Moses saw the promised land.
+5.34.1|Pisgah|The ridge where Mount Nebo stands.
+5.34.6|no man knoweth of his sepulchre|Alma 45:19 says Moses was taken up by the Spirit.
+5.34.10|face to face|Speaking plainly and directly.
+6.1.1|Joshua|Hebrew Yehoshua: "the Lord saves." In Greek this same name was given to Jesus Christ.
+6.2.6|stalks of flax|Flax stalks were laid out on the flat roof to dry.
+6.3.15|overfloweth all his banks|The Jordan floods in spring, at the time of the barley harvest.
+6.4.3|twelve stones|One from each tribe, set up as a memorial of the crossing.
+6.4.19|Gilgal|The name means circle, or rolling.
+6.5.9|Gilgal|Hebrew for "rolling." The name sounds like the word for "rolled away."
+6.6.4|rams' horns|Trumpets made from ram's horns, called shofars.
+6.6.17|accursed|Set apart to God for destruction.
+6.6.25|Rahab|She hid the spies. Matthew 1:5 names her in the family line of Christ.
+6.7.21|Babylonish garment|A fine robe from Shinar, which is Babylonia.
+6.7.26|Achor|Hebrew for "trouble."
+6.8.30|mount Ebal|Where Joshua read the law, as Moses had commanded.
+6.9.4|wilily|Cleverly and with deceit.
+6.9.21|hewers of wood|Servants who did hard daily work.
+6.10.12|Sun, stand thou still|Joshua asks God for more daylight to finish the battle.
+6.10.13|book of Jasher|An old book that has been lost.
+6.10.24|feet upon the necks|A sign of complete victory.
+6.11.1|Hazor|A large Canaanite city north of the Sea of Galilee.
+6.11.4|sand that is upon the sea shore|A picture of a huge army.
+6.11.6|hough|To cut the leg tendons so the horses could not run.
+6.12.1|river Arnon|A river flowing into the Dead Sea.
+6.12.2|Sihon|The Amorite king Israel defeated under Moses.
+6.13.1|stricken in years|Old.
+6.13.3|Sihor|The Nile, or a branch of it.
+6.14.8|wholly followed|Caleb gave his whole heart to the LORD.
+6.15.19|springs of water|Achsah asked for water as well as dry land.
+6.15.63|Jebusites|The people who held Jerusalem until the time of David.
+6.16.10|tribute|Forced labor.
+6.17.3|Zelophehad|His daughters received land, as promised in Numbers 27.
+6.18.1|Shiloh|Where the tabernacle stood for many years.
+6.18.6|cast lots|Land was assigned by lot before the LORD.
+6.19.1|Simeon|Simeon's land lay inside the land of Judah.
+6.19.47|Leshem|Also called Laish. It was later renamed Dan.
+6.20.2|cities of refuge|Cities where a person who killed by accident could be safe.
+6.20.3|unawares|Without meaning to.
+6.20.5|avenger of blood|A close relative who sought justice for a killing.
+6.21.2|suburbs|The pasture land around a city.
+6.21.3|Levites|The Levites received forty-eight cities but no tribal territory.
+6.22.10|a great altar to see to|A copy of the altar, built as a witness and not for sacrifice.
+6.23.8|cleave|Hold tightly.
+6.23.13|snares and traps|Things that catch people before they know it.
+6.24.2|other side of the flood|The other side of the Euphrates River.
+6.24.15|choose you this day|Joshua asks Israel to decide whom they will serve.
+6.24.32|bones of Joseph|Brought out of Egypt and buried at Shechem.
+7.1.19|chariots of iron|Strong war chariots held by the Canaanites on the plains.
+7.2.16|judges|Leaders God raised up to rescue Israel. They also settled disputes.
+7.3.9|deliverer|A judge raised up to save Israel.
+7.3.15|lefthanded|Ehud was left handed, so the guards did not check his right side.
+7.3.16|dagger|A short two edged sword.
+7.3.31|ox goad|A long pointed stick for driving oxen.
+7.4.4|Deborah|A prophetess and judge.
+7.4.21|nail of the tent|A tent peg.
+7.5.2|avenging of Israel|The Song of Deborah is one of the oldest poems in the Bible.
+7.6.11|threshed wheat by the winepress|He worked in a hidden place to keep the grain from the Midianites.
+7.6.24|Jehovah-shalom|The name means the LORD is peace.
+7.6.37|fleece of wool|A sheepskin. Gideon asked for a sign.
+7.7.13|barley bread|The bread of the poor.
+7.7.16|empty pitchers|Clay jars with torches hidden inside.
+7.8.21|ornaments|Moon shaped ornaments worn on camels' necks.
+7.8.27|ephod|Gideon's gold ephod became a snare to Israel.
+7.8.33|Baal-berith|The name means Baal of the covenant.
+7.9.8|trees went forth|The start of Jotham's parable about the trees choosing a king.
+7.9.53|piece of a millstone|The upper stone of a hand mill.
+7.10.6|Baalim, and Ashtaroth|The male and female gods of Canaan.
+7.11.30|vowed a vow|Jephthah made a promise to the LORD.
+7.11.34|timbrels|Hand drums.
+7.12.6|Shibboleth|A Hebrew word that can mean a stream or an ear of grain. Ephraimites could not say the sh sound, so it became a test.
+7.13.5|Nazarite|A person set apart to God by a vow. The vow meant no wine, no razor on the head, and no touching the dead (Numbers 6).
+7.14.12|riddle|A puzzle.
+7.14.12|thirty sheets|Thirty linen garments.
+7.14.14|meat|In older English, food.
+7.15.4|foxes|Possibly jackals.
+7.15.19|En-hakkore|The name means spring of the caller.
+7.16.5|lords of the Philistines|The five rulers of the Philistine cities.
+7.16.17|Nazarite|A man set apart to God from birth.
+7.16.23|Dagon|A god of the Philistines.
+7.17.5|teraphim|Household idols.
+7.17.6|right in his own eyes|Each person did what he wanted.
+7.18.7|Laish|A quiet city far in the north. It was later renamed Dan.
+7.19.1|concubine|A wife of lower rank.
+7.19.15|street of the city|The open square where travelers waited for someone to host them.
+7.20.1|from Dan even to Beer-sheba|From north to south. A way of saying all Israel.
+7.20.16|lefthanded|Skilled slingers who could hit a single hair.
+7.21.1|Mizpeh|A town in Benjamin used as a meeting place.
+7.21.19|feast of the LORD|A yearly festival.
+8.1.20|Mara|Hebrew for "bitter." Naomi means "pleasant."
+8.2.2|glean|To gather the grain left behind by the reapers. The law left it for the poor (Leviticus 19:9–10).
+8.2.17|ephah|About 22 liters (a little more than half a bushel).
+8.3.9|skirt|Asking him to spread his robe over her was a request for marriage and protection.
+8.4.1|kinsman|A close relative who had the right to buy back family land and to marry a widow. The Hebrew word is goel.
+8.4.7|shoe|Handing over a sandal sealed a deal.
+9.1.20|Samuel|The name sounds like the Hebrew for "heard by God."
+9.2.1|Hannah prayed|Her prayer is the pattern for Mary's song in Luke 1.
+9.2.1|mine horn|A horn is a symbol of strength.
+9.2.18|linen ephod|A simple linen garment worn by a boy serving in the tabernacle.
+9.3.1|no open vision|Revelation was rare.
+9.3.3|lamp of God|The lamp in the tabernacle burned until dawn.
+9.3.20|Dan even to Beer-sheba|All Israel, from north to south.
+9.4.21|I-chabod|The name means no glory.
+9.5.2|Dagon|A god of the Philistines.
+9.5.9|emerods|The old word for tumors or swellings.
+9.6.4|golden mice|They were sent to stop the plague that came with rodents.
+9.6.7|milch kine|Cows with calves that give milk.
+9.6.19|Beth-shemesh|The name means house of the sun.
+9.7.12|Eben-ezer|Hebrew for "stone of help."
+9.8.5|make us a king|Israel asked for a king like the other nations.
+9.8.11|manner of the king|How the king will rule and what he will take.
+9.9.9|Seer|An old word for a prophet.
+9.10.1|vial of oil|A small flask of anointing oil.
+9.10.12|proverb|A common saying. Is Saul also among the prophets?
+9.11.1|Jabesh-gilead|A town east of the Jordan.
+9.12.3|his anointed|Saul. A king was set apart with oil.
+9.12.11|Jerubbaal|Another name for Gideon.
+9.12.17|wheat harvest|Rain in the harvest season was rare.
+9.13.19|smith|The Philistines kept metalworkers out of Israel so that Israel could not make weapons.
+9.14.6|uncircumcised|Jonathan means the Philistines were outside God's covenant.
+9.14.27|honeycomb|Jonathan did not know about Saul's oath and ate honey.
+9.15.8|Agag|A title of the Amalekite kings.
+9.15.22|to obey is better than sacrifice|Samuel says the LORD wants a willing heart more than an offering.
+9.15.23|witchcraft|Samuel says rebellion is as serious as witchcraft.
+9.16.7|looketh on the heart|God judges what a person is inside.
+9.16.13|horn of oil|Oil poured on David's head.
+9.16.23|harp|A small lyre.
+9.17.4|six cubits and a span|About 2.9 meters (9 feet 9 inches). Some old manuscripts say four cubits and a span, about 2 meters.
+9.17.5|shekels|Five thousand shekels is about 57 kilograms (125 pounds).
+9.18.1|knit with the soul of David|A picture of a deep and loyal friendship.
+9.18.6|tabrets|Small hand drums.
+9.19.13|image|A household idol, called a teraphim.
+9.19.20|company of the prophets|A group of prophets who worshiped together.
+9.20.5|new moon|A monthly feast with a shared meal.
+9.21.1|Nob|A priestly town near Jerusalem.
+9.21.6|hallowed bread|The holy bread in the tabernacle. Christ refers to this story in Matthew 12.
+9.22.1|cave Adullam|A cave in the hills of Judah.
+9.22.18|Doeg|An Edomite who killed the priests at Nob.
+9.22.20|Abiathar|The one priest who escaped. He later served David.
+9.23.9|ephod|David asked for God's answer through the priest's ephod.
+9.24.3|cover his feet|A polite way of saying relieve himself.
+9.24.4|skirt|David cut off the corner of Saul's robe.
+9.25.3|Nabal|The name means fool.
+9.25.18|bottles of wine|Wineskins.
+9.25.29|bundle of life|A picture of being kept safe.
+9.26.5|trench|The ring of wagons around the camp.
+9.26.11|cruse of water|A small jar of water.
+9.27.2|Achish|The Philistine king of Gath.
+9.27.6|Ziklag|A town the king of Gath gave to David.
+9.28.7|familiar spirit|A medium who tried to contact the dead.
+9.29.3|Hebrews|The Philistines' name for the Israelites.
+9.29.4|adversary|An opponent.
+9.30.12|cake of figs|Pressed dried figs.
+9.30.25|statute|A rule that David made for all Israel.
+9.31.10|Ashtaroth|A goddess of Canaan.
+10.1.19|beauty of Israel|Saul and Jonathan.
+10.2.1|Hebron|The city in Judah where David was first anointed king.
+10.2.14|play before us|A challenge to a contest of arms.
+10.2.18|light of foot|Fast, like a wild gazelle.
+10.3.3|Absalom|The name means father of peace.
+10.3.35|meat|In older English, food.
+10.4.4|Mephibosheth|Jonathan's son. His nurse dropped him as a child, and he was lame.
+10.5.6|Jebusites|The people who held Jerusalem before David took it.
+10.6.6|Uzzah|He touched the ark and died.
+10.6.14|linen ephod|A simple linen garment.
+10.7.2|within curtains|The ark was still in a tent.
+10.7.12|set up thy seed|God promises David a lasting house. Christ came from his line.
+10.8.18|Cherethites and the Pelethites|David's royal guard.
+10.9.1|kindness for Jonathan's sake|David wanted to honor a promise made to his friend.
+10.9.7|eat bread at my table|A place of honor in the royal family.
+10.10.4|half of their beards|A great insult.
+10.10.6|stank before David|Hated by David.
+10.11.1|kings go forth to battle|In spring, when the weather allowed an army to move.
+10.11.3|Bath-sheba|The wife of Uriah the Hittite.
+10.11.8|mess of meat|A gift of food from the king.
+10.12.1|Nathan|The prophet who confronted David.
+10.12.3|ewe lamb|A pet lamb. Nathan's story is a parable.
+10.12.24|Solomon|The name means peaceful.
+10.12.25|Jedidiah|The name means beloved of the LORD.
+10.13.18|garment of divers colours|A robe worn by the king's daughters.
+10.13.23|sheepshearers|Sheep shearing was a time of feasting.
+10.14.2|Tekoah|The hometown of the prophet Amos.
+10.14.14|water spilt on the ground|Life is fragile, yet God finds a way to bring the banished back.
+10.15.1|fifty men to run before him|A show of royal power.
+10.15.23|brook Kidron|A stream east of Jerusalem.
+10.15.30|mount Olivet|The ridge east of Jerusalem.
+10.16.5|Shimei|A man of Saul's family who cursed David.
+10.16.23|oracle of God|Ahithophel's advice was trusted like a word from God.
+10.17.27|Mahanaim|The name means two camps.
+10.17.28|parched corn|Roasted grain.
+10.18.18|pillar|Absalom built a monument to be remembered.
+10.19.13|captain of the host|The commander of the army.
+10.19.32|Barzillai|An old man who gave David food and shelter.
+10.19.35|fourscore|Eighty.
+10.20.1|Sheba|A Benjamite who led a revolt against David.
+10.21.1|Gibeonites|Israel had sworn in Joshua 9 to protect them.
+10.21.16|giant|A man of the Rephaim, a people of great size.
+10.22.2|The LORD is my rock|A picture of safety and strength.
+10.22.3|horn of my salvation|A horn is a symbol of strength.
+10.23.1|sweet psalmist of Israel|A title for David.
+10.23.8|mighty men|David's elite warriors.
+10.23.15|well of Beth-lehem|David longed for water from his hometown.
+10.24.1|Number Israel|David ordered a census.
+10.24.15|pestilence|A deadly plague.
+10.24.24|threshingfloor|Araunah's threshing floor. It later became the site of the temple.
+11.1.33|mule|A royal animal.
+11.1.50|horns of the altar|Holding them was a plea for mercy.
+11.2.10|city of David|The old part of Jerusalem.
+11.3.9|understanding heart|Solomon asked for wisdom to rule.
+11.4.22|measures of fine flour|A measure here is about 220 liters.
+11.4.25|under his vine and under his fig tree|A picture of peace and safety.
+11.4.32|three thousand proverbs|Solomon was known for his wisdom.
+11.5.1|Hiram king of Tyre|A friend of David and Solomon who supplied materials for the temple.
+11.5.6|cedar trees out of Lebanon|Fine timber used to build the temple.
+11.6.2|cubits|Sixty cubits is about 27 meters (90 feet).
+11.7.23|molten sea|A huge bronze basin in the temple court, used by the priests for washing.
+11.8.2|Ethanim|The seventh month.
+11.8.10|the cloud filled the house of the LORD|God's presence came to the temple.
+11.8.27|heaven of heavens|The highest heaven.
+11.9.15|Millo|A fortification or terrace in Jerusalem.
+11.9.26|Ezion-geber|A seaport on the Red Sea.
+11.9.28|Ophir|A land famous for its gold.
+11.10.1|Sheba|A kingdom in southern Arabia, in what is now Yemen.
+11.11.3|concubines|Secondary wives.
+11.12.4|yoke|Heavy labor and taxes.
+11.12.11|scorpions|Whips with metal barbs.
+11.12.28|two calves of gold|Jeroboam set them up at Beth-el and Dan.
+11.13.1|man of God|A prophet from Judah.
+11.13.2|Josiah|Named about 300 years before he was born.
+11.14.24|sodomites|Male temple prostitutes.
+11.14.25|Shishak|The pharaoh Shoshenq I of Egypt.
+11.15.13|queen|The queen mother. She had made an idol of Asherah, so Asa removed her.
+11.15.18|Ben-hadad|A king of Syria.
+11.16.24|Samaria|Omri bought the hill and built the capital of the northern kingdom there.
+11.16.31|Jezebel|A princess of Sidon who brought Baal worship to Israel.
+11.16.34|Hiel|He rebuilt Jericho.
+11.17.1|Tishbite|From Tishbe in Gilead.
+11.17.4|ravens|God sent ravens to feed him.
+11.17.9|Zarephath|A town near Sidon.
+11.17.12|cruse|A small jar.
+11.18.21|halt|Limp, or waver between two sides.
+11.19.12|still small voice|The Hebrew can be read as "a sound of gentle quiet."
+11.20.11|girdeth on his harness|A soldier who is still putting on his armor should not boast.
+11.20.31|sackcloth|Rough cloth worn in sorrow.
+11.21.1|Naboth|A man who owned a vineyard next to the palace.
+11.21.1|Jezreel|A city in the Jezreel valley, where the kings had a palace.
+11.22.11|horns of iron|A prophet's sign that the king would push back the Syrians.
+11.22.19|host of heaven|The heavenly beings around God.
+11.22.34|at a venture|At random.
+12.1.2|Baal-zebub|A god of Ekron. The name means lord of flies.
+12.1.8|hairy man|A description of Elijah.
+12.2.1|whirlwind|Elijah was taken up to heaven without dying.
+12.2.9|double portion|The share of a firstborn son.
+12.2.12|chariot of Israel|Elisha calls Elijah the defender of Israel.
+12.3.4|Mesha|The king of Moab.
+12.3.15|minstrel|A musician.
+12.4.1|bondmen|A debtor's children could be taken as slaves.
+12.4.10|little chamber|A guest room built on the roof.
+12.4.39|wild gourds|A poisonous vine fruit.
+12.5.1|leper|A person with a skin disease. Lepers were kept apart from others.
+12.5.17|two mules' burden of earth|Naaman wanted soil from Israel for an altar to the LORD.
+12.6.1|sons of the prophets|Groups of students and prophets who lived together.
+12.6.5|axe head|Elisha made the iron float.
+12.6.17|chariots of fire|Elisha's servant sees God's army.
+12.7.1|measure of fine flour|A seah, about 7 liters.
+12.7.3|four leprous men|People with leprosy had to live outside the city gate.
+12.8.13|dog|A word of insult and humility.
+12.8.26|Athaliah|A granddaughter of Omri who later seized the throne.
+12.9.30|painted her face|She put dark makeup around her eyes.
+12.10.15|Jehonadab|A Rechabite who supported Jehu.
+12.10.27|draught house|A toilet.
+12.11.12|the testimony|A copy of the law.
+12.11.12|God save the king|Long live the king.
+12.11.14|by a pillar|Kings stood by a pillar at their coronation.
+12.12.4|dedicated things|Gifts given to the temple.
+12.12.5|breaches|Damage to the building.
+12.12.9|chest|A collection chest set up by the priest Jehoiada.
+12.13.17|arrow of the LORD's deliverance|Elisha's sign of victory over Syria.
+12.13.21|bones of Elisha|Touching them brought a dead man back to life.
+12.14.7|Selah|A rock fortress. It is also called Petra.
+12.14.9|thistle|A parable. A thistle asks a cedar for a marriage.
+12.14.25|Jonah|The prophet from Gath-hepher.
+12.15.5|leper|Azariah, also called Uzziah, was struck with leprosy.
+12.15.19|Pul|Another name for Tiglath-pileser.
+12.15.29|Tiglath-pileser|The king of Assyria.
+12.16.3|through the fire|Child sacrifice.
+12.16.10|fashion of the altar|Ahaz copied an Assyrian altar.
+12.17.6|Habor|A river in Assyria where Israel was taken.
+12.17.24|Cuthah|The new settlers came from Babylon and Cuthah. They became the Samaritans.
+12.18.4|Nehushtan|Hebrew for "a thing of bronze."
+12.18.17|Rab-shakeh|A title of an Assyrian officer, not a personal name.
+12.19.2|Isaiah the prophet|Isaiah advised King Hezekiah.
+12.19.3|children are come to the birth|A saying for a crisis, great need and no strength.
+12.19.35|angel of the LORD|One hundred eighty-five thousand Assyrians died in one night.
+12.20.11|dial of Ahaz|A stairway used to tell the time by the movement of a shadow.
+12.21.6|observed times|Looked for omens.
+12.21.13|line of Samaria|Judged by the same measure.
+12.22.8|book of the law|Likely the book of Deuteronomy.
+12.22.14|Huldah|A prophetess Josiah asked for guidance.
+12.22.14|college|The new part of Jerusalem.
+12.23.10|Tophet|A valley south of Jerusalem where children were sacrificed.
+12.23.29|Pharaoh-nechoh|Necho II of Egypt.
+12.24.1|Nebuchadnezzar|The king of Babylon.
+12.24.12|Jehoiachin|A king of Judah taken to Babylon.
+12.24.14|craftsmen and smiths|Skilled workers were taken to Babylon.
+12.25.7|put out the eyes of Zedekiah|The last thing he saw was his sons being killed.
+12.25.8|captain of the guard|Nebuzaradan, chief of the royal guard.
+12.25.27|lift up the head|To release and honor.
+13.1.1|Adam|Chronicles begins with Adam to show Israel's place in the whole human family.
+13.1.10|Nimrod|A mighty builder and hunter.
+13.1.19|Peleg|The name means division.
+13.2.7|Achar|Another spelling of Achan. The name sounds like the Hebrew for trouble.
+13.2.55|Rechab|The family of Rechab lived in tents and promised not to drink wine.
+13.3.5|Bath-shua|Another form of the name Bath-sheba.
+13.3.16|Jeconiah|Also called Jehoiachin or Coniah.
+13.4.9|Jabez|The name sounds like the Hebrew word for "pain."
+13.5.1|birthright|Reuben lost the rights of the firstborn. Joseph's sons received the double share.
+13.5.26|Pul king of Assyria|Another name for Tiglath-pileser.
+13.6.31|after that the ark had rest|David set up singers when the ark found a home.
+13.6.54|castles|Fortified camps.
+13.7.40|mighty men of valour|Brave soldiers.
+13.8.33|Kish begat Saul|Saul's father.
+13.8.34|Merib-baal|Another name for Mephibosheth.
+13.8.40|archers|Men trained with the bow.
+13.9.1|carried away to Babylon|The exile that ended the kingdom of Judah.
+13.9.2|Nethinims|Temple servants.
+13.9.22|porters|Gatekeepers.
+13.10.4|armourbearer|A soldier who carried the weapons of an officer.
+13.10.13|familiar spirit|A spirit that a medium claimed to call up.
+13.11.1|thy bone and thy flesh|Your own family.
+13.11.4|Jebus|The old name of Jerusalem.
+13.11.19|jeopardy of their lives|David would not drink water that his men risked their lives to bring.
+13.12.2|right hand and the left|Skilled soldiers who could use either hand.
+13.12.32|understanding of the times|The men of Issachar knew what Israel should do.
+13.12.33|double heart|A divided heart. These men were fully loyal.
+13.13.7|new cart|The ark was to be carried by Levites, not hauled on a cart.
+13.13.14|Obed-edom|He kept the ark for three months and was blessed.
+13.14.15|sound of going in the tops of the mulberry trees|God's sign to attack.
+13.15.2|none ought to carry the ark of God but the Levites|David learned from the earlier failure.
+13.15.20|Alamoth|A musical term, possibly for high voices.
+13.15.21|Sheminith|A musical term, possibly for low voices.
+13.16.5|psalteries|A stringed instrument, like a harp.
+13.17.10|build thee an house|God says he will build David a house. This means a family line.
+13.18.1|Gath|A Philistine city.
+13.18.2|gifts|Payments from conquered peoples.
+13.18.17|Cherethites|David's royal guard.
+13.19.1|Nahash|The king of Ammon.
+13.19.3|comforters|People sent to console.
+13.20.1|Rabbah|The capital of Ammon.
+13.20.2|talent of gold|A talent is about 75 pounds, or 34 kilograms.
+13.20.6|six on each hand|A giant with six fingers on each hand and six toes on each foot.
+13.21.1|Satan stood up|In 2 Samuel 24, the same story says the LORD's anger moved David.
+13.21.15|repented him of the evil|Changed his mind.
+13.21.15|Ornan|Another name for Araunah.
+13.22.1|This is the house of the LORD God|David names the temple site.
+13.22.8|shed blood abundantly|David was a warrior, so Solomon would build the temple.
+13.22.14|hundred thousand talents of gold|A very large amount.
+13.23.3|age of thirty years and upward|Levites were counted from age thirty.
+13.23.31|new moons|Monthly feast days.
+13.24.1|divisions|Twenty-four priestly groups took turns serving.
+13.25.1|prophesy with harps|Music was part of worship and prophecy.
+13.25.8|cast lots|Places were chosen by lot, teachers and students alike.
+13.26.18|Parbar|A colonnade or court west of the temple.
+13.26.20|treasures of the house of God|The temple storerooms.
+13.27.1|month by month|Twelve groups of 24,000 soldiers served one month each.
+13.27.33|Ahithophel|David's counselor who sided with Absalom.
+13.28.2|footstool|The ark was called God's footstool.
+13.28.11|pattern|David gave Solomon the plan for the temple.
+13.29.7|drams|Hebrew darkemon, a Persian gold coin.
+14.1.3|Gibeon|Where the tabernacle stood at that time.
+14.1.16|linen yarn|Fine thread from Egypt.
+14.2.7|cunning to work|A skilled craftsman.
+14.2.10|beaten wheat|Threshed grain.
+14.2.16|Joppa|The port where the timber arrived.
+14.3.1|mount Moriah|Where Abraham offered Isaac.
+14.3.10|cherubims|Winged guardians.
+14.3.17|Jachin|The name means he establishes.
+14.3.17|Boaz|The name means in him is strength.
+14.4.2|molten sea|A huge bronze basin for the priests to wash in.
+14.4.4|twelve oxen|Twelve bronze oxen held up the basin.
+14.4.6|lavers|Ten basins for washing the offerings.
+14.5.7|oracle|The inner room, the Most Holy Place.
+14.5.10|Horeb|Another name for Mount Sinai.
+14.6.2|habitation for thee|A home for God's name.
+14.6.13|brasen scaffold|A bronze platform where Solomon prayed.
+14.6.32|stranger|Solomon prays for foreigners who pray at the temple.
+14.7.1|fire came down|God accepted the offering.
+14.7.8|Hamath|The entrance to Hamath marked Israel's northern border.
+14.7.14|called by my name|God's own people.
+14.8.4|Tadmor|A desert oasis, later called Palmyra.
+14.8.18|Huram|Another name for Hiram.
+14.9.1|queen of Sheba|Sheba was a kingdom in southern Arabia, probably Yemen.
+14.9.10|algum trees|A fine, fragrant wood, perhaps sandalwood.
+14.9.21|Tarshish|A distant trading port, probably in Spain.
+14.10.10|little finger shall be thicker than my father's loins|Rehoboam boasts that he will rule more harshly than his father.
+14.10.16|every man to your tents|A cry of rebellion.
+14.11.5|built cities for defence|Fortified towns along the border.
+14.11.14|suburbs|The Levites left their pasture land and came to Judah.
+14.11.15|devils|Goat idols.
+14.12.2|Shishak|Egypt's king, who attacked Jerusalem.
+14.12.3|Lubims|Libyans.
+14.12.3|Ethiopians|People of Cush, south of Egypt.
+14.12.9|shields of gold|Rehoboam replaced them with bronze.
+14.13.5|covenant of salt|A lasting covenant.
+14.13.8|golden calves|Jeroboam's idols.
+14.13.9|consecrate himself|Under Jeroboam, anyone could become a priest for a bull and seven rams.
+14.14.9|Zerah the Ethiopian|A powerful commander from Cush.
+14.14.9|Mareshah|A town in Judah.
+14.15.3|without the true God|For a long time Israel had no teaching priest.
+14.15.8|Oded|A prophet who encouraged Asa.
+14.15.12|covenant to seek the LORD|The people promised to follow God with all their heart.
+14.16.7|seer|A prophet who sees visions.
+14.16.9|run to and fro|God watches all the earth and helps those who trust him.
+14.16.12|diseased in his feet|Asa sought doctors but not the LORD.
+14.17.7|to teach in the cities of Judah|Jehoshaphat sent teachers with the law.
+14.17.9|book of the law of the LORD|The teachers carried the scriptures through the land.
+14.18.5|four hundred men|Prophets who told the king what he wanted to hear.
+14.18.7|Micaiah|A prophet who told the king the truth.
+14.18.21|lying spirit|God allowed the false prophets to speak.
+14.19.6|Take heed what ye do|Jehoshaphat told the judges to be fair.
+14.19.7|respect of persons|Favoring the rich or powerful.
+14.20.3|proclaimed a fast|The whole nation humbled itself before God.
+14.20.15|the battle is not yours, but God's|God would fight for Judah.
+14.20.21|beauty of holiness|Singers went ahead of the army.
+14.20.26|Berachah|The name means blessing.
+14.21.12|writing to him from Elijah the prophet|A letter from Elijah.
+14.21.16|Arabians|People who lived near the Ethiopians.
+14.22.2|Athaliah|The granddaughter of Omri.
+14.22.11|Jehoshabeath|The same woman as Jehosheba. She hid the young prince Joash.
+14.23.11|testimony|A copy of the law.
+14.23.13|Treason|Athaliah cried it as the new king was crowned.
+14.24.20|Zechariah the son of Jehoiada|Many believe Christ speaks of him in Matthew 23:35.
+14.25.6|hundred talents of silver|Amaziah hired soldiers, then sent them away.
+14.25.14|gods of the children of Seir|Idols of Edom.
+14.25.23|gate of Ephraim|A gate in Jerusalem's north wall.
+14.26.15|engines|Machines for hurling arrows and stones.
+14.26.19|leprosy|Uzziah was struck when he tried to burn incense in the temple.
+14.27.3|Ophel|A hill south of the temple mount.
+14.27.5|measures of wheat|A measure was about 220 liters.
+14.28.3|valley of the son of Hinnom|Where children were sacrificed. Later it was called Gehenna.
+14.28.15|city of palm trees|Jericho.
+14.28.23|gods of Damascus|The idols of Syria.
+14.29.25|cymbals|Brass instruments struck together.
+14.29.30|Asaph the seer|A temple singer who wrote psalms.
+14.30.1|keep the passover|Hezekiah invited all Israel to a Passover in Jerusalem.
+14.30.10|laughed them to scorn|Many in Israel mocked the invitation.
+14.30.27|holy dwelling place|Heaven.
+14.31.1|images|Standing stones used in idol worship.
+14.31.5|tithe of all things|A tenth of everything.
+14.32.3|fountains|Hezekiah blocked the springs outside the city.
+14.32.30|Gihon|The spring whose water Hezekiah brought into the city by a tunnel.
+14.33.7|carved image|Manasseh put an idol inside the temple.
+14.33.11|among the thorns|The Hebrew can mean hooks. Captives were led away by hooks in the nose.
+14.34.3|began to seek after the God of David|Josiah began to follow God while still a boy.
+14.34.14|book of the law of the LORD|Likely the book of Deuteronomy.
+14.34.22|Huldah|A prophetess Josiah asked for guidance.
+14.35.1|passover|No Passover like it had been kept since the days of Samuel.
+14.35.20|Necho|The pharaoh of Egypt.
+14.35.22|Megiddo|The valley where Josiah died.
+14.35.25|lamentations|Jeremiah wrote a song of sorrow for Josiah.
+14.36.22|Cyrus|The king of Persia who let the Jews return home in 538 BC.
+15.1.1|Cyrus|The king of Persia who let the Jews return home in 538 BC.
+15.2.2|Zerubbabel|The governor of Judah, a descendant of David.
+15.2.63|Tirshatha|A Persian title for governor.
+15.2.63|Urim and with Thummim|Sacred objects used to receive God's answer.
+15.3.2|Jeshua|The high priest. Jeshua is the same name as Joshua.
+15.3.10|foundation of the temple|The second temple.
+15.3.12|ancient men|Old men who remembered Solomon's temple wept.
+15.4.2|Esar-haddon|A king of Assyria.
+15.4.7|Artaxerxes|A Persian king.
+15.4.8|chancellor|A high Persian official.
+15.5.1|Haggai the prophet|Haggai and Zechariah urged the people to start building again.
+15.5.3|Tatnai|The Persian governor west of the Euphrates.
+15.6.15|Adar|The twelfth month, about February to March.
+15.7.6|ready scribe|Ezra was skilled in the law of Moses.
+15.7.12|king of kings|A Persian royal title.
+15.7.14|seven counsellors|The king's inner circle of advisers.
+15.8.15|Ahava|A river or place in Babylon.
+15.8.21|proclaimed a fast|Ezra asked the people to humble themselves before the journey.
+15.8.22|ashamed to require of the king a band of soldiers|Ezra had told the king that God would protect them.
+15.9.3|rent my garment|A sign of grief.
+15.9.4|evening sacrifice|The offering made each evening at the temple.
+15.9.8|a nail in his holy place|A secure hold, like a tent peg.
+15.10.9|ninth month|Around December, in the rainy season.
+16.1.1|Chisleu|The ninth month, about November to December.
+16.1.11|cupbearer|A trusted royal servant who tasted the king's wine and stood close to him.
+16.2.6|queen also sitting by him|The queen was present when the king granted Nehemiah's request.
+16.2.10|Sanballat|The governor of Samaria, who opposed Nehemiah.
+16.2.13|dragon well|A spring south of Jerusalem.
+16.3.1|sheep gate|The gate where sheep for the offerings entered.
+16.3.3|fish gate|Where fish were sold.
+16.3.15|pool of Siloah|Where the blind man washed in John 9.
+16.4.2|stones out of the heaps of the rubbish|Burned and broken stones from the ruined wall.
+16.4.17|with the other hand held a weapon|Every builder kept a weapon within reach.
+16.5.4|king's tribute|Taxes. Poor families had to mortgage their land.
+16.5.7|usury|Interest charged to the poor.
+16.5.14|governor|Nehemiah did not take the governor's food allowance.
+16.6.15|Elul|The sixth month, about August to September.
+16.7.70|drams of gold|Gold coins.
+16.8.15|booths|Shelters made from branches. See Leviticus 23:42–43.
+16.9.1|sackclothes|Rough cloth worn in mourning.
+16.10.1|those that sealed|The leaders put their seals on the agreement.
+16.10.34|wood offering|People took turns bringing wood for the altar.
+16.11.1|cast lots|One in ten families moved into Jerusalem.
+16.11.2|willingly offered themselves|Those who volunteered to live in Jerusalem were blessed.
+16.11.3|Nethinims|Temple servants.
+16.12.27|cymbals|Brass instruments struck together.
+16.12.31|two great companies|Two choirs that walked on the wall in opposite directions.
+16.13.1|Ammonite and the Moabite|Peoples who had opposed Israel.
+16.13.15|treading wine presses on the sabbath|Work that broke the Sabbath.
+16.13.25|plucked off their hair|Nehemiah was very angry.
+17.1.1|Ahasuerus|The Hebrew form of the name Xerxes. He ruled Persia from 486 to 465 BC.
+17.2.7|Hadassah|Hebrew for "myrtle." Esther is her Persian name.
+17.3.7|Nisan|The first month, about March to April.
+17.3.7|Pur|A Persian word for a lot, cast to choose a day.
+17.4.1|sackcloth with ashes|Signs of deep grief.
+17.4.11|golden sceptre|Anyone who came to the king without being called could be put to death unless he held it out.
+17.4.14|for such a time as this|Mordecai tells Esther she may be there for a purpose.
+17.5.2|top of the sceptre|Touching it showed the king's favor.
+17.5.14|gallows|A tall stake for hanging.
+17.6.1|book of records of the chronicles|The royal records.
+17.6.8|royal apparel|The king's own robe.
+17.6.12|his head covered|A sign of shame.
+17.7.6|adversary|An enemy.
+17.7.8|covered Haman's face|A sign of condemnation.
+17.8.2|his ring|The king's signet ring, used as his seal.
+17.8.8|no man reverse|A Persian decree could not be canceled, so a second decree allowed the Jews to defend themselves.
+17.8.17|became Jews|Many people joined the Jews.
+17.9.26|Purim|From Pur, "lot." The feast of Purim remembers the rescue of the Jews.
+17.10.1|tribute upon the land|A tax.
+17.10.3|next unto king Ahasuerus|Mordecai became the second most important man in the kingdom.
+18.1.1|Uz|Its exact location is unknown. It was probably east or southeast of Israel.
+18.1.6|sons of God|Heavenly beings who came before the Lord.
+18.1.6|Satan|Hebrew ha-satan: "the adversary" or accuser.
+18.2.8|potsherd|A broken piece of pottery.
+18.3.8|raise up their mourning|The Hebrew can be read as rousing Leviathan, a sea monster in ancient poetry.
+18.3.17|the wicked cease from troubling|Job speaks of death as rest.
+18.4.8|plow iniquity|Eliphaz says people reap what they sow.
+18.5.7|sparks fly upward|Trouble is part of human life.
+18.5.17|chastening of the Almighty|Correction, as from a loving father.
+18.6.6|white of an egg|Something with no taste.
+18.6.15|deceitfully as a brook|A desert stream that dries up in summer.
+18.7.1|appointed time|A set period of hard service.
+18.7.6|weaver's shuttle|It moves very fast.
+18.7.12|whale|A sea monster. Job feels guarded like one.
+18.8.9|but of yesterday|Bildad says life is short and we need the wisdom of earlier generations.
+18.8.11|rush|A papyrus reed that grows in marshes.
+18.9.9|Arcturus|Hebrew Ash. Names for star groups here are uncertain, and translations differ.
+18.10.1|weary of my life|Job pours out his pain to God.
+18.10.21|shadow of death|A Hebrew word for deep darkness.
+18.11.7|find out God|Zophar says God's ways are beyond us.
+18.11.12|wild ass's colt|A picture of stubbornness.
+18.12.7|ask now the beasts|Job says even animals show God's hand.
+18.13.15|though he slay me, yet will I trust in him|Job keeps trusting God even in suffering.
+18.13.28|rotten thing|Job feels he is wasting away.
+18.14.1|few days, and full of trouble|A short and hard life.
+18.14.2|is cut down|A flower is cut down. A picture of how fragile life is.
+18.14.14|shall he live again|Job asks the great question. His answer comes in Job 19.
+18.14.14|my change come|Release or renewal.
+18.15.2|east wind|A hot, dry, harsh wind.
+18.15.16|drinketh iniquity like water|A picture of someone who sins freely.
+18.16.2|miserable comforters|Friends who bring pain instead of comfort.
+18.16.19|my witness is in heaven|Job trusts God to speak up for him.
+18.17.13|the grave|The Hebrew word sheol, the place of the dead.
+18.18.5|light of the wicked|A picture of the end of the wicked.
+18.18.14|king of terrors|A name for death.
+18.19.25|redeemer|Hebrew goel: the family protector who buys back what was lost and defends the family.
+18.20.12|wickedness be sweet in his mouth|A picture of someone who enjoys evil.
+18.20.16|poison of asps|An asp is a snake.
+18.21.7|do the wicked live|Job asks why the wicked often prosper.
+18.22.6|pledge from thy brother|Eliphaz accuses Job of taking a poor man's pledge.
+18.22.21|Acquaint now thyself with him|Eliphaz urges Job to know God and have peace.
+18.22.24|gold of Ophir|The finest gold.
+18.23.10|when he hath tried me, I shall come forth as gold|Job is sure he will pass the test.
+18.23.12|necessary food|Job values God's words more than daily bread.
+18.24.2|landmarks|Boundary stones. Moving them was stealing land.
+18.25.4|justified with God|Declared right before God.
+18.25.6|worm|Bildad says man is small before God.
+18.26.7|hangeth the earth upon nothing|Said long before telescopes.
+18.26.12|smiteth through the proud|The Hebrew word is Rahab, a poetic name for a sea monster.
+18.27.5|mine integrity|Job refuses to say he is guilty.
+18.27.8|hypocrite|A person who pretends to be good.
+18.28.1|vein for the silver|A chapter of mining and wisdom.
+18.28.12|where shall wisdom be found|The great question of the chapter.
+18.28.18|rubies|Wisdom is worth more.
+18.28.28|fear of the Lord, that is wisdom|Fear here means deep respect.
+18.29.6|washed my steps with butter|A picture of rich living.
+18.29.15|eyes to the blind|Job helped the helpless.
+18.30.9|byword|A joke people repeat.
+18.30.29|dragons|Probably jackals.
+18.31.1|covenant with mine eyes|A promise to guard his thoughts.
+18.31.6|even balance|Fair scales.
+18.31.35|adversary had written a book|Job wants the charges against him in writing.
+18.32.2|Elihu|A younger man who spoke after the others.
+18.32.8|inspiration of the Almighty|Elihu says understanding comes from God's Spirit.
+18.32.19|new bottles|New wineskins, which could burst.
+18.33.4|breath of the Almighty|God gives life.
+18.33.23|interpreter|A messenger who explains what is right.
+18.33.24|ransom|A price paid to set someone free.
+18.34.3|the ear trieth words|Listening carefully tests what is said.
+18.34.15|turn again unto dust|Death returns the body to the earth.
+18.35.10|songs in the night|God gives hope in dark times.
+18.36.3|fetch my knowledge from afar|Elihu says his thoughts come from a wide view.
+18.36.26|we know him not|God is greater than we can fully understand.
+18.36.27|drops of water|Elihu describes how rain forms.
+18.37.5|thundereth marvellously|God's voice in the storm.
+18.37.16|balancings of the clouds|How clouds hang in the sky.
+18.38.1|whirlwind|God answers Job out of a storm.
+18.38.4|foundations of the earth|God asks Job where he was at creation.
+18.38.7|morning stars sang together|A picture of joy at creation.
+18.38.7|sons of God shouted for joy|Latter-day teaching sees the spirit children of God rejoicing at the plan.
+18.38.31|Pleiades|A cluster of stars.
+18.39.9|unicorn|The wild ox.
+18.39.19|clothed his neck with thunder|A picture of a war horse.
+18.39.27|eagle mount up|Eagles build nests in high places.
+18.40.15|behemoth|A huge land animal. Some think it is the hippopotamus.
+18.41.1|leviathan|A fierce sea creature. Some think it is the crocodile.
+18.42.5|hearing of the ear|Job has now seen God for himself.
+18.42.6|abhor myself|Job humbles himself before God.
+18.42.14|Jemima|The name means dove.
+18.42.14|Keren-happuch|The name means a horn of eye paint.
+19.1.1|counsel|Advice or a plan.
+19.1.1|scornful|Those who mock and make fun of what is good.
+19.1.3|prosper|To go well, to succeed in what one is doing.
+19.2.2|anointed|Hebrew mashiach, from which we get "Messiah."
+19.3.2|Selah|A Hebrew word whose meaning is uncertain. It is probably a pause or a musical mark.
+19.4.2|Selah|A pause or musical rest. No one is sure of the exact meaning.
+19.4.8|lay me down in peace|Trust in God brings safe sleep.
+19.5.3|direct my prayer|The Hebrew means lay it out in order, like an offering on an altar.
+19.5.9|open sepulchre|Paul quotes this in Romans 3:13.
+19.5.12|compass him as with a shield|God surrounds the righteous with favor.
+19.6.5|in the grave|The Hebrew word is sheol, the place of the dead.
+19.6.6|make I my bed to swim|So many tears that the bed is wet.
+19.7.9|reins|The kidneys, used in Hebrew for the deepest feelings.
+19.7.12|whet his sword|Sharpen it.
+19.7.15|made a pit|A trap for animals.
+19.8.5|angels|Hebrew elohim, which can mean "God" or "heavenly beings."
+19.9.9|refuge|A safe place.
+19.9.16|Higgaion|A musical or thoughtful pause.
+19.9.17|hell|The Hebrew word is sheol, the place of the dead.
+19.10.8|lurking places of the villages|Hiding places near small towns.
+19.10.14|helper of the fatherless|God cares for those with no one to protect them.
+19.11.3|foundations be destroyed|Law and order.
+19.11.6|horrible tempest|A scorching wind.
+19.12.6|purified seven times|Completely refined.
+19.13.3|sleep the sleep of death|David fears he is near death.
+19.14.1|fool|In the Bible a fool is someone who ignores God.
+19.14.7|bringeth back the captivity|Restores his people.
+19.15.1|tabernacle|God's dwelling place, later the temple.
+19.15.4|sweareth to his own hurt|Keeps a promise even when it costs him.
+19.15.5|usury|Interest charged to the poor.
+19.16.6|lines are fallen|Boundary lines for land. David is content with what God has given him.
+19.16.10|leave my soul in hell|Peter says in Acts 2:27 that this speaks of Christ.
+19.17.8|apple of the eye|The pupil of the eye, something carefully guarded.
+19.17.15|awake, with thy likeness|David hopes to see God.
+19.18.2|horn of my salvation|A horn was a picture of strength.
+19.19.1|firmament|The Hebrew word raqia means something spread out, like a dome of sky.
+19.19.10|honeycomb|Honey straight from the comb, the sweetest food.
+19.19.12|secret faults|Hidden sins a person does not even know about.
+19.20.7|some trust in chariots|Some rely on armies, but David relies on God.
+19.21.3|crown of pure gold|A sign of the king's honor.
+19.21.9|fiery oven|A hot oven. A picture of judgment.
+19.22.1|forsaken|Jesus Christ spoke these words at the end of his mortal life (Matthew 27:46).
+19.23.1|shepherd|A shepherd fed, guided and protected his flock. Kings were also called shepherds.
+19.23.3|restoreth|Brings back. The Hebrew can mean to revive or renew.
+19.23.4|valley of the shadow of death|The Hebrew word can mean a very dark valley. Either way it is a place of real danger.
+19.23.4|rod|A club the shepherd used against wild animals.
+19.23.4|staff|A long stick used for guiding and holding up the sheep.
+19.23.5|anointest|Pours oil on. It was a sign of welcome and honor.
+19.24.4|vanity|Something empty or false.
+19.25.1|lift up my soul|To give himself fully to God.
+19.25.14|secret of the LORD|Close friendship with God.
+19.26.2|reins|The kidneys, used in Hebrew for the deepest feelings.
+19.26.6|wash mine hands in innocency|A priestly custom.
+19.27.1|The LORD is my light|Light stands for guidance and safety.
+19.27.4|beauty of the LORD|The goodness and glory of God's presence.
+19.27.14|Wait on the LORD|To wait means to hope with patience.
+19.28.1|go down into the pit|The grave.
+19.28.2|holy oracle|The inner room of the temple.
+19.29.2|beauty of holiness|Worship in holy clothing and a holy spirit.
+19.29.6|Sirion|Another name for Mount Hermon.
+19.29.6|unicorn|The wild ox.
+19.30.5|weeping may endure for a night|Sorrow does not last forever.
+19.30.11|sackcloth|Rough cloth worn in sorrow.
+19.31.5|into thine hand I commit my spirit|Christ spoke these words at the end of his life, in Luke 23:46.
+19.31.15|My times are in thy hand|Everything that happens is under God's care.
+19.32.1|transgression|Rebellion, or stepping over a line.
+19.33.2|psaltery|A stringed instrument.
+19.33.6|host of them|The stars.
+19.33.7|as an heap|The sea is held in place like a bank.
+19.34.7|angel of the LORD encampeth|God sends protection around his people.
+19.34.8|O taste and see|Try it for yourself and know that God is good.
+19.34.18|broken heart|The humble and sorrowful.
+19.34.20|keepeth all his bones|John 19:36 points to this.
+19.35.17|my darling|The Hebrew means my only one, my life.
+19.36.8|fatness of thy house|Rich food at the feasts at the temple.
+19.36.9|fountain of life|God is the source of life.
+19.37.11|meek shall inherit the earth|Christ repeats this in Matthew 5:5.
+19.37.35|green bay tree|A tree growing strong in its own soil.
+19.38.3|no soundness|No health.
+19.38.7|loins|The lower back.
+19.39.5|handbreadth|About three inches, or 8 centimeters.
+19.39.12|a stranger with thee, and a sojourner|A guest. David feels he is only passing through.
+19.40.2|horrible pit|A pit of roaring water or noise.
+19.40.6|mine ears hast thou opened|Hebrews 10:5 quotes this about Christ.
+19.40.7|volume of the book|A scroll.
+19.41.9|lifted up his heel against me|Christ applies this to Judas in John 13:18.
+19.41.13|Amen, and Amen|The end of the first book of Psalms.
+19.42.1|hart|A male deer.
+19.43.3|holy hill|Zion, where the temple stood.
+19.44.19|place of dragons|The haunt of jackals, a wasteland.
+19.44.22|sheep for the slaughter|Paul quotes this in Romans 8:36.
+19.45.1|ready writer|A skilled scribe.
+19.45.6|right sceptre|Hebrews 1:8 applies this to Christ.
+19.45.8|aloes|Fragrant spices.
+19.46.10|Be still|The Hebrew means to let go and stop striving.
+19.47.2|terrible|Awe inspiring.
+19.47.9|shields of the earth|Rulers, who protect their people.
+19.48.2|mount Zion|The hill in Jerusalem where the temple stood.
+19.48.7|ships of Tarshish|Large sea going ships.
+19.49.7|redeem his brother|No one can pay the price to save another from death.
+19.49.15|from the power of the grave|The psalmist trusts God to save him from death.
+19.50.10|cattle upon a thousand hills|God owns everything.
+19.50.14|Offer unto God thanksgiving|Thanks is the best offering.
+19.51.7|hyssop|A small bushy plant used in ceremonial cleansing.
+19.52.2|like a sharp razor|A razor of lies and deceit.
+19.52.8|green olive tree|A symbol of life and blessing.
+19.53.1|fool|This psalm is nearly the same as Psalm 14.
+19.54.1|Save me, O God, by thy name|God's name stands for his power.
+19.55.6|wings like a dove|He wants to fly away and rest.
+19.55.22|Cast thy burden upon the LORD|Peter echoes this in 1 Peter 5:7.
+19.56.8|bottle|A wineskin.
+19.57.1|shadow of thy wings|A picture of a bird sheltering its young.
+19.58.4|adder|A poisonous snake.
+19.59.6|a dog|City dogs searched for food at night.
+19.60.8|washpot|A basin for washing. Moab is made a servant.
+19.61.2|rock that is higher than I|A safe place out of reach of danger.
+19.61.4|abide in thy tabernacle for ever|To live in God's presence.
+19.62.1|waiteth upon God|Waits quietly.
+19.62.9|lighter than vanity|It weighs less than a breath.
+19.63.1|early will I seek thee|At dawn.
+19.63.5|marrow and fatness|Rich food at a feast.
+19.64.3|bitter words|Cruel speech aimed like arrows.
+19.65.9|river of God|God's river full of water, meaning rain.
+19.65.11|drop fatness|The paths of God's chariot bring plenty.
+19.66.10|as silver is tried|Silver is refined by fire.
+19.66.12|wealthy place|A place of abundance.
+19.67.1|cause his face to shine|The priestly blessing from Numbers 6.
+19.68.4|extol|To lift up in praise.
+19.68.4|Jah|A short form of the Hebrew name of God, Yah.
+19.69.2|deep mire|Thick mud, a picture of deep trouble.
+19.69.9|zeal of thine house|John 2:17 says the disciples remembered this when Christ cleansed the temple.
+19.69.21|gall|Something bitter.
+19.70.3|Aha, aha|A cry of mocking.
+19.71.9|time of old age|The psalmist asks God not to leave him when he is old.
+19.71.18|grayheaded|With gray hair.
+19.72.6|mown grass|Cut grass that receives the rain.
+19.72.8|from sea to sea|A way of saying the whole world.
+19.72.10|Seba|A distant land in Africa.
+19.73.17|sanctuary of God|Asaph only understands when he goes into God's house.
+19.73.24|receive me to glory|Asaph trusts God to take him home.
+19.74.13|dragons|Sea monsters.
+19.74.14|leviathan|A sea monster in ancient poetry.
+19.75.8|cup|A picture of God's judgment.
+19.75.10|horns|Strength and power.
+19.76.2|Salem|Short for Jerusalem.
+19.76.10|wrath of man shall praise thee|Even human anger ends up serving God's plans.
+19.77.6|my song in the night|He remembers God's songs in the dark.
+19.77.19|thy way is in the sea|God's path through the Red Sea.
+19.78.2|dark sayings of old|Matthew 13:35 applies this to Christ's parables.
+19.78.25|angels' food|Manna.
+19.78.47|sycomore trees|Fig trees that grow in Egypt.
+19.78.60|Shiloh|Where the tabernacle stood before the temple.
+19.79.1|heathen|Nations that did not worship God.
+19.79.13|sheep of thy pasture|God's people, cared for like a flock.
+19.80.1|Shepherd of Israel|A title for God.
+19.80.1|between the cherubims|God's throne above the ark.
+19.80.8|vine out of Egypt|Israel, pictured as a vine.
+19.81.3|solemn feast day|A set holy day.
+19.81.16|finest of the wheat|The best grain.
+19.82.1|among the gods|Judges and rulers. Christ quotes this in John 10:34.
+19.82.6|Ye are gods|Christ quotes this in John 10:34. Latter-day Saints understand it to mean all are children of God.
+19.83.6|Hagarenes|Descendants of Hagar.
+19.83.18|JEHOVAH|The name of God, often written LORD.
+19.84.6|Baca|Hebrew for a dry valley, and it may mean "weeping."
+19.85.10|Mercy and truth are met together|A picture of God's goodness and justice in harmony.
+19.86.11|unite my heart|Make my heart whole, not divided.
+19.86.13|lowest hell|The deepest grave.
+19.87.4|Rahab|A poetic name for Egypt.
+19.88.5|free among the dead|Set apart from the living.
+19.88.11|destruction|The Hebrew word is abaddon, the place of ruin.
+19.88.12|land of forgetfulness|The grave.
+19.89.15|joyful sound|A shout of joy at the feasts.
+19.89.27|my firstborn|A title of honor. Christ is called the firstborn in Colossians 1:15.
+19.90.1|our dwelling place|A home in every age.
+19.90.4|a thousand years in thy sight|God's time is not like ours.
+19.90.10|threescore years and ten|Seventy years.
+19.90.12|number our days|Learn how short life is.
+19.91.1|secret place of the most High|A hidden shelter.
+19.91.3|fowler|A bird trapper.
+19.91.11|give his angels charge|Satan quoted this to Christ in Matthew 4:6.
+19.92.10|unicorn|The wild ox.
+19.92.12|palm tree|A tree that lives long and bears fruit.
+19.93.1|clothed with majesty|God is robed in glory.
+19.94.1|to whom vengeance belongeth|Justice is God's to give, not ours.
+19.94.9|planted the ear|God made the ear and hears all.
+19.95.1|rock of our salvation|A title for God, meaning strong and safe.
+19.95.8|provocation|The Hebrew name is Meribah, where Israel quarreled for water.
+19.95.11|my rest|God's rest, a place of peace.
+19.96.5|idols|The Hebrew word means nothings.
+19.97.2|clouds and darkness|Signs of God's hidden glory.
+19.97.11|Light is sown|Light is planted like seed for the righteous.
+19.98.1|new song|A fresh song of praise.
+19.98.6|cornet|A horn.
+19.99.1|sitteth between the cherubims|God's throne above the ark.
+19.99.5|footstool|The ark was called God's footstool.
+19.100.1|joyful noise|A loud, glad shout.
+19.100.3|sheep of his pasture|God's people, cared for like a flock.
+19.100.4|his gates with thanksgiving|Pilgrims entered the temple courts with praise.
+19.101.2|perfect way|A blameless path.
+19.101.5|high look|Pride.
+19.102.6|pelican|Probably a desert bird like a pelican or owl.
+19.102.7|sparrow alone upon the house top|A picture of loneliness.
+19.102.26|vesture|A garment. Hebrews 1:11 quotes this about Christ.
+19.103.5|like the eagle's|Strong and renewed, like an eagle.
+19.103.12|as far as the east is from the west|God removes our sins completely.
+19.103.14|he knoweth our frame|God knows we are made of dust.
+19.104.3|beams of his chambers|God builds his upper rooms on the waters.
+19.104.15|oil to make his face to shine|Olive oil was used to soothe and refresh the skin.
+19.104.26|leviathan|A sea monster in ancient poetry.
+19.105.15|Touch not mine anointed|God protected the patriarchs.
+19.105.18|laid in iron|Joseph was bound with iron.
+19.105.40|quails|Small birds.
+19.106.1|Praise ye the Lord|Hebrew Hallelujah.
+19.107.2|redeemed of the LORD|Bought back from trouble.
+19.107.23|go down to the sea in ships|A psalm for sailors.
+19.107.27|wits' end|They have no skill left.
+19.108.9|washpot|A basin for washing. Moab is made a servant.
+19.108.13|valiantly|With strength.
+19.109.6|Satan|The Hebrew word means an accuser.
+19.109.8|another take his office|Acts 1:20 quotes this about Judas.
+19.110.1|Sit thou at my right hand|Jesus Christ quoted this in Matthew 22:44.
+19.110.4|Melchizedek|See Genesis 14:18 and Hebrews 7.
+19.111.9|redemption|Buying back, setting free.
+19.111.10|beginning of wisdom|Fear here means deep respect.
+19.112.7|evil tidings|Bad news.
+19.112.9|dispersed|He scatters his gifts freely.
+19.113.3|rising of the sun unto the going down of the same|From east to west, all day long.
+19.113.7|dunghill|A heap where ashes and waste were dumped. Beggars sat there.
+19.114.1|strange language|A foreign tongue.
+19.114.3|The sea saw it|The Red Sea parted.
+19.114.4|skipped like rams|Mountains moved at God's presence.
+19.115.4|work of men's hands|Idols are made by people.
+19.116.3|sorrows of death|Cords of death.
+19.116.13|cup of salvation|A thank offering for being saved.
+19.116.15|Precious in the sight of the LORD|God values the faithful even in death.
+19.117.1|all ye nations|The shortest chapter in the Bible. Paul quotes it in Romans 15:11.
+19.118.22|head stone of the corner|Jesus Christ quoted this in Matthew 21:42.
+19.119.1|Blessed|The longest chapter in the Bible. Each group of eight verses begins with a letter of the Hebrew alphabet.
+19.119.2|testimonies|God's commands.
+19.119.11|Thy word have I hid in mine heart|He treasures God's word and remembers it.
+19.119.18|wondrous things|Marvels in God's law.
+19.119.105|lamp unto my feet|A small lamp lights only the next step.
+19.119.176|like a lost sheep|The psalm ends with a plea to be found.
+19.120.4|coals of juniper|Juniper wood burns hot and long.
+19.120.5|Mesech|A people far to the north.
+19.120.5|Kedar|Desert tribes of the east.
+19.121.1|unto the hills|Pilgrims saw the hills around Jerusalem.
+19.121.4|neither slumber nor sleep|God never stops watching.
+19.121.6|sun shall not smite thee|God protects by day and night.
+19.122.6|peace of Jerusalem|The name Jerusalem is often said to mean city of peace.
+19.123.2|as the eyes of servants|A servant watches for any sign from the master.
+19.123.4|contempt of the proud|Scorn from arrogant people.
+19.124.7|escaped as a bird|Free from the trap.
+19.124.7|snare of the fowlers|The trap of the bird catchers.
+19.125.2|mountains are round about Jerusalem|A picture of God surrounding his people.
+19.125.3|rod of the wicked|Wicked rule.
+19.126.1|turned again the captivity of Zion|The return from Babylon.
+19.126.5|sow in tears|Those who plant in sorrow will harvest in joy.
+19.127.1|Except the LORD build the house|All labor needs God's help.
+19.127.4|arrows are in the hand of a mighty man|Children are likened to a warrior's arrows.
+19.127.5|in the gate|The place of court and business.
+19.128.3|fruitful vine|A picture of a wife who blesses the home.
+19.128.3|olive plants|Young olive shoots, a picture of children.
+19.129.3|plowers plowed upon my back|A picture of cruel treatment.
+19.129.6|grass upon the housetops|Roof grass withers quickly.
+19.130.1|out of the depths|From deep trouble.
+19.130.6|watch for the morning|A watchman longs for dawn.
+19.130.7|plenteous redemption|Full and abundant rescue.
+19.131.2|weaned of his mother|A child content just to be near its mother.
+19.132.6|Ephratah|The area around Bethlehem.
+19.132.6|fields of the wood|Kirjath-jearim, where the ark stayed for years.
+19.132.17|horn of David to bud|God promises to raise up David's line.
+19.133.1|dwell together in unity|Brothers and sisters living in harmony.
+19.133.2|precious ointment|Oil poured on Aaron's head.
+19.133.3|dew of Hermon|Dew from the high mountain in the north.
+19.134.1|by night stand in the house of the LORD|Priests and Levites who served at night.
+19.135.4|peculiar treasure|A people treasured by God as his own.
+19.135.7|vapours|Clouds.
+19.136.1|his mercy endureth for ever|This line is repeated in every verse.
+19.137.1|rivers of Babylon|The canals of the Euphrates.
+19.137.2|willows|Trees that grew by the water.
+19.137.5|forget her cunning|Forget how to play.
+19.138.2|magnified thy word above all thy name|God's promises are as sure as his name.
+19.138.6|unto the lowly|The humble.
+19.139.2|downsitting|When I sit down.
+19.139.9|wings of the morning|The first light moving across the sky.
+19.139.16|my substance, yet being unperfect|My unformed body.
+19.140.3|adders' poison|The poison of vipers.
+19.141.2|Let my prayer be set forth before thee as incense|Prayer rises like sweet smoke.
+19.141.3|Set a watch, O LORD, before my mouth|A prayer to guard his words.
+19.142.5|my refuge|A safe place.
+19.142.7|Bring my soul out of prison|David is in a cave, trapped.
+19.143.2|justified|Declared right.
+19.143.6|thirsty land|Dry earth that longs for rain.
+19.144.3|What is man|David wonders why God cares for people.
+19.144.4|vanity|A breath.
+19.144.12|corner stones|Pillars of a palace.
+19.145.3|unsearchable|Too deep to fully measure.
+19.145.16|openest thine hand|God gives freely.
+19.146.3|Put not your trust in princes|Human rulers cannot save.
+19.146.4|breath goeth forth|At death the spirit leaves the body.
+19.147.4|telleth the number of the stars|God knows every star by name.
+19.147.16|snow like wool|White and soft.
+19.148.4|waters that be above the heavens|The sky waters.
+19.148.7|dragons|Sea creatures.
+19.149.3|timbrel|A hand drum.
+19.149.6|twoedged sword|Praise and readiness for God's work.
+19.150.4|timbrel|A small hand drum.
+20.1.7|fear of the Lord|Deep respect and awe for God.
+20.2.4|hid treasures|Digging for wisdom as for buried treasure.
+20.2.16|strange woman|A woman outside the marriage covenant.
+20.3.5|lean not unto thine own understanding|Do not rely only on your own judgment.
+20.3.6|direct|To make straight, as a smooth road.
+20.4.7|principal thing|The first and most important thing.
+20.4.18|shineth more and more|The path of the righteous grows brighter, like the dawn.
+20.4.23|issues of life|The sources of life, like springs.
+20.5.3|honeycomb|Honey straight from the comb. Flattering words are sweet at first.
+20.5.15|cistern|A pit that holds water.
+20.6.6|Go to the ant|A lesson in hard work.
+20.6.16|six things doth the LORD hate|A Hebrew way of listing: six, even seven.
+20.7.22|ox goeth to the slaughter|A picture of someone led into danger without seeing it.
+20.8.22|possessed|Hebrew qanah: acquired, or created. Wisdom is the speaker.
+20.9.1|seven pillars|Wisdom's house, complete and firm.
+20.9.10|fear of the LORD is the beginning of wisdom|Fear here means reverence.
+20.10.4|slack hand|A lazy hand.
+20.10.12|love covereth all sins|Love forgives and does not expose.
+20.11.1|false balance|Dishonest scales.
+20.12.4|virtuous woman|A woman of strength and character.
+20.12.25|Heaviness in the heart of man|Worry or sadness.
+20.13.12|Hope deferred|Hope that is put off.
+20.13.24|spareth his rod|Loving correction from a parent.
+20.14.12|way which seemeth right|A path that looks safe but ends badly.
+20.14.34|Righteousness exalteth a nation|A people grow strong through goodness.
+20.15.1|soft answer|A gentle reply.
+20.15.17|dinner of herbs|A simple meal of vegetables.
+20.16.18|Pride goeth before destruction|Pride leads to a fall.
+20.16.33|lot is cast into the lap|Lots were thrown to decide. God still decides the outcome.
+20.17.17|friend loveth at all times|A true friend stays in hard times.
+20.17.22|merry heart|A joyful heart.
+20.18.10|strong tower|A safe place in time of danger.
+20.18.21|in the power of the tongue|Words can build up or tear down.
+20.18.24|sticketh closer than a brother|A loyal friend.
+20.19.17|lendeth unto the LORD|God counts kindness to the poor as a loan to himself.
+20.19.21|devices in a man's heart|Plans.
+20.20.1|Wine is a mocker|It makes a fool of the drinker.
+20.20.10|divers weights|Different weights used to cheat in business.
+20.20.27|candle of the LORD|The spirit of man, a lamp from God.
+20.21.1|rivers of water|Canals, which a farmer can turn where he wants.
+20.21.9|corner of the housetop|A small space on the roof.
+20.22.6|Train up|The Hebrew word can mean to dedicate or to start someone on a path.
+20.23.7|as he thinketh in his heart|A person becomes what he secretly thinks.
+20.23.23|Buy the truth, and sell it not|Truth is worth any price.
+20.24.3|Through wisdom is an house builded|A strong home needs wisdom.
+20.24.16|just man falleth seven times|Seven means many. The righteous get up again.
+20.24.30|field of the slothful|The lazy man's field is overgrown.
+20.25.22|coals of fire|Paul quotes this in Romans 12:20.
+20.26.4|Answer not a fool according to his folly|Do not stoop to his level.
+20.26.11|dog returneth to his vomit|Peter quotes this in 2 Peter 2:22.
+20.26.20|talebearer|A gossip.
+20.27.17|Iron sharpeneth iron|Good friends make each other better.
+20.28.1|wicked flee when no man pursueth|A guilty conscience brings fear.
+20.28.13|covereth his sins shall not prosper|Hiding sin brings no peace.
+20.29.18|no vision, the people perish|Vision means revelation from God. Without it people lose their way.
+20.29.25|fear of man bringeth a snare|Worry about what others think becomes a trap.
+20.30.1|Agur|A wise man, otherwise unknown.
+20.30.8|neither poverty nor riches|A prayer for just enough.
+20.30.15|horseleach|A leech.
+20.30.28|spider taketh hold with her hands|Even small creatures can reach a palace.
+20.31.10|virtuous|Hebrew chayil: strong, capable and noble.
+20.31.10|rubies|Costly gems. The exact stone is uncertain.
+21.1.1|Preacher|Hebrew Qoheleth: one who gathers an assembly to teach.
+21.1.2|Vanity|Hebrew hebel: breath or vapor. It means something fleeting.
+21.2.5|orchards|The Hebrew word is pardes, the source of the word paradise.
+21.2.11|vexation of spirit|Chasing the wind.
+21.3.1|To every thing there is a season|Life has a right time for each thing.
+21.3.11|set the world in their heart|The Hebrew can mean a sense of eternity.
+21.3.21|goeth upward|The spirit returns to God.
+21.4.9|Two are better than one|Friends help each other.
+21.4.12|threefold cord|A cord of three strands is hard to break.
+21.5.1|sacrifice of fools|Thoughtless worship.
+21.5.2|rash with thy mouth|Speak without thinking.
+21.6.9|sight of the eyes|What one has is better than what one wants.
+21.6.12|vain life|A short life, like a shadow.
+21.7.1|good name is better than precious ointment|A good reputation is worth more than perfume.
+21.7.3|Sorrow is better than laughter|Sorrow can teach what laughter cannot.
+21.7.6|crackling of thorns|Thorns burn fast, then they are gone.
+21.8.11|sentence against an evil work|Delayed justice invites more wrong.
+21.9.4|living dog is better than a dead lion|Dogs were despised and lions admired, yet life is better than death.
+21.9.10|whatsoever thy hand findeth to do|Work hard while you can.
+21.10.1|dead flies|Dead flies spoil perfume.
+21.10.8|diggeth a pit|Those who dig traps may fall in.
+21.11.1|Cast thy bread upon the waters|Take a generous risk and it will return.
+21.11.2|seven, and also to eight|Give widely, for you do not know what trouble may come.
+21.12.1|Remember now thy Creator|Remember God while you are young.
+21.12.6|silver cord|A picture of life breaking at death.
+21.12.11|goads|Sharp sticks for guiding oxen.
+21.12.13|whole duty of man|The whole of human responsibility.
+22.1.1|song of songs|A Hebrew way of saying "the best song."
+22.2.1|rose of Sharon|Probably a wildflower. Sharon is the coastal plain.
+22.3.6|pillars of smoke|Incense smoke rising.
+22.3.9|chariot of the wood of Lebanon|A royal carriage.
+22.4.14|Spikenard|A costly perfume from a plant that grows in India.
+22.5.1|my garden|A picture of the beloved.
+22.5.5|sweet smelling myrrh|A fragrant resin.
+22.6.4|Tirzah|A beautiful city, once the capital of the northern kingdom.
+22.6.10|army with banners|A picture of awe.
+22.6.13|Shulamite|Perhaps a woman from Shunem.
+22.7.4|tower of ivory|A picture of a graceful neck.
+22.7.4|fishpools in Heshbon|Calm pools in the city of Heshbon.
+22.7.13|mandrakes|A plant believed to bring love.
+22.8.6|seal upon thine heart|A seal marks ownership, like a signet.
+22.8.6|love is strong as death|Love is as unstoppable as death.
+22.8.7|Many waters cannot quench love|True love lasts through trouble.
+23.1.2|nourished and brought up children|God compares Israel to children he raised.
+23.1.3|ox knoweth his owner|Even animals know their master.
+23.1.8|cottage in a vineyard|A watchman's hut.
+23.1.18|let us reason together|A call to settle the matter.
+23.1.18|scarlet|A deep red dye that did not wash out.
+23.2.4|plowshares|The iron blades of plows.
+23.2.4|pruninghooks|Curved knives for trimming vines.
+23.3.16|tinkling with their feet|Ankle bracelets.
+23.3.18|cauls|Headbands or net caps.
+23.3.18|round tires like the moon|Crescent shaped ornaments.
+23.4.1|seven women|A picture of the shortage of men after war.
+23.4.2|branch of the LORD|A name for the Messiah.
+23.4.5|cloud and smoke by day|God's presence, as in the wilderness.
+23.5.1|wellbeloved|A friend.
+23.5.2|wild grapes|Sour, useless fruit.
+23.5.8|lay field to field|Greedy land grabbing.
+23.5.20|Woe unto them that call evil good|A warning against twisting right and wrong.
+23.6.2|seraphims|Hebrew seraphim: "burning ones," winged heavenly beings.
+23.7.14|virgin|Hebrew almah: a young woman of marriageable age. Matthew 1:23 quotes this verse using the Greek word parthenos.
+23.7.14|Immanuel|Hebrew for "God with us."
+23.8.1|Maher-shalal-hash-baz|The name means hurry to the spoil, quick to the plunder.
+23.8.6|Shiloah|The slow stream that carried water from the Gihon spring.
+23.8.19|wizards that peep|Mediums whispering and murmuring.
+23.9.1|Galilee of the nations|Matthew 4:15 says this was fulfilled when Christ lived in Galilee.
+23.9.6|government shall be upon his shoulder|He will carry the rule of the world.
+23.9.6|Wonderful, Counsellor|Titles for the promised Messiah.
+23.10.5|rod of mine anger|Assyria as God's tool.
+23.10.33|lop the bough|Cut down branches.
+23.11.1|rod|A shoot or twig. Jesse was the father of David.
+23.12.2|my salvation|The Hebrew word is yeshua, the root of the name Jesus Christ.
+23.12.3|wells of salvation|Springs of rescue.
+23.13.1|burden|A heavy message from God, usually of judgment.
+23.14.12|Lucifer|Hebrew helel: "shining one," a name for the morning star. Here it is said of the king of Babylon.
+23.15.1|Ar of Moab|A city of Moab.
+23.15.2|baldness|Shaved heads as a sign of mourning.
+23.16.1|Sela|Petra, in Edom.
+23.16.6|pride of Moab|Moab's famous arrogance.
+23.16.14|years of an hireling|Exactly three years, as a hired worker counts them.
+23.17.1|Damascus is taken away from being a city|The Syrian capital would fall.
+23.17.6|gleaning grapes|A few grapes left after harvest.
+23.17.13|rolling thing before the whirlwind|A tumbleweed.
+23.18.1|shadowing with wings|Probably the buzzing of insects or the sails of boats.
+23.18.2|vessels of bulrushes|Papyrus boats.
+23.19.1|idols of Egypt|Egypt's many gods.
+23.19.18|language of Canaan|Hebrew.
+23.19.19|an altar to the LORD in the midst of the land of Egypt|A promise that Egypt will worship God.
+23.20.1|Tartan|An Assyrian title for a commander.
+23.20.1|Ashdod|A Philistine city.
+23.20.2|barefoot|Isaiah went without outer clothes and sandals as a sign.
+23.21.1|desert of the sea|A name for Babylon's low plains.
+23.21.5|anoint the shield|Oiling leather shields before battle.
+23.21.11|Dumah|An Arab oasis.
+23.21.11|what of the night|The watchman is asked how much of the night is left.
+23.22.1|valley of vision|Jerusalem.
+23.22.15|Shebna|A proud royal steward.
+23.22.22|key of the house of David|Revelation 3:7 applies this to Christ.
+23.23.1|Tyre|A Phoenician port city.
+23.23.1|Chittim|Cyprus.
+23.23.15|seventy years|A set period of loss.
+23.24.21|host of the high ones|Powers in heaven.
+23.24.23|moon shall be confounded|The moon will seem pale beside God's glory.
+23.25.6|wines on the lees|Aged wine, rich and settled.
+23.25.8|swallow up death in victory|Paul quotes this in 1 Corinthians 15:54.
+23.26.3|perfect peace|In Hebrew, peace, peace.
+23.26.19|Thy dead men shall live|A clear promise of resurrection.
+23.27.1|leviathan|A sea monster of ancient poetry.
+23.27.2|vineyard of red wine|A song about Israel as a vineyard.
+23.27.12|stream of Egypt|A dry stream on Egypt's border.
+23.28.1|drunkards of Ephraim|The leaders of the northern kingdom.
+23.28.10|precept upon precept|Line upon line. Nephi quotes this in 2 Nephi 28:30.
+23.28.16|tried stone|A tested cornerstone. This points to Christ.
+23.29.4|familiar spirit|A spirit that a medium claimed to call up.
+23.29.11|words of a book that is sealed|2 Nephi 27 connects this with the Book of Mormon.
+23.29.14|marvellous work and a wonder|Latter-day Saints see this as the Restoration of the gospel.
+23.30.6|burden of the beasts of the south|A message about the caravans to Egypt.
+23.30.15|In returning and rest|Peace comes from turning back to God.
+23.30.21|a word behind thee|A shepherd's voice from behind.
+23.31.1|stay on horses|Lean on Egypt's cavalry.
+23.31.5|As birds flying|God will cover Jerusalem as a mother bird covers her young.
+23.32.2|hiding place from the wind|A king will be like shelter in a storm.
+23.32.2|great rock in a weary land|Shade in a hot desert.
+23.32.17|work of righteousness shall be peace|Goodness produces peace.
+23.33.6|stability of thy times|Steady and sure.
+23.33.14|devouring fire|The holy presence of God.
+23.33.20|tabernacle that shall not be taken down|A city that will not be moved.
+23.34.4|host of heaven|The stars.
+23.34.6|Bozrah|A leading city of Edom.
+23.34.14|screech owl|Probably a night creature.
+23.35.1|blossom as the rose|Probably a crocus or similar spring flower.
+23.35.8|highway shall be there|A way of holiness for the redeemed.
+23.35.10|ransomed of the LORD|People bought back from slavery.
+23.36.1|Sennacherib|The king of Assyria.
+23.36.2|Rabshakeh|An Assyrian title for a chief officer.
+23.36.6|staff of this broken reed|Egypt is like a splintered reed that stabs the hand.
+23.37.1|sackcloth|Rough cloth worn in sorrow.
+23.37.36|angel of the LORD|One hundred eighty-five thousand Assyrians died in one night.
+23.37.38|Nisroch|An Assyrian god.
+23.38.1|Set thine house in order|Hezekiah was told to prepare for death.
+23.38.8|sun dial of Ahaz|A set of steps used to tell time by shadow.
+23.39.1|Merodach-baladan|The king of Babylon.
+23.39.2|house of his precious things|Hezekiah's treasure house. Babylon later took its contents.
+23.39.7|eunuchs in the palace|Court officials.
+23.40.31|renew|The Hebrew word can mean "exchange." They swap weakness for strength.
+23.41.2|righteous man from the east|Some read this as Abraham. Others read it as Cyrus.
+23.41.8|my friend|Abraham is called the friend of God.
+23.41.10|Fear thou not|God promises to be near, to strengthen and to help.
+23.41.14|thou worm Jacob|A picture of Israel as small and weak, yet helped by God.
+23.41.15|threshing instrument|A sledge that crushes the grain. Israel will be made strong.
+23.41.18|rivers in high places|Water given where none was expected.
+23.42.1|my servant|God's chosen servant. Christians see Jesus Christ here (Matthew 12:17–21).
+23.42.3|bruised reed|A weak, damaged reed. The servant will not break it.
+23.42.3|smoking flax|A wick that is almost out. He will not put it out.
+23.42.6|light of the Gentiles|The servant will bring light to all nations.
+23.42.7|open the blind eyes|Healing both sight and spiritual understanding.
+23.42.19|my messenger that I sent|Israel was sent to teach, but did not hear.
+23.43.1|Fear not|God speaks to a people who feel lost.
+23.43.2|When thou passest through the waters|God stays with his people in trouble.
+23.43.3|Holy One of Israel|A common title for God in Isaiah.
+23.43.10|my servant whom I have chosen|Israel, chosen to witness of God.
+23.43.18|Remember ye not the former things|God points to a new work ahead.
+23.43.25|blotteth out thy transgressions|God forgives for his own sake.
+23.44.28|Cyrus|The Persian king who let the Jews go home (Ezra 1:1–4).
+23.45.1|anointed|Set apart for a purpose. Here it is a foreign king.
+23.45.1|Cyrus|A Persian king named by Isaiah about 150 years before he lived.
+23.45.7|form the light|God made light and darkness. Both are under his rule.
+23.45.9|potsherd|A broken piece of pottery.
+23.45.18|not in vain|The earth was made to be lived in.
+23.45.22|Look unto me|An invitation to every person on the earth.
+23.45.23|every knee shall bow|Paul quotes this in Romans 14:11 and Philippians 2:10.
+23.46.1|Bel|A Babylonian god, also called Marduk.
+23.46.1|Nebo|Bel's son, god of writing.
+23.46.4|even to your old age|God carries his people their whole life.
+23.47.1|virgin daughter of Babylon|A picture of Babylon as a proud city that had never been conquered.
+23.47.9|multitude of thy sorceries|Babylon trusted in magic and charms.
+23.47.13|monthly prognosticators|Those who predicted events by the stars.
+23.48.1|waters of Judah|Judah, as a family descended from Judah.
+23.48.10|furnace of affliction|Trials that test and refine.
+23.48.20|Go ye forth of Babylon|A call to leave the world behind. See also D&C 133:5.
+23.48.22|no peace|There is no peace for the wicked.
+23.49.1|Listen, O isles|The call goes out to far-off lands.
+23.49.2|polished shaft|A sharp arrow kept hidden until the right time.
+23.49.6|light to the Gentiles|God's salvation reaches the whole earth.
+23.49.15|Can a woman forget her sucking child|Even a mother might forget. God will not.
+23.49.16|graven thee upon the palms of my hands|God keeps his people always before him.
+23.49.23|nursing fathers|Kings will care for God's people. Nephi explains this in 1 Nephi 21.
+23.50.1|bill of your mother's divorcement|Israel left God. God did not leave Israel.
+23.50.6|gave my back to the smiters|The servant suffers willingly.
+23.50.7|set my face like a flint|He is firm and will not turn back.
+23.51.1|rock whence ye are hewn|Look back to Abraham and Sarah, where Israel began.
+23.51.3|Eden|God will make Zion like the garden again.
+23.51.17|cup of his fury|A picture of God's judgment.
+23.52.1|Awake, awake|A call to Zion to rise and put on strength.
+23.52.7|beautiful upon the mountains|Those who bring good news. Paul quotes this in Romans 10:15.
+23.52.8|eye to eye|They will see plainly, face to face.
+23.52.11|be ye clean|Those who carry the Lord's vessels must be pure.
+23.52.14|visage was so marred|The servant's suffering changed how he looked.
+23.53.4|griefs|The Hebrew means sicknesses and pains.
+23.53.5|chastisement|Discipline or punishment.
+23.53.6|iniquity|Wrongdoing. The Hebrew word means something twisted or crooked.
+23.54.1|Sing, O barren|Joy promised to those who felt forgotten.
+23.54.2|Enlarge the place of thy tent|Zion will grow and need more room.
+23.54.17|No weapon that is formed against thee shall prosper|The Lord protects his people.
+23.55.1|Ho|A call to get attention.
+23.56.3|eunuch|God welcomes all who keep his covenants.
+23.56.7|house of prayer|Jesus Christ quoted this in the temple (Matthew 21:13).
+23.56.10|dumb dogs|Watchmen who fail to warn.
+23.57.15|contrite and humble spirit|God dwells with the humble.
+23.57.20|troubled sea|The wicked have no rest.
+23.58.3|Wherefore have we fasted|The people fasted but still lived unfairly.
+23.58.6|loose the bands of wickedness|A true fast helps the poor and the oppressed.
+23.58.13|call the sabbath a delight|Keep the day with joy, not just rules.
+23.59.1|Behold, the LORD's hand is not shortened|God is able to save. Sin is what separates.
+23.59.2|your iniquities have separated|Sin builds a wall between us and God.
+23.59.17|righteousness as a breastplate|God puts on armour to save his people.
+23.59.20|Redeemer shall come to Zion|Paul quotes this in Romans 11:26.
+23.60.1|Arise, shine|Zion will reflect the Lord's light.
+23.60.3|Gentiles shall come to thy light|Nations will be drawn to God's people.
+23.60.19|everlasting light|The Lord will be the light, not the sun.
+23.61.1|Spirit of the Lord GOD is upon me|Jesus Christ read this in Nazareth and said it was fulfilled (Luke 4:18–21).
+23.61.1|brokenhearted|Those hurting inside, whom he will heal.
+23.61.2|acceptable year|Jesus Christ read this passage in the synagogue at Nazareth (Luke 4:18–19).
+23.61.3|beauty for ashes|Joy given in place of grief.
+23.61.3|garment of praise|Praise takes the place of heaviness.
+23.61.10|robe of righteousness|God covers his people like a bride.
+23.62.3|crown of glory|His people will be precious in his hand.
+23.62.4|Hephzi-bah|It means "my delight is in her."
+23.62.4|Beulah|It means "married." Zion is joined to God.
+23.62.10|lift up a standard|A banner for the nations to gather to.
+23.63.1|Edom|Here Edom stands for the wicked who oppose God.
+23.63.1|Bozrah|A city of Edom.
+23.63.2|red in thine apparel|Garments stained as if by the winepress. See D&C 133:46–48.
+23.63.3|trodden the winepress alone|The Lord carried this work alone.
+23.63.9|In all their affliction he was afflicted|God shares our pain.
+23.63.9|angel of his presence|A messenger from his own presence who saved them.
+23.64.4|since the beginning of the world|The Lord has prepared great things for those who wait. Paul quotes this in 1 Corinthians 2:9.
+23.64.6|filthy rags|Even our best works fall short without God.
+23.64.8|potter|The Lord shapes us as clay.
+23.65.1|sought of them that asked not|God reached out to people who were not looking for him.
+23.65.17|new heavens and a new earth|A future world made new.
+23.65.20|infant of days|In that time children will not die young.
+23.65.25|wolf and the lamb shall feed together|Peace across all creation.
+23.66.1|heaven is my throne|No house can hold God. See also Acts 7:49.
+23.66.2|poor and of a contrite spirit|God looks to the humble who tremble at his word.
+23.66.8|born at once|A nation born in a day.
+23.66.24|their worm shall not die|The fate of those who rebel.
+24.1.1|Hilkiah|A priest, possibly of the line of Abiathar.
+24.1.1|Anathoth|A priestly town near Jerusalem.
+24.1.2|thirteenth year of his reign|About 627 BC, under King Josiah.
+24.1.5|Before I formed thee in the belly I knew thee|Jeremiah was chosen before birth. See also Abraham 3:23.
+24.1.5|ordained|Appointed.
+24.1.6|I cannot speak: for I am a child|He felt too young and unready.
+24.1.9|put my words in thy mouth|The Lord gives the prophet what to say.
+24.1.11|rod of an almond tree|In Hebrew the almond is "the waker." The Lord is watching.
+24.1.13|seething pot|A boiling pot tipping from the north. Trouble was coming.
+24.1.18|defenced city|A city with strong walls.
+24.2.2|kindness of thy youth|Israel's early love for God.
+24.2.13|fountain of living waters|God is the source of life.
+24.2.13|broken cisterns|Man-made tanks that leak. Idols cannot satisfy.
+24.2.22|nitre|A cleansing soda. It cannot wash out sin.
+24.2.22|much soap|Even strong soap cannot remove the stain.
+24.2.36|gaddest thou about|Wandering from one ally to another.
+24.3.1|put away his wife|Israel is shown as a faithless wife.
+24.3.15|pastors according to mine heart|Shepherds who lead as God would.
+24.3.16|ark of the covenant of the LORD|It will no longer be the centre of worship.
+24.4.3|fallow ground|Hard, unplanted soil. Prepare the heart first.
+24.4.4|Circumcise yourselves|Change the heart, not only the body.
+24.4.19|my bowels|His deep inner pain at what was coming.
+24.4.23|without form, and void|The land is left as empty as before creation.
+24.5.1|Run ye to and fro|Search the city for one honest person.
+24.5.21|foolish people, and without understanding|They have eyes and ears but will not use them.
+24.5.31|prophets prophesy falsely|The priests and prophets lead the people astray.
+24.6.14|Peace, peace; when there is no peace|False prophets calmed the people with empty words.
+24.6.16|old paths|The old, tested way of the Lord.
+24.6.20|incense from Sheba|Costly offerings given without a clean heart.
+24.7.4|temple of the LORD|They trusted in the building and not in God.
+24.7.11|den of robbers|Jesus Christ quoted this when he cleansed the temple (Matthew 21:13).
+24.7.12|Shiloh|Where the tabernacle first stood. It was destroyed.
+24.7.18|queen of heaven|A goddess the people baked cakes for.
+24.7.31|Tophet|A place in the valley of Hinnom used for child sacrifice.
+24.8.4|Shall they fall, and not arise?|If you fall, you should get up. Why does Israel not?
+24.8.7|stork in the heaven|Birds know their seasons. God's people do not know his law.
+24.8.22|balm|A healing resin from the region of Gilead.
+24.8.22|balm in Gilead|Gilead was known for healing ointment. Why is there no healing?
+24.9.1|fountain of tears|Jeremiah weeps for his people.
+24.9.23|glory in his wisdom|Boast only in knowing the Lord.
+24.10.2|signs of heaven|Stars and omens the nations feared.
+24.10.5|palm tree|Idols stand stiff and cannot speak or walk.
+24.10.23|it is not in man that walketh to direct his steps|We need God's guidance.
+24.11.4|iron furnace|Egypt was a place of hard slavery.
+24.11.19|lamb or an ox that is brought to the slaughter|Jeremiah did not know the plot against him.
+24.12.1|Righteous art thou, O LORD|Jeremiah asks why the wicked prosper.
+24.12.5|swelling of Jordan|The thick growth along the Jordan, where lions hid.
+24.13.1|linen girdle|A belt that Jeremiah buried, which then rotted.
+24.13.23|Ethiopian change his skin|Can a person change by himself? No.
+24.14.8|hope of Israel|God is the one Israel should trust in.
+24.15.16|Thy words were found, and I did eat them|Jeremiah took in the Lord's word and found joy.
+24.15.18|liar, and as waters that fail|A brook that dries up when needed.
+24.16.16|fishers|The Lord will send people to gather Israel. See also 1 Nephi 22.
+24.17.5|Cursed be the man that trusteth in man|Trust in people alone brings only dryness.
+24.17.9|deceitful above all things|The heart can deceive us.
+24.17.22|hallow ye the sabbath day|Keep the day holy.
+24.18.2|potter's house|Jeremiah learns from a potter reshaping clay.
+24.18.20|digged a pit for my soul|Enemies plotted against him though he had prayed for them.
+24.19.1|earthen bottle|A clay jar Jeremiah would break as a sign.
+24.20.1|Pashur|The chief officer of the temple.
+24.20.2|stocks|A wooden frame to hold a prisoner in pain.
+24.20.9|fire shut up in my bones|He could not hold back the word of God.
+24.20.14|Cursed be the day|Jeremiah's lowest hour of sorrow.
+24.21.1|Zedekiah|The last king of Judah.
+24.22.11|Shallum|Another name for King Jehoahaz.
+24.22.30|Write ye this man childless|Jehoiachin would have no son to sit on David's throne.
+24.23.1|pastors that destroy and scatter|Leaders who harm the flock.
+24.23.5|righteous Branch|A coming king of David's line. See also Jeremiah 33:15.
+24.23.6|THE LORD OUR RIGHTEOUSNESS|A name given to the promised king.
+24.23.29|like as a fire|The word of God burns and breaks like a hammer.
+24.24.1|two baskets of figs|Good figs stood for the exiles. Bad figs stood for those who stayed.
+24.25.11|seventy years|The time Judah would serve Babylon.
+24.25.15|wine cup of this fury|A picture of the nations drinking God's judgment.
+24.25.26|Sheshach|A code word for Babylon.
+24.26.6|Shiloh|The place where the tabernacle first stood. It was left in ruins.
+24.26.18|Micah the Morasthite|The prophet Micah. He was spared when he warned Hezekiah's Judah.
+24.26.20|Urijah|A prophet who spoke as Jeremiah did. King Jehoiakim had him killed.
+24.27.2|bonds and yokes|Jeremiah wore a wooden yoke as a sign of serving Babylon.
+24.27.6|Nebuchadnezzar|The king of Babylon. God calls him "my servant."
+24.28.1|Hananiah|A false prophet who said the exile would end in two years.
+24.28.10|took the yoke from off the prophet Jeremiah's neck|Hananiah broke the yoke to make his lie look true.
+24.28.13|yokes of iron|A wooden yoke can break. An iron one cannot.
+24.29.5|Build ye houses|A letter to the exiles to settle down and live well in Babylon.
+24.29.7|seek the peace of the city|Pray for the place where you live.
+24.29.10|seventy years be accomplished|The exile would last seventy years.
+24.29.11|thoughts of peace|God has good plans for his people, even in exile.
+24.29.11|expected end|The Hebrew means "a future and a hope."
+24.29.13|search for me with all your heart|God is found by those who seek him fully.
+24.30.7|time of Jacob's trouble|A hard time, but Jacob will be saved out of it.
+24.30.17|restore health unto thee|God promises healing for Zion.
+24.31.9|Ephraim is my firstborn|Ephraim holds the birthright. See also D&C 133:34.
+24.31.15|Rahel weeping for her children|Matthew 2:18 connects this to the children of Bethlehem.
+24.31.31|new covenant|Quoted in Hebrews 8:8–12.
+24.31.33|in their inward parts|God's law is placed within the person.
+24.32.7|Anathoth|Jeremiah's home town. He bought a field there while the city was besieged.
+24.32.9|seventeen shekels of silver|The price Jeremiah paid for the field.
+24.32.9|shekels|Silver weights of about 11 grams each.
+24.32.17|nothing too hard for thee|Jeremiah's prayer of faith in a dark hour.
+24.33.15|Branch of righteousness|The promised king from David's line.
+24.34.5|burnings of thy fathers|Burning spices at a king's funeral, as an honour.
+24.34.8|proclaim liberty|Free the Hebrew servants, as the law required.
+24.34.18|cut the calf in twain|A covenant ritual. Those who broke the promise would be cut the same way.
+24.35.2|Rechabites|A family who kept a vow never to drink wine or live in houses.
+24.35.6|Jonadab the son of Rechab|The ancestor who gave the family its rule.
+24.35.19|stand before me for ever|The Rechabites were blessed for their loyalty.
+24.36.4|Baruch|Jeremiah's helper who wrote down his words.
+24.36.23|penknife|Jehoiakim cut the scroll and burned it piece by piece.
+24.36.32|took Jeremiah another roll|The word of the Lord could not be destroyed.
+24.37.11|broken up from Jerusalem|The Babylonians left for a time when Egypt marched.
+24.37.15|house of Jonathan the scribe|A private home used as a prison.
+24.37.21|bakers' street|A street in Jerusalem. Jeremiah was fed bread there.
+24.38.6|dungeon of Malchiah|A cistern used as a prison.
+24.38.6|sunk in the mire|He sank in the mud at the bottom.
+24.38.7|Ebed-melech the Ethiopian|A court officer who saved Jeremiah.
+24.38.12|old cast clouts and rotten rags|Rags put under Jeremiah's arms so the ropes would not cut him.
+24.39.3|Nergal-sharezer|A Babylonian officer.
+24.39.7|put out Zedekiah's eyes|The last thing Zedekiah saw was the death of his sons.
+24.39.11|Nebuzar-adan|The captain of the Babylonian guard.
+24.40.5|Gedaliah|The man Babylon placed over the land of Judah.
+24.40.6|Mizpah|The new centre of government after Jerusalem fell.
+24.41.1|Ishmael the son of Nethaniah|He killed Gedaliah.
+24.41.5|fourscore men|Eighty men who came to worship and were killed.
+24.42.2|Let, we beseech thee, our supplication be accepted|The people asked Jeremiah to pray for guidance.
+24.42.14|No; but we will go into the land of Egypt|They had already decided and would not listen.
+24.43.7|Tahpanhes|A fortress city in Egypt where the group settled.
+24.43.9|great stones|Jeremiah hid stones in the pavement where Babylon's king would sit.
+24.44.17|queen of heaven|A goddess the women worshipped with cakes and offerings.
+24.44.30|Pharaoh-hophra|An Egyptian king, called Apries.
+24.45.5|seekest thou great things for thyself?|A gentle word to Baruch in his weariness.
+24.46.2|Carchemish|The battle where Babylon beat Egypt in 605 BC.
+24.46.11|Gilead|Famous for its healing balm.
+24.46.22|voice thereof shall go like a serpent|Egypt will hiss and slip away in defeat.
+24.46.28|correct thee in measure|God will discipline Israel but not destroy her.
+24.47.4|Caphtor|Crete, the home of the Philistines.
+24.47.6|sword of the LORD|An image of judgment that cannot rest.
+24.48.1|Nebo|A town in Moab, not the mountain.
+24.48.11|settled on his lees|Moab was settled like wine never poured from jar to jar.
+24.48.29|pride of Moab|The people were known for their pride.
+24.48.47|latter days|Moab's future is restored in the end.
+24.49.7|Concerning Edom|Edom was known for wisdom.
+24.49.16|clefts of the rock|Edom's cities were carved in rocky cliffs.
+24.49.34|Elam|A land east of Babylon.
+24.50.2|Bel is confounded|The Babylonian god is put to shame.
+24.50.6|lost sheep|Israel's leaders led the flock astray.
+24.50.34|Redeemer is strong|God defends his people.
+24.50.39|wild beasts of the desert|Babylon would become empty and wild.
+24.51.7|golden cup|Babylon made the nations drunk.
+24.51.20|battle axe|Babylon was the Lord's weapon against other nations.
+24.51.27|Ararat|A kingdom in the north near the mountain.
+24.51.41|Sheshach|A code name for Babylon.
+24.51.63|bind a stone to it|A sign that Babylon will sink and not rise again.
+24.52.1|Zedekiah was one and twenty years old|He became king at twenty-one.
+24.52.11|put him in prison till the day of his death|Zedekiah was blinded, bound and taken to Babylon.
+24.52.31|Evil-merodach|The Babylonian king who showed kindness to Jehoiachin.
+25.1.1|How|Hebrew eikah, which is the book's Hebrew title. Chapters 1 to 4 are acrostic poems: each verse or section starts with the next Hebrew letter.
+25.1.1|How doth the city sit solitary|Jerusalem is pictured as a widow.
+25.1.2|weepeth sore in the night|The city grieves alone.
+25.1.12|Is it nothing to you|Jerusalem asks those passing by to notice her pain.
+25.1.20|my bowels are troubled|The writer feels sorrow deep within.
+25.2.1|his footstool|Probably the temple, the ark of the covenant.
+25.2.11|Mine eyes do fail with tears|The poet weeps over the suffering children.
+25.3.22|LORD's mercies|His love does not run out.
+25.3.23|new every morning|God's mercy comes fresh each day.
+25.3.23|great is thy faithfulness|A light of hope in the darkest book.
+25.3.27|bear the yoke in his youth|Learning to endure early is a good thing.
+25.3.55|out of the low dungeon|A cry from the lowest place.
+25.4.1|How is the gold become dim!|The glory of Zion has faded.
+25.5.21|Turn thou us unto thee|A final prayer for return and renewal.
+26.1.1|thirtieth year|Probably Ezekiel's own age, when a priest would begin to serve.
+26.1.1|river of Chebar|A canal near Babylon where the exiles lived.
+26.1.4|whirlwind|A storm wind from the north carrying the vision.
+26.1.5|four living creatures|Heavenly beings who carry the throne of God.
+26.1.5|living creatures|Called cherubim in Ezekiel 10:20.
+26.1.16|wheel in the middle of a wheel|The wheels moved wherever the Spirit led.
+26.1.26|likeness of a throne|Ezekiel sees God's glory in human form.
+26.2.1|Son of man|Hebrew ben adam: "mortal man." God uses it again and again for Ezekiel.
+26.2.6|briers and thorns|Rebels who would hurt the prophet with words.
+26.2.9|roll of a book|A scroll Ezekiel was told to eat.
+26.3.3|as honey for sweetness|God's word tastes sweet even when its message is hard.
+26.3.17|watchman|Ezekiel must warn the people. See also 3:18–21.
+26.3.26|cleave to the roof of thy mouth|He could speak only when God gave him words.
+26.4.1|tile|A clay brick. Ezekiel drew Jerusalem on it as a sign of the siege.
+26.4.4|bear their iniquity|Lying on his side showed the weight of Israel's sin.
+26.5.1|barber's razor|His hair was shaved as a picture of judgment.
+26.6.3|high places|Hilltop shrines where the people worshipped idols.
+26.7.2|four corners of the land|The end has come on the whole land.
+26.8.3|image of jealousy|An idol set up inside the temple.
+26.8.14|weeping for Tammuz|Women were mourning for a Babylonian god in God's house.
+26.9.4|mark upon the foreheads|The faithful who grieved over sin were marked and spared.
+26.10.18|glory of the LORD departed|God's presence leaves the temple.
+26.11.19|stony heart|A hard heart will be replaced with a soft one.
+26.12.2|rebellious house|Israel had eyes and ears but would not use them.
+26.13.3|foolish prophets|They spoke from their own minds and not from God.
+26.13.10|untempered mortar|A weak wall coat that hides cracks but cannot hold.
+26.14.14|Noah, Daniel, and Job|Three righteous men. Even they could save only themselves.
+26.15.2|vine tree|A vine is good only for fruit, not for wood.
+26.16.4|navel was not cut|Israel is pictured as a baby left unwashed and unloved.
+26.16.49|Sodom|Its sin was pride, fullness of bread and neglect of the poor.
+26.17.3|great eagle|Babylon. The story is a parable about two kingdoms.
+26.17.22|highest branch of the high cedar|A new king from David's line will be planted.
+26.18.2|sour grapes|The people blamed their fathers. Ezekiel says each person answers for his own sin.
+26.18.4|The soul that sinneth, it shall die|Each person is responsible for himself.
+26.18.23|Have I any pleasure|God does not delight in the death of the wicked.
+26.18.31|new heart and a new spirit|God asks the people to change their hearts.
+26.19.2|lioness|A picture of Judah's royal family as lions.
+26.20.12|my sabbaths|The Sabbath was a sign between God and Israel.
+26.21.21|images|Household idols used to seek guidance.
+26.22.30|stand in the gap|God looked for someone to stand for the land. He found none.
+26.23.4|Aholah|A name for Samaria. It means "her tent."
+26.23.4|Aholibah|A name for Jerusalem. It means "my tent is in her."
+26.24.16|desire of thine eyes|Ezekiel's wife died, and he was told not to mourn aloud.
+26.25.2|Ammonites|A nation east of the Jordan.
+26.26.2|Tyrus|The ancient Phoenician port city of Tyre.
+26.27.3|entry of the sea|Tyre was a great harbour.
+26.28.2|prince of Tyrus|The king of Tyre, who claimed to be a god.
+26.28.12|king of Tyrus|The language moves from the king to a fallen being in Eden.
+26.28.13|Eden the garden of God|The language here echoes Genesis 2.
+26.29.3|great dragon|Pharaoh, shown as a crocodile in the Nile.
+26.30.5|Ethiopia, and Libya, and Lydia|Allies of Egypt who would fall with her.
+26.31.3|Assyrian was a cedar in Lebanon|Assyria was great once but fell. Egypt should take warning.
+26.32.2|whale in the seas|A sea monster, here a picture of Pharaoh.
+26.33.7|watchman unto the house of Israel|The watchman call is repeated.
+26.33.11|I have no pleasure in the death of the wicked|God wants the wicked to turn and live.
+26.33.32|lovely song|The people liked to hear Ezekiel but did not do what he said.
+26.34.2|shepherds of Israel|The leaders who fed themselves and not the flock.
+26.34.23|my servant David|A shepherd from David's line. Christians see Jesus Christ.
+26.35.2|mount Seir|The hill country of Edom.
+26.36.26|new heart also will I give you|The promise of a changed heart and spirit.
+26.36.26|heart of flesh|A heart that can feel and respond.
+26.37.1|valley which was full of bones|A vision of Israel dead and scattered.
+26.37.4|Prophesy upon these bones|The word of God gives life.
+26.37.16|one stick|Ezekiel joined two sticks. Latter-day Saints see the Bible and the Book of Mormon (2 Nephi 3).
+26.37.16|stick|A piece of wood, used as a sign.
+26.37.24|David my servant shall be king|The promised shepherd will rule over one people.
+26.38.2|Gog|A leader who will come against Israel in the last days. See also D&C 88:94.
+26.38.2|Magog|The land of Gog.
+26.39.11|Hamon-gog|The valley where Gog's army will be buried.
+26.40.2|visions of God|Ezekiel is shown a new temple.
+26.40.3|measuring reed|A rod used to measure the temple.
+26.41.1|measured the posts|The temple is measured in careful detail.
+26.42.1|utter court|The outer court of the temple.
+26.43.2|glory of the God of Israel|The glory returns from the east.
+26.44.2|gate shall be shut|The east gate remains closed because the Lord has passed through.
+26.44.23|teach my people the difference|Priests must help people tell holy from common.
+26.45.1|holy portion of the land|A set-apart section for the temple and priests.
+26.45.17|burnt offerings|Gifts offered at feasts, new moons and sabbaths.
+26.46.1|gate of the inner court|It is opened only on the sabbath and new moon.
+26.47.1|waters issued out|A river flows from the temple and brings life.
+26.47.9|every thing shall live whither the river cometh|Water heals everything it touches.
+26.47.12|leaf thereof for medicine|Trees by the river bear fruit each month.
+26.48.35|THE LORD IS THERE|The new name of the city.
+27.1.1|Jehoiakim|King of Judah at the time of the first deportation.
+27.1.3|Ashpenaz|The master of the king's eunuchs.
+27.1.4|learning and the tongue of the Chaldeans|The young men were trained for the king's court.
+27.1.5|king's meat|The rich food from the king's table.
+27.1.7|Belteshazzar|Daniel's Babylonian name.
+27.1.8|purposed in his heart|Daniel decided in advance to stay faithful.
+27.1.12|pulse|Vegetables, seeds and grains.
+27.1.17|visions and dreams|God gave Daniel understanding that others lacked.
+27.2.2|astrologers|Court advisers who claimed to read signs.
+27.2.4|Syriack|Aramaic. The book of Daniel switches from Hebrew to Aramaic here and stays in it through chapter 7.
+27.2.31|great image|A statue in a dream showing future kingdoms.
+27.2.34|stone was cut out without hands|Latter-day Saints see the restored kingdom of God. See also D&C 65:2.
+27.2.45|stone was cut out of the mountain|The kingdom that fills the whole earth.
+27.3.1|image of gold|A huge statue Nebuchadnezzar set up.
+27.3.12|Shadrach, Meshach, and Abed-nego|Daniel's friends, also called Hananiah, Mishael and Azariah.
+27.3.17|If it be so, our God|They trusted God would save them, but would be faithful either way.
+27.3.25|like the Son of God|A fourth figure appears in the furnace.
+27.4.30|Is not this great Babylon|Nebuchadnezzar's pride led to his fall.
+27.4.33|eagles' feathers|He lived like a wild animal for a time.
+27.5.1|Belshazzar|The last king of Babylon.
+27.5.5|fingers of a man's hand|A hand wrote on the wall.
+27.5.25|MENE, MENE, TEKEL, UPHARSIN|Aramaic words for "numbered, numbered, weighed, divided."
+27.5.31|Darius the Median|The ruler who took Babylon.
+27.6.1|princes|Provincial governors, called satraps.
+27.6.10|windows being open in his chamber|Daniel prayed openly three times a day.
+27.6.16|den of lions|A pit where condemned men were thrown.
+27.6.22|sent his angel|God shut the lions' mouths.
+27.7.1|visions of his head|Daniel sees four beasts rise from the sea.
+27.7.9|Ancient of days|A title for God as the eternal Judge.
+27.7.13|Son of man|Jesus Christ often used this title for himself.
+27.8.1|Belshazzar|The vision came in his third year.
+27.8.16|Gabriel|The angel who explains the vision. He later appears to Mary.
+27.9.2|seventy years|Daniel read Jeremiah's promise and prayed.
+27.9.21|Gabriel|He came to Daniel at the time of the evening offering.
+27.9.24|Seventy weeks|A period of years set for Israel's future.
+27.9.24|weeks|The Hebrew means "sevens." Many take them as periods of seven years.
+27.10.5|certain man clothed in linen|A heavenly messenger.
+27.10.13|prince of the kingdom of Persia|An opposing spiritual power.
+27.10.13|Michael|One of the chief princes. Latter-day Saints identify him as Adam.
+27.11.2|three kings in Persia|A prophecy of the kings who would follow.
+27.11.31|abomination that maketh desolate|A sacrilege in the temple. Jesus Christ also spoke of it (Matthew 24:15).
+27.12.1|Michael stand up|Michael stands for God's people in the last days.
+27.12.2|many of them that sleep in the dust|A promise of resurrection.
+27.12.4|shut up the words|Daniel is told to seal the book until the end.
+27.12.13|go thou thy way till the end be|Daniel is told to rest and will rise at the end.
+28.1.2|Take unto thee a wife of whoredoms|Hosea's marriage was a living picture of Israel's unfaithfulness.
+28.1.4|Jezreel|Hebrew for "God sows."
+28.1.6|Lo-ruhamah|It means "not pitied."
+28.1.9|Lo-ammi|It means "not my people."
+28.1.10|sons of the living God|The names are reversed. Israel will be called God's children again.
+28.2.14|allure her|God speaks gently to win Israel back.
+28.2.19|betroth thee unto me for ever|God promises a lasting marriage covenant.
+28.3.2|fifteen pieces of silver|The price Hosea paid to buy his wife back.
+28.4.6|destroyed for lack of knowledge|People suffer when they do not know God.
+28.5.1|snare on Mizpah|Priests and leaders trapped the people like hunters.
+28.6.1|let us return unto the LORD|A call to repent and be healed.
+28.6.6|mercy, and not sacrifice|Jesus Christ quoted this twice (Matthew 9:13; 12:7).
+28.7.8|cake not turned|Burnt on one side and raw on the other. Israel was half-baked.
+28.8.7|sown the wind|Israel plants empty things and will reap disaster.
+28.9.7|days of visitation|The time of judgment has come.
+28.10.12|break up your fallow ground|Prepare the heart to seek the Lord.
+28.11.1|called my son out of Egypt|Matthew 2:15 applies this to Jesus Christ.
+28.12.3|by the heel in the womb|Jacob grasped Esau's heel at birth.
+28.13.14|O death, I will be thy plagues|Paul quotes this in 1 Corinthians 15:55.
+28.14.1|O Israel, return unto the LORD|The book ends with an invitation to come home.
+29.1.4|palmerworm|Names for locusts. The Hebrew words are uncertain, and they may describe stages of growth.
+29.2.13|rend your heart|Tear the heart in grief, not only the clothes.
+29.2.25|years that the locust hath eaten|God promises to restore what was lost.
+29.2.28|pour out my spirit|Peter quotes this in Acts 2:17–21.
+29.3.14|valley of decision|A place where nations face judgment.
+30.1.1|herdmen|Shepherds or breeders of sheep.
+30.1.1|herdmen of Tekoa|Amos was a shepherd from a small town near Jerusalem.
+30.1.1|two years before the earthquake|A great earthquake remembered in the land.
+30.2.6|sold the righteous for silver|The poor were sold into debt for small sums.
+30.3.3|Can two walk together|Two cannot walk together unless they agree.
+30.3.7|revealeth his secret unto his servants the prophets|The Lord shows his plans to his prophets.
+30.4.1|kine of Bashan|Wealthy women who pressed the poor.
+30.5.24|let judgment run down as waters|Justice should flow like a stream that never dries.
+30.6.1|at ease in Zion|Leaders who felt safe while the nation fell apart.
+30.7.7|plumbline|A weight on a string used to check that a wall is straight.
+30.7.14|gatherer of sycomore fruit|He cared for sycamore fig trees.
+30.8.11|famine in the land|Not for bread, but for hearing the word of the Lord.
+30.9.11|tabernacle of David|The fallen house of David will be raised. James quotes this in Acts 15:16.
+31.1.1|Edom|The nation descended from Esau.
+31.1.3|clefts of the rock|Edom's capital was cut into the cliffs.
+31.1.21|saviours shall come up on mount Zion|See also D&C 128:18 on baptisms for the dead.
+32.1.2|Nineveh|The capital of Assyria, a fierce enemy of Israel.
+32.1.3|Tarshish|A distant place in the far west, probably in Spain.
+32.1.17|three days and three nights|Jesus Christ used this as a sign of his own burial (Matthew 12:40).
+32.2.2|out of the belly of hell|Jonah called the depths of the sea the grave.
+32.3.4|forty days|The city had little time to repent.
+32.3.10|repented of the evil|God spared the city when it turned.
+32.4.6|gourd|A fast-growing leafy plant. The exact kind is uncertain.
+32.4.11|sixscore thousand persons|About 120,000 people, who did not know right from wrong.
+33.1.1|Morasthite|From Moresheth, a village in Judah.
+33.2.2|covet fields|The rich took land from the poor.
+33.3.11|the heads thereof judge for reward|Leaders took bribes.
+33.4.3|beat their swords into plowshares|A time of peace is promised. Isaiah 2:4 says the same.
+33.5.2|Beth-lehem|Hebrew for "house of bread." Matthew 2:6 quotes this verse.
+33.5.2|Beth-lehem Ephratah|The small town where the ruler would be born (Matthew 2:6).
+33.6.8|do justly, and to love mercy|What the Lord asks of us.
+33.7.18|pardoneth iniquity|God delights in mercy.
+33.7.19|cast all their sins into the depths of the sea|God puts sins away for good.
+34.1.1|burden of Nineveh|A message of judgment on Assyria.
+34.1.1|Elkoshite|From Elkosh, a town whose location is uncertain.
+34.1.3|slow to anger|God is patient, but not blind to evil.
+34.1.7|strong hold in the day of trouble|The Lord cares for those who trust him.
+34.2.4|rage in the streets|Chariots rushing through the city.
+34.3.1|bloody city|Nineveh, full of violence and lies.
+35.1.1|burden which Habakkuk the prophet did see|The prophet asks God hard questions.
+35.1.2|O LORD, how long shall I cry|Habakkuk asks why evil goes unpunished.
+35.1.6|Chaldeans|Babylonians. They were the rod God would use.
+35.2.1|stand upon my watch|The prophet waits for an answer.
+35.2.4|the just shall live by his faith|Paul quotes this in Romans 1:17.
+35.2.4|just|Righteous. Paul quotes this in Romans 1:17 and Galatians 3:11. Hebrews 10:38 quotes it too.
+35.2.14|earth shall be filled with the knowledge of the glory of the LORD|A promise of a world filled with God's glory.
+35.3.2|revive thy work|A prayer for God to act again.
+35.3.17|Although the fig tree shall not blossom|Habakkuk chooses joy even in loss.
+36.1.1|Hizkiah|Hezekiah, the king. Zephaniah was his great-grandson.
+36.1.12|settled on their lees|People settled in their ways, thinking God does nothing.
+36.2.3|Seek ye the LORD|Seek righteousness and meekness.
+36.3.9|pure language|A clean speech so all may call on the Lord together.
+36.3.17|rejoice over thee with joy|God sings over his people.
+37.1.1|second year of Darius|About 520 BC, after the exiles had returned.
+37.1.1|Zerubbabel|The governor of Judah after the return from exile.
+37.1.4|ceiled houses|Panelled houses, while the temple lay in ruins.
+37.1.5|Consider your ways|A call to examine their priorities.
+37.2.7|desire of all nations|Often read as a promised Messiah, or the treasures of nations.
+37.2.23|signet|A ring that marks authority. Zerubbabel is God's chosen.
+38.1.1|Iddo|Zechariah's grandfather.
+38.1.8|red horse|A vision of watchers sent through the earth.
+38.1.16|line shall be stretched forth|Jerusalem will be rebuilt.
+38.2.1|man with a measuring line|He goes to measure Jerusalem.
+38.2.8|apple of his eye|God guards his people as the pupil of his eye.
+38.3.1|Joshua the high priest|Standing before the Lord with Satan against him.
+38.3.4|change of raiment|Clean clothes, a sign of forgiveness.
+38.4.2|candlestick all of gold|A lampstand fed by two olive trees.
+38.4.6|Not by might, nor by power, but by my spirit|The Lord's work is done by his Spirit.
+38.4.10|day of small things|Do not look down on a humble start.
+38.4.10|plummet|A plumb line, a weight on a string.
+38.5.1|flying roll|A giant scroll carrying a curse against thieves.
+38.6.12|BRANCH|A name for the promised one who will build the temple.
+38.7.5|did ye at all fast unto me|God asks whether their fasting was for him.
+38.8.5|boys and girls playing|A picture of peace in Jerusalem's streets.
+38.9.9|riding upon an ass|Matthew 21:5 says this was fulfilled when Jesus Christ entered Jerusalem.
+38.10.1|latter rain|The spring rain that ripens the grain. Ask the Lord for it.
+38.11.12|thirty pieces of silver|See Matthew 26:15 and 27:9–10.
+38.12.10|look upon me whom they have pierced|The Lord is seen by his people. John 19:37 applies this to Jesus Christ.
+38.13.6|wounds in thine hands|See also D&C 45:51–52.
+38.14.4|his feet shall stand in that day upon the mount of Olives|A promise of the Lord's return. See D&C 45:48.
+38.14.4|mount of Olives|East of Jerusalem. It will split when he returns.
+39.1.2|Yet I loved Jacob|God chose Jacob, and Esau's land was ruined.
+39.1.11|my name shall be great among the Gentiles|His name will be honoured everywhere.
+39.2.7|priest's lips should keep knowledge|Priests should teach the people truth.
+39.3.1|my messenger|John the Baptist (Matthew 11:10). See also D&C 45:9.
+39.3.1|messenger|Jesus Christ applied this to John the Baptist (Matthew 11:10).
+39.3.2|refiner's fire|The Lord purifies his people.
+39.3.2|fullers' soap|A strong soap used to clean cloth.
+39.3.8|Will a man rob God?|God says the people rob him in tithes and offerings.
+39.3.10|tithes|A tenth.
+39.3.10|windows of heaven|Blessings poured out on those who pay tithes.
+39.3.16|book of remembrance|A record kept of those who fear the Lord.
+39.4.1|day cometh, that shall burn as an oven|The proud will burn as stubble. See also D&C 133:64.
+39.4.2|Sun of righteousness|Christ shall rise with healing.
+39.4.5|Elijah the prophet|He will be sent before the great and dreadful day. See D&C 110:13–15.
+39.4.6|turn the heart of the fathers|The hearts of families will be turned toward each other.
+40.1.21|JESUS|The Greek form of Joshua, which means "the Lord saves."
+40.1.23|Emmanuel|A Hebrew name meaning "God with us." See Isaiah 7:14.
+40.2.1|wise men|Greek magoi: scholars who studied the stars. The Bible does not say how many came.
+40.3.4|girdle|A belt.
+40.3.4|locusts|Insects that were a common food. The law of Moses allowed eating them (Leviticus 11:22).
+40.3.7|Pharisees|A Jewish group that taught strict keeping of the law and the traditions of the elders.
+40.3.7|Sadducees|A Jewish group tied to the priests and the temple. They did not believe in the resurrection.
+40.3.7|generation of vipers|A brood of snakes.
+40.3.15|Suffer|Here it means "allow."
+40.4.1|tempted|The Greek word peirazo means both "tempted" and "tested."
+40.4.24|lunatic|The Greek word comes from the word for moon. It probably describes seizures.
+40.4.24|palsy|Paralysis.
+40.4.25|Decapolis|Greek for "ten cities," a group of towns east of the Sea of Galilee.
+40.5.3|poor in spirit|Greek ptochos means very poor, like a beggar. It points to people who know they have nothing to offer God on their own.
+40.5.3|kingdom of heaven|Matthew's usual phrase. Mark and Luke say "kingdom of God" for the same thing.
+40.5.4|mourn|This covers grief over loss and also sorrow over sin.
+40.5.5|meek|Greek praus: gentle, not weak. It describes strength held under control.
+40.5.6|hunger and thirst after righteousness|A picture of a need as real as food and water, felt every day.
+40.5.8|pure in heart|Clean on the inside, with loyalty to God that is not divided.
+40.5.9|peacemakers|People who work to bring peace, not only those who avoid trouble.
+40.5.13|savour|An old word for taste or flavor.
+40.5.15|bushel|A household measure for grain. Here it means any bowl or basket big enough to cover a lamp.
+40.5.17|fulfil|To fill up completely. Jesus Christ finishes what the law was always pointing toward.
+40.5.18|jot|The smallest letter of the Hebrew alphabet.
+40.5.18|tittle|A tiny pen stroke that tells one Hebrew letter from another.
+40.5.22|Raca|An Aramaic word of contempt. It means something like "empty head."
+40.5.22|hell fire|Greek Gehenna: the valley of Hinnom outside Jerusalem, used as a picture of final judgment.
+40.5.26|farthing|A very small Roman coin, worth a tiny part of a day's wage.
+40.5.48|perfect|Greek teleios: complete, fully grown. It does not mean never making a mistake.
+40.6.9|Hallowed|Made holy. To treat as sacred.
+40.6.11|daily bread|The Greek word epiousios is very rare and its exact meaning is uncertain. It may mean bread for today or for the coming day.
+40.6.12|debts|A picture of sins as something owed. Luke 11:4 says "sins."
+40.6.13|temptation|The Greek word can also mean a trial or a test.
+40.6.24|mammon|An Aramaic word for money and possessions.
+40.6.27|cubit|About 18 inches (45 cm), the length from elbow to fingertip.
+40.6.28|lilies|Probably wild flowers in general, not only one kind.
+40.6.34|evil|Here it means trouble or hardship, not wickedness.
+40.7.3|mote|A speck, like a bit of straw or sawdust.
+40.7.3|beam|A roof timber. The picture is meant to be funny and shows how big our own faults can be.
+40.7.7|Ask|The Greek verbs mean keep asking, keep seeking and keep knocking.
+40.7.13|strait|Narrow. It has nothing to do with the word "straight."
+40.7.15|ravening|Greedy and violent, like a wolf tearing at its prey.
+40.7.29|scribes|Teachers of the law who copied and explained the scriptures.
+40.8.2|leper|A person with a serious skin disease. The law kept such people apart from others (Leviticus 13).
+40.8.5|centurion|A Roman officer in charge of about a hundred soldiers.
+40.8.6|palsy|Paralysis.
+40.8.28|Gergesenes|Manuscripts differ on this name. Mark 5:1 and Luke 8:26 say Gadarenes.
+40.9.9|receipt of custom|The tax collector's booth.
+40.9.10|publicans|Tax collectors. People disliked them for working for Rome and often taking more than was due.
+40.9.17|bottles|Wineskins made from animal hide.
+40.9.20|issue of blood|Bleeding that would not stop. Under the law it made her ceremonially unclean (Leviticus 15:25).
+40.9.20|hem|The edge of the cloak, where Jewish men wore tassels (Numbers 15:38).
+40.10.4|Canaanite|This does not mean the land of Canaan. It likely means "zealot." Luke 6:15 calls him Simon Zelotes.
+40.10.10|scrip|A traveler's bag.
+40.10.29|farthing|Greek assarion, a small copper coin.
+40.11.29|yoke|A wooden frame that joins two animals to pull together. Teachers also spoke of their teaching as a yoke.
+40.12.1|corn|In older English "corn" meant grain in general. Here it means wheat or barley.
+40.12.24|Beelzebub|A name for Satan, the prince of evil spirits.
+40.12.40|whale|The Greek word ketos means a huge sea creature. It does not have to be a whale.
+40.13.3|parables|Greek parabole: a story or comparison set beside a truth to teach it.
+40.13.25|tares|A weed that looks like wheat while young. It is probably darnel.
+40.13.33|leaven|Yeast, or a piece of old dough that makes bread rise.
+40.13.33|three measures|About 40 liters (10 gallons) of flour. That is enough to feed many people.
+40.14.25|fourth watch|The night was divided into four watches. The fourth ran from about three to six in the morning.
+40.15.22|woman of Canaan|A non-Jew from the region around Tyre and Sidon. Mark 7:26 calls her a Greek, a Syrophoenician.
+40.16.18|Peter|Greek Petros, which means "stone." Jesus Christ then speaks of a "rock" (Greek petra).
+40.16.18|gates of hell|Greek Hades: the realm of the dead.
+40.17.24|tribute|Here it means the temple tax, a half shekel paid each year by Jewish men (Exodus 30:13).
+40.17.27|piece of money|Greek stater, a coin worth four drachmas. That was enough for two people's temple tax.
+40.18.6|millstone|A heavy stone for grinding grain. The Greek word means one so large a donkey turned it.
+40.18.24|talents|A talent was a very large weight of silver, worth about fifteen years of a worker's wages.
+40.18.28|pence|Greek denarius: a day's wage for a laborer.
+40.19.24|eye of a needle|A needle's eye is tiny. Christ uses it as a picture of something very hard, here the pull wealth can have on a person.
+40.19.28|regeneration|The Greek word means a new birth or a renewal. Here it points to the time when all things are made new.
+40.20.2|penny|Greek denarius: a day's wage for a laborer.
+40.20.3|third hour|About nine in the morning. The day was counted from sunrise.
+40.21.9|Hosanna|From the Hebrew for "Save, we pray." It became a shout of praise.
+40.22.16|Herodians|Supporters of Herod's family and of Roman rule.
+40.22.17|tribute|Tax paid to Rome.
+40.23.5|phylacteries|Small leather boxes holding scripture verses, worn on the forehead and arm during prayer.
+40.23.5|borders|The tassels on the edge of the cloak (Numbers 15:38).
+40.23.23|anise|Probably dill. These were small garden herbs.
+40.23.24|strain at a gnat|"Strain out a gnat" is the sense. The Greek word means to filter out.
+40.23.27|whited sepulchres|Tombs painted white so that people would see them and not touch them and become unclean.
+40.24.3|world|Greek aion: an age. "The end of the world" means the end of the age.
+40.25.15|talents|A talent was a very large weight of silver, worth many years of a worker's pay. Our word for ability comes from this parable.
+40.26.2|passover|The yearly feast that remembers Israel's escape from Egypt.
+40.26.7|alabaster box|A jar made from soft white stone.
+40.26.15|thirty pieces of silver|The price set for a slave in the law (Exodus 21:32). See also Zechariah 11:12–13.
+40.26.30|hymn|A song, probably the Hallel psalms (Psalms 113–118) sung at Passover.
+40.26.36|Gethsemane|Aramaic for "oil press."
+40.26.57|Caiaphas|The high priest from about AD 18 to 36.
+40.26.65|rent his clothes|Tearing one's clothes showed grief or horror.
+40.27.2|Pontius Pilate|The Roman governor of Judea from about AD 26 to 36.
+40.27.16|Barabbas|From the Aramaic bar abba, "son of the father."
+40.27.33|Golgotha|Aramaic for "skull."
+40.27.45|sixth hour|About noon.
+40.27.45|ninth hour|About three in the afternoon.
+40.27.46|Eli, Eli, lama sabachthani?|Mostly Hebrew with some Aramaic. These are the opening words of Psalm 22.
+40.27.51|veil|The curtain in the temple that hid the Most Holy Place.
+40.27.62|preparation|The day before the Sabbath, which is Friday.
+40.28.1|sabbath|The Jewish Sabbath, from Friday evening to Saturday evening. The "first day of the week" is Sunday.
+40.28.19|teach|Greek matheteuo: make disciples, meaning learners and followers.
+41.1.1|gospel|From Old English for "good news." The Greek is euangelion.
+41.1.6|camel's hair|Rough clothing like that of earlier prophets. Compare 2 Kings 1:8.
+41.1.6|locusts|Insects that were a common food. The law of Moses allowed eating them (Leviticus 11:22).
+41.1.40|leper|A person with a serious skin disease. The law kept such people apart from others (Leviticus 13).
+41.2.4|press|Crowd.
+41.2.4|uncovered the roof|Roofs were flat, made of beams, branches and packed clay.
+41.2.14|receipt of custom|The tax collector's booth.
+41.2.15|publicans|Tax collectors. People disliked them for working for Rome and often taking more than was due.
+41.3.17|Boanerges|A nickname Jesus Christ gave James and John. Mark says it means "sons of thunder."
+41.3.22|Beelzebub|A name for Satan, the prince of evil spirits.
+41.4.38|pillow|A cushion, probably the one used by the rowers.
+41.4.39|Peace, be still|The Greek is stronger: "Be silent, be muzzled."
+41.5.9|Legion|A Roman legion had thousands of soldiers. The name means "many."
+41.5.22|rulers of the synagogue|A synagogue leader arranged the services and looked after the building.
+41.5.41|Talitha cumi|Aramaic. The Greek text explains it as "Little girl, get up."
+41.6.3|carpenter|Greek tekton: a builder who worked in wood or stone.
+41.6.37|two hundred pennyworth|Two hundred denarii. That was about eight months of a laborer's wages.
+41.6.48|fourth watch|The night was divided into four watches. The fourth ran from about three to six in the morning.
+41.7.11|Corban|Hebrew and Aramaic for a gift given to God.
+41.7.34|Ephphatha|Aramaic for "be opened."
+41.8.15|leaven|Yeast. A little spreads through the whole loaf, so Christ uses it as a picture of influence, here of wrong teaching.
+41.8.36|soul|The Greek word psyche can mean life or soul. Christ is speaking of the whole person.
+41.9.43|hell|Greek Gehenna: the valley of Hinnom outside Jerusalem, a picture of final judgment.
+41.10.46|Bartimæus|Aramaic for "son of Timaeus." Mark says so in the same verse.
+41.11.9|Hosanna|From the Hebrew for "Save, we pray." It became a shout of praise.
+41.12.42|mites|Tiny copper coins, the smallest in use.
+41.13.14|abomination of desolation|A phrase from Daniel (9:27; 11:31; 12:11) for the temple being defiled and left empty.
+41.14.3|spikenard|A costly perfume made from a plant that grows in India.
+41.14.5|three hundred pence|Three hundred denarii. That was about a year of a laborer's wages.
+41.14.36|Abba|Aramaic for "father," used by children at home. It shows closeness.
+41.15.25|third hour|About nine in the morning.
+41.15.34|Eloi, Eloi, lama sabachthani|Aramaic. It echoes the opening words of Psalm 22.
+41.16.2|sepulchre|A tomb. Many tombs were cut into rock and closed with a large stone.
+41.16.9|Mary Magdalene|Mary from the town of Magdala, on the Sea of Galilee. Christ had cast seven devils out of her.
+42.1.3|Theophilus|A Greek name meaning "friend of God." Luke also wrote the book of Acts to him (Acts 1:1).
+42.1.5|course of Abia|Priests were divided into twenty-four groups that took turns at the temple. Abia was the eighth (1 Chronicles 24:10).
+42.1.28|Hail|A greeting. The Greek word means "rejoice."
+42.1.35|overshadow|To cover like a cloud. It is a sign of God's presence.
+42.2.1|taxed|"Enrolled" is closer. This was a census or registration.
+42.2.2|Cyrenius|The Greek form is Quirinius, a Roman governor of Syria.
+42.2.7|swaddling clothes|Strips of cloth wound around a newborn to keep it snug.
+42.2.7|manger|A feeding trough for animals.
+42.2.7|inn|The Greek word kataluma can mean a guest room as well as a public inn.
+42.2.8|watch|A turn of guard duty. The shepherds took turns through the night.
+42.2.11|Christ|Greek Christos: "the Anointed One." The Hebrew word is Messiah.
+42.2.14|good will toward men|Some early manuscripts read "among people he favors." The meaning is that peace rests on those God favors.
+42.2.25|consolation of Israel|The hoped-for comfort when God would rescue his people.
+42.2.49|Father's business|The Greek says "in the things of my Father." It can mean his work or his house.
+42.2.52|stature|Height, or possibly age. The Greek word can mean either.
+42.3.1|tetrarch|A ruler over a fourth part of a region.
+42.4.16|synagogue|A Jewish meeting place for prayer and for reading scripture.
+42.4.17|Esaias|The Greek form of Isaiah.
+42.4.25|three years and six months|James 5:17 gives the same length of time.
+42.5.27|Levi|Also called Matthew (Matthew 9:9).
+42.6.15|Zelotes|Greek zelotes: the zealous one.
+42.6.38|bosom|The fold of a robe above the belt, used like a pocket.
+42.7.36|sat down to meat|The Greek says he reclined. At a meal people lay on couches.
+42.8.2|Magdalene|"From Magdala," a town on the Sea of Galilee.
+42.9.51|received up|Taken up into heaven.
+42.9.52|Samaritans|People of Samaria. They and the Jews had long been at odds.
+42.10.1|seventy|Some early manuscripts read seventy-two.
+42.10.4|salute|Greet. Greetings in the East could take a long time, so the point is to go straight to the work.
+42.10.30|Jericho|The road from Jerusalem to Jericho drops about 1,000 meters (3,300 feet).
+42.10.34|oil and wine|Used to clean and soothe wounds.
+42.10.35|pence|Two denarii, or two days' wages.
+42.11.42|tithe|A tenth of what one earns or grows.
+42.11.42|rue|A garden herb.
+42.12.6|farthings|Greek assarion, a small copper coin.
+42.12.59|mite|Greek lepton: the smallest coin in use.
+42.13.19|mustard seed|One of the smallest garden seeds, yet it grows into a large plant.
+42.13.32|that fox|Christ calls Herod Antipas a fox. It points to his cunning and his small kind of power.
+42.14.26|hate|A Hebrew way of speaking that means "love less." See Genesis 29:30–31.
+42.15.8|pieces of silver|Greek drachma: a silver coin worth about a day's wage.
+42.15.13|riotous living|Wasteful, reckless living with no thought for the cost.
+42.15.16|husks|Pods of the carob tree, which were fed to animals.
+42.15.22|ring|A signet ring. It showed the son was fully restored to the family.
+42.15.23|fatted calf|An animal fed up and kept back for a special feast.
+42.16.19|purple and fine linen|Costly clothes, a sign of wealth.
+42.16.22|Abraham's bosom|The place of honor beside Abraham.
+42.16.23|hell|Greek Hades: the place of the dead.
+42.17.6|sycamine|The black mulberry tree.
+42.18.10|publican|A tax collector working for Rome. Most Jews looked down on them.
+42.18.13|smote upon his breast|A sign of deep sorrow and shame.
+42.19.13|pounds|Greek mina. One mina was about three months of a laborer's wages.
+42.20.22|tribute|A tax paid to Rome.
+42.20.27|Sadducees|A group of Jewish leaders who did not believe in the resurrection.
+42.21.2|mites|Tiny copper coins, the smallest in use.
+42.22.20|testament|Greek diatheke: a covenant.
+42.22.44|agony|Greek agonia: a fierce inner struggle.
+42.23.33|Calvary|From the Latin for "skull." It is the same place as Golgotha.
+42.24.13|threescore furlongs|About 11 kilometers (7 miles).
+43.1.1|Word|Greek Logos: word, message, reason. John uses it for Christ as God's full expression.
+43.1.5|comprehended|The Greek can mean understood or overcame. Both ideas fit.
+43.1.9|lighteth|Gives light to.
+43.1.12|power|Greek exousia: the right or authority.
+43.1.14|dwelt|Literally "pitched his tent." It recalls God's presence in the tabernacle.
+43.1.14|only begotten|Greek monogenes: one of a kind, the only one of his kind.
+43.1.18|bosom|A place of closeness and love.
+43.1.29|Lamb of God|Recalls the Passover lamb and the sacrificial offerings.
+43.1.38|Rabbi|A Hebrew title meaning "my master," used for a respected teacher.
+43.1.41|Messias|The Greek form of the Hebrew Messiah, "the anointed one." John explains it as Christ.
+43.1.42|Cephas|An Aramaic name meaning "rock." Peter is the Greek form.
+43.1.47|guile|Deceit.
+43.1.51|ascending|This recalls Jacob's dream in Genesis 28:12.
+43.2.6|purifying of the Jews|Jewish rules for washing to be ceremonially clean.
+43.2.6|firkins|Greek metretes. Each held about 40 liters (10 gallons).
+43.2.8|governor of the feast|The master of the banquet, in charge of the food and drink.
+43.3.1|ruler|A member of the Jewish council, the Sanhedrin.
+43.3.3|born again|The Greek word anothen means both "again" and "from above." Nicodemus hears the first. Jesus Christ may mean both.
+43.3.5|water and of the Spirit|Understood as baptism by water and receiving the gift of the Spirit.
+43.3.8|wind|The Greek word pneuma means both wind and spirit, so Jesus Christ is playing on one word.
+43.3.8|listeth|An old form of "chooses" or "wishes."
+43.3.14|serpent|See Numbers 21:4–9.
+43.3.16|world|Greek kosmos: people everywhere, humanity as a whole.
+43.3.16|only begotten|Greek monogenes: one of a kind, the only one of his kind.
+43.3.36|believeth not|Some translations read "does not obey." The Greek word covers both.
+43.4.9|no dealings with the Samaritans|Jews and Samaritans would not share cups or dishes.
+43.4.35|white already to harvest|Ripe grain looks pale in the field. It is ready to cut.
+43.5.2|sheep market|The Greek says "sheep gate." See Nehemiah 3:1.
+43.6.7|pennyworth|Two hundred denarii, about eight months of a laborer's wages.
+43.6.9|barley loaves|The bread of the poor.
+43.7.2|feast of tabernacles|The Feast of Booths, when people lived in huts to remember Israel in the wilderness.
+43.8.12|light of the world|Said during the Feast of Tabernacles, when great lamps were lit in the temple.
+43.8.58|I am|This echoes the name God gave Moses at the burning bush. The listeners understood and picked up stones.
+43.9.7|Siloam|A pool in Jerusalem. John says the name means "sent."
+43.9.22|put out of the synagogue|Banned from the Jewish community.
+43.10.22|dedication|Hanukkah, which remembers the rededication of the temple in 164 BC.
+43.10.23|Solomon's porch|A covered walk along the east side of the temple.
+43.11.16|Didymus|Greek for "twin." The Aramaic name Thomas also means twin.
+43.12.3|pound|A Roman pound, about 330 grams (12 ounces).
+43.12.5|three hundred pence|Three hundred denarii, about a year of a laborer's wages.
+43.12.13|Hosanna|From the Hebrew for "Save, we pray." It became a shout of praise.
+43.12.20|Greeks|Non-Jews who had come to worship at the feast.
+43.13.23|bosom|At meals people reclined, so he lay close against the chest of Jesus Christ.
+43.14.2|mansions|Greek monai: rooms or dwelling places.
+43.14.16|Comforter|Greek parakletos: one called alongside to help, such as a helper or advocate.
+43.15.1|true vine|Israel was often pictured as a vine. Christ says he is the true one.
+43.15.2|purgeth|The Greek word means to cleanse or prune. Pruning helps a vine bear more fruit.
+43.15.26|Comforter|The Greek word Parakletos means one called alongside to help. Christ means the Holy Ghost.
+43.16.33|tribulation|Heavy trouble and pressure.
+43.17.3|life eternal|Christ says it is knowing the Father and Jesus Christ. It is a relationship, not only a length of time.
+43.18.1|Cedron|The Kidron valley east of Jerusalem.
+43.18.28|hall of judgment|The headquarters of the Roman governor.
+43.19.13|Gabbatha|An Aramaic name. John says the place was also called the Pavement.
+43.19.17|Golgotha|Aramaic for "skull."
+43.19.29|hyssop|A small bushy plant used for sprinkling, as at the first Passover (Exodus 12:22).
+43.19.39|pound weight|A Roman pound is about 330 grams. A hundred pounds is a very large and costly amount.
+43.20.16|Rabboni|Aramaic for "my master." It is a warmer form of "rabbi."
+43.21.8|cubits|About 90 meters (100 yards).
+43.21.15|lovest|Jesus Christ and Peter use two different Greek words for love here, agapao and phileo.
+44.1.12|sabbath day's journey|The distance Jewish teachers allowed a person to walk on the Sabbath. It is a little under a kilometer (about half a mile).
+44.1.26|lots|Marked stones or pieces cast to decide a matter. They believed God guided the result.
+44.2.1|Pentecost|Greek for "fiftieth." The Jewish feast held fifty days after Passover.
+44.2.3|cloven|Divided or split apart.
+44.2.15|third hour of the day|About nine in the morning.
+44.2.38|remission|Forgiveness. The word means a sending away.
+44.2.42|breaking of bread|A common way to speak of sharing a meal. It may include the Lord's Supper.
+44.3.1|ninth hour|About three in the afternoon, the hour of prayer.
+44.4.1|captain of the temple|The officer in charge of the temple guard.
+44.4.36|Barnabas|Luke says the name means "son of consolation." The Greek word can also mean encouragement.
+44.5.34|Gamaliel|A respected Pharisee teacher. Paul was trained by him (Acts 22:3).
+44.6.1|Grecians|Greek-speaking Jews.
+44.6.1|Hebrews|Jews who spoke Aramaic and Hebrew.
+44.7.58|Saul|Paul's Hebrew name. Paul is his Greek and Roman name (Acts 13:9).
+44.8.9|sorcery|Magic practised with the help of evil powers.
+44.8.27|Candace|A title for the queen of Ethiopia, like Pharaoh for Egypt. It was not a personal name.
+44.9.36|Tabitha|Aramaic for "gazelle." Dorcas is the Greek word for the same animal.
+44.10.1|Italian band|A Roman cohort, a unit of soldiers made up of men from Italy.
+44.11.26|Christians|Followers of Christ. The name was first used at Antioch.
+44.12.4|quaternions|Four squads of four soldiers each, sixteen in all.
+44.13.9|who also is called Paul|Saul was his Hebrew name and Paul his Roman name. From here Luke calls him Paul.
+44.14.12|Jupiter|The Roman name for the Greek god Zeus.
+44.14.12|Mercurius|The Roman name for the Greek god Hermes, the messenger of the gods.
+44.15.20|pollutions of idols|Meat from animals that had been offered to idols.
+44.16.14|seller of purple|Purple cloth was costly, dyed with a substance from shellfish.
+44.17.18|Epicureans|Followers of Epicurus, who taught that the goal of life is calm and pleasure.
+44.17.18|Stoicks|Followers of Zeno, who taught self-control and living by reason.
+44.17.19|Areopagus|A hill in Athens where the city council met. The KJV also calls it Mars' hill.
+44.18.3|tentmakers|Probably workers in leather or goat-hair cloth.
+44.19.19|curious arts|Magic. The scrolls were worth a large sum.
+44.19.24|Diana|The Roman name for the Greek goddess Artemis. Her great temple at Ephesus was one of the Seven Wonders of the ancient world.
+44.20.7|first day of the week|Sunday.
+44.21.38|Egyptian|A false prophet who led a crowd to the Mount of Olives. The Roman officer thought Paul was him.
+44.22.3|Gamaliel|A respected Pharisee teacher in Jerusalem. Paul studied under him.
+44.22.28|free born|Paul was born a Roman citizen, which gave him legal protection.
+44.23.8|Sadducees|They did not believe in the resurrection, angels or spirits. The Pharisees did.
+44.24.1|orator|A trained speaker who argued cases in court.
+44.25.11|appeal|A Roman citizen could ask to have his case heard by the emperor.
+44.26.14|pricks|A pointed stick used to guide oxen. Kicking against it only hurts the ox.
+44.27.9|fast|The Day of Atonement fast, in autumn, when sailing became dangerous.
+44.28.2|barbarous|It means they did not speak Greek. It does not mean rough or cruel.
+45.1.1|apostle|Greek apostolos: one who is sent out.
+45.1.17|just|Righteous. This quotes Habakkuk 2:4.
+45.2.13|justified|Declared right with God.
+45.2.29|circumcision|Paul says what counts is a changed heart, not the outward mark.
+45.3.24|justified|Declared right with God.
+45.3.25|propitiation|Greek hilasterion: a sacrifice that turns away wrath and makes peace. The same word is used for the mercy seat.
+45.4.3|counted|The word means credited, like money put into an account.
+45.5.11|atonement|Greek katallage: friendship restored, or reconciliation.
+45.6.4|baptism|From the Greek baptizo, to immerse. Paul pictures going under the water as burial and rising as new life.
+45.6.23|wages|Pay earned for work.
+45.7.14|carnal|Of the flesh. Paul means ruled by natural desires.
+45.8.15|adoption|Greek huiothesia: being placed as a son with full rights.
+45.8.15|Abba|Aramaic for "father," used by children at home. It shows closeness.
+45.8.26|groanings|Deep sighs that words cannot carry.
+45.8.28|all things work together for good|This is a promise to those who love God. It does not say every event is good.
+45.8.29|foreknow|Greek proginosko: to know beforehand.
+45.8.29|predestinate|Greek proorizo: to mark out beforehand.
+45.9.21|potter|A maker of clay pots. Paul uses the picture to speak of God's right to shape.
+45.9.33|stumblingstone|A stone that makes people trip.
+45.10.9|confess|The Greek word means to say the same thing, to agree openly.
+45.11.17|wild olive tree|Paul pictures Israel as a garden olive tree and the Gentiles as wild branches grafted in.
+45.12.1|reasonable service|Greek logike latreia: worship that is thoughtful, or spiritual.
+45.12.20|coals of fire|From Proverbs 25:21–22. It probably means making an enemy feel shame so that he changes.
+45.13.1|higher powers|Rulers and governments.
+45.14.1|weak in the faith|A believer who is unsure about matters like food rules.
+45.15.9|Gentiles|People who are not Israelites.
+45.15.19|Illyricum|A Roman region along the east coast of the Adriatic Sea.
+45.16.16|holy kiss|A common greeting among believers in the early church.
+46.1.12|Cephas|The Aramaic name for Peter. Both names mean rock.
+46.1.23|stumblingblock|Something that trips people. Many Jews expected a mighty king, not a Savior who suffered.
+46.2.14|natural man|Greek psychikos: a person who relies only on natural human thinking.
+46.3.2|milk|Basic teaching. Paul compares it to a baby's food.
+46.3.16|temple of God|Paul means the believers together. God's Spirit lives among them.
+46.4.1|stewards|Managers who look after a household for its owner.
+46.5.7|passover|Christ is called our Passover lamb. Before Passover, Jewish homes removed all yeast.
+46.6.19|temple|Your body is where God's Spirit lives.
+46.7.14|sanctified|Set apart and made holy.
+46.8.1|offered unto idols|Meat from animals sacrificed in pagan temples. It was often sold in the market.
+46.9.9|muzzle|This quotes Deuteronomy 25:4.
+46.10.4|spiritual Rock|Paul says Christ was the source of the water Israel drank in the wilderness.
+46.10.16|communion|The Greek word koinonia means sharing together.
+46.11.24|brake|An old form of "broke."
+46.12.28|helps, governments|Helps means acts of service. Governments means guidance or leadership.
+46.13.1|charity|Greek agape: love that gives itself for the good of others.
+46.13.1|sounding brass|A loud, empty gong.
+46.13.4|suffereth long|Is patient and slow to anger.
+46.13.4|vaunteth not itself|Does not brag.
+46.13.12|through a glass|Ancient mirrors were polished metal, so the image was dim and unclear.
+46.14.2|tongue|The Greek word glossa means tongue or language.
+46.15.8|born out of due time|Paul uses a word for an untimely birth. He means he came to know Christ later than the others.
+46.15.52|twinkling|A blink of the eye.
+46.16.22|Maran-atha|Aramaic for "Our Lord, come." It can also be read "Our Lord has come."
+47.1.22|earnest|A first payment that guarantees the rest will follow.
+47.2.11|devices|Schemes.
+47.2.15|savour|A smell or fragrance.
+47.3.3|epistle|A letter.
+47.3.6|the letter killeth|The written law alone cannot give life. The Spirit does.
+47.4.7|earthen vessels|Clay jars, cheap and easy to break.
+47.5.20|ambassadors|Official representatives sent by a king.
+47.6.14|unequally yoked|Joined under one yoke with a partner who pulls a different way.
+47.7.10|godly sorrow|Sorrow that turns a person toward God and brings change.
+47.8.1|Macedonia|A Roman province in northern Greece. Philippi and Thessalonica were there.
+47.8.9|grace|The Greek word charis means a gift freely given.
+47.9.7|cheerful|The Greek word hilaros is where we get hilarious. It means glad and willing.
+47.10.4|strong holds|Fortresses.
+47.11.24|forty stripes save one|Jewish law limited a beating to forty lashes. They gave thirty-nine to stay under the limit.
+47.11.32|Aretas|A king of the Nabateans, whose capital was Petra.
+47.12.2|third heaven|Paul's way of speaking of the highest heaven, where God is.
+47.12.7|thorn in the flesh|Paul does not say what it was.
+47.13.1|witnesses|Deuteronomy 19:15 sets this rule for settling a matter.
+47.13.4|crucified|His death looked like weakness, but he lives by the power of God.
+47.13.5|reprobates|People who fail the test. The word means "not approved."
+47.13.11|perfect|Greek katartizo: be put right, restored and set in order.
+47.13.14|communion|Greek koinonia: fellowship, sharing something together.
+48.1.8|accursed|The Greek word is anathema, set apart for destruction.
+48.2.9|pillars|Leaders. James, Peter and John were counted as pillars of the church.
+48.2.16|justified|Declared right with God.
+48.3.24|schoolmaster|Greek paidagogos: a household slave who led a child to school and watched over him.
+48.4.5|adoption|Becoming a legal son with full rights.
+48.4.6|Abba|Aramaic for Father, the word a young child uses.
+48.5.22|longsuffering|Patience.
+48.5.23|temperance|Self-control.
+48.6.17|marks|Scars. Paul means the marks left on his body by suffering for Christ.
+49.1.5|predestinated|Planned beforehand.
+49.1.14|earnest|A down payment that guarantees the full amount will follow.
+49.2.8|grace|Undeserved favor.
+49.2.20|chief corner stone|The stone at the corner that joins two walls and sets the line for the building.
+49.3.9|mystery|A truth that was hidden and that God has now made known.
+49.4.14|sleight|Trickery, like a cheat at dice.
+49.5.18|excess|Wild living.
+49.6.11|armour|Greek panoplia: the full armor of a Roman soldier.
+49.6.14|girt|Belted. A soldier tied up his robe so he could move freely.
+49.6.16|shield of faith|A large Roman shield that could be soaked in water to put out flaming arrows.
+50.1.1|bishops|The word means overseers of the local church. Deacons were their helpers.
+50.1.13|palace|The Greek word praitorion means the headquarters of the Roman guard.
+50.2.6|robbery|Something to be grasped. The sense is that he did not hold on to equality with God.
+50.2.7|made himself of no reputation|The Greek says he emptied himself.
+50.3.8|dung|A strong word for rubbish or scraps.
+50.4.7|passeth|Goes beyond.
+51.1.15|firstborn|Greek prototokos: first in rank, as well as first in time.
+51.2.14|handwriting|A written record of debt.
+51.3.5|mortify|To put to death.
+51.3.12|bowels of mercies|Old English for deep feelings, the heart.
+51.4.14|Luke, the beloved physician|Luke was a doctor. He wrote the Gospel of Luke and Acts.
+51.4.16|Laodicea|A city near Colossae. Paul's letter to Laodicea is not in the Bible.
+52.1.5|much assurance|Deep conviction.
+52.2.7|nurse|A mother who nurses her own children.
+52.3.2|Timotheus|The Greek form of the name Timothy.
+52.4.15|prevent|The old meaning is "go before."
+52.5.2|thief in the night|Without warning.
+52.5.19|Quench|To put out, as one puts out a fire.
+53.1.7|revealed|The Greek word apokalypsis means an unveiling.
+53.2.3|falling away|Greek apostasia: a revolt or rebellion.
+53.2.7|letteth|An old word meaning "holds back."
+53.3.11|busybodies|People who meddle in the affairs of others instead of working.
+54.1.4|endless genealogies|Long family lists and stories that led to arguments instead of faith.
+54.1.15|acceptation|Acceptance.
+54.2.9|shamefacedness|Modesty.
+54.3.2|bishop|Greek episkopos: an overseer.
+54.4.2|seared with a hot iron|Burned until it cannot feel.
+54.4.14|presbytery|A council of elders.
+54.5.3|widows indeed|Widows who have no family to help them.
+54.5.17|double honour|Respect and fair pay.
+54.6.10|love of money|Not money itself, but loving it.
+54.6.12|good fight|The Greek word agon, where we get agony, means a contest.
+55.1.5|unfeigned|Sincere.
+55.2.15|rightly dividing|Greek orthotomeo: to cut straight, like a road or a furrow.
+55.3.16|inspiration of God|Greek theopneustos: breathed out by God.
+55.4.6|offered|Poured out as a drink offering.
+56.1.5|Crete|A large island in the Mediterranean Sea.
+56.2.14|peculiar|Belonging to him alone, his own treasured people.
+56.3.1|magistrates|Officials.
+56.3.5|regeneration|The Greek word means a new birth.
+57.1.10|Onesimus|A Greek name meaning "useful." Paul plays on it in verse 11.
+58.1.3|express image|Greek charakter: the exact stamp, like the imprint of a seal.
+58.2.10|captain|The Greek word archegos means a leader who goes first and opens the way.
+58.2.17|reconciliation|Making peace between God and people.
+58.3.1|Apostle|The word means one who is sent.
+58.3.15|provocation|Rebellion.
+58.4.12|quick|Alive.
+58.5.6|Melchisedec|The Greek spelling of Melchizedek, the king of Salem in Genesis 14. The name means "king of righteousness."
+58.6.1|principles|The basic teachings.
+58.6.19|anchor|An anchor holds a ship in a storm. Hope holds the soul steady.
+58.7.1|Melchisedec|King of Salem. His name means king of righteousness.
+58.7.11|Levitical|Of the tribe of Levi, which held the Old Testament priesthood.
+58.8.5|pattern|God showed Moses a pattern for the tabernacle.
+58.8.6|mediator|One who stands between two sides and brings them together.
+58.9.5|mercyseat|The gold lid of the ark. Blood was sprinkled on it on the Day of Atonement.
+58.10.1|shadow|An outline of what is still to come.
+58.10.25|assembling|Meeting together.
+58.11.1|substance|Greek hypostasis: something to stand on, a firm foundation.
+58.11.1|evidence|Proof, or conviction about what cannot be seen.
+58.11.5|translated|Taken up without dying.
+58.12.1|beset|Surround.
+58.13.2|entertain strangers|Show hospitality to travelers.
+58.13.5|conversation|In older English this means way of life.
+59.1.5|upbraideth|Finds fault with. God gives without scolding.
+59.1.22|doers|People who act on what they hear.
+59.2.2|assembly|Greek synagoge: a gathering.
+59.3.1|masters|Teachers.
+59.4.14|vapour|Mist that soon disappears.
+59.5.4|sabaoth|Hebrew for "hosts" or "armies."
+60.1.1|strangers|People living away from their home.
+60.1.7|tried with fire|Gold is tested by fire to burn out the impurities.
+60.1.18|redeemed|Bought back, as a slave is freed by a price.
+60.1.19|without blemish|Lambs for sacrifice had to be perfect.
+60.2.5|lively stones|Living stones.
+60.2.9|peculiar people|It means a people for God's own possession, not an odd people.
+60.3.19|spirits in prison|Spirits of the dead. Doctrine and Covenants 138 explains that Christ went to teach them.
+60.3.20|eight souls|Noah, his wife, their three sons and the sons' wives.
+60.3.21|like figure|A picture or type. The flood pictures baptism.
+60.4.6|that are dead|See 1 Peter 3:19. The gospel is taught to the dead.
+60.4.12|fiery trial|A painful test.
+60.5.1|elders|Leaders of local congregations.
+60.5.2|Feed the flock|The Greek word poimaino means to shepherd.
+60.5.8|adversary|An opponent. Peter means Satan.
+60.5.13|Babylon|Probably Rome. Peter writes in a hidden way.
+61.1.4|partakers|Sharers.
+61.2.4|hell|The Greek word is tartarus, a place of confinement.
+61.2.15|Balaam|A prophet who wanted pay for cursing Israel.
+61.3.10|elements|Greek stoicheia: the basic parts the world is made of.
+62.1.1|Word of life|John means Christ.
+62.1.3|fellowship|The Greek word koinonia means sharing together.
+62.2.1|advocate|Greek parakletos: one called alongside to speak on your behalf.
+62.3.17|bowels of compassion|Old English for the heart and deep feelings.
+62.4.1|try the spirits|Test them.
+62.4.10|propitiation|A sacrifice that restores peace with God.
+62.5.21|idols|Anything that takes the place of God.
+63.1.1|elect lady|This may be a woman or a local congregation.
+64.1.1|elder|John's title. It points to his age and his standing in the church.
+64.1.9|Diotrephes|A church leader who wanted to be first.
+64.1.12|Demetrius|A man well spoken of by all.
+65.1.6|first estate|In Latter-day teaching, the premortal life. Those who left it followed Satan.
+65.1.9|Michael the archangel|Latter-day Saints understand Michael to be Adam.
+65.1.12|feasts of charity|Love feasts, shared meals in the early church.
+65.1.14|Enoch|A prophet seventh from Adam. The Pearl of Great Price tells more about him.
+66.1.1|Revelation|Greek apokalypsis: an unveiling.
+66.1.8|Alpha and Omega|The first and last letters of the Greek alphabet.
+66.1.10|Lord's day|Most likely Sunday.
+66.1.12|candlesticks|Lampstands that held oil lamps.
+66.2.7|paradise|From a Persian word for a walled garden.
+66.3.14|Amen|Hebrew for "truly" or "so be it."
+66.3.20|sup|To eat the main meal of the day with someone.
+66.4.6|sea of glass|A calm, bright surface like crystal.
+66.4.6|beasts|The Greek word zoa means living creatures, not wild animals.
+66.5.8|vials|Shallow bowls.
+66.6.6|measure|Greek choinix: about one day's food for one man.
+66.6.6|penny|Greek denarius: a day's wage. A whole day's pay buys only one day's wheat, which describes famine.
+66.7.4|sealed|Marked as belonging to God.
+66.7.9|palms|Branches that stand for victory and joy.
+66.8.3|censer|A container for burning incense.
+66.8.11|Wormwood|A bitter plant.
+66.9.11|Abaddon|Hebrew for "destruction."
+66.9.11|Apollyon|Greek for "destroyer."
+66.10.2|little book|John takes the book and eats it, like Ezekiel in Ezekiel 3.
+66.10.6|time no longer|Many translations say there will be no more delay.
+66.11.2|forty and two months|Three and a half years. See Revelation 11:3, where the same time is given as 1,260 days.
+66.12.3|dragon|Verse 9 says this is Satan.
+66.12.7|Michael|Michael the archangel.
+66.13.18|Six hundred threescore and six|Some early manuscripts read 616.
+66.14.1|Mount Sion|Zion.
+66.14.8|Babylon|Stands for the world's pride and wickedness.
+66.14.14|sickle|A curved blade for harvesting grain.
+66.15.3|song of Moses|The song Moses sang after Israel crossed the Red Sea.
+66.15.7|vials|Bowls.
+66.16.16|Armageddon|From the Hebrew Har Megiddo, "the mountain of Megiddo."
+66.17.5|mystery|A symbol with a hidden meaning.
+66.18.13|souls of men|Slaves. People were traded like goods.
+66.19.1|Alleluia|Hebrew Hallelujah: "praise the Lord."
+66.20.2|thousand years|The word millennium comes from the Latin for a thousand years.
+66.20.14|second death|Being cut off from God.
+66.21.16|twelve thousand furlongs|About 2,200 kilometers (1,400 miles).
+66.21.17|cubits|144 cubits is about 65 meters (213 feet).
+66.22.2|tree of life|The same tree that stood in the Garden of Eden.
+66.22.13|Alpha and Omega|The first and last letters of the Greek alphabet.
+66.22.16|morning star|The bright star seen just before sunrise.
