@@ -560,6 +560,182 @@
     "text": "Si tu ne peux pas payer les frais, tu peux demander une exemption pour un cours. Tu rédiges une courte demande pour chaque cours.",
     "cta": "coursera.org"
    }
+  },
+  {
+   "id": "src_colorado",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://ce.colorado.edu/advising-services/career-advising/interview-preparation",
+   "en": {
+    "title": "University of Colorado Boulder",
+    "text": "Six steps to prepare for an interview, with questions to ask.",
+    "cta": "ce.colorado.edu"
+   },
+   "fr": {
+    "title": "University of Colorado Boulder",
+    "text": "Six étapes pour préparer un entretien, avec des questions à poser.",
+    "cta": "ce.colorado.edu"
+   }
+  },
+  {
+   "id": "src_unt",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://careercenter.unt.edu/students/interviewguide.pdf",
+   "en": {
+    "title": "University of North Texas",
+    "text": "A full interview guide: research, STAR answers, gaps, and following up.",
+    "cta": "careercenter.unt.edu"
+   },
+   "fr": {
+    "title": "University of North Texas",
+    "text": "Un guide complet : recherches, réponses STAR, périodes sans emploi et relance.",
+    "cta": "careercenter.unt.edu"
+   }
+  },
+  {
+   "id": "src_utd",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://career.utdallas.edu/career-resource-library/interviews/",
+   "en": {
+    "title": "University of Texas at Dallas",
+    "text": "How to prepare and answer interview questions with the STAR method.",
+    "cta": "career.utdallas.edu"
+   },
+   "fr": {
+    "title": "University of Texas at Dallas",
+    "text": "Comment préparer un entretien et répondre avec la méthode STAR.",
+    "cta": "career.utdallas.edu"
+   }
+  },
+  {
+   "id": "src_biola",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://www.biola.edu/career-center/toolkit/interview-prep",
+   "en": {
+    "title": "Biola University",
+    "text": "Research the company and the staff, and prepare your own questions.",
+    "cta": "biola.edu"
+   },
+   "fr": {
+    "title": "Biola University",
+    "text": "Se renseigner sur l’entreprise et le personnel, et préparer ses propres questions.",
+    "cta": "biola.edu"
+   }
+  },
+  {
+   "id": "src_uc",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://www.uc.edu/blog/how-to-interview-for-remote-position.html",
+   "en": {
+    "title": "University of Cincinnati",
+    "text": "What employers look for in a remote interview.",
+    "cta": "uc.edu"
+   },
+   "fr": {
+    "title": "University of Cincinnati",
+    "text": "Ce que les employeurs cherchent dans un entretien à distance.",
+    "cta": "uc.edu"
+   }
+  },
+  {
+   "id": "src_unc",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://www.kenan-flagler.unc.edu/news/how-to-ace-your-remote-interview/",
+   "en": {
+    "title": "UNC Kenan-Flagler Business School",
+    "text": "How to set up your technology and space for a remote interview.",
+    "cta": "kenan-flagler.unc.edu"
+   },
+   "fr": {
+    "title": "UNC Kenan-Flagler Business School",
+    "text": "Comment préparer ta technique et ton espace pour un entretien à distance.",
+    "cta": "kenan-flagler.unc.edu"
+   }
+  },
+  {
+   "id": "src_nsw",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://nsw.gov.au/employment/my-career-planner/getting-a-job/job-interviews/remote-job-interviews",
+   "en": {
+    "title": "NSW Government (Australia)",
+    "text": "Tips for video and other remote job interviews.",
+    "cta": "nsw.gov.au"
+   },
+   "fr": {
+    "title": "Gouvernement de la Nouvelle-Galles du Sud (Australie)",
+    "text": "Conseils pour les entretiens vidéo et autres entretiens à distance.",
+    "cta": "nsw.gov.au"
+   }
+  },
+  {
+   "id": "src_remote",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://remote.com/en-gb/blog/jobs-talent/remote-job-interview-tips",
+   "en": {
+    "title": "Remote (recruiter tips)",
+    "text": "Practical interview tips from a recruiting team that hires remote workers.",
+    "cta": "remote.com"
+   },
+   "fr": {
+    "title": "Remote (conseils de recruteurs)",
+    "text": "Des conseils pratiques d’une équipe de recrutement qui engage à distance.",
+    "cta": "remote.com"
+   }
+  },
+  {
+   "id": "src_wwr",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://weworkremotely.com/blog/how-to-write-a-remote-cover-letter-that-lands-you-the-job",
+   "en": {
+    "title": "We Work Remotely",
+    "text": "How to write a remote cover letter, and how to avoid job scams.",
+    "cta": "weworkremotely.com"
+   },
+   "fr": {
+    "title": "We Work Remotely",
+    "text": "Comment écrire une lettre de motivation pour un emploi à distance, et éviter les arnaques.",
+    "cta": "weworkremotely.com"
+   }
+  },
+  {
+   "id": "src_remoteco",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://remote.co/customize-tailor-resume-for-jobs",
+   "en": {
+    "title": "Remote.co",
+    "text": "Why to tailor your CV to every job, and how applicant tracking systems screen CVs.",
+    "cta": "remote.co"
+   },
+   "fr": {
+    "title": "Remote.co",
+    "text": "Pourquoi adapter ton CV à chaque emploi, et comment les logiciels de suivi trient les CV.",
+    "cta": "remote.co"
+   }
+  },
+  {
+   "id": "src_fast",
+   "topic": "interview",
+   "group": "source",
+   "url": "https://fastcompany.com/90720247/11-missteps-that-can-stall-a-remote-job-search",
+   "en": {
+    "title": "Fast Company",
+    "text": "Mistakes that slow down a remote job search.",
+    "cta": "fastcompany.com"
+   },
+   "fr": {
+    "title": "Fast Company",
+    "text": "Les erreurs qui ralentissent une recherche d’emploi à distance.",
+    "cta": "fastcompany.com"
+   }
   }
  ],
  "advice": [
@@ -977,6 +1153,210 @@
     "opening": "Je postule au poste de [développeur junior] chez [Entreprise], que j’ai trouvé sur [nom du site]. Je crée des [applications Android ou sites web], et votre travail dans [produit ou domaine] m’intéresse.",
     "body": "J’ai créé [nom du projet], une application qui [ce qu’elle fait] et qui est utilisée par [nombre] personnes. Vous pouvez la voir ici : [lien]. Je l’ai écrite moi-même, j’ai corrigé les bogues signalés par les utilisateurs et publié des mises à jour.\n\nJ’ai l’habitude de travailler seul et d’écrire des notes claires sur ce que j’ai modifié. Je peux travailler avec votre équipe malgré les fuseaux horaires et je réponds vite aux messages.",
     "closing": "Merci pour votre temps. Je serais heureux de vous présenter mon travail. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
+   }
+  }
+ ],
+ "interview": [
+  {
+   "id": "i_apply",
+   "emoji": "🎯",
+   "en": {
+    "title": "Apply for a remote job and get it",
+    "points": [
+     "Research first. Make a short list of employers in your field that hire remote workers, then look at the job boards.",
+     "Read the job post twice. The skills it names early, or names more than once, are what the employer wants most.",
+     "Tailor your CV to each job. Sending the same CV to every job can lower your chance of an interview.",
+     "Many employers use software called an applicant tracking system to screen CVs. Use the key words from the job post, in natural sentences, and only where they are true for you.",
+     "Show your remote skills near the top: clear writing, managing your own time, working without close supervision, and the tools you use.",
+     "Write a short cover letter for each job, in three or four short paragraphs. Name the job, give one real example, say how you will work remotely, then ask for an interview. Check your spelling, because the letter is a sample of your writing.",
+     "Apply to jobs that truly fit you. A few careful applications are better than many copied ones.",
+     "Read the location line. Some employers can hire only in certain countries, so look for jobs that say Worldwide or Africa.",
+     "Check that the employer is real. A real employer never asks you to pay before you start work."
+    ]
+   },
+   "fr": {
+    "title": "Postuler à un emploi à distance et l’obtenir",
+    "points": [
+     "Fais d’abord des recherches. Dresse une courte liste d’employeurs de ton domaine qui recrutent à distance, puis consulte les sites d’emploi.",
+     "Lis l’offre deux fois. Les compétences citées au début, ou plusieurs fois, sont celles que l’employeur veut le plus.",
+     "Adapte ton CV à chaque emploi. Envoyer le même CV partout peut réduire tes chances d’obtenir un entretien.",
+     "Beaucoup d’employeurs utilisent un logiciel de suivi des candidatures pour trier les CV. Reprends les mots clés de l’offre, dans des phrases naturelles, et seulement là où ils sont vrais pour toi.",
+     "Montre tes compétences pour le travail à distance en haut du CV : écrire clairement, gérer ton temps, travailler sans surveillance étroite, et les outils que tu utilises.",
+     "Écris une courte lettre de motivation pour chaque emploi, en trois ou quatre courts paragraphes. Nomme le poste, donne un exemple réel, dis comment tu travailleras à distance, puis demande un entretien. Vérifie l’orthographe, car la lettre est un échantillon de ton écriture.",
+     "Postule aux emplois qui te correspondent vraiment. Quelques candidatures soignées valent mieux que beaucoup de candidatures copiées.",
+     "Lis la ligne du lieu. Certains employeurs ne peuvent recruter que dans certains pays : cherche les offres marquées « Worldwide » ou « Africa ».",
+     "Vérifie que l’employeur existe vraiment. Un vrai employeur ne demande jamais de payer avant de commencer à travailler."
+    ]
+   }
+  },
+  {
+   "id": "i_prepare",
+   "emoji": "🔎",
+   "en": {
+    "title": "Prepare before the interview",
+    "points": [
+     "Read the job description. List the skills it asks for and match each one to something you have done.",
+     "Research the company: its website, its mission and values, what it offers, and its recent news.",
+     "Look up the people who will interview you, on the company site or on LinkedIn, if you can.",
+     "Read your own CV again. Be ready to explain every line of it.",
+     "Prepare answers to common questions, such as “Tell me about yourself” and “Why do you want this job?”",
+     "Practise out loud with a friend, a mentor or a mirror.",
+     "Write down two or three questions to ask at the end."
+    ]
+   },
+   "fr": {
+    "title": "Se préparer avant l’entretien",
+    "points": [
+     "Lis la description du poste. Note les compétences demandées et relie chacune à quelque chose que tu as fait.",
+     "Renseigne-toi sur l’entreprise : son site, sa mission et ses valeurs, ce qu’elle propose et ses actualités récentes.",
+     "Cherche les personnes qui vont t’interviewer, sur le site de l’entreprise ou sur LinkedIn, si c’est possible.",
+     "Relis ton CV. Sois prêt à expliquer chaque ligne.",
+     "Prépare des réponses aux questions courantes, comme « Parlez-moi de vous » et « Pourquoi voulez-vous ce poste ? »",
+     "Entraîne-toi à voix haute avec un ami, un mentor ou devant un miroir.",
+     "Note deux ou trois questions à poser à la fin."
+    ]
+   }
+  },
+  {
+   "id": "i_star",
+   "emoji": "⭐",
+   "en": {
+    "title": "Answer with the STAR method",
+    "points": [
+     "Many interviewers ask about the past, such as “Tell me about a time when…”. These are called behavioral questions.",
+     "STAR keeps your answer clear: Situation (the background), Task (what had to be done), Action (what you did), Result (what happened).",
+     "Prepare several short stories before the interview, chosen from the skills in the job post. Aim for about 60 seconds each.",
+     "Take your stories from work, school or volunteering.",
+     "Stay on the question and keep each answer short.",
+     "Be ready to talk about a gap in your history, a change of direction or little experience, in a calm and honest way."
+    ]
+   },
+   "fr": {
+    "title": "Répondre avec la méthode STAR",
+    "points": [
+     "Beaucoup de recruteurs posent des questions sur le passé, comme « Racontez-moi une fois où… ». On les appelle des questions comportementales.",
+     "STAR garde ta réponse claire : Situation (le contexte), Tâche (ce qu’il fallait faire), Action (ce que tu as fait), Résultat (ce qui s’est passé).",
+     "Prépare plusieurs courtes histoires avant l’entretien, choisies selon les compétences de l’offre. Vise environ 60 secondes chacune.",
+     "Prends tes histoires dans le travail, l’école ou le bénévolat.",
+     "Reste sur la question et garde chaque réponse courte.",
+     "Sois prêt à parler d’une période sans emploi, d’un changement de direction ou d’un manque d’expérience, avec calme et honnêteté."
+    ]
+   }
+  },
+  {
+   "id": "i_ask",
+   "emoji": "❓",
+   "en": {
+    "title": "Questions to ask them",
+    "points": [
+     "An interview is also your chance to learn about the job. Prepare a few questions.",
+     "Career centers suggest asking about training and growth, how your work will be measured, the team, and the company culture.",
+     "Examples: “What would my first month in this job look like?” “How will my work be measured?” “How does the team share updates?”",
+     "Do not ask what is already on the company website or in the job post. Ask something that shows you read them."
+    ]
+   },
+   "fr": {
+    "title": "Questions à leur poser",
+    "points": [
+     "Un entretien est aussi l’occasion d’en savoir plus sur le poste. Prépare quelques questions.",
+     "Les centres de carrière conseillent de poser des questions sur la formation et l’évolution, la façon de mesurer ton travail, l’équipe et la culture de l’entreprise.",
+     "Exemples : « À quoi ressemblerait mon premier mois ? » « Comment mon travail sera-t-il évalué ? » « Comment l’équipe partage-t-elle les nouvelles ? »",
+     "Ne demande pas ce qui est déjà sur le site de l’entreprise ou dans l’offre. Pose une question qui montre que tu les as lus."
+    ]
+   }
+  },
+  {
+   "id": "i_remote",
+   "emoji": "💻",
+   "en": {
+    "title": "Remote interview: set up your space",
+    "points": [
+     "Test your camera, microphone and connection before the call. A recruiter at Remote advises a dry run at least ten minutes before.",
+     "Use a strong, steady internet connection. Video calls need a lot of bandwidth.",
+     "Check how you look on the screen. Make sure your face is clear and not in shadow.",
+     "Choose a clean, quiet background, and ask the people at home not to come in during the call.",
+     "Look at the camera when you speak. Eye contact is something you can keep on video.",
+     "If the technology fails, stay calm, say what happened and fix it. Handling it well shows problem-solving.",
+     "Think about how you present yourself, as you would for an interview in person."
+    ]
+   },
+   "fr": {
+    "title": "Entretien à distance : préparer ton espace",
+    "points": [
+     "Teste ta caméra, ton micro et ta connexion avant l’appel. Un recruteur de Remote conseille un essai au moins dix minutes avant.",
+     "Utilise une connexion internet forte et stable. Les appels vidéo demandent beaucoup de débit.",
+     "Regarde ton image à l’écran. Vérifie que ton visage est net et sans ombre.",
+     "Choisis un arrière-plan propre et calme, et demande aux personnes de la maison de ne pas entrer pendant l’appel.",
+     "Regarde la caméra quand tu parles. Le contact visuel reste possible en vidéo.",
+     "Si la technique tombe en panne, reste calme, explique ce qui se passe et règle le problème. Bien le gérer montre que tu sais résoudre des problèmes.",
+     "Soigne ta présentation, comme pour un entretien en personne."
+    ]
+   }
+  },
+  {
+   "id": "i_show",
+   "emoji": "🏠",
+   "en": {
+    "title": "Show you can work remotely",
+    "points": [
+     "Employers also check that you can handle the technology, work on your own and manage your time.",
+     "They look at how you communicate. Be clear and brief, and show you are comfortable with video calls, chat and email.",
+     "Give real examples: a time you finished work without being told, kept a deadline or solved a problem alone.",
+     "Name the tools you already use, such as video calls, shared documents and chat apps.",
+     "Say which time zone you are in and the hours you can work."
+    ]
+   },
+   "fr": {
+    "title": "Montrer que tu peux travailler à distance",
+    "points": [
+     "Les employeurs vérifient aussi que tu sais utiliser la technologie, travailler seul et gérer ton temps.",
+     "Ils regardent comment tu communiques. Sois clair et bref, et montre que tu es à l’aise avec les appels vidéo, la messagerie et les e-mails.",
+     "Donne des exemples réels : une fois où tu as terminé un travail sans qu’on te le demande, tenu un délai ou résolu un problème seul.",
+     "Cite les outils que tu utilises déjà, comme les appels vidéo, les documents partagés et les applications de messagerie.",
+     "Dis dans quel fuseau horaire tu es et à quelles heures tu peux travailler."
+    ]
+   }
+  },
+  {
+   "id": "i_oneway",
+   "emoji": "🎥",
+   "en": {
+    "title": "One-way video interviews",
+    "points": [
+     "Some employers ask you to record answers to set questions, with no live interviewer. Employers use this to screen many applicants.",
+     "Do your full technology check before you start recording.",
+     "Read the time limits first, and practise your answers inside them.",
+     "Use the same STAR stories you prepared for a live interview."
+    ]
+   },
+   "fr": {
+    "title": "Entretiens vidéo différés",
+    "points": [
+     "Certains employeurs te demandent d’enregistrer des réponses à des questions fixées, sans recruteur en direct. Ils s’en servent pour trier beaucoup de candidats.",
+     "Fais ton contrôle technique complet avant de commencer à enregistrer.",
+     "Lis d’abord les limites de temps, et entraîne-toi à répondre dans ces limites.",
+     "Reprends les mêmes histoires STAR que celles préparées pour un entretien en direct."
+    ]
+   }
+  },
+  {
+   "id": "i_after",
+   "emoji": "✅",
+   "en": {
+    "title": "After the interview",
+    "points": [
+     "Answer any message from the employer promptly and with care.",
+     "Send a short thank-you message to the people who interviewed you.",
+     "Staying in touch politely can help you hear about other jobs later, even if you are not chosen this time."
+    ]
+   },
+   "fr": {
+    "title": "Après l’entretien",
+    "points": [
+     "Réponds rapidement et avec soin à tout message de l’employeur.",
+     "Envoie un court message de remerciement aux personnes qui t’ont interviewé.",
+     "Garder un contact poli peut t’aider à entendre parler d’autres emplois plus tard, même si tu n’es pas choisi cette fois."
+    ]
    }
   }
  ]
