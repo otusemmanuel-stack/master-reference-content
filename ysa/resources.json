@@ -114,6 +114,214 @@
    }
   },
   {
+   "id": "remotive",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://remotive.com/",
+   "en": {
+    "title": "Remotive",
+    "text": "Hand-picked remote jobs. It has a Worldwide filter, so you see jobs open to people in any country.",
+    "cta": "remotive.com"
+   },
+   "fr": {
+    "title": "Remotive",
+    "text": "Des emplois à distance choisis un à un. Un filtre « Worldwide » montre les postes ouverts aux gens de tous les pays.",
+    "cta": "remotive.com"
+   }
+  },
+  {
+   "id": "jobspresso",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://jobspresso.co/",
+   "en": {
+    "title": "Jobspresso",
+    "text": "Remote jobs checked by hand, in tech, marketing and customer support.",
+    "cta": "jobspresso.co"
+   },
+   "fr": {
+    "title": "Jobspresso",
+    "text": "Des emplois à distance vérifiés à la main, en technologie, marketing et service client.",
+    "cta": "jobspresso.co"
+   }
+  },
+  {
+   "id": "justremote",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://justremote.co/",
+   "en": {
+    "title": "JustRemote",
+    "text": "Remote jobs in many fields, sorted by category.",
+    "cta": "justremote.co"
+   },
+   "fr": {
+    "title": "JustRemote",
+    "text": "Des emplois à distance dans beaucoup de domaines, classés par catégorie.",
+    "cta": "justremote.co"
+   }
+  },
+  {
+   "id": "jobgether",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://jobgether.com/",
+   "en": {
+    "title": "Jobgether",
+    "text": "Remote jobs with pages for Nigeria and Africa. You can filter by level, including entry level.",
+    "cta": "jobgether.com"
+   },
+   "fr": {
+    "title": "Jobgether",
+    "text": "Des emplois à distance avec des pages pour le Nigeria et l’Afrique. Tu peux filtrer par niveau, y compris débutant.",
+    "cta": "jobgether.com"
+   }
+  },
+  {
+   "id": "himalayas",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://himalayas.app/",
+   "en": {
+    "title": "Himalayas",
+    "text": "Remote jobs with a short profile of each company, so you know who you apply to.",
+    "cta": "himalayas.app"
+   },
+   "fr": {
+    "title": "Himalayas",
+    "text": "Des emplois à distance avec un court profil de chaque entreprise, pour savoir à qui tu postules.",
+    "cta": "himalayas.app"
+   }
+  },
+  {
+   "id": "wellfound",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://wellfound.com/",
+   "en": {
+    "title": "Wellfound",
+    "text": "Startup jobs, many of them remote. You can write straight to the founders.",
+    "cta": "wellfound.com"
+   },
+   "fr": {
+    "title": "Wellfound",
+    "text": "Des emplois en startup, souvent à distance. Tu peux écrire directement aux fondateurs.",
+    "cta": "wellfound.com"
+   }
+  },
+  {
+   "id": "arc_dev",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://arc.dev/",
+   "en": {
+    "title": "Arc",
+    "text": "Remote jobs for developers, designers and marketers, with start-ups the site has vetted.",
+    "cta": "arc.dev"
+   },
+   "fr": {
+    "title": "Arc",
+    "text": "Des emplois à distance pour développeurs, designers et spécialistes du marketing, dans des startups vérifiées par le site.",
+    "cta": "arc.dev"
+   }
+  },
+  {
+   "id": "dynamite_jobs",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://dynamitejobs.com/",
+   "en": {
+    "title": "Dynamite Jobs",
+    "text": "Paid. Staff check every job by hand to keep out scams.",
+    "cta": "dynamitejobs.com"
+   },
+   "fr": {
+    "title": "Dynamite Jobs",
+    "text": "Payant. L’équipe vérifie chaque offre à la main pour écarter les arnaques.",
+    "cta": "dynamitejobs.com"
+   }
+  },
+  {
+   "id": "linkedin_jobs",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://www.linkedin.com/jobs/",
+   "en": {
+    "title": "LinkedIn Jobs",
+    "text": "Use the Remote filter. Open the company page and check that it is real before you apply.",
+    "cta": "linkedin.com/jobs"
+   },
+   "fr": {
+    "title": "LinkedIn Jobs",
+    "text": "Utilise le filtre « À distance ». Ouvre la page de l’entreprise et vérifie qu’elle existe vraiment avant de postuler.",
+    "cta": "linkedin.com/jobs"
+   }
+  },
+  {
+   "id": "indeed",
+   "topic": "work",
+   "group": "remote",
+   "url": "https://www.indeed.com/",
+   "en": {
+    "title": "Indeed",
+    "text": "A very large job site with a remote filter. Many local and global employers post here.",
+    "cta": "indeed.com"
+   },
+   "fr": {
+    "title": "Indeed",
+    "text": "Un très grand site d’emploi avec un filtre « à distance ». Beaucoup d’employeurs locaux et internationaux y publient.",
+    "cta": "indeed.com"
+   }
+  },
+  {
+   "id": "upwork",
+   "topic": "work",
+   "group": "freelance",
+   "url": "https://www.upwork.com/",
+   "en": {
+    "title": "Upwork",
+    "text": "A freelance marketplace where you send proposals for projects. Competition is high and each proposal uses a few Connects. Keep your chats and payments inside the site.",
+    "cta": "upwork.com"
+   },
+   "fr": {
+    "title": "Upwork",
+    "text": "Une place de marché pour freelances où tu envoies des propositions pour des projets. La concurrence est forte et chaque proposition utilise quelques Connects. Garde tes échanges et tes paiements sur le site.",
+    "cta": "upwork.com"
+   }
+  },
+  {
+   "id": "fiverr",
+   "topic": "work",
+   "group": "freelance",
+   "url": "https://www.fiverr.com/",
+   "en": {
+    "title": "Fiverr",
+    "text": "You list a service, such as writing, design or video editing, and clients order it. Good for creative work.",
+    "cta": "fiverr.com"
+   },
+   "fr": {
+    "title": "Fiverr",
+    "text": "Tu proposes un service, comme la rédaction, le design ou le montage vidéo, et les clients le commandent. Bien pour le travail créatif.",
+    "cta": "fiverr.com"
+   }
+  },
+  {
+   "id": "toptal",
+   "topic": "work",
+   "group": "freelance",
+   "url": "https://www.toptal.com/",
+   "en": {
+    "title": "Toptal",
+    "text": "For experienced freelancers. The site accepts only a small share of applicants after tests, so try it once you have a few years of work behind you.",
+    "cta": "toptal.com"
+   },
+   "fr": {
+    "title": "Toptal",
+    "text": "Pour les freelances expérimentés. Le site n’accepte qu’une petite part des candidats après des tests : essaie quand tu as quelques années d’expérience.",
+    "cta": "toptal.com"
+   }
+  },
+  {
    "id": "3mtt_tech_skills_nigeria",
    "topic": "work",
    "group": "skills",
@@ -627,6 +835,148 @@
     "service": "Service dans la paroisse ou la branche\n[Appel], [Année]–[Année]",
     "education": "[École ou diplôme], [Année]",
     "skills": "Prise de parole en public\nPlanification et objectifs\nEnseignement et formation\nTravail d’équipe\n[Langue]"
+   }
+  }
+ ],
+ "letterSamples": [
+  {
+   "id": "support",
+   "emoji": "🎧",
+   "en": {
+    "title": "Customer support agent",
+    "sub": "Answering customers, calm and clear",
+    "job": "Customer support agent",
+    "opening": "I am writing to apply for the [Customer Support Agent] role at [Company]. I saw it on [site name], and my work with customers is close to what you ask for.",
+    "body": "In my last job at [shop or company name] I helped about [40] customers a day, by phone and by message. I kept my answers short, clear and polite, and I solved most problems on the first reply.\n\nI work well on my own and I keep my team informed. I have a steady internet connection and a quiet place to work, and I can work during [time zone] hours.",
+    "closing": "Thank you for your time. I would be glad to talk about how I can help your team. You can reach me on the phone number or email above."
+   },
+   "fr": {
+    "title": "Agent du service client",
+    "sub": "Répondre aux clients, avec calme et clarté",
+    "job": "Agent du service client",
+    "opening": "Je vous écris pour postuler au poste d’[agent du service client] chez [Entreprise]. J’ai vu l’offre sur [nom du site], et mon travail auprès des clients correspond bien à ce que vous cherchez.",
+    "body": "Dans mon dernier emploi chez [nom du magasin ou de l’entreprise], j’ai aidé environ [40] clients par jour, par téléphone et par message. Mes réponses étaient courtes, claires et polies, et je résolvais la plupart des problèmes dès la première réponse.\n\nJe travaille bien seul et je tiens mon équipe informée. J’ai une connexion internet stable et un endroit calme pour travailler, et je peux travailler aux heures du fuseau [fuseau horaire].",
+    "closing": "Merci pour votre temps. Je serais heureux de vous expliquer comment je peux aider votre équipe. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
+   }
+  },
+  {
+   "id": "sales",
+   "emoji": "🛍",
+   "en": {
+    "title": "Sales or shop assistant",
+    "sub": "Customers, products, cash",
+    "job": "Sales assistant",
+    "opening": "I am applying for the [Sales Assistant] role at [Company], which I found on [site name]. I enjoy helping people find what they need, and I am careful with money and stock.",
+    "body": "At [shop name] I served about [40] customers a day, kept the till correct and counted stock each week. [Add one result, for example: sales in my section grew by 10 percent.]\n\nI learn new products quickly and I follow instructions closely. I am ready to work online with customers, by chat or phone, from a quiet place with a steady connection.",
+    "closing": "Thank you for considering my application. I would welcome the chance to talk with you. My phone number and email are above."
+   },
+   "fr": {
+    "title": "Vendeur ou assistant de magasin",
+    "sub": "Clients, produits, caisse",
+    "job": "Vendeur",
+    "opening": "Je postule au poste de [vendeur] chez [Entreprise], que j’ai trouvé sur [nom du site]. J’aime aider les gens à trouver ce dont ils ont besoin, et je suis soigneux avec l’argent et le stock.",
+    "body": "Chez [nom du magasin], je servais environ [40] clients par jour, je tenais la caisse sans erreur et je comptais le stock chaque semaine. [Ajoutez un résultat, par exemple : les ventes de mon rayon ont augmenté de 10 %.]\n\nJ’apprends vite les nouveaux produits et je suis les consignes avec soin. Je suis prêt à travailler en ligne avec les clients, par messagerie ou par téléphone, depuis un endroit calme avec une connexion stable.",
+    "closing": "Merci d’avoir étudié ma candidature. Je serais heureux d’en parler avec vous. Mon numéro de téléphone et mon e-mail figurent ci-dessus."
+   }
+  },
+  {
+   "id": "assistant",
+   "emoji": "🗂",
+   "en": {
+    "title": "Virtual or office assistant",
+    "sub": "Email, calendars, records",
+    "job": "Virtual assistant",
+    "opening": "I am writing to apply for the [Virtual Assistant] role at [Company]. I saw it on [site name]. I keep records in order and I answer messages the same day.",
+    "body": "In my work at [company or church unit] I managed a calendar for [number] people, wrote clear emails and kept records up to date in [tool, for example Excel or Google Sheets]. Nothing I was given was left unfinished.\n\nI know how to work without close supervision. I give short updates, I ask when something is unclear, and I meet deadlines. I work from home with a steady internet connection.",
+    "closing": "Thank you for your time. I would be glad to show you how I work. You can reach me on the phone number or email above."
+   },
+   "fr": {
+    "title": "Assistant virtuel ou de bureau",
+    "sub": "E-mails, agendas, dossiers",
+    "job": "Assistant virtuel",
+    "opening": "Je vous écris pour postuler au poste d’[assistant virtuel] chez [Entreprise]. J’ai vu l’offre sur [nom du site]. Je tiens les dossiers en ordre et je réponds aux messages le jour même.",
+    "body": "Dans mon travail chez [entreprise ou unité de l’Église], j’ai géré l’agenda de [nombre] personnes, rédigé des e-mails clairs et tenu les dossiers à jour dans [outil, par exemple Excel ou Google Sheets]. Rien de ce qu’on m’a confié n’est resté inachevé.\n\nJe sais travailler sans surveillance étroite. Je donne de courts points d’avancement, je demande quand quelque chose n’est pas clair et je respecte les délais. Je travaille de chez moi avec une connexion internet stable.",
+    "closing": "Merci pour votre temps. Je serais heureux de vous montrer ma façon de travailler. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
+   }
+  },
+  {
+   "id": "tutor",
+   "emoji": "📚",
+   "en": {
+    "title": "Online tutor or teacher",
+    "sub": "Teaching and explaining",
+    "job": "Online tutor",
+    "opening": "I am applying for the [Online Tutor] role at [Organisation], which I found on [site name]. I enjoy helping people understand something that first looked hard.",
+    "body": "For [number] years I taught [subject] to groups of [number] people at [school, church or community group]. [Add one result, for example: most of my students passed their exam.] I plan each lesson, check what each person understood and explain it again in a simpler way.\n\nI speak [languages] and I am patient with new learners. I have a laptop, a steady internet connection and a quiet room for online lessons.",
+    "closing": "Thank you for reading my application. I would be glad to give a short sample lesson if that helps. My contact details are above."
+   },
+   "fr": {
+    "title": "Tuteur ou enseignant en ligne",
+    "sub": "Enseigner et expliquer",
+    "job": "Tuteur en ligne",
+    "opening": "Je postule au poste de [tuteur en ligne] chez [Organisation], que j’ai trouvé sur [nom du site]. J’aime aider les gens à comprendre ce qui leur semblait difficile au départ.",
+    "body": "Pendant [nombre] ans, j’ai enseigné [matière] à des groupes de [nombre] personnes à [école, paroisse ou groupe local]. [Ajoutez un résultat, par exemple : la plupart de mes élèves ont réussi leur examen.] Je prépare chaque leçon, je vérifie ce que chacun a compris et je réexplique plus simplement.\n\nJe parle [langues] et je suis patient avec les nouveaux apprenants. J’ai un ordinateur, une connexion internet stable et une pièce calme pour les cours en ligne.",
+    "closing": "Merci d’avoir lu ma candidature. Je serais heureux de donner une courte leçon d’essai si cela peut aider. Mes coordonnées figurent ci-dessus."
+   }
+  },
+  {
+   "id": "service",
+   "emoji": "🌍",
+   "en": {
+    "title": "Returned missionary or volunteer",
+    "sub": "Using full-time service as experience",
+    "job": "[Job title]",
+    "opening": "I am writing to apply for the [job title] role at [Company]. I saw it on [site name]. After [18 or 24] months of full-time service, I am ready to bring steady work habits to your team.",
+    "body": "During my service in [place] I spoke with people every day, learned [language], planned my week and set daily goals. I also trained [number] new companions and helped them settle in. [Add one result, for example: I led a group of 12 volunteers.]\n\nThese years taught me to work without close supervision, to keep to a schedule and to stay calm when plans change. I have a steady internet connection and I am ready to work from home.",
+    "closing": "Thank you for your time. I would be glad to talk about how my experience fits the role. You can reach me on the phone number or email above."
+   },
+   "fr": {
+    "title": "Missionnaire de retour ou bénévole",
+    "sub": "Valoriser le service à plein temps",
+    "job": "[Intitulé du poste]",
+    "opening": "Je vous écris pour postuler au poste de [intitulé du poste] chez [Entreprise]. J’ai vu l’offre sur [nom du site]. Après [18 ou 24] mois de service à plein temps, je suis prêt à apporter de solides habitudes de travail à votre équipe.",
+    "body": "Pendant mon service à [lieu], j’ai parlé chaque jour avec des gens, appris le [langue], organisé ma semaine et fixé des objectifs quotidiens. J’ai aussi formé [nombre] nouveaux collègues et je les ai aidés à s’installer. [Ajoutez un résultat, par exemple : j’ai dirigé un groupe de 12 bénévoles.]\n\nCes années m’ont appris à travailler sans surveillance étroite, à respecter un emploi du temps et à rester calme quand les plans changent. J’ai une connexion internet stable et je suis prêt à travailler de chez moi.",
+    "closing": "Merci pour votre temps. Je serais heureux de vous expliquer en quoi mon expérience correspond au poste. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
+   }
+  },
+  {
+   "id": "graduate",
+   "emoji": "🎓",
+   "en": {
+    "title": "First job, no experience yet",
+    "sub": "School, projects, willingness to learn",
+    "job": "[Entry-level job title]",
+    "opening": "I am applying for the entry-level [job title] role at [Company], which I found on [site name]. I have just finished [course or school], and I want to start my career with a team that teaches its people.",
+    "body": "I have no full-time work history yet, so here is what I can show you. In [course or project] I [what you did], and [result]. I also [volunteer work, church calling or family business] for [time], which taught me to be on time and to finish what I start.\n\nI learn fast, I ask good questions and I take feedback well. I have a laptop, a steady internet connection and a quiet place to work.",
+    "closing": "Thank you for considering me. I would be grateful for a chance to talk. You can reach me on the phone number or email above."
+   },
+   "fr": {
+    "title": "Premier emploi, sans expérience",
+    "sub": "École, projets, envie d’apprendre",
+    "job": "[Intitulé du poste débutant]",
+    "opening": "Je postule au poste débutant de [intitulé du poste] chez [Entreprise], que j’ai trouvé sur [nom du site]. Je viens de terminer [formation ou école] et je veux commencer ma carrière dans une équipe qui forme ses collaborateurs.",
+    "body": "Je n’ai pas encore d’expérience à plein temps, alors voici ce que je peux vous montrer. Dans [cours ou projet], j’ai [ce que vous avez fait], avec [résultat]. J’ai aussi [bénévolat, appel dans l’Église ou entreprise familiale] pendant [durée], ce qui m’a appris à être ponctuel et à finir ce que je commence.\n\nJ’apprends vite, je pose de bonnes questions et j’accepte bien les remarques. J’ai un ordinateur, une connexion internet stable et un endroit calme pour travailler.",
+    "closing": "Merci de m’avoir considéré. Je serais reconnaissant de pouvoir en parler avec vous. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
+   }
+  },
+  {
+   "id": "developer",
+   "emoji": "💻",
+   "en": {
+    "title": "Developer or tech support",
+    "sub": "Apps, websites, fixing problems",
+    "job": "Junior developer",
+    "opening": "I am applying for the [Junior Developer] role at [Company], which I found on [site name]. I build [Android apps or websites], and your work with [product or field] interests me.",
+    "body": "I built [project name], an app that [what it does] and is used by [number] people. You can see it at [link]. I wrote it myself, fixed bugs reported by users and published updates.\n\nI am used to working on my own and to writing clear notes about what I changed. I can work with your team across time zones and I answer messages quickly.",
+    "closing": "Thank you for your time. I would be glad to walk you through my work. You can reach me on the phone number or email above."
+   },
+   "fr": {
+    "title": "Développeur ou support technique",
+    "sub": "Applications, sites web, dépannage",
+    "job": "Développeur junior",
+    "opening": "Je postule au poste de [développeur junior] chez [Entreprise], que j’ai trouvé sur [nom du site]. Je crée des [applications Android ou sites web], et votre travail dans [produit ou domaine] m’intéresse.",
+    "body": "J’ai créé [nom du projet], une application qui [ce qu’elle fait] et qui est utilisée par [nombre] personnes. Vous pouvez la voir ici : [lien]. Je l’ai écrite moi-même, j’ai corrigé les bogues signalés par les utilisateurs et publié des mises à jour.\n\nJ’ai l’habitude de travailler seul et d’écrire des notes claires sur ce que j’ai modifié. Je peux travailler avec votre équipe malgré les fuseaux horaires et je réponds vite aux messages.",
+    "closing": "Merci pour votre temps. Je serais heureux de vous présenter mon travail. Vous pouvez me joindre au numéro ou à l’adresse e-mail ci-dessus."
    }
   }
  ]
