@@ -5,50 +5,126 @@
   "minCode": 0,
   "notes": {
     "en": [
-      "Talk Assistant: prepare a talk, practise with a timer, record yourself, and read from a teleprompter",
-      "Journal of Discourses: all 26 volumes, a Controversial Topics tab, and a Study mode you open with a double tap",
-      "Questions and answers: stronger answers, 33 new Gospel Foundations questions, and a Historical page on many answers",
-      "Healing mode: a new home, a step planner with reminders, a 10-minute help screen for hard moments, and a daily check-in",
-      "Mission mode: teaching on every topic, with questions to ask, scriptures explained and next-visit steps",
-      "Common questions open on top of the Mission page, so you stay where you are teaching",
-      "Study mode in Talk: double tap to open and close",
-      "French Bible and French standard works, with the Daily Story and Bible explanations",
-      "Verses in Mission mode open with a tap",
+      "Inbox: the bell on Home now holds updates, quiz wins and badges. Remove any item",
+      "Chart of Callings and Approvals in Ordinances. Share any ordinance as text or picture",
+      "Think about this, Common mix-ups and Highlights in answers",
+      "Talk Assistant now follows your language, English or French",
+      "Themes: Light, Dark and System Default",
+      "Animations stop when Remove animations is on in your phone",
+      "Teach Mode and Meeting Criticism in Mission mode",
+      "Journal of Discourses and the Yoruba Bible are downloads you choose",
+      "Healing mode: a new home, a step planner and a daily check-in",
       "A lighter, faster app"
     ],
     "fr": [
-      "Assistant de discours : préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur",
-      "Journal of Discourses : les 26 volumes, un onglet Sujets controversés et un mode étude qui s'ouvre d'un double toucher",
-      "Questions et réponses : des réponses renforcées, 33 nouvelles questions Fondements de l'Évangile et une page Historique sur de nombreuses réponses",
-      "Mode guérison : un nouvel accueil, un planificateur d'étapes avec rappels, un écran d'aide de 10 minutes pour les moments difficiles et un suivi quotidien",
-      "Mode mission : enseignement sur chaque sujet, avec des questions à poser, des Écritures expliquées et les étapes de la prochaine visite",
-      "Les questions courantes s'ouvrent par-dessus la page Mission, pour rester là où vous enseignez",
-      "Mode étude dans le discours : touchez deux fois pour ouvrir et fermer",
-      "Bible en français et Écritures en français, avec l'Histoire du jour et les explications de la Bible",
-      "Les versets du mode mission s'ouvrent d'un toucher",
+      "Boîte de réception : la cloche de l'accueil garde les mises à jour, les quiz réussis et les badges. Retirez ce que vous voulez",
+      "Tableau des appels et Approbations dans Ordonnances. Partagez une ordonnance en texte ou en image",
+      "Réflexion, confusions courantes et surlignages dans les réponses",
+      "L'Assistant de discours suit maintenant votre langue, anglais ou français",
+      "Thèmes : Clair, Sombre et Réglage du système",
+      "Les animations s'arrêtent quand « Supprimer les animations » est activé sur votre téléphone",
+      "Mode Enseigner et Faire face à la critique en mode Mission",
+      "Journal of Discourses et la Bible yoruba sont des téléchargements que vous choisissez",
+      "Mode Guérison : un nouvel accueil, un planificateur d'étapes et un point quotidien",
       "Une application plus légère et plus rapide"
     ]
   },
   "groups": [
     {
       "title": {
-        "en": "Home and reminders",
-        "fr": "Accueil et rappels"
+        "en": "Home and Inbox",
+        "fr": "Accueil et boîte de réception"
       },
       "items": {
         "en": [
-          "A new Home top: a greeting with your name, a bell for your reminders, and your own picture",
-          "Notifications page: every reminder in one place, each with its own switch, split into Daily and Healing",
-          "Quiet Study is now explained on the Notifications page, so you know what it does",
-          "Daily Story: tap Read now, see how long it takes, and save a story with the bookmark. Saved stories are under Saved, in Stories",
-          "Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
+          "New: Inbox. The bell on Home opens your Inbox. It holds app updates, quiz wins, badges, your Sunday summary and the daily scripture reminder. Tap the bin to remove one, or tap Clear all",
+          "New: A gold number on the bell shows how many items you have not seen yet",
+          "New: Sunday summary card. It sits where the search bar is. Tap it once and it goes away",
+          "New: A new Home top: a greeting with your name, your own picture, and your streak beside the bell",
+          "Better: Music, Healing and Wondering cards sit under the Daily Story. The Music card shows moving bars while a hymn plays",
+          "Better: Daily Story opens out of its card, and each slide lifts in line by line. Tap Read now, then the bookmark to save a story. Saved stories are under Saved, in Stories",
+          "Better: Round progress rings on the section cards. The bell, your picture and the streak are easier to tap",
+          "New: Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
         ],
         "fr": [
-          "Un nouvel accueil : un message avec votre prénom, une cloche pour vos rappels et votre propre photo",
-          "Page Notifications : tous les rappels au même endroit, chacun avec son interrupteur, répartis entre Quotidien et Guérison",
-          "Étude au calme est maintenant expliquée sur la page Notifications, pour savoir à quoi elle sert",
-          "Histoire du jour : touchez Lire, voyez le temps de lecture et enregistrez une histoire avec le signet. Les histoires enregistrées se trouvent dans Enregistrés, sous Histoires",
-          "Recherche vocale avec le microphone, ou choisissez où chercher : Tout, Questions ou Sections"
+          "Nouveau : Boîte de réception. La cloche de l'accueil ouvre votre boîte de réception. Elle garde les mises à jour, les quiz réussis, les badges, votre résumé du dimanche et le rappel d'Écriture du jour. Touchez la corbeille pour en retirer un, ou touchez Tout effacer",
+          "Nouveau : Un nombre doré sur la cloche indique combien d'éléments vous n'avez pas encore vus",
+          "Nouveau : Carte du résumé du dimanche. Elle prend la place de la barre de recherche. Touchez-la une fois et elle disparaît",
+          "Nouveau : Un nouvel accueil : un message avec votre prénom, votre propre photo et votre série à côté de la cloche",
+          "Amélioré : Les cartes Musique, Guérison et Une question sont sous l'histoire du jour. La carte Musique montre des barres animées pendant un cantique",
+          "Amélioré : L'histoire du jour s'ouvre depuis sa carte, et chaque page apparaît ligne par ligne. Touchez Lire, puis le signet pour garder une histoire. Elle est dans Enregistrés, sous Histoires",
+          "Amélioré : Des anneaux de progression sur les cartes de sections. La cloche, votre photo et la série sont plus faciles à toucher",
+          "Nouveau : Recherche vocale avec le microphone, ou choix du lieu de recherche : Tout, Questions ou Sections"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Look and feel",
+        "fr": "Apparence"
+      },
+      "items": {
+        "en": [
+          "New: Themes: Light, Dark and System Default, which follows your phone. Find them in Settings",
+          "Better: Animations stop when Remove animations is on in your phone settings",
+          "Better: The start screen is shorter, and shorter again after the first time you open the app",
+          "Fixed: Christmas reminders no longer open with \"Merry Christmas\". They show the day's verse"
+        ],
+        "fr": [
+          "Nouveau : Thèmes : Clair, Sombre et Réglage du système, qui suit votre téléphone. Ils sont dans Paramètres",
+          "Amélioré : Les animations s'arrêtent quand « Supprimer les animations » est activé dans les réglages de votre téléphone",
+          "Amélioré : L'écran de démarrage est plus court, et encore plus court après la première ouverture",
+          "Corrigé : Les rappels de Noël ne commencent plus par « Joyeux Noël ». Ils montrent le verset du jour"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Questions and answers",
+        "fr": "Questions et réponses"
+      },
+      "items": {
+        "en": [
+          "New: Think about this. One question at the end of an answer. The pen opens a new note in My Journal",
+          "New: Common mix-ups. A button under the Summary that opens a short list",
+          "New: Same truth, another side. Related answers, closed until you tap",
+          "New: Highlights. Select words in answers, the Bible and the Journal of Discourses. See them all in My Highlights",
+          "New: Core doctrine tab in Mission mode, inside Gospel Foundations",
+          "Better: Scripture quotes sit in a soft blue card and the words of Church leaders in a milk card, so the two are easy to tell apart",
+          "Better: Under each quote you can save the verse, write a note about it, or share it as a picture",
+          "Better: Long paragraphs are cut into short blocks. A question opens its answer at once",
+          "Better: Stronger answers, 33 new Gospel Foundations questions, and a Historical page on many answers"
+        ],
+        "fr": [
+          "Nouveau : Une question de réflexion à la fin d'une réponse. Le stylo ouvre une nouvelle note dans Mon journal",
+          "Nouveau : Confusions courantes. Un bouton sous le résumé qui ouvre une courte liste",
+          "Nouveau : La même vérité, un autre angle. Des réponses liées, fermées jusqu'à ce que vous touchiez",
+          "Nouveau : Surlignages. Sélectionnez des mots dans les réponses, la Bible et le Journal of Discourses. Retrouvez-les dans Mes surlignages",
+          "Nouveau : Onglet Doctrines fondamentales en mode Mission, dans Fondements de l'Évangile",
+          "Amélioré : Les citations d'Écriture sont dans une carte bleu doux et les paroles des dirigeants dans une carte couleur lait, pour les distinguer facilement",
+          "Amélioré : Sous chaque citation, vous pouvez enregistrer le verset, écrire une note ou le partager en image",
+          "Amélioré : Les longs paragraphes sont coupés en courts blocs. Une question ouvre sa réponse aussitôt",
+          "Amélioré : Réponses renforcées, 33 nouvelles questions sur les Fondements de l'Évangile et une page Historique sur de nombreuses réponses"
+        ]
+      }
+    },
+    {
+      "title": {
+        "en": "Ordinances",
+        "fr": "Ordonnances"
+      },
+      "items": {
+        "en": [
+          "New: Chart of Callings, from the General Handbook. Tap a calling to open its answers. Tabs for Ward, Branch, Stake, District and Group",
+          "New: Approvals shows who holds the keys to approve each ordinance, as two cards you tap to open",
+          "New: Share any ordinance page as text or as a picture, in white or navy. The share icon is at the top right. Every share ends with \"Master Reference app\"",
+          "Better: A short gold bar glides under the open tab"
+        ],
+        "fr": [
+          "Nouveau : Tableau des appels, d'après le Manuel général. Touchez un appel pour ouvrir ses réponses. Onglets Paroisse, Branche, Pieu, District et Groupe",
+          "Nouveau : Approbations montre qui détient les clés pour approuver chaque ordonnance, en deux cartes à toucher pour les ouvrir",
+          "Nouveau : Partagez une page d'ordonnance en texte ou en image, en blanc ou en bleu marine. L'icône de partage est en haut à droite. Chaque partage se termine par « Master Reference app »",
+          "Amélioré : Une courte barre dorée glisse sous l'onglet ouvert"
         ]
       }
     },
@@ -59,54 +135,66 @@
       },
       "items": {
         "en": [
-          "Go to a verse: type a book, chapter and verse, like John 3:16, and open it at once",
-          "My study: your Highlights, Notes and Favorites in one place, with a new My Notes list",
-          "Memorize: learn a verse by heart, a few words at a time, with a reminder to practise again after 1, 3, 7 and 14 days",
-          "Answers about this verse: see the answers in the app that use the verse you selected",
-          "Continue where you stopped: a card at the top of the Bible book list and the Journal of Discourses list",
-          "Favorites now also keep verses from the Book of Mormon, Doctrine and Covenants and the Pearl of Great Price"
+          "New: Go to a verse: type a book, chapter and verse, like John 3:16, and open it at once",
+          "New: My study: your Highlights, Notes and Favorites in one place, with a new My Notes list",
+          "New: Memorize: learn a verse by heart, a few words at a time, with a reminder to practise again after 1, 3, 7 and 14 days",
+          "New: Answers about this verse: see the answers in the app that use the verse you selected",
+          "New: Continue where you stopped: a card at the top of the Bible book list and the Journal of Discourses list",
+          "Better: Favorites also keep verses from the Book of Mormon, Doctrine and Covenants and the Pearl of Great Price",
+          "New: French Bible and French standard works, with the Daily Story and Bible explanations"
         ],
         "fr": [
-          "Aller à un verset : tapez un livre, un chapitre et un verset, comme Jean 3:16, et ouvrez-le tout de suite",
-          "Mon étude : vos surlignages, notes et favoris au même endroit, avec une nouvelle liste Mes notes",
-          "Mémoriser : apprenez un verset par cœur, quelques mots à la fois, avec un rappel pour pratiquer de nouveau après 1, 3, 7 et 14 jours",
-          "Réponses sur ce verset : voyez les réponses de l'application qui utilisent le verset sélectionné",
-          "Reprendre où vous vous êtes arrêté : une carte en haut de la liste des livres de la Bible et de la liste du Journal of Discourses",
-          "Les favoris gardent aussi les versets du Livre de Mormon, de Doctrine et Alliances et de la Perle de Grand Prix"
+          "Nouveau : Aller à un verset : tapez un livre, un chapitre et un verset, comme Jean 3:16, et ouvrez-le aussitôt",
+          "Nouveau : Mon étude : vos surlignages, notes et favoris au même endroit, avec une nouvelle liste Mes notes",
+          "Nouveau : Mémoriser : apprenez un verset par cœur, quelques mots à la fois, avec un rappel pour vous exercer après 1, 3, 7 et 14 jours",
+          "Nouveau : Réponses sur ce verset : voyez les réponses de l'application qui utilisent le verset choisi",
+          "Nouveau : Reprendre où vous vous êtes arrêté : une carte en haut de la liste des livres de la Bible et de celle du Journal of Discourses",
+          "Amélioré : Les favoris gardent aussi des versets du Livre de Mormon, de Doctrine et Alliances et de la Perle de Grand Prix",
+          "Nouveau : Bible française et ouvrages de référence en français, avec l'histoire du jour et les explications de la Bible"
         ]
       }
     },
     {
       "title": {
-        "en": "Talks",
-        "fr": "Discours"
+        "en": "Talks and I am wondering",
+        "fr": "Discours et Une question"
       },
       "items": {
         "en": [
-          "Talk Assistant: prepare a talk, practise with a timer, record yourself, and read from a teleprompter",
-          "Study mode in Talk: double tap to open and close"
+          "New: Talk Assistant: prepare a talk, practise with a timer, record yourself, and read from a teleprompter",
+          "Better: Talk Assistant now follows your language. Talks, titles, story options and references show in French when the app is in French",
+          "Better: Shared and exported talks end with \"Master Reference app\"",
+          "New: Study mode in Talk: double tap to open and close",
+          "Better: I am wondering talks like a person and uses your name. It reads answers aloud and takes a spoken question"
         ],
         "fr": [
-          "Assistant de discours : préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur",
-          "Mode étude dans le discours : touchez deux fois pour ouvrir et fermer"
+          "Nouveau : Assistant de discours : préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur",
+          "Amélioré : L'Assistant de discours suit maintenant votre langue. Discours, titres, options d'histoires et références s'affichent en français quand l'application est en français",
+          "Amélioré : Les discours partagés et exportés se terminent par « Master Reference app »",
+          "Nouveau : Mode étude dans Discours : touchez deux fois pour l'ouvrir et le fermer",
+          "Amélioré : Une question parle comme une personne et utilise votre prénom. Elle lit les réponses à voix haute et accepte une question parlée"
         ]
       }
     },
     {
       "title": {
-        "en": "Teaching",
-        "fr": "Enseignement"
+        "en": "Mission and teaching",
+        "fr": "Mission et enseignement"
       },
       "items": {
         "en": [
-          "Mission mode: teaching on every topic, with questions to ask, scriptures explained and next-visit steps",
-          "Common questions open on top of the Mission page, so you stay where you are teaching",
-          "Verses in Mission mode open with a tap"
+          "New: Mission mode: teaching on every topic, with questions to ask, scriptures explained and next-visit steps",
+          "New: Teach Mode: one step on each screen, an example under every Say, and an alert when time runs short",
+          "New: Meeting Criticism: answers in Teaching Tools on the Mission home",
+          "Better: Common questions open on top of the Mission page, and verses open with a tap, so you stay where you are teaching",
+          "Better: Mission, Youth and YSA are remembered when you reopen the app. Back goes to the normal Home first"
         ],
         "fr": [
-          "Mode mission : enseignement sur chaque sujet, avec des questions à poser, des Écritures expliquées et les étapes de la prochaine visite",
-          "Les questions courantes s'ouvrent par-dessus la page Mission, pour rester là où vous enseignez",
-          "Les versets du mode mission s'ouvrent d'un toucher"
+          "Nouveau : Mode Mission : un enseignement sur chaque sujet, avec des questions à poser, des Écritures expliquées et les étapes de la prochaine visite",
+          "Nouveau : Mode Enseigner : une étape par écran, un exemple sous chaque « Dire » et une alerte quand le temps manque",
+          "Nouveau : Faire face à la critique : des réponses dans Outils d'enseignement, sur l'accueil Mission",
+          "Amélioré : Les questions courantes s'ouvrent par-dessus la page Mission et les versets s'ouvrent d'un toucher, pour rester là où vous enseignez",
+          "Amélioré : Mission, Jeunes et JA sont mémorisés quand vous rouvrez l'application. Retour ramène d'abord à l'accueil normal"
         ]
       }
     },
@@ -117,18 +205,14 @@
       },
       "items": {
         "en": [
-          "Scripture quotes now sit in a soft ivory card, and the words of Church leaders have their own blue card, so the two are easy to tell apart",
-          "Under each quote you can save the verse, write a note about it, or share it as a picture",
-          "Journal of Discourses: all 26 volumes, a Controversial Topics tab, and a Study mode you open with a double tap",
-          "Questions and answers: stronger answers, 33 new Gospel Foundations questions, and a Historical page on many answers",
-          "French Bible and French standard works, with the Daily Story and Bible explanations"
+          "New: Words You Will Hear, in General Beliefs. Every term opens with a tap",
+          "New: Journal of Discourses: all 26 volumes, with a Study mode you open with a double tap. It is a download you choose, like the Yoruba Bible",
+          "Better: The hymn list now starts with \"Count Your Blessings\""
         ],
         "fr": [
-          "Les citations des Écritures sont dans une carte ivoire douce, et les paroles des dirigeants de l'Église ont leur propre carte bleue, pour bien les distinguer",
-          "Sous chaque citation, vous pouvez enregistrer le verset, écrire une note ou le partager en image",
-          "Journal of Discourses : les 26 volumes, un onglet Sujets controversés et un mode étude qui s'ouvre d'un double toucher",
-          "Questions et réponses : des réponses renforcées, 33 nouvelles questions Fondements de l'Évangile et une page Historique sur de nombreuses réponses",
-          "Bible en français et Écritures en français, avec l'Histoire du jour et les explications de la Bible"
+          "Nouveau : Mots que vous entendrez, dans Croyances générales. Chaque terme s'ouvre d'un toucher",
+          "Nouveau : Journal of Discourses : les 26 volumes, avec un mode étude qui s'ouvre en touchant deux fois. C'est un téléchargement que vous choisissez, comme la Bible yoruba",
+          "Amélioré : La liste des cantiques commence maintenant par « Count Your Blessings »"
         ]
       }
     },
@@ -139,10 +223,10 @@
       },
       "items": {
         "en": [
-          "Healing mode: a new home, a step planner with reminders, a 10-minute help screen for hard moments, and a daily check-in"
+          "New: Healing mode: a new home, a step planner with reminders, a 10-minute help screen for hard moments, and a daily check-in"
         ],
         "fr": [
-          "Mode guérison : un nouvel accueil, un planificateur d'étapes avec rappels, un écran d'aide de 10 minutes pour les moments difficiles et un suivi quotidien"
+          "Nouveau : Mode Guérison : un nouvel accueil, un planificateur d'étapes avec rappels, un écran d'aide de 10 minutes pour les moments difficiles et un point quotidien"
         ]
       }
     },
@@ -153,14 +237,14 @@
       },
       "items": {
         "en": [
-          "Questions open faster, and the app starts faster",
-          "A lighter, faster app",
-          "A notice when a new version is ready"
+          "Better: Questions open faster, and the app starts faster",
+          "Better: A lighter, faster app",
+          "New: A notice when a new version is ready"
         ],
         "fr": [
-          "Les questions s'ouvrent plus vite, et l'application démarre plus vite",
-          "Une application plus légère et plus rapide",
-          "Un avis quand une nouvelle version est disponible"
+          "Amélioré : Les questions s'ouvrent plus vite, et l'application démarre plus vite",
+          "Amélioré : Une application plus légère et plus rapide",
+          "Nouveau : Un avis quand une nouvelle version est prête"
         ]
       }
     }
@@ -168,36 +252,36 @@
   "highlights": [
     {
       "title": {
-        "en": "Talk Assistant",
-        "fr": "Assistant de discours"
+        "en": "Your Inbox",
+        "fr": "Votre boîte de réception"
       },
       "body": {
-        "en": "Prepare a talk, practise with a timer, record yourself and read from a teleprompter.",
-        "fr": "Préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur."
+        "en": "Tap the bell on Home. See updates, quiz wins and badges. Remove what you do not need.",
+        "fr": "Touchez la cloche sur l'accueil. Voyez les mises à jour, les quiz réussis et les badges. Retirez ce qui ne vous sert pas."
+      },
+      "route": "inbox"
+    },
+    {
+      "title": {
+        "en": "Chart of Callings",
+        "fr": "Tableau des appels"
+      },
+      "body": {
+        "en": "Open Ordinances, then Approvals. Tap a calling to see its answers.",
+        "fr": "Ouvrez Ordonnances, puis Approbations. Touchez un appel pour voir ses réponses."
+      },
+      "route": "ordinances"
+    },
+    {
+      "title": {
+        "en": "Talk Assistant in French",
+        "fr": "Assistant de discours en français"
+      },
+      "body": {
+        "en": "Talks, titles and references now follow your language. Prepare, practise and share.",
+        "fr": "Les discours, titres et références suivent maintenant votre langue. Préparez, exercez-vous et partagez."
       },
       "route": "talkAssistant"
-    },
-    {
-      "title": {
-        "en": "All your reminders in one place",
-        "fr": "Tous vos rappels au même endroit"
-      },
-      "body": {
-        "en": "Open the bell on Home. Turn each reminder on or off, in Daily or Healing.",
-        "fr": "Ouvrez la cloche sur l'accueil. Activez ou désactivez chaque rappel, dans Quotidien ou Guérison."
-      },
-      "route": "notifications"
-    },
-    {
-      "title": {
-        "en": "Save a Daily Story",
-        "fr": "Enregistrer une histoire du jour"
-      },
-      "body": {
-        "en": "Tap Read now, then the bookmark to keep a story. Find it under Saved, in Stories.",
-        "fr": "Touchez Lire, puis le signet pour garder une histoire. Retrouvez-la dans Enregistrés, sous Histoires."
-      },
-      "route": "dailyStory"
     }
   ]
 }
