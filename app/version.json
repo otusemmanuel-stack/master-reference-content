@@ -5,31 +5,49 @@
   "minCode": 0,
   "notes": {
     "en": [
-      "Inbox: the bell on Home now holds updates, quiz wins and badges. Remove any item",
-      "Chart of Callings and Approvals in Ordinances. Share any ordinance as text or picture",
-      "Think about this, Common mix-ups and Highlights in answers",
-      "Talk Assistant now follows your language, English or French",
-      "Themes: Light, Dark and System Default",
-      "Animations stop when Remove animations is on in your phone",
-      "Teach Mode and Meeting Criticism in Mission mode",
-      "Journal of Discourses and the Yoruba Bible are downloads you choose",
-      "Healing mode: a new home, a step planner and a daily check-in",
-      "A lighter, faster app"
+      "Scriptures: read the Book of Mormon, Doctrine and Covenants and Pearl of Great Price beside the Bible",
+      "Highlight verses in six colours, and select several verses at once",
+      "Search and bookmark in the Book of Mormon, Doctrine and Covenants and Pearl of Great Price",
+      "Chapter headings, and swipe to turn chapters",
+      "Explain this chapter, in the Bible reading settings",
+      "Talk Assistant: prepare and practise your talk",
+      "Mission and Home improvements, and bug fixes"
     ],
     "fr": [
-      "Boîte de réception : la cloche de l'accueil garde les mises à jour, les quiz réussis et les badges. Retirez ce que vous voulez",
-      "Tableau des appels et Approbations dans Ordonnances. Partagez une ordonnance en texte ou en image",
-      "Réflexion, confusions courantes et surlignages dans les réponses",
-      "L'Assistant de discours suit maintenant votre langue, anglais ou français",
-      "Thèmes : Clair, Sombre et Réglage du système",
-      "Les animations s'arrêtent quand « Supprimer les animations » est activé sur votre téléphone",
-      "Mode Enseigner et Faire face à la critique en mode Mission",
-      "Journal of Discourses et la Bible yoruba sont des téléchargements que vous choisissez",
-      "Mode Guérison : un nouvel accueil, un planificateur d'étapes et un point quotidien",
-      "Une application plus légère et plus rapide"
+      "Écritures : lisez le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix à côté de la Bible",
+      "Surlignez des versets en six couleurs et sélectionnez plusieurs versets à la fois",
+      "Recherche et signets dans le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix",
+      "Titres de chapitres, et glissez pour changer de chapitre",
+      "Expliquer ce chapitre, dans les réglages de lecture de la Bible",
+      "Assistant de discours : préparez et exercez votre discours",
+      "Améliorations de l'accueil et du mode Mission, et corrections de bogues"
     ]
   },
   "groups": [
+    {
+      "title": {
+        "en": "Scriptures",
+        "fr": "Écritures"
+      },
+      "items": {
+        "en": [
+          "New: The Book of Mormon, Doctrine and Covenants and Pearl of Great Price open as tabs in the Scriptures area, beside the Bible",
+          "New: Highlight verses in six colours, and select several verses at once",
+          "New: Search and bookmark in the Book of Mormon, Doctrine and Covenants and Pearl of Great Price",
+          "New: Each chapter opens with its heading. Swipe to turn to the next or the previous chapter",
+          "New: Explain this chapter, in the Bible reading settings",
+          "Better: The Book of Mormon, Doctrine and Covenants and Pearl of Great Price use the same font, size and line spacing as the Bible"
+        ],
+        "fr": [
+          "Nouveau : Le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix s'ouvrent dans des onglets de la zone Écritures, à côté de la Bible",
+          "Nouveau : Surlignez des versets en six couleurs et sélectionnez plusieurs versets à la fois",
+          "Nouveau : Recherche et signets dans le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix",
+          "Nouveau : Chaque chapitre s'ouvre avec son titre. Glissez pour passer au chapitre suivant ou précédent",
+          "Nouveau : Expliquer ce chapitre, dans les réglages de lecture de la Bible",
+          "Amélioré : Le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix utilisent la même police, la même taille et le même interligne que la Bible"
+        ]
+      }
+    },
     {
       "title": {
         "en": "Home and Inbox",
