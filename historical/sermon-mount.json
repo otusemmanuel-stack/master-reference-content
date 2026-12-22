@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "To whom the Sermon on the Mount was given",
   "intro": "Jesus Christ gave this sermon on a mountain side. His disciples gathered about Him as He taught. Some parts were for those called to the ministry. Others are for everyone.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "TWO AUDIENCES",
-    "text": "Talmage taught that some parts were directed to the disciples called to renounce worldly interests for the ministry. Other parts were and are of general application."
+    "text": "Elder Talmage taught that some parts were directed to the disciples called to renounce worldly interests for the ministry. Other parts were and are of general application."
    },
    {
     "label": "GIVEN AGAIN",
     "text": "After His Resurrection Jesus Christ gave the Nephites a version of the same sermon, recorded in 3 Nephi 12–14."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The sermon was not only for the people on that mountain. Jesus Christ taught it again to the Nephites, and its call to live a higher law reaches everyone who follows Him."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 17",
     "note": "The Sermon on the Mount and its audience (pp. 230)"
+   },
+   {
+    "label": "Commandments",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "À qui s’adressait le Sermon sur la montagne",
@@ -44,11 +53,15 @@
    },
    {
     "label": "DEUX AUDITOIRES",
-    "text": "Talmage a enseigné que certaines parties s’adressaient aux disciples appelés à renoncer à leurs intérêts du monde pour le ministère. D’autres parties étaient et sont d’application générale."
+    "text": "James E. Talmage a enseigné que certaines parties s’adressaient aux disciples appelés à renoncer à leurs intérêts du monde pour le ministère. D’autres parties étaient et sont d’application générale."
    },
    {
     "label": "DONNÉ DE NOUVEAU",
     "text": "Après sa résurrection, Jésus-Christ a donné aux Néphites une version du même sermon, consignée dans 3 Néphi 12–14."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Ce sermon n’était pas seulement pour ceux qui étaient sur cette montagne. Jésus-Christ l’a enseigné de nouveau aux Néphites, et son appel à vivre une loi plus élevée s’adresse à tous ceux qui le suivent."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 17",
     "note": "Le Sermon sur la montagne et ses auditeurs (p. 230)"
+   },
+   {
+    "label": "Commandements",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Dispensations and the fulness of times",
   "intro": "A dispensation is a period when God gives His authority and truth to chosen prophets. Paul wrote about a dispensation of the fulness of times.",
@@ -16,6 +16,10 @@
    {
     "label": "THE FULNESS OF TIMES",
     "text": "Paul wrote that God would gather together in one all things in Christ. Revelation to Joseph Smith says this dispensation unites all keys, powers and truths from earlier dispensations."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "In every dispensation the message has been the same: salvation comes through Jesus Christ. We live in the last one, when all that was lost has been gathered again."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "The nature of a dispensation"
+   },
+   {
+    "label": "Dispensations",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Les dispensations et la plénitude des temps",
@@ -57,6 +66,10 @@
    {
     "label": "LA PLÉNITUDE DES TEMPS",
     "text": "Paul a écrit que Dieu réunirait toutes choses en Christ. La révélation donnée à Joseph Smith dit que cette dispensation rassemble toutes les clés, tous les pouvoirs et toutes les vérités des dispensations précédentes."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dans chaque dispensation, le message a été le même : le salut vient par Jésus-Christ. Nous vivons dans la dernière, où tout ce qui était perdu est de nouveau rassemblé."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "La nature d’une dispensation"
+   },
+   {
+    "label": "Dispensations",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

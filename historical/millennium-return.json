@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Second Coming and the Millennium",
   "intro": "The day of Christ’s return has not been revealed. The scriptures do teach how to be ready, and what the Millennium will be.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "WATCH AND PRAY",
-    "text": "Talmage taught that only through watchfulness and prayer can the signs of the times be rightly understood."
+    "text": "Elder Talmage taught that only through watchfulness and prayer can the signs of the times be rightly understood."
    },
    {
     "label": "THE THOUSAND YEARS",
-    "text": "Satan will be bound. The righteous dead will come forth. Talmage taught that Jesus Christ will reign as Lord and King for a thousand years."
+    "text": "Satan will be bound. The righteous dead will come forth. Elder Talmage taught that Jesus Christ will reign as Lord and King for a thousand years."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Anyone who names the day is mistaken. Jesus Christ will return, and He will reign for a thousand years. The way to be ready is to repent and keep our covenants now."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 42",
     "note": "The return of Jesus Christ and the Millennium (pp. 780–793)"
+   },
+   {
+    "label": "Second Coming of Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Millennium",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La seconde venue et le millénium",
@@ -48,11 +61,15 @@
    },
    {
     "label": "VEILLER ET PRIER",
-    "text": "Talmage a enseigné que c’est seulement par la vigilance et la prière que l’on peut bien comprendre les signes des temps."
+    "text": "James E. Talmage a enseigné que c’est seulement par la vigilance et la prière que l’on peut bien comprendre les signes des temps."
    },
    {
     "label": "LES MILLE ANS",
-    "text": "Satan sera lié. Les justes morts sortiront de leur tombeau. Talmage a enseigné que Jésus-Christ régnera comme Seigneur et Roi pendant mille ans."
+    "text": "Satan sera lié. Les justes morts sortiront de leur tombeau. James E. Talmage a enseigné que Jésus-Christ régnera comme Seigneur et Roi pendant mille ans."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Quiconque annonce le jour se trompe. Jésus-Christ reviendra, et il régnera mille ans. La façon d’être prêt est de se repentir et de respecter nos alliances dès maintenant."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 42",
     "note": "Le retour de Jésus-Christ et le millénium (p. 780–793)"
+   },
+   {
+    "label": "Seconde venue de Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Millénium",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

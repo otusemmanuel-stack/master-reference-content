@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "en": {
+  "title": "How Sunday became the Lord’s day",
+  "intro": "The Sabbath was the seventh day under the law of Moses. After Jesus Christ rose on the first day of the week, His disciples began to meet on that day.",
+  "pointsLabel": "WHAT HAPPENED",
+  "points": [
+   {
+    "label": "THE FIRST SUNDAY",
+    "text": "Jesus Christ rose from the tomb early on the first day of the week. That evening He came to His disciples."
+   },
+   {
+    "label": "IN PAUL’S TIME",
+    "text": "The disciples at Troas came together on the first day of the week to break bread."
+   },
+   {
+    "label": "ABOUT AD 155",
+    "text": "Christians met on Sunday to read scripture, hear a sermon, pray and share bread and wine."
+   },
+   {
+    "label": "AD 321",
+    "text": "Emperor Constantine made Sunday a day of rest across the empire. Christians had already been meeting on that day for a long time."
+   },
+   {
+    "label": "AUGUST 7, 1831",
+    "text": "On a Sunday, the Lord told the Saints in Missouri to go to the house of prayer and offer their sacraments on His holy day."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Sunday worship did not begin with an emperor. It began with an empty tomb. We keep the day holy to remember that Jesus Christ lives."
+   }
+  ],
+  "chips": [
+   {
+    "label": "John 20:1, 19",
+    "note": "New Testament"
+   },
+   {
+    "label": "Acts 20:7",
+    "note": "New Testament"
+   },
+   {
+    "label": "Revelation 1:10",
+    "note": "New Testament"
+   },
+   {
+    "label": "Doctrine and Covenants 59:9–12",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Sabbath Day",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   }
+  ],
+  "timeline": true
+ },
+ "fr": {
+  "title": "Comment le dimanche est devenu le jour du Seigneur",
+  "intro": "Sous la loi de Moïse, le sabbat était le septième jour. Après que Jésus-Christ est ressuscité le premier jour de la semaine, ses disciples ont commencé à se réunir ce jour-là.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
+  "points": [
+   {
+    "label": "LE PREMIER DIMANCHE",
+    "text": "Jésus-Christ est sorti du tombeau tôt le premier jour de la semaine. Ce soir-là, il est venu vers ses disciples."
+   },
+   {
+    "label": "AU TEMPS DE PAUL",
+    "text": "Les disciples de Troas se réunissaient le premier jour de la semaine pour rompre le pain."
+   },
+   {
+    "label": "VERS L’AN 155",
+    "text": "Les chrétiens se réunissaient le dimanche pour lire les Écritures, écouter un sermon, prier et partager le pain et le vin."
+   },
+   {
+    "label": "AN 321",
+    "text": "L’empereur Constantin a fait du dimanche un jour de repos dans tout l’empire. Les chrétiens se réunissaient déjà ce jour-là depuis longtemps."
+   },
+   {
+    "label": "7 AOÛT 1831",
+    "text": "Un dimanche, le Seigneur a dit aux saints du Missouri d’aller à la maison de prière et d’offrir leurs sacrements en son saint jour."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le culte du dimanche n’a pas commencé avec un empereur. Il a commencé avec un tombeau vide. Nous sanctifions ce jour pour nous souvenir que Jésus-Christ vit."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Jean 20:1, 19",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Actes 20:7",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Apocalypse 1:10",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Doctrine et Alliances 59:9–12",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Jour du sabbat",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   }
+  ],
+  "timeline": true
+ }
+}

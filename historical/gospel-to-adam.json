@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The gospel was taught from the beginning",
   "intro": "The gospel is not new to the New Testament. God taught Adam the same plan of salvation.",
@@ -16,6 +16,10 @@
    {
     "label": "NEVER CHANGING",
     "text": "Joseph Fielding Smith taught that these principles were taught from the beginning among Adam’s children. Some believed, and many rejected them."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "There has only ever been one gospel. Adam looked forward to Jesus Christ, we look back to Him, and both are saved in the same way."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "The gospel taught from the beginning"
+   },
+   {
+    "label": "Gospel",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "L’Évangile a été enseigné dès le commencement",
@@ -57,6 +66,10 @@
    {
     "label": "QUI NE CHANGE PAS",
     "text": "Joseph Fielding Smith a enseigné que ces principes ont été enseignés dès le commencement parmi les enfants d’Adam. Certains les ont crus, et beaucoup les ont rejetés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Il n’y a jamais eu qu’un seul Évangile. Adam attendait la venue de Jésus-Christ, nous nous souvenons de sa venue, et tous sont sauvés de la même manière."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "L’Évangile enseigné dès le commencement"
+   },
+   {
+    "label": "Évangile",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

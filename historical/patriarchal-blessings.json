@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Patriarchal blessings",
   "intro": "A patriarchal blessing follows the pattern of the ancient patriarchs. Jacob blessed his sons, and the order was handed down from father to son.",
@@ -16,6 +16,10 @@
    {
     "label": "LINEAGE IN ISRAEL",
     "text": "He taught that a patriarch may declare literal descent by inspiration. Paul wrote that those who belong to Christ are Abraham’s seed, and heirs according to the promise."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "A horoscope claims to tell what will happen. A patriarchal blessing tells what God offers, and faithfulness to Jesus Christ opens the door to it."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 9",
     "note": "Nature and purpose of patriarchal blessings"
+   },
+   {
+    "label": "Patriarchal Blessings",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Les bénédictions patriarcales",
@@ -57,6 +66,10 @@
    {
     "label": "LE LIGNAGE EN ISRAËL",
     "text": "Il a enseigné qu’un patriarche peut déclarer la descendance littérale par inspiration. Paul a écrit que ceux qui appartiennent au Christ sont la postérité d’Abraham et héritiers selon la promesse."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Un horoscope prétend dire ce qui arrivera. Une bénédiction patriarcale dit ce que Dieu offre, et la fidélité à Jésus-Christ en ouvre la porte."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 9",
     "note": "Nature et but des bénédictions patriarcales"
+   },
+   {
+    "label": "Bénédictions patriarcales",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

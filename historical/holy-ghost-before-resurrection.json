@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Holy Ghost in ancient times",
   "intro": "The Spirit of God worked in the lives of ancient prophets. Jesus Christ taught that the disciples would receive the Comforter in a new way after He went away.",
@@ -16,6 +16,10 @@
    {
     "label": "AFTER HE WENT AWAY",
     "text": "On the day of Pentecost the disciples were filled with the Holy Ghost. Joseph Fielding Smith taught that the gift of the Holy Ghost then became available to those baptized."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Holy Ghost has always worked among God’s children. After Jesus Christ rose and ascended, the disciples received Him as their constant companion."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "The Holy Ghost during Christ’s ministry"
+   },
+   {
+    "label": "Holy Ghost",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Saint-Esprit dans les temps anciens",
@@ -53,6 +62,10 @@
    {
     "label": "APRÈS SON DÉPART",
     "text": "Le jour de la Pentecôte, les disciples ont été remplis du Saint-Esprit. Joseph Fielding Smith a enseigné que le don du Saint-Esprit est alors devenu accessible à ceux qui étaient baptisés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le Saint-Esprit a toujours œuvré parmi les enfants de Dieu. Après la résurrection et l’ascension de Jésus-Christ, les disciples l’ont reçu comme compagnon constant."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "Le Saint-Esprit pendant le ministère du Christ"
+   },
+   {
+    "label": "Saint-Esprit",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

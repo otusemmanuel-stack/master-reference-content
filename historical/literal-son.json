@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Only Begotten Son of God",
   "intro": "Mary’s Son was begotten of God the Eternal Father. The scriptures call Him the Only Begotten.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "BOTH NATURES",
-    "text": "Talmage taught that Jesus Christ received mortality from His mother and power over death from His Father."
+    "text": "Elder Talmage taught that Jesus Christ received mortality from His mother and power over death from His Father."
    },
    {
     "label": "THE FATHER’S WITNESS",
     "text": "At the baptism of Jesus Christ the Father said, “This is my beloved Son, in whom I am well pleased.”"
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Jesus Christ is truly the Son of God in the flesh. That is why He had power to die for us and power to rise again."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 7",
     "note": "The Only Begotten Son of God (pp. 80–82)"
+   },
+   {
+    "label": "Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Fils unique de Dieu",
@@ -44,11 +53,15 @@
    },
    {
     "label": "DEUX NATURES",
-    "text": "Talmage a enseigné que Jésus-Christ a reçu de sa mère la condition mortelle, et de son Père le pouvoir sur la mort."
+    "text": "James E. Talmage a enseigné que Jésus-Christ a reçu de sa mère la condition mortelle, et de son Père le pouvoir sur la mort."
    },
    {
     "label": "LE TÉMOIGNAGE DU PÈRE",
     "text": "Lors du baptême de Jésus-Christ, le Père a dit : « Celui-ci est mon Fils bien-aimé, en qui j’ai mis toute mon affection. »"
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Jésus-Christ est réellement le Fils de Dieu dans la chair. C’est pourquoi il avait le pouvoir de mourir pour nous et le pouvoir de ressusciter."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 7",
     "note": "Le Fils unique de Dieu (p. 80–82)"
+   },
+   {
+    "label": "Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

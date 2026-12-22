@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The earth renewed and made celestial",
   "intro": "The earth was baptized by water in the days of Noah. Scripture teaches that it will be renewed, and finally become a celestial world.",
@@ -16,6 +16,10 @@
    {
     "label": "A CREATION THAT RESPONDS",
     "text": "The Lord said the earth abides the law of a celestial kingdom. Enoch heard the earth say, “I am pained, I am weary, because of the wickedness of my children.”"
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "This earth has a future. God made it for His children, and in the end the faithful will live on it in the presence of the Father and the Son."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 5",
     "note": "The earth: its creation and destiny"
+   },
+   {
+    "label": "Creation",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Celestial Kingdom",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La terre renouvelée et rendue céleste",
@@ -56,7 +69,11 @@
    },
    {
     "label": "UNE CRÉATION QUI RÉAGIT",
-    "text": "Le Seigneur a dit que la terre observe la loi d’un royaume céleste. Hénoc a entendu la terre dire : « Je suis dans la peine, je suis lasse, à cause de la méchanceté de mes enfants. »"
+    "text": "Le Seigneur a dit que la terre observe la loi d’un royaume céleste. Hénoc a entendu la terre dire : « je suis affligée, je suis lasse à cause de la méchanceté de mes enfants. »"
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Cette terre a un avenir. Dieu l’a faite pour ses enfants, et à la fin les fidèles y vivront en présence du Père et du Fils."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 5",
     "note": "La terre : sa création et sa destinée"
+   },
+   {
+    "label": "Création",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Royaume céleste",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,21 +1,25 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Lord’s Prayer as a pattern",
-  "intro": "Jesus Christ introduced it with the words, “After this manner therefore pray ye.” Talmage called it a model prayer.",
+  "intro": "Jesus Christ introduced it with the words, “After this manner therefore pray ye.” Elder Talmage called it a model prayer.",
   "pointsLabel": "KEY POINTS",
   "points": [
    {
     "label": "A MODEL",
-    "text": "Talmage taught that prayer is not made of words. It is made of the heart’s yearnings, of need, contrition and pure desire. The Lord gave a model for that kind of prayer."
+    "text": "Elder Talmage taught that prayer is not made of words. It is made of the heart’s yearnings, of need, contrition and pure desire. The Lord gave a model for that kind of prayer."
    },
    {
     "label": "OUR FATHER",
-    "text": "Talmage noted this is the earliest scripture that teaches us to address God directly as Our Father. We pray to the same Father to whom Christ prayed."
+    "text": "Elder Talmage noted this is the earliest scripture that teaches us to address God directly as Our Father. We pray to the same Father to whom Christ prayed."
    },
    {
     "label": "THE AMEN",
-    "text": "Talmage taught that Amen means “so let it be.” It seals the prayer as the true expression of the soul."
+    "text": "Elder Talmage taught that Amen means “so let it be.” It seals the prayer as the true expression of the soul."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "It is a pattern to learn from, not words we must repeat. Speak to God from your heart, thank Him, ask for what you need, and close in the name of Jesus Christ."
    }
   ],
   "chips": [
@@ -30,25 +34,34 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 17",
     "note": "The Lord’s Prayer (pp. 238–242)"
+   },
+   {
+    "label": "Prayer",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Notre Père comme modèle",
-  "intro": "Jésus-Christ l’a introduit par ces mots : « Voici donc comment vous devez prier. » Talmage l’a appelé une prière modèle.",
+  "intro": "Jésus-Christ l’a introduit par ces mots : « Voici donc comment vous devez prier. » James E. Talmage l’a appelé une prière modèle.",
   "pointsLabel": "POINTS CLÉS",
   "points": [
    {
     "label": "UN MODÈLE",
-    "text": "Talmage a enseigné que la prière ne se compose pas de mots. Elle est faite des aspirations du cœur, du sentiment du besoin, de la contrition et d’un désir pur. Le Seigneur a donné un modèle de cette prière."
+    "text": "James E. Talmage a enseigné que la prière ne se compose pas de mots. Elle est faite des aspirations du cœur, du sentiment du besoin, de la contrition et d’un désir pur. Le Seigneur a donné un modèle de cette prière."
    },
    {
     "label": "NOTRE PÈRE",
-    "text": "Talmage a fait remarquer que c’est la plus ancienne Écriture qui nous enseigne à nous adresser à Dieu directement en disant Notre Père. Nous prions le même Père que celui à qui le Christ a prié."
+    "text": "James E. Talmage a fait remarquer que c’est la plus ancienne Écriture qui nous enseigne à nous adresser à Dieu directement en disant Notre Père. Nous prions le même Père que celui à qui le Christ a prié."
    },
    {
     "label": "L’AMEN",
-    "text": "Talmage a enseigné qu’Amen signifie « qu’il en soit ainsi ». Il scelle la prière comme l’expression vraie de l’âme."
+    "text": "James E. Talmage a enseigné qu’Amen signifie « qu’il en soit ainsi ». Il scelle la prière comme l’expression vraie de l’âme."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "C’est un modèle à suivre, et non des mots que nous devons répéter. Parlez à Dieu avec votre cœur, remerciez-le, demandez ce dont vous avez besoin, et terminez au nom de Jésus-Christ."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 17",
     "note": "Le Notre Père (p. 238–242)"
+   },
+   {
+    "label": "Prière",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

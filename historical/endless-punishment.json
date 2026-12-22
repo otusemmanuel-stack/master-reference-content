@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "What “endless” punishment means",
   "intro": "The Lord Himself explained these words. “Endless” and “eternal” describe whose punishment it is, not how long each person suffers.",
@@ -16,6 +16,10 @@
    {
     "label": "THE ONLY ONES WITHOUT END",
     "text": "Revelation to Joseph Smith says the sons of perdition go away with the devil and his angels. They are the only ones on whom the second death has power."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God is just, and He is merciful. Jesus Christ suffered so that we would not have to suffer if we repent. That is why He calls us to repent today."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 12",
     "note": "The meaning of eternal punishment"
+   },
+   {
+    "label": "Hell",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Ce que signifie le châtiment « éternel »",
@@ -48,11 +57,15 @@
    },
    {
     "label": "LE PRIX EST PAYÉ",
-    "text": "Joseph Fielding Smith, apôtre, a enseigné que ceux qui souffrent pour leurs propres péchés sortent quand la peine est payée. Le Seigneur a parlé de payer « jusqu’à la dernière obole »."
+    "text": "Joseph Fielding Smith, apôtre, a enseigné que ceux qui souffrent pour leurs propres péchés sortent quand la peine est payée. Le Seigneur a parlé de payer « le dernier quadrant »."
    },
    {
     "label": "LES SEULS SANS FIN",
     "text": "La révélation donnée à Joseph Smith dit que les fils de perdition s’en vont avec le diable et ses anges. Ce sont les seuls sur qui la seconde mort a du pouvoir."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu est juste, et il est miséricordieux. Jésus-Christ a souffert pour que nous n’ayons pas à souffrir si nous nous repentons. C’est pourquoi il nous appelle à nous repentir aujourd’hui."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 12",
     "note": "Le sens du châtiment éternel"
+   },
+   {
+    "label": "Enfer",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

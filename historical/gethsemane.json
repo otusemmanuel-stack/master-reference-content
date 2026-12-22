@@ -1,8 +1,8 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Savior’s suffering in Gethsemane",
-  "intro": "Before the cross, Jesus Christ suffered in the garden of Gethsemane. Talmage taught that this was a spiritual agony unlike any other.",
+  "intro": "Before the cross, Jesus Christ suffered in the garden of Gethsemane. Elder Talmage taught that this was a spiritual agony unlike any other.",
   "pointsLabel": "KEY POINTS",
   "points": [
    {
@@ -11,11 +11,15 @@
    },
    {
     "label": "FOR ALL",
-    "text": "Talmage taught that the Savior took upon Himself the burden of the sins of mankind, from Adam to the end of the world."
+    "text": "Elder Talmage taught that the Savior took upon Himself the burden of the sins of mankind, from Adam to the end of the world."
    },
    {
     "label": "HIS OWN WORDS",
     "text": "In a revelation the Lord said He suffered these things for all, so that they might not suffer if they would repent."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Atonement took in both the garden and the cross. In Gethsemane Jesus Christ took our sins upon Himself, on the cross He gave His life, and on the third day He rose."
    }
   ],
   "chips": [
@@ -30,12 +34,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 33",
     "note": "The agony in the garden (pp. 611–614)"
+   },
+   {
+    "label": "Atonement of Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La souffrance du Sauveur à Gethsémané",
-  "intro": "Avant la croix, Jésus-Christ a souffert dans le jardin de Gethsémané. Talmage a enseigné que ce fut une agonie spirituelle sans égale.",
+  "intro": "Avant la croix, Jésus-Christ a souffert dans le jardin de Gethsémané. James E. Talmage a enseigné que ce fut une agonie spirituelle sans égale.",
   "pointsLabel": "POINTS CLÉS",
   "points": [
    {
@@ -44,11 +53,15 @@
    },
    {
     "label": "POUR TOUS",
-    "text": "Talmage a enseigné que le Sauveur a pris sur lui le fardeau des péchés de l’humanité, d’Adam jusqu’à la fin du monde."
+    "text": "James E. Talmage a enseigné que le Sauveur a pris sur lui le fardeau des péchés de l’humanité, d’Adam jusqu’à la fin du monde."
    },
    {
     "label": "SES PROPRES PAROLES",
     "text": "Dans une révélation, le Seigneur a dit qu’il a souffert ces choses pour tous, afin qu’ils ne souffrent pas s’ils se repentent."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’Expiation comprend à la fois le jardin et la croix. À Gethsémané, Jésus-Christ a pris sur lui nos péchés, sur la croix il a donné sa vie, et le troisième jour il est ressuscité."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 33",
     "note": "L’agonie dans le jardin (p. 611–614)"
+   },
+   {
+    "label": "Expiation de Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

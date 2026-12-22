@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The birth of Jesus Christ",
   "intro": "The angel Gabriel told Mary she would bear a Son. She asked how, since she knew not a man.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "HIS FATHER",
-    "text": "Talmage taught that the Child was begotten of Elohim, the Eternal Father. This was not against natural law, but in keeping with a higher manifestation of it."
+    "text": "Elder Talmage taught that the Child was begotten of Elohim, the Eternal Father. This was not against natural law, but in keeping with a higher manifestation of it."
    },
    {
     "label": "JOSEPH’S DREAM",
     "text": "An angel told Joseph that what was conceived in Mary was of the Holy Ghost. Joseph took Mary as his wife."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Jesus Christ was born of a virgin mother, and His Father is God. No other person has ever been born this way, and no other person could be our Savior."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 7",
     "note": "The annunciation to Mary (pp. 79–84)"
+   },
+   {
+    "label": "Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La naissance de Jésus-Christ",
@@ -44,11 +53,15 @@
    },
    {
     "label": "SON PÈRE",
-    "text": "Talmage a enseigné que l’Enfant a été engendré par Élohim, le Père éternel. Cela n’allait pas contre la loi naturelle, mais s’accordait avec une manifestation supérieure de cette loi."
+    "text": "James E. Talmage a enseigné que l’Enfant a été engendré par Élohim, le Père éternel. Cela n’allait pas contre la loi naturelle, mais s’accordait avec une manifestation supérieure de cette loi."
    },
    {
     "label": "LE SONGE DE JOSEPH",
     "text": "Un ange a dit à Joseph que ce qui avait été engendré en Marie venait du Saint-Esprit. Joseph a pris Marie pour épouse."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Jésus-Christ est né d’une mère vierge, et son Père est Dieu. Personne d’autre n’est né ainsi, et personne d’autre ne pouvait être notre Sauveur."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 7",
     "note": "L’annonciation à Marie (p. 79–84)"
+   },
+   {
+    "label": "Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

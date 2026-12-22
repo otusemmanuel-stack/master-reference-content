@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Every person will hear the gospel",
   "intro": "Peter said that God is no respecter of persons. Millions die without hearing the name of Jesus Christ. Scripture shows that the gospel is also preached to the dead.",
@@ -16,6 +16,10 @@
    {
     "label": "THEY STILL CHOOSE",
     "text": "Joseph Fielding Smith taught that no one is forced. Mortals do the ordinance work, and the Lord does the adjusting. Each person is judged according to works."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "No one is lost because of where or when he was born. Jesus Christ made a way for every person to hear the gospel and choose it."
    }
   ],
   "chips": [
@@ -42,8 +46,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 8",
     "note": "Salvation universal and salvation for the dead"
+   },
+   {
+    "label": "Baptisms for the Dead",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Chacun entendra l’Évangile",
@@ -61,6 +70,10 @@
    {
     "label": "ILS CHOISISSENT ENCORE",
     "text": "Joseph Fielding Smith a enseigné que personne n’est forcé. Les mortels accomplissent les ordonnances, et le Seigneur fait les ajustements. Chacun est jugé selon ses œuvres."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Personne n’est perdu à cause du lieu ou de l’époque de sa naissance. Jésus-Christ a préparé une voie pour que chacun puisse entendre l’Évangile et le choisir."
    }
   ],
   "chips": [
@@ -87,7 +100,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 8",
     "note": "Le salut universel et le salut des morts"
+   },
+   {
+    "label": "Baptêmes pour les morts",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

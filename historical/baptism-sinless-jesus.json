@@ -1,7 +1,7 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
-  "title": "Why a sinless Jesus was baptized",
+  "title": "Why Jesus Christ was baptized without sin",
   "intro": "Early writers offered different reasons for the baptism of Jesus Christ. Scripture gives the reason He gave Himself: to fulfil all righteousness by obedience and example.",
   "pointsLabel": "KEY POINTS",
   "points": [
@@ -10,12 +10,16 @@
     "text": "Justin said He did not need baptism and went for the human race. Ignatius said He purified the water."
    },
    {
-    "label": "THE SAVIOR'S WORDS",
-    "text": "\"Suffer it to be so now: for thus it becometh us to fulfil all righteousness.\""
+    "label": "THE SAVIOR’S WORDS",
+    "text": "“Suffer it to be so now: for thus it becometh us to fulfil all righteousness.”"
    },
    {
     "label": "WHAT NEPHI SAW",
     "text": "He witnessed to the Father that He would obey, and called all to follow Him."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "People looked for reasons, but Jesus Christ had already given the answer. He was baptized to obey His Father and to show us the way."
    }
   ],
   "chips": [
@@ -34,17 +38,22 @@
    {
     "label": "Ignatius, Letter to the Ephesians 18:2",
     "note": "Early 2nd century"
+   },
+   {
+    "label": "Baptism",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
-  "title": "Pourquoi un Jésus sans péché a été baptisé",
-  "intro": "Les premiers auteurs ont donné des raisons différentes au baptême de Jésus-Christ. L'Écriture donne la raison qu'il a donnée lui-même : accomplir toute justice par l'obéissance et l'exemple.",
+  "title": "Pourquoi Jésus-Christ, sans péché, a été baptisé",
+  "intro": "Les premiers auteurs ont donné des raisons différentes au baptême de Jésus-Christ. L’Écriture donne la raison qu’il a donnée lui-même : accomplir toute justice par l’obéissance et l’exemple.",
   "pointsLabel": "POINTS CLÉS",
   "points": [
    {
     "label": "PREMIERS AUTEURS",
-    "text": "Justin disait qu'il n'avait pas besoin du baptême et y allait pour le genre humain. Ignace disait qu'il purifiait l'eau."
+    "text": "Justin disait qu’il n’avait pas besoin du baptême et y allait pour le genre humain. Ignace disait qu’il purifiait l’eau."
    },
    {
     "label": "LES PAROLES DU SAUVEUR",
@@ -52,7 +61,11 @@
    },
    {
     "label": "CE QUE NÉPHI A VU",
-    "text": "Il a témoigné au Père qu'il obéirait, et a appelé tous à le suivre."
+    "text": "Il a témoigné au Père qu’il obéirait, et a appelé tous à le suivre."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les hommes ont cherché des raisons, mais Jésus-Christ avait déjà donné la réponse. Il a été baptisé pour obéir à son Père et pour nous montrer le chemin."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Ignace, Lettre aux Éphésiens 18:2",
     "note": "Début du 2e siècle"
+   },
+   {
+    "label": "Baptême",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

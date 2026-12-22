@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "en": {
+  "title": "A promise made in the water",
+  "intro": "Baptism is a covenant, a promise with two sides. We promise God something, and He promises us something in return.",
+  "pointsLabel": "KEY POINTS",
+  "points": [
+   {
+    "label": "AT THE WATERS OF MORMON",
+    "text": "Alma asked his people if they were willing to bear one another’s burdens, to comfort those who needed comfort and to stand as witnesses of God at all times."
+   },
+   {
+    "label": "WHAT WE PROMISE",
+    "text": "We promise to take upon us the name of Jesus Christ, to serve Him to the end and to keep His commandments."
+   },
+   {
+    "label": "WHAT GOD PROMISES",
+    "text": "He promises forgiveness of sins and His Spirit to be with us."
+   },
+   {
+    "label": "RENEWED EACH WEEK",
+    "text": "We renew this covenant when we take the sacrament worthily."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God never breaks His side of the promise. Each time we remember Jesus Christ and keep ours, we come a little closer to Him."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Mosiah 18:8–10",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Doctrine and Covenants 20:37",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "2 Nephi 31:13",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Doctrine and Covenants 20:77, 79",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Baptism",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Covenant",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   }
+  ],
+  "closing": true
+ },
+ "fr": {
+  "title": "Une promesse faite dans l’eau",
+  "intro": "Le baptême est une alliance, une promesse à deux côtés. Nous promettons quelque chose à Dieu, et il nous promet quelque chose en retour.",
+  "pointsLabel": "POINTS CLÉS",
+  "points": [
+   {
+    "label": "AUX EAUX DE MORMON",
+    "text": "Alma a demandé à son peuple s’il était disposé à porter les fardeaux les uns des autres, à consoler ceux qui en avaient besoin et à être témoins de Dieu en tout temps."
+   },
+   {
+    "label": "CE QUE NOUS PROMETTONS",
+    "text": "Nous promettons de prendre sur nous le nom de Jésus-Christ, de le servir jusqu’à la fin et de garder ses commandements."
+   },
+   {
+    "label": "CE QUE DIEU PROMET",
+    "text": "Il promet le pardon des péchés et son Esprit avec nous."
+   },
+   {
+    "label": "RENOUVELÉE CHAQUE SEMAINE",
+    "text": "Nous renouvelons cette alliance quand nous prenons dignement la Sainte-Cène."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu ne manque jamais à sa part de la promesse. Chaque fois que nous nous souvenons de Jésus-Christ et que nous respectons la nôtre, nous nous rapprochons un peu plus de lui."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Mosiah 18:8–10",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Doctrine et Alliances 20:37",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "2 Néphi 31:13",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Doctrine et Alliances 20:77, 79",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Baptême",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Alliance",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   }
+  ],
+  "closing": true
+ }
+}

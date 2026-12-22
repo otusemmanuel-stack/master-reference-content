@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Why Jesus Christ was baptized",
   "intro": "John the Baptist knew that Jesus Christ was sinless. Jesus Christ was baptized anyway, to fulfil all righteousness.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "FOR EVERYONE",
-    "text": "Talmage taught that baptism is not only for the remission of sins. It is also an ordinance required of all as a condition for membership in the kingdom of God."
+    "text": "Elder Talmage taught that baptism is not only for the remission of sins. It is also an ordinance required of all as a condition for membership in the kingdom of God."
    },
    {
     "label": "THREE WITNESSES",
     "text": "Jesus Christ was baptized by immersion. The Holy Ghost descended like a dove, and the Father’s voice came from heaven."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "If the sinless Son of God was baptized, then no one is above the need for it. He showed the way, and He asks us to follow Him."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 10",
     "note": "The baptism of Jesus to fulfil all righteousness (pp. 125–126)"
+   },
+   {
+    "label": "Baptism",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Pourquoi Jésus-Christ a été baptisé",
@@ -44,11 +53,15 @@
    },
    {
     "label": "POUR TOUS",
-    "text": "Talmage a enseigné que le baptême n’est pas seulement pour la rémission des péchés. C’est aussi une ordonnance exigée de tous comme condition pour entrer dans le royaume de Dieu."
+    "text": "James E. Talmage a enseigné que le baptême n’est pas seulement pour la rémission des péchés. C’est aussi une ordonnance exigée de tous comme condition pour entrer dans le royaume de Dieu."
    },
    {
     "label": "TROIS TÉMOINS",
     "text": "Jésus-Christ a été baptisé par immersion. Le Saint-Esprit est descendu comme une colombe, et la voix du Père s’est fait entendre du ciel."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Si le Fils de Dieu sans péché a été baptisé, alors personne ne peut s’en passer. Il a montré le chemin, et il nous demande de le suivre."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 10",
     "note": "Le baptême de Jésus pour accomplir toute justice (p. 125–126)"
+   },
+   {
+    "label": "Baptême",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

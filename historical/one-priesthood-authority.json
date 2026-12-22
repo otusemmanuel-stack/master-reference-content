@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Authority comes by call, not by choice",
   "intro": "No one takes priesthood authority on his own. God gives it through those who already hold it.",
@@ -16,6 +16,10 @@
    {
     "label": "RESTORED",
     "text": "Authority came back by heavenly messengers, not by earthly succession."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Authority cannot be claimed, bought or voted in. It comes by the laying on of hands from one who holds it, in a line that leads back to Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "The sequel of the apostasy (paragraphs 32–33)"
+   },
+   {
+    "label": "Priesthood",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "L’autorité vient d’un appel, pas d’un choix",
@@ -53,6 +62,10 @@
    {
     "label": "RÉTABLIE",
     "text": "L’autorité est revenue par des messagers célestes, et non par une succession terrestre."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’autorité ne se réclame pas, ne s’achète pas et ne se vote pas. Elle vient par l’imposition des mains de celui qui la détient, dans une lignée qui remonte à Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "La suite de l’apostasie (paragraphes 32–33)"
+   },
+   {
+    "label": "Prêtrise",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

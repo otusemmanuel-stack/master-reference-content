@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Grace and works together",
   "intro": "Paul and James did not disagree. Joseph Fielding Smith taught that they looked at the same truth from different sides.",
@@ -16,6 +16,10 @@
    {
     "label": "JUDGED BY WORKS",
     "text": "John saw the dead judged according to their works. Joseph Fielding Smith taught that each person is judged by works, opportunities and the intent of the heart."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Works cannot buy salvation, and faith without works is dead. Jesus Christ saves us, and our obedience shows that we have truly accepted Him."
    }
   ],
   "chips": [
@@ -42,8 +46,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 16",
     "note": "Grace and works unite to bring salvation"
+   },
+   {
+    "label": "Grace",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La grâce et les œuvres ensemble",
@@ -61,6 +70,10 @@
    {
     "label": "JUGÉS SELON LES ŒUVRES",
     "text": "Jean a vu les morts jugés selon leurs œuvres. Joseph Fielding Smith a enseigné que chacun est jugé selon ses œuvres, ses occasions et l’intention de son cœur."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les œuvres ne peuvent pas acheter le salut, et la foi sans les œuvres est morte. Jésus-Christ nous sauve, et notre obéissance montre que nous l’avons vraiment accepté."
    }
   ],
   "chips": [
@@ -87,7 +100,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 16",
     "note": "La grâce et les œuvres s’unissent pour amener le salut"
+   },
+   {
+    "label": "Grâce",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

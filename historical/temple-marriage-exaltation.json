@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Marriage that lasts beyond death",
   "intro": "Marriage by civil authority ends at death. The Lord revealed that marriage can be sealed by priesthood authority so it continues in eternity.",
@@ -16,6 +16,10 @@
    {
     "label": "BLESSINGS NOT WITHHELD",
     "text": "Joseph Fielding Smith taught that faithful people who do not marry in this life will not lose blessings. The Lord will make it up to them, because He judges the desires of the heart."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God wants families to last. Through temple covenants and the Atonement of Jesus Christ they can, and no faithful person will be left out of that promise."
    }
   ],
   "chips": [
@@ -42,8 +46,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 4",
     "note": "Celestial marriage"
+   },
+   {
+    "label": "Marriage",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Sealing",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Un mariage qui dure au-delà de la mort",
@@ -52,7 +65,7 @@
   "points": [
    {
     "label": "SCELLÉ PAR L’AUTORITÉ",
-    "text": "Le Seigneur a révélé que, pour obtenir le plus haut degré de la gloire céleste, un homme et une femme doivent entrer dans l’alliance nouvelle et éternelle du mariage. Jésus-Christ a dit : « Que l’homme ne sépare donc pas ce que Dieu a joint. »"
+    "text": "Le Seigneur a révélé que, pour obtenir le plus haut degré de la gloire céleste, un homme et une femme doivent entrer dans l’alliance nouvelle et éternelle du mariage. Jésus-Christ a dit : « Que l’homme donc ne sépare pas ce que Dieu a joint. »"
    },
    {
     "label": "LES FAMILLES CONTINUENT",
@@ -61,6 +74,10 @@
    {
     "label": "AUCUNE BÉNÉDICTION RETENUE",
     "text": "Joseph Fielding Smith a enseigné que les fidèles qui ne se marient pas dans cette vie ne perdront aucune bénédiction. Le Seigneur compensera, car il juge les désirs du cœur."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu veut que les familles durent. Grâce aux alliances du temple et à l’expiation de Jésus-Christ, elles le peuvent, et aucune personne fidèle ne sera exclue de cette promesse."
    }
   ],
   "chips": [
@@ -87,7 +104,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 4",
     "note": "Le mariage céleste"
+   },
+   {
+    "label": "Mariage",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Scellement",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

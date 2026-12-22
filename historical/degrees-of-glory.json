@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Three degrees of glory",
   "intro": "Paul taught that the resurrection brings different glories. Revelation to Joseph Smith names them: celestial, terrestrial and telestial. Joseph Fielding Smith, an Apostle and later President of the Church, taught that God will save all His children except the sons of perdition, though not all in the same glory.",
@@ -16,6 +16,10 @@
    {
     "label": "WHO RECEIVES WHAT",
     "text": "He taught that those who keep the full law inherit the celestial glory, likened to the sun. Honorable people who were blinded by the craftiness of men inherit the terrestrial. The telestial is for those who must first repent and pay for their own sins."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God does not divide His children into only saved and lost. He gives each one all the glory he is willing to receive, and through Jesus Christ the highest is open to everyone."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 2",
     "note": "The degrees of glory"
+   },
+   {
+    "label": "Kingdoms of Glory",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Trois degrés de gloire",
@@ -53,6 +62,10 @@
    {
     "label": "QUI REÇOIT QUOI",
     "text": "Il a enseigné que ceux qui observent la loi entière héritent de la gloire céleste, comparée au soleil. Les hommes honorables aveuglés par la ruse des hommes héritent de la gloire terrestre. La gloire télestiale est pour ceux qui doivent d’abord se repentir et payer pour leurs propres péchés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu ne partage pas ses enfants seulement entre sauvés et perdus. Il donne à chacun toute la gloire qu’il est prêt à recevoir, et grâce à Jésus-Christ la plus élevée est ouverte à tous."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 2",
     "note": "Les degrés de gloire"
+   },
+   {
+    "label": "Royaumes de gloire",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

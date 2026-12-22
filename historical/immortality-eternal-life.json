@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Immortality and eternal life",
   "intro": "God’s work and glory is to bring to pass both. Immortality is given to everyone. Eternal life is the life of God, given to those who keep His commandments.",
@@ -16,6 +16,10 @@
    {
     "label": "KNOWING GOD",
     "text": "Jesus Christ prayed, “This is life eternal, that they might know thee the only true God, and Jesus Christ, whom thou hast sent.”"
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Everyone will live forever. Not everyone will live with God. Jesus Christ gives the first freely to all, and He offers the second to all who follow Him."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 1",
     "note": "Immortality and eternal life compared"
+   },
+   {
+    "label": "Eternal Life",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Immortalité et vie éternelle",
@@ -57,6 +66,10 @@
    {
     "label": "CONNAÎTRE DIEU",
     "text": "Jésus-Christ a prié : « La vie éternelle, c’est qu’ils te connaissent, toi, le seul vrai Dieu, et celui que tu as envoyé, Jésus-Christ. »"
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Tout le monde vivra pour toujours. Tout le monde ne vivra pas avec Dieu. Jésus-Christ donne le premier don à tous, et il offre le second à tous ceux qui le suivent."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 1",
     "note": "Immortalité et vie éternelle comparées"
+   },
+   {
+    "label": "Vie éternelle",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

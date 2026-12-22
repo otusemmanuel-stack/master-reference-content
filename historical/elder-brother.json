@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Jesus Christ, the Firstborn",
   "intro": "All people lived as spirit children of God before birth. Jesus Christ is the Firstborn of the Father. Lucifer was also a spirit son of the morning, who rebelled.",
@@ -16,6 +16,10 @@
    {
     "label": "A DIFFERENCE IN KIND",
     "text": "Jesus Christ was chosen and faithful, and He is the Savior. Lucifer was cast out and became Perdition. The difference lies in what each chose."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Sharing the same Father does not make them equal. Jesus Christ is the Only Begotten, the Creator and the Redeemer. Satan is a fallen spirit who has no saving power at all."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "Christ our Elder Brother"
+   },
+   {
+    "label": "Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Satan",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Jésus-Christ, le Premier-Né",
@@ -57,6 +70,10 @@
    {
     "label": "UNE DIFFÉRENCE DE NATURE",
     "text": "Jésus-Christ a été choisi et est resté fidèle : il est le Sauveur. Lucifer a été rejeté et est devenu Perdition. La différence tient à ce que chacun a choisi."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Avoir le même Père ne les rend pas égaux. Jésus-Christ est le Fils unique, le Créateur et le Rédempteur. Satan est un esprit déchu qui n’a aucun pouvoir de sauver."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "Le Christ, notre frère aîné"
+   },
+   {
+    "label": "Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Satan",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

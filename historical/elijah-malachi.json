@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "How Elijah fulfilled Malachi’s prophecy",
   "intro": "Malachi promised that the Lord would send Elijah before the great and dreadful day of the Lord. Revelation to Joseph Smith records that this promise was fulfilled.",
@@ -16,6 +16,10 @@
    {
     "label": "THE RESULT",
     "text": "Joseph Fielding Smith taught that through this power husband and wife can be sealed for eternity and children sealed to parents, so the family continues after death."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Elijah has come, just as Malachi promised. Because of the keys he brought, families can be joined forever through Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 7",
     "note": "Elijah: his mission and sealing power"
+   },
+   {
+    "label": "Sealing",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Restoration of the Priesthood",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Comment Élie a accompli la prophétie de Malachie",
@@ -53,6 +66,10 @@
    {
     "label": "LE RÉSULTAT",
     "text": "Joseph Fielding Smith a enseigné que, par ce pouvoir, mari et femme peuvent être scellés pour l’éternité et les enfants scellés à leurs parents, afin que la famille continue après la mort."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Élie est venu, comme Malachie l’avait promis. Grâce aux clés qu’il a apportées, les familles peuvent être unies pour toujours par Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 7",
     "note": "Élie : sa mission et le pouvoir de scellement"
+   },
+   {
+    "label": "Scellement",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Rétablissement de la prêtrise",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

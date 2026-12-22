@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The sin against the Holy Ghost",
   "intro": "Jesus Christ warned that all manner of sin and blasphemy can be forgiven, except blasphemy against the Holy Ghost.",
@@ -15,7 +15,11 @@
    },
    {
     "label": "MORE LIGHT",
-    "text": "Talmage points to Doctrine and Covenants 76:31–48 for a fuller explanation of those who commit this sin."
+    "text": "Elder Talmage points to Doctrine and Covenants 76:31–48 for a fuller explanation of those who commit this sin."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "This sin is not a passing doubt or an angry word. It is to know the truth by the Holy Ghost and then fight against it. Everyone who wants to repent can come to Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 18",
     "note": "The unpardonable sin (pp. 268–269, 278)"
+   },
+   {
+    "label": "Holy Ghost",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le péché contre le Saint-Esprit",
@@ -52,7 +61,11 @@
    },
    {
     "label": "PLUS DE LUMIÈRE",
-    "text": "Talmage renvoie à Doctrine et Alliances 76:31–48 pour une explication plus complète de ceux qui commettent ce péché."
+    "text": "James E. Talmage renvoie à Doctrine et Alliances 76:31–48 pour une explication plus complète de ceux qui commettent ce péché."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Ce péché n’est pas un doute passager ni une parole de colère. C’est connaître la vérité par le Saint-Esprit, puis la combattre. Toute personne qui veut se repentir peut venir à Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 18",
     "note": "Le péché impardonnable (p. 268–269, 278)"
+   },
+   {
+    "label": "Saint-Esprit",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

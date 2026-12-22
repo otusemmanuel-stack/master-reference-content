@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Jehovah and Elohim",
   "intro": "Jesus Christ is Jehovah, the God of the Old Testament. Elohim is the name-title of God the Eternal Father.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "I AM",
-    "text": "Jesus Christ said, “Before Abraham was, I am.” Talmage showed that “I Am” is tied to the name Jehovah. His hearers understood this and took up stones."
+    "text": "Jesus Christ said, “Before Abraham was, I am.” Elder Talmage showed that “I Am” is tied to the name Jehovah. His hearers understood this and took up stones."
    },
    {
     "label": "ELOHIM",
     "text": "Elohim is a Hebrew plural of excellence and power. It is the name-title of the Eternal Father, whose firstborn Son in the spirit is Jehovah, Jesus Christ."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The God who spoke to Moses is the same Jesus Christ who was born in Bethlehem. He has always acted for His Father, and He leads us to Him."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 4",
     "note": "Jesus Christ is Jehovah (pp. 36–38)"
+   },
+   {
+    "label": "Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "God the Father",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Jéhovah et Élohim",
@@ -48,11 +61,15 @@
    },
    {
     "label": "JE SUIS",
-    "text": "Jésus-Christ a dit : « Avant qu’Abraham fût, je suis. » Talmage a montré que « Je suis » est lié au nom de Jéhovah. Ses auditeurs l’ont compris et ont pris des pierres."
+    "text": "Jésus-Christ a dit : « Avant qu’Abraham fût, je suis. » James E. Talmage a montré que « Je suis » est lié au nom de Jéhovah. Ses auditeurs l’ont compris et ont pris des pierres."
    },
    {
     "label": "ÉLOHIM",
     "text": "Élohim est un pluriel hébreu qui exprime l’excellence et la puissance. C’est le nom-titre du Père éternel, dont le Fils premier-né en esprit est Jéhovah, Jésus-Christ."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le Dieu qui a parlé à Moïse est ce même Jésus-Christ qui est né à Bethléem. Il a toujours agi pour son Père, et il nous conduit à lui."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 4",
     "note": "Jésus-Christ est Jéhovah (p. 36–38)"
+   },
+   {
+    "label": "Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Dieu le Père",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "A witness before baptism",
   "intro": "Cornelius received a witness of the truth before he was baptized. The Holy Ghost can testify to anyone who asks God with a sincere heart.",
@@ -16,6 +16,10 @@
    {
     "label": "MORE THAN A FEELING",
     "text": "Joseph Fielding Smith taught that this witness differs from other manifestations. It is renewed day after day, year after year, if the person lives worthy of it."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "A true witness reaches both the mind and the heart, and it leads a person to follow Jesus Christ. God will give it to anyone who asks and is willing to act."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "Testimony comes from the Holy Ghost"
+   },
+   {
+    "label": "Testimony",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Un témoignage avant le baptême",
@@ -53,6 +62,10 @@
    {
     "label": "PLUS QU’UN SENTIMENT",
     "text": "Joseph Fielding Smith a enseigné que ce témoignage diffère des autres manifestations. Il est renouvelé jour après jour, année après année, si la personne vit de manière à en être digne."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Un vrai témoignage touche à la fois l’esprit et le cœur, et il amène la personne à suivre Jésus-Christ. Dieu le donnera à quiconque demande et est prêt à agir."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "Le témoignage vient du Saint-Esprit"
+   },
+   {
+    "label": "Témoignage",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

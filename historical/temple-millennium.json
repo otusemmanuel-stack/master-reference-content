@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Temple work in the Millennium",
   "intro": "Joseph Fielding Smith taught that the Millennium will be a great era of salvation for the dead. Mortals will still live on the earth to do the work.",
@@ -16,6 +16,10 @@
    {
     "label": "NO BLESSING DENIED",
     "text": "He taught that faithful people who could not reach a temple in life will have the work done. The Lord will reward every person according to works and the intent of the heart."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God will not leave His work half done. In the Millennium every faithful person who missed an ordinance will have it, and families will be joined together."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 9",
     "note": "No blessing will be denied the faithful"
+   },
+   {
+    "label": "Temples",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Millennium",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "L’œuvre du temple pendant le Millénium",
@@ -57,6 +70,10 @@
    {
     "label": "AUCUNE BÉNÉDICTION REFUSÉE",
     "text": "Il a enseigné que les fidèles qui n’ont pu aller au temple de leur vivant verront l’œuvre accomplie pour eux. Le Seigneur récompensera chacun selon ses œuvres et l’intention de son cœur."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu ne laissera pas son œuvre à moitié faite. Pendant le millénium, toute personne fidèle à qui il manque une ordonnance la recevra, et les familles seront unies."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 9",
     "note": "Aucune bénédiction ne sera refusée aux fidèles"
+   },
+   {
+    "label": "Temples",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Millénium",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

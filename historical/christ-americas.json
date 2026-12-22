@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Christ and the other sheep",
   "intro": "Jesus Christ told His apostles of other sheep not of the Jerusalem fold. After His Resurrection He visited them. The Book of Mormon records that visit.",
@@ -7,7 +7,7 @@
   "points": [
    {
     "label": "IN THE BIBLE",
-    "text": "Jesus Christ said, “other sheep I have, which are not of this fold.” Talmage taught that these were the descendants of Lehi, who left Jerusalem about 600 B.C. and came to the American continent."
+    "text": "Jesus Christ said, “other sheep I have, which are not of this fold.” Elder Talmage taught that these were the descendants of Lehi, who left Jerusalem about 600 B.C. and came to the American continent."
    },
    {
     "label": "THE VISIT",
@@ -15,7 +15,11 @@
    },
    {
     "label": "THE RECORD",
-    "text": "The record of this visit is the Book of Mormon. Talmage taught that scriptures from both hemispheres speak with one voice that Jesus Christ was chosen as Savior before the world was."
+    "text": "The record of this visit is the Book of Mormon. Elder Talmage taught that scriptures from both hemispheres speak with one voice that Jesus Christ was chosen as Savior before the world was."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Jesus Christ is the Savior of the whole world, not of one land. He visited His other sheep, and the Book of Mormon is their witness of Him."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 2",
     "note": "Scripture from both hemispheres in one voice (pp. 14)"
+   },
+   {
+    "label": "Book of Mormon",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Christ et les autres brebis",
@@ -48,7 +57,7 @@
   "points": [
    {
     "label": "DANS LA BIBLE",
-    "text": "Jésus-Christ a dit : « J’ai encore d’autres brebis, qui ne sont pas de cette bergerie. » Talmage a enseigné qu’il s’agissait des descendants de Léhi, qui avait quitté Jérusalem vers 600 av. J.-C. et était arrivé sur le continent américain."
+    "text": "Jésus-Christ a dit : « J’ai encore d’autres brebis, qui ne sont pas de cette bergerie. » James E. Talmage a enseigné qu’il s’agissait des descendants de Léhi, qui avait quitté Jérusalem vers 600 av. J.-C. et était arrivé sur le continent américain."
    },
    {
     "label": "LA VISITE",
@@ -56,7 +65,11 @@
    },
    {
     "label": "LE RÉCIT",
-    "text": "Le récit de cette visite est le Livre de Mormon. Talmage a enseigné que les Écritures des deux hémisphères disent d’une seule voix que Jésus-Christ a été choisi comme Sauveur avant la fondation du monde."
+    "text": "Le récit de cette visite est le Livre de Mormon. James E. Talmage a enseigné que les Écritures des deux hémisphères disent d’une seule voix que Jésus-Christ a été choisi comme Sauveur avant la fondation du monde."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Jésus-Christ est le Sauveur du monde entier, et non d’un seul pays. Il a rendu visite à ses autres brebis, et le Livre de Mormon est leur témoignage de lui."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 2",
     "note": "Les Écritures des deux hémisphères d’une seule voix (p. 14)"
+   },
+   {
+    "label": "Livre de Mormon",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

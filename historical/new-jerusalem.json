@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Two holy cities in the last days",
   "intro": "Scripture names two gathering places. Judah gathers to Jerusalem, and Ephraim gathers to Zion, the New Jerusalem, in the Americas.",
@@ -16,6 +16,10 @@
    {
     "label": "A CAPITAL FOR EACH",
     "text": "Joseph Fielding Smith taught that from each city the law and word of the Lord will go forth. He also taught that Christ will come to a great council at Adam-ondi-Ahman, as Daniel saw."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Two cities will stand, and one King will rule them both. Jesus Christ will reign personally upon the earth."
    }
   ],
   "chips": [
@@ -42,8 +46,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 4",
     "note": "The millennium and the New Jerusalem"
+   },
+   {
+    "label": "Zion",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Gathering of Israel",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Deux villes saintes dans les derniers jours",
@@ -61,6 +74,10 @@
    {
     "label": "UNE CAPITALE POUR CHACUNE",
     "text": "Joseph Fielding Smith a enseigné que de chaque ville sortiront la loi et la parole du Seigneur. Il a aussi enseigné que le Christ viendra à un grand conseil à Adam-ondi-Ahman, comme Daniel l’a vu."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Deux villes se dresseront, et un seul Roi les gouvernera. Jésus-Christ régnera en personne sur la terre."
    }
   ],
   "chips": [
@@ -87,7 +104,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 4",
     "note": "Le millénium et la Nouvelle Jérusalem"
+   },
+   {
+    "label": "Sion",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Rassemblement d’Israël",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

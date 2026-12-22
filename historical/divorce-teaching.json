@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "What Jesus Christ taught about divorce",
   "intro": "The Pharisees asked if a man could put away his wife for every cause. Jesus Christ pointed them back to the beginning.",
@@ -15,7 +15,11 @@
    },
    {
     "label": "A HIGHER STANDARD",
-    "text": "Talmage noted that Jesus Christ gave no specific rule for legal divorces. He set the higher standard of the gospel."
+    "text": "Elder Talmage noted that Jesus Christ gave no specific rule for legal divorces. He set the higher standard of the gospel."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God’s plan is for marriage to last. Yet He does not turn away from those whose marriage has broken. Through Jesus Christ they can heal, hope and go forward."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 27",
     "note": "Marriage and divorce (pp. 473–475)"
+   },
+   {
+    "label": "Divorce",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Ce que Jésus-Christ a enseigné sur le divorce",
@@ -48,7 +57,11 @@
    },
    {
     "label": "UNE NORME PLUS ÉLEVÉE",
-    "text": "Talmage a fait remarquer que Jésus-Christ n’a pas donné de règle précise pour les divorces légaux. Il a posé la norme plus élevée de l’Évangile."
+    "text": "James E. Talmage a fait remarquer que Jésus-Christ n’a pas donné de règle précise pour les divorces légaux. Il a posé la norme plus élevée de l’Évangile."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le plan de Dieu est que le mariage dure. Pourtant, il ne se détourne pas de ceux dont le mariage s’est brisé. Grâce à Jésus-Christ, ils peuvent guérir, espérer et avancer."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 27",
     "note": "Le mariage et le divorce (p. 473–475)"
+   },
+   {
+    "label": "Divorce",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

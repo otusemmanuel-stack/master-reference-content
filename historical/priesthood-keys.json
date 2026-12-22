@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Keys and the covenant of the priesthood",
   "intro": "Priesthood is the authority to act for God. Keys direct how and when that authority is used. Receiving the priesthood is a covenant.",
@@ -16,6 +16,10 @@
    {
     "label": "THE OATH AND COVENANT",
     "text": "The Lord promised that those faithful in both priesthoods are sanctified and receive all that the Father hath. Joseph Fielding Smith taught that this is the promise of exaltation."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Holy Ghost guides us, and keys keep the Church in order. God uses both, so that His house is a house of order under Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 7",
     "note": "Keys and covenant of priesthood"
+   },
+   {
+    "label": "Priesthood Keys",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Les clés et l’alliance de la prêtrise",
@@ -53,6 +62,10 @@
    {
     "label": "LE SERMENT ET L’ALLIANCE",
     "text": "Le Seigneur a promis que ceux qui sont fidèles dans les deux prêtrises sont sanctifiés et reçoivent tout ce que le Père a. Joseph Fielding Smith a enseigné que c’est la promesse de l’exaltation."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le Saint-Esprit nous guide, et les clés maintiennent l’ordre dans l’Église. Dieu se sert des deux, afin que sa maison soit une maison d’ordre sous la direction de Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 7",
     "note": "Les clés et l’alliance de la prêtrise"
+   },
+   {
+    "label": "Clés de la prêtrise",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Two priesthoods, one purpose",
   "intro": "Revelation to Joseph Smith describes two priesthoods. The higher presides over the lesser. All offices serve the same work.",
@@ -16,6 +16,10 @@
    {
     "label": "OFFICES ARE FOR SERVICE",
     "text": "The Lord said all other offices are appendages to the priesthood. Each man must learn his duty and act in his office in all diligence."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "A priesthood office is never a rank to boast of. It is a call to serve God’s children in the way Jesus Christ would serve them."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 5",
     "note": "Priesthood: God’s eternal power"
+   },
+   {
+    "label": "Aaronic Priesthood",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Melchizedek Priesthood",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Deux prêtrises, un seul but",
@@ -53,6 +66,10 @@
    {
     "label": "LES FONCTIONS SONT UN SERVICE",
     "text": "Le Seigneur a dit que toutes les autres fonctions sont des appendices de la prêtrise. Chaque homme doit apprendre son devoir et agir dans sa fonction avec toute diligence."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Un office de la prêtrise n’est jamais un rang dont on se vante. C’est un appel à servir les enfants de Dieu comme Jésus-Christ les servirait."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 5",
     "note": "La prêtrise : le pouvoir éternel de Dieu"
+   },
+   {
+    "label": "Prêtrise d’Aaron",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Prêtrise de Melchisédek",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,8 +1,8 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Why the Atonement is infinite",
-  "intro": "Jacob taught that it must needs be an infinite atonement. Talmage explains why only Jesus Christ could give it.",
+  "intro": "Jacob taught that it must needs be an infinite atonement. Elder Talmage explains why only Jesus Christ could give it.",
   "pointsLabel": "KEY POINTS",
   "points": [
    {
@@ -11,11 +11,15 @@
    },
    {
     "label": "WHO COULD GIVE IT",
-    "text": "Talmage gave three reasons. Jesus Christ was the only sinless man. He was the Only Begotten, with the attributes of both God and man. He was chosen and foreordained."
+    "text": "Elder Talmage gave three reasons. Jesus Christ was the only sinless man. He was the Only Begotten, with the attributes of both God and man. He was chosen and foreordained."
    },
    {
     "label": "FREELY GIVEN",
     "text": "Jesus Christ said no man takes His life from Him. He had power to lay it down and power to take it again."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "No sin is too deep and no person is too far away for the Atonement to reach, if that person will repent. It has no limit, because the One who gave it is the Son of God."
    }
   ],
   "chips": [
@@ -30,12 +34,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "Why Jesus Christ alone could be the Redeemer (pp. 21–22)"
+   },
+   {
+    "label": "Atonement of Jesus Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Pourquoi l’expiation est infinie",
-  "intro": "Jacob a enseigné qu’il fallait une expiation infinie. Talmage explique pourquoi Jésus-Christ seul pouvait l’accomplir.",
+  "intro": "Jacob a enseigné qu’il fallait une expiation infinie. James E. Talmage explique pourquoi Jésus-Christ seul pouvait l’accomplir.",
   "pointsLabel": "POINTS CLÉS",
   "points": [
    {
@@ -44,11 +53,15 @@
    },
    {
     "label": "QUI POUVAIT L’ACCOMPLIR",
-    "text": "Talmage a donné trois raisons. Jésus-Christ était le seul homme sans péché. Il était le Fils unique, avec les attributs de Dieu et de l’homme. Il avait été choisi et préordonné."
+    "text": "James E. Talmage a donné trois raisons. Jésus-Christ était le seul homme sans péché. Il était le Fils unique, avec les attributs de Dieu et de l’homme. Il avait été choisi et préordonné."
    },
    {
     "label": "DONNÉE LIBREMENT",
     "text": "Jésus-Christ a dit que personne ne lui ôte la vie. Il avait le pouvoir de la donner et le pouvoir de la reprendre."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Aucun péché n’est trop profond et personne n’est trop loin pour que l’Expiation l’atteigne, s’il se repent. Elle n’a pas de limite, car celui qui l’a accomplie est le Fils de Dieu."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "Pourquoi Jésus-Christ seul pouvait être le Rédempteur (p. 21–22)"
+   },
+   {
+    "label": "Expiation de Jésus-Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Chosen before birth, free to choose",
   "intro": "God knows what each person will choose. Knowing is not the same as causing. Agency is protected because mortality is a test.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "KNOWING IS NOT CAUSING",
-    "text": "Talmage, an Apostle, taught that God’s foreknowledge does not decide what a person does. God sees the end from the beginning because He knows each child."
+    "text": "James E. Talmage, an Apostle, taught that God’s foreknowledge does not decide what a person does. God sees the end from the beginning because He knows each child."
    },
    {
     "label": "FREE TO CHOOSE",
     "text": "God impels no one toward sin and compels no one to righteousness. Agency is needed to prove whether we will do all that the Lord commands."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Foreordination is a call, not a guarantee. God knows us fully, yet each person is free to choose liberty and eternal life through Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "God’s foreknowledge and man’s free agency (pp. 17–18, 28–29)"
+   },
+   {
+    "label": "Foreordination",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Agency and Accountability",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Choisis avant la naissance, libres de choisir",
@@ -48,11 +61,15 @@
    },
    {
     "label": "SAVOIR N’EST PAS CAUSER",
-    "text": "Talmage, apôtre, a enseigné que la prescience de Dieu ne décide pas de ce que fait une personne. Dieu voit la fin dès le commencement parce qu’il connaît chacun de ses enfants."
+    "text": "James E. Talmage, apôtre, a enseigné que la prescience de Dieu ne décide pas de ce que fait une personne. Dieu voit la fin dès le commencement parce qu’il connaît chacun de ses enfants."
    },
    {
     "label": "LIBRES DE CHOISIR",
     "text": "Dieu ne pousse personne vers le péché et ne force personne à la justice. Le libre arbitre est nécessaire pour voir si nous ferons tout ce que le Seigneur commande."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La préordination est un appel, pas une garantie. Dieu nous connaît parfaitement, mais chacun est libre de choisir la liberté et la vie éternelle par Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "La prescience de Dieu et le libre arbitre de l’homme (p. 17–18, 28–29)"
+   },
+   {
+    "label": "Préordination",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Libre arbitre et responsabilité",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,0 +1,111 @@
+{
+ "v": 1,
+ "en": {
+  "title": "God’s plan from beginning to end",
+  "intro": "God had a plan for His children before the earth was made. It answers where we came from, why we are here and where we are going.",
+  "pointsLabel": "KEY POINTS",
+  "points": [
+   {
+    "label": "BEFORE BIRTH",
+    "text": "We lived with God as His spirit children. He called us to come to earth to be proved, and He chose Jesus Christ as our Savior."
+   },
+   {
+    "label": "LIFE ON EARTH",
+    "text": "Because of the Fall we have bodies, families and the freedom to choose. We learn to follow Jesus Christ by faith."
+   },
+   {
+    "label": "AFTER DEATH",
+    "text": "The spirit goes to the spirit world. There the gospel is taught to those who did not receive it here."
+   },
+   {
+    "label": "RESURRECTION AND JUDGMENT",
+    "text": "Every person will rise and be judged by works and by the desires of the heart. Each receives a kingdom of glory, except the few called sons of perdition."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Jesus Christ stands in the middle of the whole plan. Without His Atonement there would be no way back. With it, every child of God can go home."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Abraham 3:22–26",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "2 Nephi 2:22–25",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Alma 40:11–14",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Doctrine and Covenants 137:9",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Doctrine and Covenants 76:31–43",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Plan of Salvation",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   }
+  ],
+  "closing": true
+ },
+ "fr": {
+  "title": "Le plan de Dieu du début à la fin",
+  "intro": "Dieu avait un plan pour ses enfants avant que la terre ne soit faite. Il répond à trois questions : d’où nous venons, pourquoi nous sommes ici et où nous allons.",
+  "pointsLabel": "POINTS CLÉS",
+  "points": [
+   {
+    "label": "AVANT LA NAISSANCE",
+    "text": "Nous vivions avec Dieu, dont nous sommes les enfants d’esprit. Il nous a appelés à venir sur la terre pour être mis à l’épreuve, et il a choisi Jésus-Christ comme notre Sauveur."
+   },
+   {
+    "label": "LA VIE SUR LA TERRE",
+    "text": "Grâce à la Chute, nous avons un corps, une famille et la liberté de choisir. Nous apprenons à suivre Jésus-Christ par la foi."
+   },
+   {
+    "label": "APRÈS LA MORT",
+    "text": "L’esprit va dans le monde des esprits. Là, l’Évangile est enseigné à ceux qui ne l’ont pas reçu ici."
+   },
+   {
+    "label": "RÉSURRECTION ET JUGEMENT",
+    "text": "Chacun ressuscitera et sera jugé selon ses œuvres et les désirs de son cœur. Chacun reçoit un royaume de gloire, sauf le petit nombre appelé fils de perdition."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Jésus-Christ est au centre de tout le plan. Sans son expiation, il n’y aurait aucun chemin de retour. Grâce à elle, chaque enfant de Dieu peut rentrer chez lui."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Abraham 3:22–26",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "2 Néphi 2:22–25",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Alma 40:11–14",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Doctrine et Alliances 137:9",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Doctrine et Alliances 76:31–43",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Plan du salut",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   }
+  ],
+  "closing": true
+ }
+}

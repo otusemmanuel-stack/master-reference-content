@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The council and the war in heaven",
   "intro": "Before the earth was made, God presented His plan to His spirit children. Jesus Christ was chosen as Savior. Satan rebelled, and war followed.",
@@ -16,6 +16,10 @@
    {
     "label": "THE RESULT",
     "text": "Satan was cast out into the earth with his angels. Those who kept not their first estate lost the chance to receive a body."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Every person born on earth chose the Father’s plan with Jesus Christ as Savior. Agency was worth defending then, and it still is now."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 2",
     "note": "The war in heaven and the choice of the Savior (pp. 6–9)"
+   },
+   {
+    "label": "Council in Heaven",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "War in Heaven",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le conseil et la guerre dans les cieux",
@@ -57,6 +70,10 @@
    {
     "label": "LE RÉSULTAT",
     "text": "Satan a été jeté sur la terre avec ses anges. Ceux qui n’ont pas gardé leur premier état ont perdu la possibilité de recevoir un corps."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Toute personne née sur la terre a choisi le plan du Père, avec Jésus-Christ comme Sauveur. Le libre arbitre valait la peine d’être défendu alors, et il le vaut encore aujourd’hui."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 2",
     "note": "La guerre dans les cieux et le choix du Sauveur (p. 6–9)"
+   },
+   {
+    "label": "Conseil dans les cieux",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Guerre dans les cieux",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

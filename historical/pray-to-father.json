@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Pray to the Father in the name of Jesus Christ",
   "intro": "Jesus Christ taught His disciples how to pray. He directed their prayers to the Father, and He gave His own name as the way.",
@@ -16,6 +16,10 @@
    {
     "label": "FOR OUR SAKE",
     "text": "Joseph Fielding Smith taught that we pray for our own sake. The Redeemer has already done all that is essential for our salvation, and we cannot do without Him."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Prayer goes to Heavenly Father, in the name of Jesus Christ. We honour the Son by praying the way He taught."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "Pray in the name of Christ"
+   },
+   {
+    "label": "Prayer",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Prier le Père au nom de Jésus-Christ",
@@ -52,11 +61,15 @@
    },
    {
     "label": "EN SON NOM",
-    "text": "Jésus-Christ a dit : « Tout ce que vous demanderez au Père en mon nom, il vous le donnera. » Joseph Fielding Smith a enseigné que nous terminons nos prières en disant qu’elles sont faites au nom de Jésus-Christ."
+    "text": "Jésus-Christ a dit : « ce que vous demanderez au Père, il vous le donnera en mon nom. » Joseph Fielding Smith a enseigné que nous terminons nos prières en disant qu’elles sont faites au nom de Jésus-Christ."
    },
    {
     "label": "POUR NOTRE BIEN",
     "text": "Joseph Fielding Smith a enseigné que nous prions pour notre propre bien. Le Rédempteur a déjà fait tout ce qui est essentiel à notre salut, et nous ne pouvons pas nous passer de lui."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La prière s’adresse à notre Père céleste, au nom de Jésus-Christ. Nous honorons le Fils en priant comme il l’a enseigné."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "Prier au nom du Christ"
+   },
+   {
+    "label": "Prière",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

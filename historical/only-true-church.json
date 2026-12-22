@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "The Lord’s own words about His Church",
   "intro": "The Lord Himself spoke these words. What sets the Church apart is the priesthood authority restored to it.",
@@ -16,6 +16,10 @@
    {
     "label": "WHY ONLY",
     "text": "The priesthood did not pass down from the apostles. It was brought again from heaven."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "These words are about authority, not about people being better than others. God loves all His children, and He restored His Church so that every one of them may receive its blessings."
    }
   ],
   "chips": [
@@ -26,8 +30,13 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "The sequel of the apostasy (paragraphs 32–33)"
+   },
+   {
+    "label": "The Only True and Living Church",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Les paroles du Seigneur sur son Église",
@@ -45,6 +54,10 @@
    {
     "label": "POURQUOI SEULE",
     "text": "La prêtrise ne s’est pas transmise depuis les apôtres. Elle a été rapportée du ciel."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Ces paroles parlent d’autorité, et non de personnes meilleures que d’autres. Dieu aime tous ses enfants, et il a rétabli son Église pour que chacun puisse recevoir ses bénédictions."
    }
   ],
   "chips": [
@@ -55,7 +68,12 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "La suite de l’apostasie (paragraphes 32–33)"
+   },
+   {
+    "label": "La seule Église vraie et vivante",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

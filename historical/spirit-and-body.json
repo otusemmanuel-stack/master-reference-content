@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The spirit and the body",
   "intro": "Scripture shows that each person has a spirit that lives in a body of flesh. Together they make up the soul.",
@@ -16,6 +16,10 @@
    {
     "label": "BEFORE BIRTH",
     "text": "Joseph Fielding Smith taught that we lived as spirit beings before this life, and came to earth to gain experiences that the spirit world could not give."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The body is not a prison for the spirit. It is a gift from God, and through Jesus Christ the two will be joined again, never to be divided."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 4",
     "note": "We lived as spirit beings"
+   },
+   {
+    "label": "Soul",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Spirit",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "L’esprit et le corps",
@@ -57,6 +70,10 @@
    {
     "label": "AVANT LA NAISSANCE",
     "text": "Joseph Fielding Smith a enseigné que nous avons vécu comme êtres d’esprit avant cette vie, et que nous sommes venus sur la terre pour acquérir des expériences que le monde des esprits ne pouvait donner."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le corps n’est pas une prison pour l’esprit. C’est un don de Dieu, et grâce à Jésus-Christ les deux seront réunis pour ne plus jamais être séparés."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 4",
     "note": "Nous avons vécu comme êtres d’esprit"
+   },
+   {
+    "label": "Âme",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Esprit",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,0 +1,127 @@
+{
+ "v": 1,
+ "en": {
+  "title": "Commandments are given in love",
+  "intro": "God does not give commandments to control people. He gives them because He loves His children and knows what brings joy.",
+  "pointsLabel": "KEY POINTS",
+  "points": [
+   {
+    "label": "THE TWO GREATEST",
+    "text": "A lawyer asked Jesus Christ which commandment was greatest. He answered: love God with all your heart, and love your neighbour as yourself."
+   },
+   {
+    "label": "THE TEN",
+    "text": "God gave Moses ten commandments on Mount Sinai. In our day the Lord has repeated them."
+   },
+   {
+    "label": "BLESSINGS FOLLOW",
+    "text": "King Benjamin taught that those who keep the commandments are blessed in all things, both temporal and spiritual."
+   },
+   {
+    "label": "A WAY IS PREPARED",
+    "text": "Nephi trusted that the Lord gives no commandment without preparing a way to keep it."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "We obey because we love Jesus Christ. No one obeys perfectly, and that is why He suffered for us. When we fall short, we repent and go on."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Matthew 22:36–40",
+    "note": "New Testament"
+   },
+   {
+    "label": "John 14:15",
+    "note": "New Testament"
+   },
+   {
+    "label": "Exodus 20:3–17",
+    "note": "Old Testament"
+   },
+   {
+    "label": "Doctrine and Covenants 59:5–9",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Mosiah 2:41",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "1 Nephi 3:7",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Commandments",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Ten Commandments",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   }
+  ],
+  "closing": true
+ },
+ "fr": {
+  "title": "Les commandements sont donnés par amour",
+  "intro": "Dieu ne donne pas de commandements pour contrôler les gens. Il les donne parce qu’il aime ses enfants et sait ce qui apporte la joie.",
+  "pointsLabel": "POINTS CLÉS",
+  "points": [
+   {
+    "label": "LES DEUX PLUS GRANDS",
+    "text": "Un docteur de la loi a demandé à Jésus-Christ quel était le plus grand commandement. Il a répondu : aimer Dieu de tout son cœur, et aimer son prochain comme soi-même."
+   },
+   {
+    "label": "LES DIX",
+    "text": "Dieu a donné à Moïse dix commandements sur le mont Sinaï. À notre époque, le Seigneur les a répétés."
+   },
+   {
+    "label": "LES BÉNÉDICTIONS SUIVENT",
+    "text": "Le roi Benjamin a enseigné que ceux qui gardent les commandements sont bénis en tout, dans le temporel comme dans le spirituel."
+   },
+   {
+    "label": "UNE VOIE EST PRÉPARÉE",
+    "text": "Néphi avait confiance que le Seigneur ne donne aucun commandement sans préparer la voie pour l’accomplir."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Nous obéissons parce que nous aimons Jésus-Christ. Personne n’obéit parfaitement, et c’est pourquoi il a souffert pour nous. Quand nous échouons, nous nous repentons et nous continuons."
+   }
+  ],
+  "chips": [
+   {
+    "label": "Matthieu 22:36–40",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Jean 14:15",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Exode 20:3–17",
+    "note": "Ancien Testament"
+   },
+   {
+    "label": "Doctrine et Alliances 59:5–9",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Mosiah 2:41",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "1 Néphi 3:7",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Commandements",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Dix commandements",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   }
+  ],
+  "closing": true
+ }
+}

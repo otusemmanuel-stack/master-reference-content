@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Holy Ghost is a personage of spirit",
   "intro": "The Holy Ghost is the third member of the Godhead. Revelation to Joseph Smith teaches what makes Him different from the Father and the Son.",
@@ -16,6 +16,10 @@
    {
     "label": "HIS WORK",
     "text": "Jesus Christ said the Comforter would teach all things and bring all things to remembrance. Joseph Fielding Smith taught that His mission is to bear witness of the Father, the Son and all truth."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Holy Ghost is someone, not something. He is a member of the Godhead, and His work is to bring us to Jesus Christ."
    }
   ],
   "chips": [
@@ -34,8 +38,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "The Holy Ghost, a personage of Spirit"
+   },
+   {
+    "label": "Holy Ghost",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Saint-Esprit est un personnage d’esprit",
@@ -53,6 +62,10 @@
    {
     "label": "SON ŒUVRE",
     "text": "Jésus-Christ a dit que le Consolateur enseignerait toutes choses et rappellerait toutes choses. Joseph Fielding Smith a enseigné que sa mission est de rendre témoignage du Père, du Fils et de toute vérité."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le Saint-Esprit est quelqu’un, et non quelque chose. Il est membre de la Divinité, et son œuvre est de nous conduire à Jésus-Christ."
    }
   ],
   "chips": [
@@ -71,7 +84,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "Le Saint-Esprit, personnage d’Esprit"
+   },
+   {
+    "label": "Saint-Esprit",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

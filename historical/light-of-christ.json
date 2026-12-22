@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Light of Christ and the Holy Ghost",
   "intro": "The Light of Christ is given to every person born into the world. The Holy Ghost is a member of the Godhead and a separate gift.",
@@ -16,6 +16,10 @@
    {
     "label": "THE HOLY GHOST IS A PERSON",
     "text": "He taught that the Light leads a sincere person toward the gospel. After baptism and confirmation, the person may have the companionship of the Holy Ghost, a personage of Spirit."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Every person has been given light from Jesus Christ. Those who follow it are led to more: the gospel, baptism and the gift of the Holy Ghost."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "The Light of Christ"
+   },
+   {
+    "label": "Light of Christ",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "La lumière du Christ et le Saint-Esprit",
@@ -48,7 +57,7 @@
   "points": [
    {
     "label": "DONNÉE À CHACUN",
-    "text": "Jean a écrit que Jésus-Christ est « la vraie lumière, qui éclaire tout homme venant dans le monde ». Mormon a écrit que l’Esprit du Christ est donné à chacun, pour discerner le bien du mal."
+    "text": "Jean a écrit que Jésus-Christ est « la véritable lumière, qui, en venant dans le monde, éclaire tout homme ». Mormon a écrit que l’Esprit du Christ est donné à chacun, pour discerner le bien du mal."
    },
    {
     "label": "UNE PUISSANCE, NON UNE PERSONNE",
@@ -57,6 +66,10 @@
    {
     "label": "LE SAINT-ESPRIT EST UNE PERSONNE",
     "text": "Il a enseigné que la lumière conduit une personne sincère vers l’Évangile. Après le baptême et la confirmation, elle peut avoir la compagnie du Saint-Esprit, personnage d’Esprit."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Toute personne a reçu de la lumière de Jésus-Christ. Ceux qui la suivent sont conduits à davantage : l’Évangile, le baptême et le don du Saint-Esprit."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "La lumière du Christ"
+   },
+   {
+    "label": "Lumière du Christ",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Moses and Elijah on the mount",
   "intro": "Jesus Christ took Peter, James and John up a high mountain. There He was transfigured, and Moses and Elijah spoke with Him.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "STRENGTH FOR THE ROAD",
-    "text": "Talmage taught that the visit strengthened and encouraged Jesus Christ before the trials that lay ahead."
+    "text": "Elder Talmage taught that the visit strengthened and encouraged Jesus Christ before the trials that lay ahead."
    },
    {
     "label": "HEAR HIM",
-    "text": "The Father spoke from the cloud, “This is my beloved Son, in whom I am well pleased; hear ye him.” Talmage noted that Moses, who gave the law, and Elijah, a prophet, were seen ministering to Him."
+    "text": "The Father spoke from the cloud, “This is my beloved Son, in whom I am well pleased; hear ye him.” Elder Talmage noted that Moses, who gave the law, and Elijah, a prophet, were seen ministering to Him."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The law and the prophets both pointed to Jesus Christ. On the mountain the Father made it plain: hear Him."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 23",
     "note": "The Transfiguration (pp. 370–374)"
+   },
+   {
+    "label": "Priesthood Keys",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Moïse et Élie sur la montagne",
@@ -44,11 +53,15 @@
    },
    {
     "label": "UNE FORCE POUR LA ROUTE",
-    "text": "Talmage a enseigné que cette visite a fortifié et encouragé Jésus-Christ avant les épreuves qui l’attendaient."
+    "text": "James E. Talmage a enseigné que cette visite a fortifié et encouragé Jésus-Christ avant les épreuves qui l’attendaient."
    },
    {
     "label": "ÉCOUTEZ-LE",
-    "text": "Le Père a parlé depuis la nuée : « Celui-ci est mon Fils bien-aimé, en qui j’ai mis toute mon affection : écoutez-le ! » Talmage a fait remarquer que Moïse, qui a donné la loi, et Élie, un prophète, ont été vus servant auprès de lui."
+    "text": "Le Père a parlé depuis la nuée : « Celui-ci est mon Fils bien-aimé, en qui j’ai mis toute mon affection : écoutez-le ! » James E. Talmage a fait remarquer que Moïse, qui a donné la loi, et Élie, un prophète, ont été vus servant auprès de lui."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La loi et les prophètes désignaient tous Jésus-Christ. Sur la montagne, le Père l’a dit clairement : écoutez-le."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 23",
     "note": "La transfiguration (p. 370–374)"
+   },
+   {
+    "label": "Clés de la prêtrise",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

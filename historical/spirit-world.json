@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Where the spirit goes after death",
   "intro": "The body returns to the dust, and the spirit lives on. Jesus Christ promised the thief on the cross, “To day shalt thou be with me in paradise.”",
@@ -16,6 +16,10 @@
    {
     "label": "THE GOSPEL IS TAUGHT THERE",
     "text": "Peter wrote that the gospel was preached also to the dead. Joseph F. Smith saw that Jesus Christ organized this work among the spirits."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Death is not the end and it is not a sleep of the soul. The spirit lives on, learns and waits for the resurrection that Jesus Christ has made sure."
    }
   ],
   "chips": [
@@ -42,8 +46,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 12",
     "note": "Divisions in the spirit world"
+   },
+   {
+    "label": "Spirit World",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Où va l’esprit après la mort",
@@ -61,6 +70,10 @@
    {
     "label": "L’ÉVANGILE Y EST ENSEIGNÉ",
     "text": "Pierre a écrit que l’Évangile a été annoncé aussi aux morts. Joseph F. Smith a vu que Jésus-Christ a organisé cette œuvre parmi les esprits."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La mort n’est pas la fin, et ce n’est pas un sommeil de l’âme. L’esprit continue de vivre, apprend et attend la résurrection que Jésus-Christ a rendue certaine."
    }
   ],
   "chips": [
@@ -87,7 +100,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 12",
     "note": "Les divisions du monde des esprits"
+   },
+   {
+    "label": "Monde des esprits",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "How the sacrament began",
   "intro": "Jesus Christ instituted the sacrament at His last supper with the Twelve. It is done in remembrance of Him.",
@@ -11,11 +11,15 @@
    },
    {
     "label": "THE EMBLEMS",
-    "text": "Talmage describes a cup of wine at the Last Supper. In this dispensation the Lord revealed that it matters not what is eaten or drunk, if it is done with an eye single to His glory."
+    "text": "Elder Talmage describes a cup of wine at the Last Supper. In this dispensation the Lord revealed that it matters not what is eaten or drunk, if it is done with an eye single to His glory."
    },
    {
     "label": "KEPT ALIVE",
     "text": "The Savior also instituted it among the Nephites. Early disciples came together on the first day of the week to break bread."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "What matters is not what is in the cup but whom we remember. Each week we renew our covenants and remember the body and blood of Jesus Christ."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 33",
     "note": "The sacrament of the Lord’s Supper (pp. 596–597)"
+   },
+   {
+    "label": "Sacrament",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Comment la Sainte-Cène a commencé",
@@ -52,11 +61,15 @@
    },
    {
     "label": "LES EMBLÈMES",
-    "text": "Talmage décrit une coupe de vin lors de la dernière Cène. Dans cette dispensation, le Seigneur a révélé que peu importe ce que l’on mange ou boit, si on le fait avec les yeux fixés uniquement sur sa gloire."
+    "text": "James E. Talmage décrit une coupe de vin lors de la dernière Cène. Dans cette dispensation, le Seigneur a révélé que peu importe ce que l’on mange ou boit, si on le fait avec les yeux fixés uniquement sur sa gloire."
    },
    {
     "label": "PERPÉTUÉE",
     "text": "Le Sauveur l’a aussi instituée parmi les Néphites. Les premiers disciples se réunissaient le premier jour de la semaine pour rompre le pain."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’important n’est pas ce qu’il y a dans la coupe, mais de qui nous nous souvenons. Chaque semaine, nous renouvelons nos alliances et nous nous souvenons du corps et du sang de Jésus-Christ."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 33",
     "note": "La Sainte-Cène du Seigneur (p. 596–597)"
+   },
+   {
+    "label": "Sainte-Cène",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

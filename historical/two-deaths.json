@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Two deaths, one Redeemer",
   "intro": "The Fall brought two kinds of death. The Atonement of Jesus Christ answers both.",
@@ -15,7 +15,11 @@
    },
    {
     "label": "THE REMEDY",
-    "text": "Talmage taught that the Atonement redeems all from death through the resurrection. It also provides relief from the effects of individual sin."
+    "text": "Elder Talmage taught that the Atonement redeems all from death through the resurrection. It also provides relief from the effects of individual sin."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Jesus Christ overcomes both deaths. Resurrection is His gift to everyone. Living again in God’s presence is for all who come to Him in faith and repent."
    }
   ],
   "chips": [
@@ -26,8 +30,17 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "The twofold effect of the Atonement (pp. 23–26)"
+   },
+   {
+    "label": "Death, Physical",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Death, Spiritual",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Deux morts, un seul Rédempteur",
@@ -44,7 +57,11 @@
    },
    {
     "label": "LE REMÈDE",
-    "text": "Talmage a enseigné que l’expiation rachète tous les hommes de la mort par la résurrection. Elle offre aussi un soulagement des effets du péché individuel."
+    "text": "James E. Talmage a enseigné que l’expiation rachète tous les hommes de la mort par la résurrection. Elle offre aussi un soulagement des effets du péché individuel."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Jésus-Christ triomphe des deux morts. La résurrection est son don à tous. Vivre de nouveau en présence de Dieu est pour tous ceux qui viennent à lui avec foi et se repentent."
    }
   ],
   "chips": [
@@ -55,7 +72,16 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 3",
     "note": "Le double effet de l’expiation (p. 23–26)"
+   },
+   {
+    "label": "Mort physique",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Mort spirituelle",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

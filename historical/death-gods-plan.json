@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Why death is part of God’s plan",
   "intro": "Death came through the Fall, and the Atonement of Jesus Christ answers it. Scripture shows that mortality, with death, gives blessings that Eden could not.",
@@ -16,6 +16,10 @@
    {
     "label": "DEATH AND BIRTH",
     "text": "Joseph Fielding Smith taught that death is as important as birth. Few would choose to live forever in a world of pain and decay. The Lord promised that those who die in Him are blessed."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Death hurts, but it does not win. It is the door back to God, and Jesus Christ has opened it for every one of us."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 7",
     "note": "Death as important as birth"
+   },
+   {
+    "label": "Death, Physical",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Plan of Salvation",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Pourquoi la mort fait partie du plan de Dieu",
@@ -44,7 +57,7 @@
   "points": [
    {
     "label": "LES BÉNÉDICTIONS DE LA VIE MORTELLE",
-    "text": "Léhi a enseigné qu’Adam et Ève n’auraient pas eu d’enfants s’ils n’étaient pas tombés. « Les hommes existent pour avoir de la joie. »"
+    "text": "Léhi a enseigné qu’Adam et Ève n’auraient pas eu d’enfants s’ils n’étaient pas tombés. « les hommes sont pour avoir la joie. »"
    },
    {
     "label": "UN REMÈDE PRÉPARÉ",
@@ -53,6 +66,10 @@
    {
     "label": "LA MORT ET LA NAISSANCE",
     "text": "Joseph Fielding Smith a enseigné que la mort est aussi importante que la naissance. Peu choisiraient de vivre éternellement dans un monde de douleur et de déclin. Le Seigneur a promis que ceux qui meurent en lui sont bénis."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La mort fait mal, mais elle ne gagne pas. C’est la porte qui ramène à Dieu, et Jésus-Christ l’a ouverte pour chacun de nous."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 7",
     "note": "La mort aussi importante que la naissance"
+   },
+   {
+    "label": "Mort physique",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Plan du salut",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

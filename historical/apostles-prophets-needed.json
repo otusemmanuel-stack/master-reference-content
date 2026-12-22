@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Why apostles and prophets are still needed",
   "intro": "Apostles and prophets were given to the Church for a purpose. Scripture says how long that purpose lasts.",
@@ -16,6 +16,10 @@
    {
     "label": "THE RESTORATION",
     "text": "Apostleship and the priesthood were brought again from heaven in the last days."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "We have not all come to a unity of the faith. The need is still here, so God has called apostles and prophets again as special witnesses of Jesus Christ."
    }
   ],
   "chips": [
@@ -30,8 +34,13 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "The sequel of the apostasy (paragraphs 32–33)"
+   },
+   {
+    "label": "Apostle",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Pourquoi il faut encore des apôtres et des prophètes",
@@ -49,6 +58,10 @@
    {
     "label": "LE RÉTABLISSEMENT",
     "text": "L’apostolat et la prêtrise ont été rapportés du ciel dans les derniers jours."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Nous ne sommes pas encore tous parvenus à l’unité de la foi. Le besoin existe toujours, et Dieu a donc appelé de nouveau des apôtres et des prophètes, témoins spéciaux de Jésus-Christ."
    }
   ],
   "chips": [
@@ -63,7 +76,12 @@
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
     "note": "La suite de l’apostasie (paragraphes 32–33)"
+   },
+   {
+    "label": "Apôtre",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

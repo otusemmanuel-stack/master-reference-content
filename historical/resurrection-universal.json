@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "A physical resurrection for all",
   "intro": "The risen Jesus Christ showed that resurrection is real and physical. Scripture also teaches that it comes to everyone.",
@@ -16,6 +16,10 @@
    {
     "label": "WHY IT IS FAIR",
     "text": "Joseph Fielding Smith taught that no one chose death, so no one is held responsible for it. Justice requires that all be redeemed from it."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Everyone who has lived will live again in a body that cannot die. Jesus Christ gives this gift to the good and to the bad alike."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 14",
     "note": "The universal nature of the resurrection"
+   },
+   {
+    "label": "Resurrection",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Une résurrection physique pour tous",
@@ -48,7 +57,7 @@
   "points": [
    {
     "label": "UN CORPS DE CHAIR ET D’OS",
-    "text": "Jésus-Christ a dit à ses disciples : « Touchez-moi et voyez : un esprit n’a ni chair ni os, comme vous voyez que j’en ai. » Puis il a mangé devant eux."
+    "text": "Jésus-Christ a dit à ses disciples : « touchez-moi et voyez : un esprit n’a ni chair ni os, comme vous voyez que j’ai. » Puis il a mangé devant eux."
    },
    {
     "label": "POUR CHACUN",
@@ -57,6 +66,10 @@
    {
     "label": "POURQUOI C’EST JUSTE",
     "text": "Joseph Fielding Smith a enseigné que personne n’a choisi la mort, donc personne n’en est tenu responsable. La justice exige que tous en soient rachetés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Tous ceux qui ont vécu vivront de nouveau dans un corps qui ne peut pas mourir. Jésus-Christ fait ce don aux bons comme aux méchants."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 14",
     "note": "Le caractère universel de la résurrection"
+   },
+   {
+    "label": "Résurrection",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

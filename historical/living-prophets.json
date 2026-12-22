@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Prophets and apostles today",
   "intro": "Scripture shows that God has always led His people through prophets. Apostles and prophets were given to the Church for as long as it needs them.",
@@ -16,6 +16,10 @@
    {
     "label": "ONE VOICE FOR THE CHURCH",
     "text": "Joseph Fielding Smith taught that one man at a time holds the keys and the right to receive revelation for the Church, the President. The Lord said that His servants’ voice is the same as His own."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Scripture and living prophets do not compete. The same God speaks through both, and both lead us to Jesus Christ."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 16",
     "note": "The President: sole source of revelation for the Church"
+   },
+   {
+    "label": "Prophets",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Prophètes et apôtres aujourd’hui",
@@ -57,6 +66,10 @@
    {
     "label": "UNE SEULE VOIX POUR L’ÉGLISE",
     "text": "Joseph Fielding Smith a enseigné qu’un seul homme à la fois détient les clés et le droit de recevoir la révélation pour l’Église : le président. Le Seigneur a dit que la voix de ses serviteurs est la même que la sienne."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les Écritures et les prophètes vivants ne se font pas concurrence. Le même Dieu parle par les deux, et les deux nous conduisent à Jésus-Christ."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 16",
     "note": "Le président : seule source de révélation pour l’Église"
+   },
+   {
+    "label": "Prophètes",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

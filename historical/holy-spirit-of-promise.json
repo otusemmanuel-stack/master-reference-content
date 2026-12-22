@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Holy Spirit of Promise and the everlasting covenant",
   "intro": "Every ordinance carries a promise from God. The Holy Spirit confirms it when it is received and kept in faithfulness.",
@@ -16,6 +16,10 @@
    {
     "label": "THE EVERLASTING COVENANT",
     "text": "The Lord called baptism a new and everlasting covenant, even that which was from the beginning. Joseph Fielding Smith taught that it is the sum of all gospel covenants and obligations."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "An ordinance is the beginning, not the end. When we keep the covenant, the Holy Ghost confirms it, and God’s promise is sure."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "Everlasting covenants"
+   },
+   {
+    "label": "Everlasting Covenant",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Covenant",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le Saint-Esprit de promesse et l’alliance éternelle",
@@ -57,6 +70,10 @@
    {
     "label": "L’ALLIANCE ÉTERNELLE",
     "text": "Le Seigneur a appelé le baptême une alliance nouvelle et éternelle, celle qui existait dès le commencement. Joseph Fielding Smith a enseigné qu’elle est l’ensemble de toutes les alliances et obligations de l’Évangile."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Une ordonnance est le commencement, et non la fin. Quand nous respectons l’alliance, le Saint-Esprit la confirme, et la promesse de Dieu est certaine."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 10",
     "note": "Les alliances éternelles"
+   },
+   {
+    "label": "Alliance éternelle",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Alliance",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

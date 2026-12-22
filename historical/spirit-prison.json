@@ -1,13 +1,13 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Paradise and the spirit prison",
-  "intro": "Between His death and Resurrection, Jesus Christ went to the spirit world. Talmage describes two conditions there, paradise and prison.",
+  "intro": "Between His death and Resurrection, Jesus Christ went to the spirit world. Elder Talmage describes two conditions there, paradise and prison.",
   "pointsLabel": "KEY POINTS",
   "points": [
    {
     "label": "PARADISE",
-    "text": "Jesus Christ told the repentant thief, “To day shalt thou be with me in paradise.” Talmage taught that paradise is where the righteous rest between death and resurrection."
+    "text": "Jesus Christ told the repentant thief, “To day shalt thou be with me in paradise.” Elder Talmage taught that paradise is where the righteous rest between death and resurrection."
    },
    {
     "label": "PRISON",
@@ -16,6 +16,10 @@
    {
     "label": "THE GOSPEL PREACHED",
     "text": "Peter said the gospel was preached to the dead, that they might live according to God in the spirit."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Spirit prison is a real condition in the spirit world, but it is not a place without hope. Jesus Christ opened the way for the gospel to be taught there."
    }
   ],
   "chips": [
@@ -38,17 +42,22 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 36",
     "note": "The Savior in the realm of disembodied spirits (pp. 670–675)"
+   },
+   {
+    "label": "Spirit World",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le paradis et la prison des esprits",
-  "intro": "Entre sa mort et sa résurrection, Jésus-Christ est allé dans le monde des esprits. Talmage décrit deux conditions qui s’y trouvent, le paradis et la prison.",
+  "intro": "Entre sa mort et sa résurrection, Jésus-Christ est allé dans le monde des esprits. James E. Talmage décrit deux conditions qui s’y trouvent, le paradis et la prison.",
   "pointsLabel": "POINTS CLÉS",
   "points": [
    {
     "label": "LE PARADIS",
-    "text": "Jésus-Christ a dit au malfaiteur repentant : « Aujourd’hui tu seras avec moi dans le paradis. » Talmage a enseigné que le paradis est le lieu où les justes se reposent entre la mort et la résurrection."
+    "text": "Jésus-Christ a dit au malfaiteur repentant : « Aujourd’hui tu seras avec moi dans le paradis. » James E. Talmage a enseigné que le paradis est le lieu où les justes se reposent entre la mort et la résurrection."
    },
    {
     "label": "LA PRISON",
@@ -57,6 +66,10 @@
    {
     "label": "L’ÉVANGILE PRÊCHÉ",
     "text": "Pierre a dit que l’Évangile a été prêché aux morts afin qu’ils vivent selon Dieu quant à l’esprit."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La prison des esprits est un état réel dans le monde des esprits, mais ce n’est pas un lieu sans espoir. Jésus-Christ a ouvert la voie pour que l’Évangile y soit enseigné."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 36",
     "note": "Le Sauveur dans le monde des esprits (p. 670–675)"
+   },
+   {
+    "label": "Monde des esprits",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

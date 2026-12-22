@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Three persons, one purpose",
   "intro": "Scripture shows the Father, the Son and the Holy Ghost as three distinct persons. They are one in purpose, not one person.",
@@ -16,6 +16,10 @@
    {
     "label": "ONE IN PURPOSE",
     "text": "Jesus Christ prayed that His disciples may be one, as He and the Father are one. Joseph Fielding Smith taught that the three are the governing council, united in perfect harmony."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God is not a mystery without form. He is our Father, we are made in His image, and Jesus Christ is His Son. They are two persons, perfectly one in love and purpose."
    }
   ],
   "chips": [
@@ -32,6 +36,10 @@
     "note": "New Testament"
    },
    {
+    "label": "John 14:28",
+    "note": "New Testament"
+   },
+   {
     "label": "John 17:20–23",
     "note": "New Testament"
    },
@@ -42,8 +50,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "The Godhead"
+   },
+   {
+    "label": "Godhead",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Trois personnes, un seul but",
@@ -56,11 +69,15 @@
    },
    {
     "label": "DES PERSONNES DISTINCTES",
-    "text": "Au baptême de Jésus-Christ, le Fils était dans l’eau, le Père parlait depuis le ciel et le Saint-Esprit est descendu. Jésus-Christ a dit : « Mon Père est plus grand que moi », et il a prié le Père."
+    "text": "Au baptême de Jésus-Christ, le Fils était dans l’eau, le Père parlait depuis le ciel et le Saint-Esprit est descendu. Jésus-Christ a dit : « le Père est plus grand que moi », et il a prié le Père."
    },
    {
     "label": "UN DANS LE BUT",
     "text": "Jésus-Christ a prié pour que ses disciples soient un, comme lui et le Père sont un. Joseph Fielding Smith a enseigné que les trois forment le conseil dirigeant, unis dans une parfaite harmonie."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu n’est pas un mystère sans forme. Il est notre Père, nous sommes faits à son image, et Jésus-Christ est son Fils. Ce sont deux personnes, parfaitement unies par l’amour et le dessein."
    }
   ],
   "chips": [
@@ -77,6 +94,10 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "Jean 14:28",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "Jean 17:20–23",
     "note": "Nouveau Testament"
    },
@@ -87,7 +108,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 1",
     "note": "La Divinité"
+   },
+   {
+    "label": "Divinité",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

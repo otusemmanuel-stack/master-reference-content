@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Little children and the age of accountability",
   "intro": "Little children are redeemed through the Atonement of Jesus Christ. They are not under condemnation, and baptism begins when they become accountable.",
@@ -16,6 +16,10 @@
    {
     "label": "EIGHT YEARS OLD",
     "text": "The Lord said that children shall be baptized for the remission of their sins when eight years old. Joseph Fielding Smith taught that God appointed this age."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "A little child who dies is safe in the arms of the Savior. No parent needs to fear for that child, because the Atonement of Jesus Christ has already covered him."
    }
   ],
   "chips": [
@@ -38,8 +42,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 3",
     "note": "Children and salvation"
+   },
+   {
+    "label": "Children of God",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Baptism",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Les petits enfants et l’âge de responsabilité",
@@ -57,6 +70,10 @@
    {
     "label": "HUIT ANS",
     "text": "Le Seigneur a dit que les enfants seront baptisés pour la rémission de leurs péchés à l’âge de huit ans. Joseph Fielding Smith a enseigné que Dieu a fixé cet âge."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Un petit enfant qui meurt est en sécurité dans les bras du Sauveur. Aucun parent n’a à craindre pour lui, car l’expiation de Jésus-Christ l’a déjà couvert."
    }
   ],
   "chips": [
@@ -79,7 +96,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 2, ch. 3",
     "note": "Les enfants et le salut"
+   },
+   {
+    "label": "Enfants de Dieu",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Baptême",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

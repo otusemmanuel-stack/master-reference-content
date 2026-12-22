@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "A testimony of your own",
   "intro": "Every person is invited to ask God and receive an answer. Joseph Fielding Smith taught that no one needs to be without it.",
@@ -16,6 +16,10 @@
    {
     "label": "KEPT ALIVE",
     "text": "Joseph Fielding Smith taught that guidance of the Holy Ghost is renewed day after day if the person lives worthy of it. A man may sin, and the Spirit withdraws."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "No one can live forever on another person’s light. Ask God for yourself, do what Jesus Christ teaches, and the answer will come."
    }
   ],
   "chips": [
@@ -38,8 +42,13 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 17",
     "note": "How to gain a testimony"
+   },
+   {
+    "label": "Testimony",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Un témoignage personnel",
@@ -57,6 +66,10 @@
    {
     "label": "ENTRETENU",
     "text": "Joseph Fielding Smith a enseigné que la direction du Saint-Esprit est renouvelée jour après jour si la personne vit de manière à en être digne. Si un homme pèche, l’Esprit se retire."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Personne ne peut vivre toujours de la lumière d’un autre. Demandez vous-même à Dieu, faites ce que Jésus-Christ enseigne, et la réponse viendra."
    }
   ],
   "chips": [
@@ -79,7 +92,12 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 17",
     "note": "Comment acquérir un témoignage"
+   },
+   {
+    "label": "Témoignage",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }

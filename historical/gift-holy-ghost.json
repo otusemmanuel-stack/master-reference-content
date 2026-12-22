@@ -1,5 +1,5 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The gift of the Holy Ghost",
   "intro": "Baptism by water is completed when the gift of the Holy Ghost is conferred by the laying on of hands. The gift is the right to the constant companionship of the Holy Ghost.",
@@ -16,6 +16,10 @@
    {
     "label": "A CONSTANT COMPANION",
     "text": "Joseph Fielding Smith taught that the gift is nothing less than the right to the companionship of the Holy Ghost, if the person remains worthy."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Baptism opens the gate, and the gift of the Holy Ghost guides us along the path. Both are needed, and both are done by priesthood authority."
    }
   ],
   "chips": [
@@ -34,8 +38,17 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "The gift of the Holy Ghost defined"
+   },
+   {
+    "label": "Holy Ghost",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
+   },
+   {
+    "label": "Laying On of Hands",
+    "note": "Topics and Questions, The Church of Jesus Christ of Latter-day Saints"
    }
-  ]
+  ],
+  "closing": true
  },
  "fr": {
   "title": "Le don du Saint-Esprit",
@@ -53,6 +66,10 @@
    {
     "label": "UN COMPAGNON CONSTANT",
     "text": "Joseph Fielding Smith a enseigné que le don est le droit à la compagnie du Saint-Esprit, tant que la personne reste digne."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le baptême ouvre la porte, et le don du Saint-Esprit nous guide sur le chemin. Les deux sont nécessaires, et les deux se font par l’autorité de la prêtrise."
    }
   ],
   "chips": [
@@ -71,7 +88,16 @@
    {
     "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 3",
     "note": "Le don du Saint-Esprit défini"
+   },
+   {
+    "label": "Saint-Esprit",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
+   },
+   {
+    "label": "Imposition des mains",
+    "note": "Sujets et questions, l’Église de Jésus-Christ des Saints des Derniers Jours"
    }
-  ]
+  ],
+  "closing": true
  }
 }
