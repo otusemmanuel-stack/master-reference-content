@@ -1,5 +1,5 @@
 {
- "v": 9,
+ "v": 10,
  "en": {
   "title": "Forgiveness for sale",
   "intro": "An indulgence was a pardon granted by the church for the punishment of sin. In time it was sold for money.",
@@ -15,7 +15,7 @@
    },
    {
     "label": "1517",
-    "text": "Martin Luther, a monk and teacher, wrote ninety-five theses against the practice."
+    "text": "On October 31, Martin Luther, a monk and teacher, posted ninety-five theses against the practice."
    },
    {
     "label": "1521",
@@ -44,8 +44,12 @@
     "note": "Book of Mormon"
    },
    {
-    "label": "De Lamar Jensen",
-    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+    "label": "Hans-Wilhelm Kelling",
+    "note": "“Martin Luther: The First Forty Years,” BYU Studies, vol. 23, no. 2."
+   },
+   {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, June 1999."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
@@ -73,7 +77,7 @@
    },
    {
     "label": "1517",
-    "text": "Martin Luther, moine et professeur, a écrit quatre-vingt-quinze thèses contre cette pratique."
+    "text": "Le 31 octobre, Martin Luther, moine et professeur, a affiché quatre-vingt-quinze thèses contre cette pratique."
    },
    {
     "label": "1521",
@@ -102,8 +106,12 @@
     "note": "Livre de Mormon"
    },
    {
-    "label": "De Lamar Jensen",
-    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+    "label": "Hans-Wilhelm Kelling",
+    "note": "“Martin Luther: The First Forty Years,” BYU Studies, vol. 23, n° 2."
+   },
+   {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, juin 1999."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",

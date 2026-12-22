@@ -1,8 +1,8 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Reverence that grew into worship",
-  "intro": "The first Christians honoured those who died for their faith. Over time, that respect grew into something the apostles never taught.",
+  "intro": "The first Christians honoured those who died for their faith. Over time, people began to look to them for help from heaven.",
   "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
@@ -11,15 +11,15 @@
    },
    {
     "label": "AD 64 TO 313",
-    "text": "Many Christians were put to death. Their graves were cared for with respect."
+    "text": "Many Christians were put to death. Their bones were treasured, and their graves became the first Christian shrines."
    },
    {
-    "label": "300s",
-    "text": "People travelled to the tombs of the martyrs. Ashes and dust from them were sold as a cure for sickness."
+    "label": "AFTER THAT",
+    "text": "People took the martyrs as patrons who could speak to God for them, much as a rich Roman spoke for the people under his care."
    },
    {
-    "label": "300s TO 400s",
-    "text": "Images were placed in churches, and people bowed before them."
+    "label": "EARLY MIDDLE AGES",
+    "text": "Remains of the saints were divided and moved. Churches had to be built over them, and people travelled far to be near them."
    },
    {
     "label": "WHAT THIS MEANS",
@@ -36,19 +36,35 @@
     "note": "New Testament"
    },
    {
+    "label": "1 Timothy 2:5",
+    "note": "New Testament"
+   },
+   {
     "label": "Revelation 19:10",
     "note": "New Testament"
    },
    {
+    "label": "Nicholas W. Gentile",
+    "note": "“The Martyrdoms of Ignatius, Polycarp, and Perpetua,” Religious Educator, vol. 24, no. 2, 2023. Brigham Young University."
+   },
+   {
+    "label": "Finding Christ in the Covenant Path",
+    "note": "Chapter “Relics.” Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, February 2005. The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Reverence for martyrs, and images"
+    "note": "Reverence for martyrs"
    }
   ],
   "timeline": true
  },
  "fr": {
   "title": "Un respect devenu culte",
-  "intro": "Les premiers chrétiens honoraient ceux qui mouraient pour leur foi. Avec le temps, ce respect est devenu quelque chose que les apôtres n’ont jamais enseigné.",
+  "intro": "Les premiers chrétiens honoraient ceux qui mouraient pour leur foi. Avec le temps, des gens ont commencé à attendre d’eux une aide du ciel.",
   "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
@@ -57,15 +73,15 @@
    },
    {
     "label": "DE L’AN 64 À 313",
-    "text": "Beaucoup de chrétiens ont été mis à mort. On prenait soin de leurs tombes avec respect."
+    "text": "Beaucoup de chrétiens ont été mis à mort. Leurs ossements étaient précieusement gardés, et leurs tombes sont devenues les premiers sanctuaires chrétiens."
    },
    {
-    "label": "ANNÉES 300",
-    "text": "Des gens se rendaient aux tombes des martyrs. On vendait des cendres et de la poussière comme remède contre la maladie."
+    "label": "ENSUITE",
+    "text": "Des gens ont pris les martyrs pour patrons, capables de parler à Dieu pour eux, un peu comme un riche Romain parlait pour ses protégés."
    },
    {
-    "label": "ANNÉES 300 À 400",
-    "text": "Des images ont été placées dans les églises, et des gens se prosternaient devant elles."
+    "label": "HAUT MOYEN ÂGE",
+    "text": "Les restes des saints ont été partagés et déplacés. Les églises devaient être bâties sur eux, et des gens venaient de loin pour s’en approcher."
    },
    {
     "label": "CE QUE CELA SIGNIFIE",
@@ -82,12 +98,28 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "1 Timothée 2:5",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "Apocalypse 19:10",
     "note": "Nouveau Testament"
    },
    {
+    "label": "Nicholas W. Gentile",
+    "note": "“The Martyrdoms of Ignatius, Polycarp, and Perpetua,” Religious Educator, vol. 24, n° 2, 2023. Université Brigham Young."
+   },
+   {
+    "label": "Finding Christ in the Covenant Path",
+    "note": "Chapter “Relics.” Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, février 2005. L’Église de Jésus-Christ des Saints des Derniers Jours."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Le respect des martyrs, et les images"
+    "note": "Le respect des martyrs"
    }
   ],
   "timeline": true

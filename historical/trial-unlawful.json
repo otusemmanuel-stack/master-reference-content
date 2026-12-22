@@ -1,5 +1,5 @@
 {
- "v": 2,
+ "v": 3,
  "en": {
   "title": "Why the trial of Jesus Christ was unjust",
   "intro": "In one night and one morning, Jesus Christ was questioned, struck and sentenced to die. The Gospels show how unjust it was.",
@@ -27,7 +27,7 @@
    },
    {
     "label": "WHAT THIS MEANS",
-    "text": "Elder Talmage taught that a night trial for a man’s life broke Jewish law. Jesus Christ had done no wrong. He let Himself be judged, because He came to give His life for our sins."
+    "text": "Elder Talmage taught that a night trial for a man’s life broke Jewish law. Little is known today about the exact court rules, but the false witnesses, the blow and Pilate’s own words show the wrong that was done. Jesus Christ let Himself be judged, because He came to give His life for our sins."
    }
   ],
   "chips": [
@@ -46,6 +46,10 @@
    {
     "label": "John 10:17–18",
     "note": "New Testament"
+   },
+   {
+    "label": "John W. Welch",
+    "note": "“The Factor of Fear in the Trial of Jesus,” Jesus Christ: Son of God, Savior. Religious Studies Center, Brigham Young University."
    },
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 34",
@@ -81,7 +85,7 @@
    },
    {
     "label": "CE QUE CELA SIGNIFIE",
-    "text": "James E. Talmage a enseigné qu’un procès de nuit, quand la vie d’un homme était en jeu, violait la loi juive. Jésus-Christ n’avait rien fait de mal. Il s’est laissé juger, car il est venu donner sa vie pour nos péchés."
+    "text": "James E. Talmage a enseigné qu’un procès de nuit, quand la vie d’un homme était en jeu, violait la loi juive. On connaît mal aujourd’hui les règles exactes de ce tribunal, mais les faux témoins, le coup et les paroles mêmes de Pilate montrent l’injustice commise. Jésus-Christ s’est laissé juger, car il est venu donner sa vie pour nos péchés."
    }
   ],
   "chips": [
@@ -100,6 +104,10 @@
    {
     "label": "Jean 10:17–18",
     "note": "Nouveau Testament"
+   },
+   {
+    "label": "John W. Welch",
+    "note": "“The Factor of Fear in the Trial of Jesus,” Jesus Christ: Son of God, Savior. Centre d’études religieuses, université Brigham Young."
    },
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 34",

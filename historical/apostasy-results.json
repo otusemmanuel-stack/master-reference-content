@@ -1,5 +1,5 @@
 {
- "v": 9,
+ "v": 10,
  "en": {
   "title": "What followed the apostasy",
   "intro": "When the apostles were gone, the Church lost its keys and much of its truth. The effects lasted for centuries.",
@@ -14,12 +14,16 @@
     "text": "Constantine made Christian worship lawful. The state now had a hand in the affairs of the church."
    },
    {
-    "label": "FROM THE 900s",
-    "text": "Learning fell away in much of Europe. Most people could not read, and few could study scripture."
+    "label": "1378 TO 1417",
+    "text": "Rival popes ruled at the same time, and each condemned the other."
    },
    {
     "label": "LATE 1300s",
     "text": "John Wycliffe spoke against corruption and began the first English translation of the Bible."
+   },
+   {
+    "label": "ABOUT 1450",
+    "text": "Gutenberg’s printing press began to put the Bible within reach of ordinary people."
    },
    {
     "label": "1517",
@@ -42,6 +46,18 @@
    {
     "label": "Doctrine and Covenants 1:15–17",
     "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
+    "label": "A. Burt Horsley",
+    "note": "Peter and the Popes. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Prelude to the Restoration",
+    "note": "Latter-day Saint History: 1815–1846 Teacher Material, lesson 1."
    },
    {
     "label": "Preparing for the Restoration",
@@ -76,12 +92,16 @@
     "text": "Constantin a rendu le culte chrétien légal. L’État avait désormais la main dans les affaires de l’église."
    },
    {
-    "label": "À PARTIR DES ANNÉES 900",
-    "text": "L’instruction a reculé dans une grande partie de l’Europe. La plupart des gens ne savaient pas lire, et peu pouvaient étudier les Écritures."
+    "label": "1378 À 1417",
+    "text": "Des papes rivaux ont régné en même temps, et chacun condamnait l’autre."
    },
    {
     "label": "FIN DES ANNÉES 1300",
     "text": "John Wycliffe s’est élevé contre la corruption et a commencé la première traduction de la Bible en anglais."
+   },
+   {
+    "label": "VERS 1450",
+    "text": "La presse de Gutenberg a commencé à mettre la Bible à la portée des gens ordinaires."
    },
    {
     "label": "1517",
@@ -104,6 +124,18 @@
    {
     "label": "Doctrine et Alliances 1:15–17",
     "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
+    "label": "A. Burt Horsley",
+    "note": "Peter and the Popes. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Prelude to the Restoration",
+    "note": "Latter-day Saint History: 1815–1846 Teacher Material, leçon 1."
    },
    {
     "label": "Preparing for the Restoration",

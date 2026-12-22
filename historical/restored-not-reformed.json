@@ -1,5 +1,5 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Restored, not reformed",
   "intro": "Reformers tried to correct the church they knew. They could not give back an authority that was no longer on the earth.",
@@ -10,8 +10,8 @@
     "text": "John Wycliffe spoke out against corruption and was condemned for it."
    },
    {
-    "label": "EARLY 1400s",
-    "text": "John Huss of Bohemia called for change and was put to death."
+    "label": "1415",
+    "text": "John Huss of Bohemia called for change and was burned at the stake."
    },
    {
     "label": "1517",
@@ -56,8 +56,12 @@
     "note": "“Preparing for the Restoration,” Ensign, June 1999."
    },
    {
-    "label": "President M. Russell Ballard",
-    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, January 2020."
+    "label": "A. Burt Horsley",
+    "note": "Peter and the Popes. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
    },
    {
     "label": "Church History Chronology",
@@ -80,8 +84,8 @@
     "text": "John Wycliffe a dénoncé la corruption et a été condamné pour cela."
    },
    {
-    "label": "DÉBUT DES ANNÉES 1400",
-    "text": "Jean Hus, en Bohême, a demandé des changements et a été mis à mort."
+    "label": "1415",
+    "text": "Jean Hus, en Bohême, a demandé des changements et a été brûlé sur le bûcher."
    },
    {
     "label": "1517",
@@ -126,8 +130,12 @@
     "note": "“Preparing for the Restoration,” Ensign, juin 1999."
    },
    {
-    "label": "M. Russell Ballard",
-    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, janvier 2020."
+    "label": "A. Burt Horsley",
+    "note": "Peter and the Popes. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
    },
    {
     "label": "Church History Chronology",

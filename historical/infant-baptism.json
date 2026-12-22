@@ -1,5 +1,5 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "When baptism moved to infants",
   "intro": "The first Saints were baptized after they believed and repented. Baptizing infants came later, and it was disputed.",
@@ -10,12 +10,20 @@
     "text": "Peter told those who believed to repent and be baptized."
    },
    {
-    "label": "200s",
-    "text": "Infant baptism came to be accepted as right. Leaders debated whether to wait even eight days after birth."
+    "label": "ABOUT AD 200",
+    "text": "The first clear record of baptizing very young children comes from Tertullian of Carthage, who spoke against it."
+   },
+   {
+    "label": "BY AD 250",
+    "text": "The practice had become common."
    },
    {
     "label": "ABOUT AD 400–421",
     "text": "In the Americas, Mormon wrote to his son Moroni that it is solemn mockery before God to baptize little children."
+   },
+   {
+    "label": "500s",
+    "text": "Emperor Justinian made infant baptism compulsory."
    },
    {
     "label": "1500s",
@@ -48,6 +56,10 @@
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, no. 2."
+   },
+   {
     "label": "Noel B. Reynolds",
     "note": "Review of Baptism in the Early Church, BYU Studies, vol. 51, no. 1."
    },
@@ -72,12 +84,20 @@
     "text": "Pierre a dit à ceux qui croyaient de se repentir et d’être baptisés."
    },
    {
-    "label": "ANNÉES 200",
-    "text": "Le baptême des nourrissons a fini par être accepté. Des dirigeants débattaient même s’il fallait attendre huit jours après la naissance."
+    "label": "VERS L’AN 200",
+    "text": "La première mention claire du baptême de très jeunes enfants vient de Tertullien de Carthage, qui s’y opposait."
+   },
+   {
+    "label": "VERS L’AN 250",
+    "text": "La pratique était devenue courante."
    },
    {
     "label": "VERS 400–421",
     "text": "Aux Amériques, Mormon a écrit à son fils Moroni que c’est une moquerie solennelle devant Dieu que de baptiser les petits enfants."
+   },
+   {
+    "label": "ANNÉES 500",
+    "text": "L’empereur Justinien a rendu le baptême des nourrissons obligatoire."
    },
    {
     "label": "ANNÉES 1500",
@@ -108,6 +128,10 @@
    {
     "label": "Doctrine et Alliances 68:25–27",
     "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, n° 2."
    },
    {
     "label": "Noel B. Reynolds",

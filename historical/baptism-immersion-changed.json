@@ -1,5 +1,5 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Baptism by immersion, then and since",
   "intro": "Baptism began as immersion, right after a person believed and repented. The change to sprinkling came later.",
@@ -11,7 +11,7 @@
    },
    {
     "label": "100s",
-    "text": "Baptism was held back for set feasts, and a long time of training was required first."
+    "text": "A time of training came to be required before a person could be baptized."
    },
    {
     "label": "200s",
@@ -19,7 +19,7 @@
    },
    {
     "label": "LATER",
-    "text": "Immersion stayed the usual way for several centuries, but in time sprinkling became common."
+    "text": "Immersion stayed the usual way for several centuries. The change to pouring and sprinkling was slow, but it won in the West."
    },
    {
     "label": "MAY 15, 1829",
@@ -52,8 +52,16 @@
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Religious Studies Center, Brigham Young University."
+   },
+   {
     "label": "Noel B. Reynolds",
     "note": "Review of Baptism in the Early Church, BYU Studies, vol. 51, no. 1."
+   },
+   {
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, no. 2."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
@@ -73,7 +81,7 @@
    },
    {
     "label": "ANNÉES 100",
-    "text": "Le baptême a été réservé à certaines fêtes, et une longue préparation était exigée d’abord."
+    "text": "Une période de préparation a fini par être exigée avant le baptême."
    },
    {
     "label": "ANNÉES 200",
@@ -81,7 +89,7 @@
    },
    {
     "label": "PLUS TARD",
-    "text": "L’immersion est restée la manière habituelle pendant plusieurs siècles, mais avec le temps l’aspersion s’est répandue."
+    "text": "L’immersion est restée la manière habituelle pendant plusieurs siècles. Le passage à l’eau versée et à l’aspersion a été lent, mais il l’a emporté en Occident."
    },
    {
     "label": "15 MAI 1829",
@@ -114,8 +122,16 @@
     "note": "Doctrine et Alliances"
    },
    {
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Centre d’études religieuses, université Brigham Young."
+   },
+   {
     "label": "Noel B. Reynolds",
     "note": "Compte rendu de Baptism in the Early Church, BYU Studies, vol. 51, n° 1."
+   },
+   {
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, n° 2."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",

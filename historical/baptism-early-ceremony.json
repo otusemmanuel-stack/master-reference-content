@@ -1,8 +1,8 @@
 {
- "v": 3,
+ "v": 5,
  "en": {
   "title": "From a simple act to a long ceremony",
-  "intro": "The earliest Christian writings show baptism as a simple act of faith. Over the next centuries, fasting, vigils, exorcism, anointing and white garments were added, and the ordinance became a long ceremony.",
+  "intro": "In the New Testament, baptism is a simple act of faith. Over the next centuries, training, exorcism, oil and white clothing were added, and it became a long ceremony.",
   "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
@@ -10,16 +10,24 @@
     "text": "A person believed, repented, went down into the water and came up."
    },
    {
-    "label": "AROUND AD 100–200",
-    "text": "Fasting before baptism, and only the baptized shared the Eucharist. Anointing and the laying on of hands followed the water."
+    "label": "100s",
+    "text": "A time of teaching came first. In some places the person put on a white robe after baptism, was anointed with oil, or was given milk and honey."
    },
    {
-    "label": "AROUND AD 350–390",
-    "text": "Renouncing Satan, exorcised oil, a stripped candidate, Easter Eve baptisms and a white garment became part of the rite."
+    "label": "300s TO 500s",
+    "text": "Baptism moved indoors to large pools, most often at Easter. Prayers to drive out evil spirits came before it."
+   },
+   {
+    "label": "600s TO 800s",
+    "text": "The pools were used mostly for infants."
+   },
+   {
+    "label": "MAY 15, 1829",
+    "text": "John the Baptist restored the authority to baptize. Joseph Smith and Oliver Cowdery went and were baptized."
    },
    {
     "label": "WHAT THIS MEANS",
-    "text": "Scripture presents baptism as a covenant made in the name of Jesus Christ, complete as the Lord gave it."
+    "text": "Baptism is a covenant made in the name of Jesus Christ. The Lord gave it in a simple form, by immersion and with authority, and nothing needs to be added to it."
    }
   ],
   "chips": [
@@ -36,35 +44,35 @@
     "note": "Book of Mormon"
    },
    {
-    "label": "Didache 7:4; 9:5",
-    "note": "Early Christian manual, 1st–2nd century"
+    "label": "Joseph Smith—History 1:68–72",
+    "note": "Pearl of Great Price"
    },
    {
-    "label": "Tertullian, On Baptism 7, 8, 20",
-    "note": "c. AD 200"
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Religious Studies Center, Brigham Young University."
    },
    {
-    "label": "Cyril of Jerusalem, Mystagogical Catechesis 1",
-    "note": "c. AD 350"
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, no. 2."
    },
    {
-    "label": "Ignatius, Letter to the Ephesians 18:2",
-    "note": "Early 2nd century"
+    "label": "Noel B. Reynolds",
+    "note": "Review of Baptism in the Early Church, BYU Studies, vol. 51, no. 1."
    },
    {
-    "label": "John Chrysostom, Instructions to Catechumens 2",
-    "note": "c. AD 388"
+    "label": "Tertullian, On Baptism",
+    "note": "About AD 200"
    },
    {
-    "label": "Ambrose of Milan, On the Mysteries",
-    "note": "c. AD 390"
+    "label": "Cyril of Jerusalem, Lectures to new members",
+    "note": "About AD 350"
    }
   ],
   "timeline": true
  },
  "fr": {
   "title": "D’un acte simple à une longue cérémonie",
-  "intro": "Les plus anciens écrits chrétiens montrent le baptême comme un simple acte de foi. Au fil des siècles, le jeûne, les veillées, l’exorcisme, l’onction et les vêtements blancs ont été ajoutés, et l’ordonnance est devenue une longue cérémonie.",
+  "intro": "Dans le Nouveau Testament, le baptême est un simple acte de foi. Au cours des siècles suivants, la préparation, l’exorcisme, l’huile et les vêtements blancs ont été ajoutés, et il est devenu une longue cérémonie.",
   "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
@@ -72,16 +80,24 @@
     "text": "Une personne croyait, se repentait, descendait dans l’eau et en ressortait."
    },
    {
-    "label": "VERS 100–200 APR. J.-C.",
-    "text": "Jeûne avant le baptême, et seuls les baptisés partageaient l’eucharistie. L’onction et l’imposition des mains suivaient l’eau."
+    "label": "ANNÉES 100",
+    "text": "Un temps d’enseignement venait d’abord. À certains endroits, la personne mettait une robe blanche après le baptême, recevait une onction d’huile, ou bien du lait et du miel."
    },
    {
-    "label": "VERS 350–390 APR. J.-C.",
-    "text": "Renoncement à Satan, huile exorcisée, candidat dévêtu, baptêmes la veille de Pâques et vêtement blanc ont fait partie du rite."
+    "label": "ANNÉES 300 À 500",
+    "text": "Le baptême se faisait désormais à l’intérieur, dans de grands bassins, le plus souvent à Pâques. Des prières pour chasser les mauvais esprits le précédaient."
+   },
+   {
+    "label": "ANNÉES 600 À 800",
+    "text": "Les bassins servaient surtout aux nourrissons."
+   },
+   {
+    "label": "15 MAI 1829",
+    "text": "Jean-Baptiste a rétabli l’autorité de baptiser. Joseph Smith et Oliver Cowdery sont allés se faire baptiser."
    },
    {
     "label": "CE QUE CELA SIGNIFIE",
-    "text": "Les Écritures présentent le baptême comme une alliance conclue au nom de Jésus-Christ, complète telle que le Seigneur l’a donnée."
+    "text": "Le baptême est une alliance conclue au nom de Jésus-Christ. Le Seigneur l’a donné sous une forme simple, par immersion et avec autorité, et il n’y a rien à y ajouter."
    }
   ],
   "chips": [
@@ -98,28 +114,28 @@
     "note": "Livre de Mormon"
    },
    {
-    "label": "Didachè 7:4 ; 9:5",
-    "note": "Manuel chrétien ancien, 1er–2e siècle"
+    "label": "Joseph Smith, Histoire 1:68–72",
+    "note": "Perle de Grand Prix"
    },
    {
-    "label": "Tertullien, Du baptême 7, 8, 20",
-    "note": "vers 200 apr. J.-C."
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Centre d’études religieuses, université Brigham Young."
    },
    {
-    "label": "Cyrille de Jérusalem, Catéchèse mystagogique 1",
-    "note": "vers 350 apr. J.-C."
+    "label": "M. Catherine Thomas",
+    "note": "“Re-examining Baptismal Fonts,” BYU Studies, vol. 35, n° 2."
    },
    {
-    "label": "Ignace, Lettre aux Éphésiens 18:2",
-    "note": "Début du 2e siècle"
+    "label": "Noel B. Reynolds",
+    "note": "Compte rendu de Baptism in the Early Church, BYU Studies, vol. 51, n° 1."
    },
    {
-    "label": "Jean Chrysostome, Instructions aux catéchumènes 2",
-    "note": "vers 388 apr. J.-C."
+    "label": "Tertullien, Du baptême",
+    "note": "Vers l’an 200"
    },
    {
-    "label": "Ambroise de Milan, Sur les mystères",
-    "note": "vers 390 apr. J.-C."
+    "label": "Cyrille de Jérusalem, Catéchèses",
+    "note": "Vers l’an 350"
    }
   ],
   "timeline": true

@@ -1,5 +1,5 @@
 {
- "v": 2,
+ "v": 3,
  "en": {
   "title": "What the record says about the apostles’ deaths",
   "intro": "Scripture records only a few of these deaths. For the others there is only later tradition.",
@@ -19,7 +19,7 @@
    },
    {
     "label": "PAUL",
-    "text": "From prison Paul wrote that he was ready to be offered, and that the time of his departure was at hand."
+    "text": "From prison Paul wrote that he was ready to be offered. He died in Rome about AD 65."
    },
    {
     "label": "ABOUT AD 96",
@@ -60,6 +60,10 @@
     "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
    },
    {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, February 2005. The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
     "label": "James E. Talmage, Jesus the Christ, ch. 38",
     "note": "The close of the apostolic ministry"
    }
@@ -85,7 +89,7 @@
    },
    {
     "label": "PAUL",
-    "text": "De sa prison, Paul a écrit qu’il servait déjà de libation et que le moment de son départ approchait."
+    "text": "De sa prison, Paul a écrit qu’il servait déjà de libation. Il est mort à Rome vers l’an 65."
    },
    {
     "label": "VERS L’AN 96",
@@ -124,6 +128,10 @@
    {
     "label": "W. Jeffrey Marsh",
     "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, février 2005. L’Église de Jésus-Christ des Saints des Derniers Jours."
    },
    {
     "label": "James E. Talmage, Jesus the Christ, ch. 38",

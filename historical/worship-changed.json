@@ -1,8 +1,8 @@
 {
- "v": 9,
+ "v": 10,
  "en": {
   "title": "How worship changed",
-  "intro": "The first Saints met simply, to pray, to teach and to take the sacrament. New forms were added little by little.",
+  "intro": "The first Saints met simply, to pray, to teach and to take the sacrament. Over time their meetings grew into grand ceremonies.",
   "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
@@ -10,24 +10,24 @@
     "text": "They continued in the apostles’ doctrine, in fellowship, in breaking bread and in prayers."
    },
    {
-    "label": "100s",
-    "text": "New rites were added to please people used to the ceremonies of the temples around them."
-   },
-   {
-    "label": "200s",
-    "text": "Polished speeches took the place of testimony, and crowds applauded the speaker. Incense became common."
+    "label": "ABOUT AD 155",
+    "text": "Christians still met in homes on Sunday. They read scripture, heard a sermon, prayed and shared bread and wine mixed with water."
    },
    {
     "label": "300s",
-    "text": "Images and pictures were given a place in worship."
+    "text": "Rome made Christianity its official religion. Large buildings were raised, and the services became longer and more elaborate."
    },
    {
-    "label": "700s",
-    "text": "Efforts to stop the worship of images led to civil war."
+    "label": "ALONG THE WAY",
+    "text": "Customs from the world around them, such as burning incense, came into worship."
+   },
+   {
+    "label": "700s AND 800s",
+    "text": "Leaders fought over the use of images in worship. In 843 the East gave images its final approval."
    },
    {
     "label": "1830",
-    "text": "The Lord directed that the restored Church meet often to take the sacrament, and that the Holy Ghost guide its meetings."
+    "text": "The Lord directed the restored Church to meet together often to take the sacrament, led by the Holy Ghost."
    },
    {
     "label": "WHAT THIS MEANS",
@@ -48,6 +48,18 @@
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "J. B. Haws",
+    "note": "“Defenders of the Doctrine of Deification,” Prelude to the Restoration. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, February 2005. The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
     "note": "Changes in the form of worship"
    }
@@ -56,7 +68,7 @@
  },
  "fr": {
   "title": "Comment le culte a changé",
-  "intro": "Les premiers saints se réunissaient simplement pour prier, enseigner et prendre la Sainte-Cène. De nouvelles formes se sont ajoutées peu à peu.",
+  "intro": "Les premiers saints se réunissaient simplement pour prier, enseigner et prendre la Sainte-Cène. Avec le temps, leurs réunions sont devenues de grandes cérémonies.",
   "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
@@ -64,24 +76,24 @@
     "text": "Ils persévéraient dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain et dans les prières."
    },
    {
-    "label": "ANNÉES 100",
-    "text": "De nouveaux rites ont été ajoutés pour plaire à des gens habitués aux cérémonies des temples voisins."
-   },
-   {
-    "label": "ANNÉES 200",
-    "text": "Des discours recherchés ont remplacé le témoignage, et la foule applaudissait l’orateur. L’encens est devenu courant."
+    "label": "VERS L’AN 155",
+    "text": "Les chrétiens se réunissaient encore dans des maisons le dimanche. Ils lisaient les Écritures, écoutaient un sermon, priaient et partageaient le pain et du vin mêlé d’eau."
    },
    {
     "label": "ANNÉES 300",
-    "text": "Des images et des tableaux ont reçu une place dans le culte."
+    "text": "Rome a fait du christianisme sa religion officielle. De grands édifices ont été construits, et les services sont devenus plus longs et plus élaborés."
    },
    {
-    "label": "ANNÉES 700",
-    "text": "Les efforts pour arrêter le culte des images ont mené à une guerre civile."
+    "label": "EN CHEMIN",
+    "text": "Des coutumes du monde environnant, comme brûler de l’encens, sont entrées dans le culte."
+   },
+   {
+    "label": "ANNÉES 700 ET 800",
+    "text": "Des dirigeants se sont affrontés sur l’usage des images dans le culte. En 843, l’Orient les a définitivement approuvées."
    },
    {
     "label": "1830",
-    "text": "Le Seigneur a demandé que l’Église rétablie se réunisse souvent pour prendre la Sainte-Cène et que le Saint-Esprit guide ses réunions."
+    "text": "Le Seigneur a demandé à l’Église rétablie de se réunir souvent pour prendre la Sainte-Cène, sous la direction du Saint-Esprit."
    },
    {
     "label": "CE QUE CELA SIGNIFIE",
@@ -100,6 +112,18 @@
    {
     "label": "Doctrine et Alliances 20:45, 75",
     "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "J. B. Haws",
+    "note": "“Defenders of the Doctrine of Deification,” Prelude to the Restoration. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "What Happened to Christ’s Church?",
+    "note": "New Era, février 2005. L’Église de Jésus-Christ des Saints des Derniers Jours."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",

@@ -1,8 +1,8 @@
 {
- "v": 9,
+ "v": 10,
  "en": {
   "title": "How the sacrament changed",
-  "intro": "Jesus Christ gave the sacrament as a simple ordinance. Over the centuries it became something else.",
+  "intro": "Jesus Christ gave the sacrament as a simple ordinance. Over the centuries its meaning was changed.",
   "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
@@ -10,20 +10,24 @@
     "text": "He gave His disciples bread and the cup, and asked them to do this in remembrance of Him."
    },
    {
-    "label": "200s",
-    "text": "Long prayers, pomp and vessels of gold and silver were added. Some people were shut out."
+    "label": "ABOUT AD 155",
+    "text": "Christians still shared it simply, in homes, at their Sunday meeting."
    },
    {
-    "label": "800s",
-    "text": "It was openly taught that the bread and wine turn into real flesh and blood."
+    "label": "ABOUT AD 350",
+    "text": "Cyril, bishop of Jerusalem, taught that prayer changed the bread and wine into the body and blood of Christ."
    },
    {
     "label": "1215",
-    "text": "Pope Innocent III made that belief binding on the whole church. Later, the people were given only the bread."
+    "text": "A council in Rome made that kind of belief binding. It is called transubstantiation."
+   },
+   {
+    "label": "BY THE 1500s",
+    "text": "The people were given only the bread. The priest drank the wine for them."
    },
    {
     "label": "1830",
-    "text": "The Lord gave the restored Church the exact prayers for the bread and the cup."
+    "text": "The Lord gave the restored Church the prayers for the bread and the cup."
    },
    {
     "label": "WHAT THIS MEANS",
@@ -44,15 +48,31 @@
     "note": "Book of Mormon"
    },
    {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Justin R. Bray",
+    "note": "“The Lord’s Supper in Early Mormonism,” You Shall Have My Word. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "James E. Faulconer",
+    "note": "“Scripture as Incarnation,” Historicity and the Latter-day Saint Scriptures. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Hans-Wilhelm Kelling",
+    "note": "“Martin Luther: The First Forty Years,” BYU Studies, vol. 23, no. 2."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "The sacrament perverted"
+    "note": "Changes in the sacrament"
    }
   ],
   "timeline": true
  },
  "fr": {
   "title": "Comment la Sainte-Cène a changé",
-  "intro": "Jésus-Christ a donné la Sainte-Cène comme une ordonnance simple. Au fil des siècles, elle est devenue autre chose.",
+  "intro": "Jésus-Christ a donné la Sainte-Cène comme une ordonnance simple. Au fil des siècles, son sens a été changé.",
   "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
@@ -60,20 +80,24 @@
     "text": "Il a donné à ses disciples le pain et la coupe, et leur a demandé de faire cela en mémoire de lui."
    },
    {
-    "label": "ANNÉES 200",
-    "text": "De longues prières, du faste et des vases d’or et d’argent ont été ajoutés. Certaines personnes étaient exclues."
+    "label": "VERS L’AN 155",
+    "text": "Les chrétiens la partageaient encore simplement, dans des maisons, à leur réunion du dimanche."
    },
    {
-    "label": "ANNÉES 800",
-    "text": "On enseignait ouvertement que le pain et le vin deviennent réellement de la chair et du sang."
+    "label": "VERS L’AN 350",
+    "text": "Cyrille, évêque de Jérusalem, enseignait que la prière changeait le pain et le vin en corps et en sang du Christ."
    },
    {
     "label": "1215",
-    "text": "Le pape Innocent III a rendu cette croyance obligatoire pour toute l’église. Plus tard, on n’a donné au peuple que le pain."
+    "text": "Un concile à Rome a rendu obligatoire une croyance de ce genre. On l’appelle la transsubstantiation."
+   },
+   {
+    "label": "AVANT LES ANNÉES 1500",
+    "text": "Le peuple ne recevait que le pain. Le prêtre buvait le vin à sa place."
    },
    {
     "label": "1830",
-    "text": "Le Seigneur a donné à l’Église rétablie les prières exactes pour le pain et la coupe."
+    "text": "Le Seigneur a donné à l’Église rétablie les prières pour le pain et la coupe."
    },
    {
     "label": "CE QUE CELA SIGNIFIE",
@@ -94,8 +118,24 @@
     "note": "Livre de Mormon"
    },
    {
+    "label": "Jason R. Combs",
+    "note": "“Sabbath and Sunday in Ancient Christianity,” Sacred Time. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Justin R. Bray",
+    "note": "“The Lord’s Supper in Early Mormonism,” You Shall Have My Word. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "James E. Faulconer",
+    "note": "“Scripture as Incarnation,” Historicity and the Latter-day Saint Scriptures. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Hans-Wilhelm Kelling",
+    "note": "“Martin Luther: The First Forty Years,” BYU Studies, vol. 23, n° 2."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "La Sainte-Cène pervertie"
+    "note": "Changements dans la Sainte-Cène"
    }
   ],
   "timeline": true
