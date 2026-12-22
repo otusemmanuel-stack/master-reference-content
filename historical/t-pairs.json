@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They go in pairs so that one can watch the other.",
+    "truth": "A companion is there to lift, not to spy.",
+    "ref": "Doctrine and Covenants 108:7",
+    "verse": "“strengthen your brethren in all your conversation”"
+   },
+   {
+    "say": "One is the leader, and the other has nothing to offer.",
+    "truth": "The Lord put strong and less experienced servants side by side so that both would grow.",
+    "ref": "Doctrine and Covenants 84:106",
+    "verse": "“if any man among you be strong in the Spirit, let him take with him him that is weak, that he may be edified in all meekness, that he may become strong also”"
+   },
+   {
+    "say": "Two young people in a strange place are on their own.",
+    "truth": "They are never only two.",
+    "ref": "Matthew 18:20",
+    "verse": "“where two or three are gathered together in my name, there am I in the midst of them.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No one is asked to do the Lord’s work alone. A companion is a gift, and Jesus Christ promises to be there too."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils vont par deux pour que l’un surveille l’autre.",
+    "truth": "Un compagnon est là pour soutenir, et non pour espionner.",
+    "ref": "Doctrine et Alliances 108:7",
+    "verse": "« Fortifie donc tes frères dans toutes tes conversations »"
+   },
+   {
+    "say": "L’un dirige, et l’autre n’a rien à offrir.",
+    "truth": "Le Seigneur a mis côte à côte des serviteurs forts et d’autres moins expérimentés pour que tous grandissent.",
+    "ref": "Doctrine et Alliances 84:106",
+    "verse": "« si quelqu’un d’entre vous est fort dans l’Esprit, qu’il emmène celui qui est faible, afin qu’il soit édifié en toute humilité, afin qu’il devienne fort aussi »"
+   },
+   {
+    "say": "Deux jeunes dans un lieu inconnu sont livrés à eux-mêmes.",
+    "truth": "Ils ne sont jamais seulement deux.",
+    "ref": "Matthieu 18:20",
+    "verse": "« là où deux ou trois sont assemblés en mon nom, je suis au milieu d’eux. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Personne n’a à faire seul l’œuvre du Seigneur. Un compagnon est un don, et Jésus-Christ promet d’être là aussi."
+  }
+ }
+}

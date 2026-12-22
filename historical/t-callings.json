@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A more visible calling means a better person.",
+    "truth": "Paul compared the Church to a body, where every part is needed.",
+    "ref": "1 Corinthians 12:21",
+    "verse": "“the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you.”"
+   },
+   {
+    "say": "I am not able, so I should say no.",
+    "truth": "Moses said he could not speak well. God answered him.",
+    "ref": "Exodus 4:12",
+    "verse": "“go, and I will be with thy mouth, and teach thee what thou shalt say.”"
+   },
+   {
+    "say": "Being released means I failed.",
+    "truth": "A release is a time for thanks. In His parable, the Savior told how a faithful servant is received.",
+    "ref": "Matthew 25:21",
+    "verse": "“Well done, thou good and faithful servant”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God does not rank His servants. He looks at how we serve, helps us when we feel weak, and is pleased when we have done our part."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un appel plus visible veut dire une meilleure personne.",
+    "truth": "Paul a comparé l’Église à un corps, où chaque partie est nécessaire.",
+    "ref": "1 Corinthiens 12:21",
+    "verse": "« L’œil ne peut pas dire à la main : Je n’ai pas besoin de toi ; ni la tête dire aux pieds : Je n’ai pas besoin de vous. »"
+   },
+   {
+    "say": "Je n’en suis pas capable, donc je dois refuser.",
+    "truth": "Moïse a dit qu’il parlait mal. Dieu lui a répondu.",
+    "ref": "Exode 4:12",
+    "verse": "« Va donc, je serai avec ta bouche, et je t’enseignerai ce que tu auras à dire. »"
+   },
+   {
+    "say": "Être relevé veut dire que j’ai échoué.",
+    "truth": "Une relève est un moment de remerciement. Dans sa parabole, le Sauveur a dit comment un serviteur fidèle est accueilli.",
+    "ref": "Matthieu 25:21",
+    "verse": "« C’est bien, bon et fidèle serviteur »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne classe pas ses serviteurs. Il regarde comment nous servons, nous aide quand nous nous sentons faibles, et se réjouit quand nous avons fait notre part."
+  }
+ }
+}

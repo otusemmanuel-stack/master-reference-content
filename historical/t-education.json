@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Only religious study matters to God.",
+    "truth": "Before God called him, Moses had learned what Egypt had to teach.",
+    "ref": "Acts 7:22",
+    "verse": "“Moses was learned in all the wisdom of the Egyptians, and was mighty in words and in deeds”"
+   },
+   {
+    "say": "I am too old to learn.",
+    "truth": "Even the wise have more to learn.",
+    "ref": "Proverbs 1:5",
+    "verse": "“A wise man will hear, and will increase learning”"
+   },
+   {
+    "say": "Learning is only for those who can pay for school.",
+    "truth": "Joseph Smith had very little schooling. The Lord told him to learn from good books.",
+    "ref": "Doctrine and Covenants 90:15",
+    "verse": "“study and learn, and become acquainted with all good books, and with languages, tongues, and people”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "All truth comes from God. Whatever our age or means, we can keep learning and use what we learn to bless others, as Jesus Christ did."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Seule l’étude religieuse compte pour Dieu.",
+    "truth": "Avant que Dieu ne l’appelle, Moïse avait appris ce que l’Égypte pouvait enseigner.",
+    "ref": "Actes 7:22",
+    "verse": "« Moïse fut instruit dans toute la sagesse des Égyptiens, et il était puissant en paroles et en œuvres »"
+   },
+   {
+    "say": "Je suis trop âgé pour apprendre.",
+    "truth": "Même les sages ont encore à apprendre.",
+    "ref": "Proverbes 1:5",
+    "verse": "« Que le sage écoute, et il augmentera son savoir »"
+   },
+   {
+    "say": "Apprendre est réservé à ceux qui peuvent payer l’école.",
+    "truth": "Joseph Smith avait été très peu à l’école. Le Seigneur lui a dit d’apprendre dans les bons livres.",
+    "ref": "Doctrine et Alliances 90:15",
+    "verse": "« étudier, apprendre et te familiariser avec tous les bons livres, et avec les langues, les langages et les peuples »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Toute vérité vient de Dieu. Quels que soient notre âge et nos moyens, nous pouvons continuer d’apprendre et nous en servir pour bénir les autres, comme Jésus-Christ."
+  }
+ }
+}

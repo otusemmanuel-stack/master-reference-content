@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The Bible speaks of casting lots, so gambling is fine.",
+    "truth": "People cast lots to ask for God’s decision. They were not trying to win money.",
+    "ref": "Proverbs 16:33",
+    "verse": "“The lot is cast into the lap; but the whole disposing thereof is of the LORD.”"
+   },
+   {
+    "say": "It hurts no one.",
+    "truth": "Whatever one person wins, others have lost.",
+    "ref": "Philippians 2:4",
+    "verse": "“Look not every man on his own things, but every man also on the things of others.”"
+   },
+   {
+    "say": "I am in too deep to stop.",
+    "truth": "Paul promised that there is always a way out.",
+    "ref": "1 Corinthians 10:13",
+    "verse": "“God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A game of chance promises much and takes more. God offers something certain: honest work, His help, and a way out through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La Bible parle de tirer au sort, donc les jeux d’argent sont permis.",
+    "truth": "On tirait au sort pour demander la décision de Dieu. On ne cherchait pas à gagner de l’argent.",
+    "ref": "Proverbes 16:33",
+    "verse": "« On jette le sort dans le pan de la robe, Mais toute décision vient de l’Éternel. »"
+   },
+   {
+    "say": "Cela ne fait de mal à personne.",
+    "truth": "Ce qu’une personne gagne, d’autres l’ont perdu.",
+    "ref": "Philippiens 2:4",
+    "verse": "« Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. »"
+   },
+   {
+    "say": "Je suis allé trop loin pour arrêter.",
+    "truth": "Paul a promis qu’il y a toujours une issue.",
+    "ref": "1 Corinthiens 10:13",
+    "verse": "« Dieu, qui est fidèle, ne permettra pas que vous soyez tentés au delà de vos forces ; mais avec la tentation il préparera aussi le moyen d’en sortir, afin que vous puissiez la supporter »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un jeu de hasard promet beaucoup et prend davantage. Dieu offre quelque chose de sûr : le travail honnête, son aide, et une issue grâce à Jésus-Christ."
+  }
+ }
+}

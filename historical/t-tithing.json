@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God needs my money.",
+    "truth": "Everything is His already.",
+    "ref": "Psalm 24:1",
+    "verse": "“The earth is the LORD’s, and the fulness thereof; the world, and they that dwell therein.”"
+   },
+   {
+    "say": "I am too poor for my offering to count.",
+    "truth": "Jesus Christ watched a poor widow give two small coins. He said she gave more than all the rich.",
+    "ref": "Mark 12:44",
+    "verse": "“they did cast in of their abundance; but she of her want did cast in all that she had”"
+   },
+   {
+    "say": "One leader spends it as he likes.",
+    "truth": "The Lord gave that decision to a council, led by His voice.",
+    "ref": "Doctrine and Covenants 120:1",
+    "verse": "“it shall be disposed of by a council, composed of the First Presidency of my Church, and of the bishop and his council”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Tithing is not about money. It is about trust. God already owns everything, and He gives us the chance to put Him first."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu a besoin de mon argent.",
+    "truth": "Tout est déjà à lui.",
+    "ref": "Psaumes 24:1",
+    "verse": "« A l’Éternel la terre et ce qu’elle renferme, Le monde et ceux qui l’habitent ! »"
+   },
+   {
+    "say": "Je suis trop pauvre pour que mon offrande compte.",
+    "truth": "Jésus-Christ a vu une pauvre veuve donner deux petites pièces. Il a dit qu’elle avait donné plus que tous les riches.",
+    "ref": "Marc 12:44",
+    "verse": "« tous ont mis de leur superflu, mais elle a mis de son nécessaire, tout ce qu’elle possédait »"
+   },
+   {
+    "say": "Un seul dirigeant le dépense comme il veut.",
+    "truth": "Le Seigneur a confié cette décision à un conseil, guidé par sa voix.",
+    "ref": "Doctrine et Alliances 120:1",
+    "verse": "« leur affectation sera décidée par un conseil composé de la Première Présidence de mon Église, de l’évêque et de son conseil »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La dîme n’est pas une question d’argent. C’est une question de confiance. Tout appartient déjà à Dieu, et il nous donne l’occasion de le mettre en premier."
+  }
+ }
+}

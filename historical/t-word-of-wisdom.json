@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God does not care what we eat and drink.",
+    "truth": "Daniel, as a young captive in Babylon, refused the king’s food and wine to stay true to God.",
+    "ref": "Daniel 1:8",
+    "verse": "“Daniel purposed in his heart that he would not defile himself with the portion of the king’s meat, nor with the wine which he drank”"
+   },
+   {
+    "say": "It is only a health rule.",
+    "truth": "The Lord said that every law He gives is about the spirit too.",
+    "ref": "Doctrine and Covenants 29:34",
+    "verse": "“all things unto me are spiritual, and not at any time have I given unto you a law which was temporal”"
+   },
+   {
+    "say": "I have done this for years. I can never stop.",
+    "truth": "Paul knew where his strength came from.",
+    "ref": "Philippians 4:13",
+    "verse": "“I can do all things through Christ which strengtheneth me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God cares about our bodies and our spirits together. When we keep this counsel, we show that we trust Him, and Jesus Christ gives us strength to do it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu ne se soucie pas de ce que nous mangeons et buvons.",
+    "truth": "Daniel, jeune captif à Babylone, a refusé la nourriture et le vin du roi pour rester fidèle à Dieu.",
+    "ref": "Daniel 1:8",
+    "verse": "« Daniel résolut de ne pas se souiller par les mets du roi et par le vin dont le roi buvait »"
+   },
+   {
+    "say": "Ce n’est qu’une règle de santé.",
+    "truth": "Le Seigneur a dit que chaque loi qu’il donne concerne aussi l’esprit.",
+    "ref": "Doctrine et Alliances 29:34",
+    "verse": "« pour moi toutes les choses sont spirituelles, et je ne vous ai jamais donné, en aucun temps, de loi qui fût temporelle »"
+   },
+   {
+    "say": "Je fais cela depuis des années. Je ne pourrai jamais arrêter.",
+    "truth": "Paul savait d’où venait sa force.",
+    "ref": "Philippiens 4:13",
+    "verse": "« Je puis tout par celui qui me fortifie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu prend soin de notre corps et de notre esprit ensemble. En suivant ce conseil, nous montrons que nous lui faisons confiance, et Jésus-Christ nous donne la force de le faire."
+  }
+ }
+}

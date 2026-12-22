@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I keep quiet, it will go away with time.",
+    "truth": "King David tried that. It wore him down.",
+    "ref": "Psalm 32:3",
+    "verse": "“When I kept silence, my bones waxed old through my roaring all the day long.”"
+   },
+   {
+    "say": "The bishop will tell other people.",
+    "truth": "A bishop or branch president must keep a confession private. Solomon praised those who can be trusted.",
+    "ref": "Proverbs 11:13",
+    "verse": "“he that is of a faithful spirit concealeth the matter.”"
+   },
+   {
+    "say": "Everyone will look down on me.",
+    "truth": "Heaven does the opposite.",
+    "ref": "Luke 15:7",
+    "verse": "“joy shall be in heaven over one sinner that repenteth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Confession is not a punishment. It is the moment the weight begins to lift, because Jesus Christ has already paid for what we lay down."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si je me tais, cela passera avec le temps.",
+    "truth": "Le roi David a essayé. Cela l’a épuisé.",
+    "ref": "Psaumes 32:3",
+    "verse": "« Tant que je me suis tu, mes os se consumaient, Je gémissais toute la journée »"
+   },
+   {
+    "say": "L’évêque en parlera à d’autres.",
+    "truth": "Un évêque ou un président de branche doit garder une confession secrète. Salomon a loué ceux à qui l’on peut faire confiance.",
+    "ref": "Proverbes 11:13",
+    "verse": "« Celui qui répand la calomnie dévoile les secrets, Mais celui qui a l’esprit fidèle les garde. »"
+   },
+   {
+    "say": "Tout le monde me méprisera.",
+    "truth": "Le ciel fait le contraire.",
+    "ref": "Luc 15:7",
+    "verse": "« il y aura plus de joie dans le ciel pour un seul pécheur qui se repent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La confession n’est pas une punition. C’est le moment où le poids commence à s’alléger, car Jésus-Christ a déjà payé pour ce que nous déposons."
+  }
+ }
+}

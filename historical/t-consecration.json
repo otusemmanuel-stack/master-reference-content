@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is only about money and property.",
+    "truth": "The Lord asks for much more than that.",
+    "ref": "Doctrine and Covenants 4:2",
+    "verse": "“see that ye serve him with all your heart, might, mind and strength”"
+   },
+   {
+    "say": "Some people would work while others do nothing.",
+    "truth": "The Lord spoke against this when He gave the law.",
+    "ref": "Doctrine and Covenants 42:42",
+    "verse": "“Thou shalt not be idle; for he that is idle shall not eat the bread nor wear the garments of the laborer.”"
+   },
+   {
+    "say": "It means that being successful is wrong.",
+    "truth": "Jacob told his people what must come first.",
+    "ref": "Jacob 2:18",
+    "verse": "“before ye seek for riches, seek ye for the kingdom of God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Consecration is not about losing what we have. It is about giving our whole heart to God, as Jesus Christ gave everything for us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il ne s’agit que d’argent et de biens.",
+    "truth": "Le Seigneur demande bien plus que cela.",
+    "ref": "Doctrine et Alliances 4:2",
+    "verse": "« veillez à le servir de tout votre cœur, de tout votre pouvoir, de tout votre esprit et de toutes vos forces »"
+   },
+   {
+    "say": "Certains travailleraient pendant que d’autres ne feraient rien.",
+    "truth": "Le Seigneur s’est prononcé contre cela quand il a donné la loi.",
+    "ref": "Doctrine et Alliances 42:42",
+    "verse": "« Tu ne seras pas paresseux, car le paresseux ne mangera pas le pain et ne portera pas les vêtements du travailleur. »"
+   },
+   {
+    "say": "Cela veut dire que réussir est mal.",
+    "truth": "Jacob a dit à son peuple ce qui doit venir en premier.",
+    "ref": "Jacob 2:18",
+    "verse": "« avant de rechercher la richesse, recherchez le royaume de Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La consécration, ce n’est pas perdre ce que nous avons. C’est donner tout notre cœur à Dieu, comme Jésus-Christ a tout donné pour nous."
+  }
+ }
+}

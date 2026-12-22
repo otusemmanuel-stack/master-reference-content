@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A truly holy person would never eat meat or fish.",
+    "truth": "After He rose from the dead, Jesus Christ ate fish with His disciples.",
+    "ref": "Luke 24:42",
+    "verse": "“they gave him a piece of a broiled fish, and of an honeycomb.”"
+   },
+   {
+    "say": "Since God gave it, I may take as much as I want.",
+    "truth": "The Lord set a limit on how we use what He gives.",
+    "ref": "Doctrine and Covenants 59:20",
+    "verse": "“for unto this end were they made to be used, with judgment, not to excess, neither by extortion.”"
+   },
+   {
+    "say": "Animals do not matter to God.",
+    "truth": "Jesus Christ said that not even a small bird is forgotten.",
+    "ref": "Luke 12:6",
+    "verse": "“Are not five sparrows sold for two farthings, and not one of them is forgotten before God?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God gives us food to enjoy, and He asks us to use it with care. Thankful people do not waste what He has made."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une personne vraiment sainte ne mangerait jamais de viande ni de poisson.",
+    "truth": "Après sa résurrection, Jésus-Christ a mangé du poisson avec ses disciples.",
+    "ref": "Luc 24:42",
+    "verse": "« Ils lui présentèrent du poisson rôti et un rayon de miel. »"
+   },
+   {
+    "say": "Puisque Dieu l’a donné, je peux en prendre autant que je veux.",
+    "truth": "Le Seigneur a fixé une limite à notre façon d’utiliser ce qu’il donne.",
+    "ref": "Doctrine et Alliances 59:20",
+    "verse": "« elles sont faites pour être utilisées dans ce but avec jugement, et pas à l’excès ni par extorsion. »"
+   },
+   {
+    "say": "Les animaux ne comptent pas pour Dieu.",
+    "truth": "Jésus-Christ a dit que même un petit oiseau n’est pas oublié.",
+    "ref": "Luc 12:6",
+    "verse": "« Ne vend-on pas cinq passereaux pour deux sous ? Cependant, aucun d’eux n’est oublié devant Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu nous donne la nourriture pour notre joie, et il nous demande de l’utiliser avec soin. Ceux qui sont reconnaissants ne gaspillent pas ce qu’il a créé."
+  }
+ }
+}

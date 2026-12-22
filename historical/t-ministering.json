@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I have nothing to give.",
+    "truth": "A man who could not walk asked Peter for money. Peter gave him something better.",
+    "ref": "Acts 3:6",
+    "verse": "“Silver and gold have I none; but such as I have give I thee”"
+   },
+   {
+    "say": "Caring for people is the leaders’ job.",
+    "truth": "Jesus Christ said that love is the mark of every disciple.",
+    "ref": "John 13:35",
+    "verse": "“By this shall all men know that ye are my disciples, if ye have love one to another.”"
+   },
+   {
+    "say": "If someone stops coming, we should leave him alone.",
+    "truth": "The Savior told the Nephites not to give up on anyone.",
+    "ref": "3 Nephi 18:32",
+    "verse": "“unto such shall ye continue to minister; for ye know not but what they will return and repent, and come unto me with full purpose of heart, and I shall heal them”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Ministering is love that takes action. A visit, a message or a prayer can be the way Jesus Christ reaches someone today."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je n’ai rien à donner.",
+    "truth": "Un homme qui ne pouvait pas marcher a demandé de l’argent à Pierre. Pierre lui a donné quelque chose de meilleur.",
+    "ref": "Actes 3:6",
+    "verse": "« Je n’ai ni argent, ni or ; mais ce que j’ai, je te le donne »"
+   },
+   {
+    "say": "Prendre soin des gens est le travail des dirigeants.",
+    "truth": "Jésus-Christ a dit que l’amour est la marque de chaque disciple.",
+    "ref": "Jean 13:35",
+    "verse": "« A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l’amour les uns pour les autres. »"
+   },
+   {
+    "say": "Si quelqu’un ne vient plus, il faut le laisser.",
+    "truth": "Le Sauveur a dit aux Néphites de n’abandonner personne.",
+    "ref": "3 Néphi 18:32",
+    "verse": "« vous continuerez à servir de telles personnes ; car vous ne savez pas si elles ne reviendront pas et ne se repentiront pas, et ne viendront pas à moi d’un cœur pleinement résolu, et je les guérirai »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le service pastoral, c’est l’amour qui agit. Une visite, un message ou une prière peut être le moyen par lequel Jésus-Christ touche quelqu’un aujourd’hui."
+  }
+ }
+}

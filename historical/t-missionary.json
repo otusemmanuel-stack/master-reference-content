@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Missionaries think that no one else has any truth.",
+    "truth": "Alma taught that God gives light to every people.",
+    "ref": "Alma 29:8",
+    "verse": "“the Lord doth grant unto all nations, of their own nation and tongue, to teach his word, yea, in wisdom, all that he seeth fit that they should have”"
+   },
+   {
+    "say": "A good example is enough. Words are not needed.",
+    "truth": "Example opens the door. Paul asked how people could believe without being told.",
+    "ref": "Romans 10:14",
+    "verse": "“how shall they believe in him of whom they have not heard? and how shall they hear without a preacher?”"
+   },
+   {
+    "say": "Missionaries only care about numbers.",
+    "truth": "The Lord counts differently. One person is worth a lifetime of work.",
+    "ref": "Doctrine and Covenants 18:15",
+    "verse": "“if it so be that you should labor all your days in crying repentance unto this people, and bring, save it be one soul unto me, how great shall be your joy with him in the kingdom of my Father”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is already at work in every nation. A missionary shares what he has found in Jesus Christ, and each person is free to choose."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les missionnaires pensent que personne d’autre n’a de vérité.",
+    "truth": "Alma a enseigné que Dieu donne de la lumière à chaque peuple.",
+    "ref": "Alma 29:8",
+    "verse": "« le Seigneur accorde à toutes les nations des gens de leur propre nation et de leur propre langue, pour enseigner sa parole, oui, avec sa sagesse, tout ce qu’il juge bon qu’elles aient »"
+   },
+   {
+    "say": "Un bon exemple suffit. Les mots ne sont pas nécessaires.",
+    "truth": "L’exemple ouvre la porte. Paul a demandé comment les gens pourraient croire sans qu’on leur parle.",
+    "ref": "Romains 10:14",
+    "verse": "« comment croiront-ils en celui dont ils n’ont pas entendu parler ? Et comment en entendront-ils parler, s’il n’y a personne qui prêche ? »"
+   },
+   {
+    "say": "Les missionnaires ne pensent qu’aux chiffres.",
+    "truth": "Le Seigneur compte autrement. Une seule personne vaut le travail de toute une vie.",
+    "ref": "Doctrine et Alliances 18:15",
+    "verse": "« si vous travaillez toute votre vie à appeler ce peuple au repentir et que vous m’amenez ne fût-ce qu’une seule âme, comme votre joie sera grande avec elle dans le royaume de mon Père »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est déjà à l’œuvre dans chaque nation. Un missionnaire partage ce qu’il a trouvé en Jésus-Christ, et chacun est libre de choisir."
+  }
+ }
+}

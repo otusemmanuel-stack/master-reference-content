@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Wealth proves that God is pleased with someone.",
+    "truth": "King Benjamin reminded his people that everything we have comes from God.",
+    "ref": "Mosiah 4:19",
+    "verse": "“are we not all beggars? Do we not all depend upon the same Being, even God, for all the substance which we have”"
+   },
+   {
+    "say": "God cannot use a person with little schooling.",
+    "truth": "The rulers in Jerusalem were amazed at two fishermen.",
+    "ref": "Acts 4:13",
+    "verse": "“when they saw the boldness of Peter and John, and perceived that they were unlearned and ignorant men, they marvelled”"
+   },
+   {
+    "say": "My family background will always keep me low.",
+    "truth": "Paul said who we truly are.",
+    "ref": "Romans 8:17",
+    "verse": "“if children, then heirs; heirs of God, and joint-heirs with Christ”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No title, bank account or certificate makes God love a person more. Each of us is His child, and Jesus Christ died for each of us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La richesse prouve que Dieu est content de quelqu’un.",
+    "truth": "Le roi Benjamin a rappelé à son peuple que tout ce que nous avons vient de Dieu.",
+    "ref": "Mosiah 4:19",
+    "verse": "« ne sommes-nous pas tous mendiants ? Ne dépendons-nous pas tous du même Être, Dieu, pour tous les biens que nous avons »"
+   },
+   {
+    "say": "Dieu ne peut pas se servir d’une personne peu instruite.",
+    "truth": "Les chefs de Jérusalem ont été étonnés par deux pêcheurs.",
+    "ref": "Actes 4:13",
+    "verse": "« Lorsqu’ils virent l’assurance de Pierre et de Jean, ils furent étonnés, sachant que c’étaient des hommes du peuple sans instruction »"
+   },
+   {
+    "say": "Mes origines me garderont toujours en bas.",
+    "truth": "Paul a dit qui nous sommes vraiment.",
+    "ref": "Romains 8:17",
+    "verse": "« si nous sommes enfants, nous sommes aussi héritiers : héritiers de Dieu, et cohéritiers de Christ »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucun titre, aucun compte en banque ni diplôme ne fait que Dieu aime davantage une personne. Chacun de nous est son enfant, et Jésus-Christ est mort pour chacun de nous."
+  }
+ }
+}

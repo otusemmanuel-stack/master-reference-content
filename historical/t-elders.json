@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The title means he is above other people.",
+    "truth": "Jesus Christ showed what any title in His Church is for.",
+    "ref": "Matthew 20:28",
+    "verse": "“the Son of man came not to be ministered unto, but to minister”"
+   },
+   {
+    "say": "He needs years of Bible school before he can teach.",
+    "truth": "Missionaries study every day. The Lord also promised to help them as they speak.",
+    "ref": "Doctrine and Covenants 84:85",
+    "verse": "“treasure up in your minds continually the words of life, and it shall be given you in the very hour”"
+   },
+   {
+    "say": "Only young men can teach the gospel.",
+    "truth": "Young women and older couples serve missions too. In Paul’s day, a husband and wife taught a gifted preacher named Apollos.",
+    "ref": "Acts 18:26",
+    "verse": "“when Aquila and Priscilla had heard, they took him unto them, and expounded unto him the way of God more perfectly”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The title is a reminder to serve. God does not wait for people to be perfect or famous. He calls willing people and teaches them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce titre veut dire qu’il est au-dessus des autres.",
+    "truth": "Jésus-Christ a montré à quoi sert tout titre dans son Église.",
+    "ref": "Matthieu 20:28",
+    "verse": "« le Fils de l’homme est venu, non pour être servi, mais pour servir »"
+   },
+   {
+    "say": "Il lui faut des années d’études bibliques avant de pouvoir enseigner.",
+    "truth": "Les missionnaires étudient chaque jour. Le Seigneur a aussi promis de les aider quand ils parlent.",
+    "ref": "Doctrine et Alliances 84:85",
+    "verse": "« amassez continuellement dans votre esprit les paroles de vie, et la part qui sera attribuée à tout homme vous sera donnée à l’heure même »"
+   },
+   {
+    "say": "Seuls les jeunes hommes peuvent enseigner l’Évangile.",
+    "truth": "Des jeunes femmes et des couples plus âgés font aussi une mission. Au temps de Paul, un mari et sa femme ont instruit un prédicateur doué nommé Apollos.",
+    "ref": "Actes 18:26",
+    "verse": "« Aquilas et Priscille, l’ayant entendu, le prirent avec eux, et lui exposèrent plus exactement la voie de Dieu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce titre rappelle qu’il faut servir. Dieu n’attend pas que les gens soient parfaits ou célèbres. Il appelle des personnes disposées et les instruit."
+  }
+ }
+}

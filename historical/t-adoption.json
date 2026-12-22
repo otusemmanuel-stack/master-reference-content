@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "An adoptive father is not a real father.",
+    "truth": "Joseph raised Jesus Christ. This is how Mary spoke of him.",
+    "ref": "Luke 2:48",
+    "verse": "“thy father and I have sought thee sorrowing.”"
+   },
+   {
+    "say": "A mother who places her child for adoption does not love him.",
+    "truth": "In front of Solomon, the true mother was ready to give up her son so that he would live.",
+    "ref": "1 Kings 3:26",
+    "verse": "“O my lord, give her the living child, and in no wise slay it”"
+   },
+   {
+    "say": "Taking in another person’s child brings no blessing.",
+    "truth": "Jesus Christ took a child in His arms and said this.",
+    "ref": "Mark 9:37",
+    "verse": "“Whosoever shall receive one of such children in my name, receiveth me”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A family is made by love and covenant, not only by birth. God Himself welcomes us into His family through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un père adoptif n’est pas un vrai père.",
+    "truth": "Joseph a élevé Jésus-Christ. Voici comment Marie a parlé de lui.",
+    "ref": "Luc 2:48",
+    "verse": "« ton père et moi, nous te cherchions avec angoisse. »"
+   },
+   {
+    "say": "Une mère qui confie son enfant à l’adoption ne l’aime pas.",
+    "truth": "Devant Salomon, la vraie mère était prête à renoncer à son fils pour qu’il vive.",
+    "ref": "1 Rois 3:26",
+    "verse": "« Ah ! mon seigneur, donnez-lui l’enfant qui vit, et ne le faites point mourir »"
+   },
+   {
+    "say": "Accueillir l’enfant d’un autre n’apporte aucune bénédiction.",
+    "truth": "Jésus-Christ a pris un enfant dans ses bras et a dit ceci.",
+    "ref": "Marc 9:37",
+    "verse": "« Quiconque reçoit en mon nom un de ces petits enfants me reçoit moi-même »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une famille se fait par l’amour et l’alliance, et pas seulement par la naissance. Dieu lui-même nous accueille dans sa famille par Jésus-Christ."
+  }
+ }
+}
