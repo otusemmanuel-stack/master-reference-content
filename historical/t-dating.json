@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Waiting means missing out.",
+    "truth": "A farmer does not pick fruit in the first month.",
+    "ref": "James 5:7",
+    "verse": "“Behold, the husbandman waiteth for the precious fruit of the earth, and hath long patience for it, until he receive the early and latter rain”"
+   },
+   {
+    "say": "Friendship is not enough.",
+    "truth": "A real friend is a great gift.",
+    "ref": "Proverbs 17:17",
+    "verse": "“A friend loveth at all times, and a brother is born for adversity.”"
+   },
+   {
+    "say": "Everyone does it, so it must be fine.",
+    "truth": "Moses taught Israel not to follow a crowd into wrong.",
+    "ref": "Exodus 23:2",
+    "verse": "“Thou shalt not follow a multitude to do evil; neither shalt thou speak in a cause to decline after many to wrest judgment”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Good things grow in their season. Friendship now is a good preparation, and Jesus Christ will be with you in every season."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Attendre, c’est passer à côté de quelque chose.",
+    "truth": "Un cultivateur ne cueille pas le fruit dès le premier mois.",
+    "ref": "Jacques 5:7",
+    "verse": "« Voici, le laboureur attend le précieux fruit de la terre, prenant patience à son égard, jusqu’à ce qu’il ait reçu les pluies de la première et de l’arrière-saison »"
+   },
+   {
+    "say": "L’amitié ne suffit pas.",
+    "truth": "Un vrai ami est un grand cadeau.",
+    "ref": "Proverbes 17:17",
+    "verse": "« L’ami aime en tout temps, Et dans le malheur il se montre un frère. »"
+   },
+   {
+    "say": "Tout le monde le fait, donc c’est bien.",
+    "truth": "Moïse a appris à Israël à ne pas suivre la foule vers le mal.",
+    "ref": "Exode 23:2",
+    "verse": "« Tu ne suivras point la multitude pour faire le mal ; et tu ne déposeras point dans un procès en te mettant du côté du grand nombre, pour violer la justice. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les bonnes choses poussent en leur saison. L’amitié est maintenant une bonne préparation, et Jésus-Christ sera avec vous en toute saison."
+  }
+ }
+}

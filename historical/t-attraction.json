@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God loves me less because of what I feel.",
+    "truth": "Paul was sure that nothing can do that.",
+    "ref": "Romans 8:39",
+    "verse": "“Nor height, nor depth, nor any other creature, shall be able to separate us from the love of God, which is in Christ Jesus our Lord.”"
+   },
+   {
+    "say": "I must carry this alone.",
+    "truth": "We were not made to walk alone.",
+    "ref": "Galatians 6:2",
+    "verse": "“Bear ye one another’s burdens, and so fulfil the law of Christ.”"
+   },
+   {
+    "say": "Someone like me has nothing to give.",
+    "truth": "Peter said that each of us has something others need.",
+    "ref": "1 Peter 4:10",
+    "verse": "“As every man hath received the gift, even so minister the same one to another, as good stewards of the manifold grace of God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are loved, and you are needed. Walk with Jesus Christ, and let others walk with you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu m’aime moins à cause de ce que je ressens.",
+    "truth": "Paul était sûr que rien ne peut faire cela.",
+    "ref": "Romains 8:39",
+    "verse": "« ni la hauteur, ni la profondeur, ni aucune autre créature ne pourra nous séparer de l’amour de Dieu manifesté en Jésus-Christ notre Seigneur. »"
+   },
+   {
+    "say": "Je dois porter cela seul.",
+    "truth": "Nous ne sommes pas faits pour marcher seuls.",
+    "ref": "Galates 6:2",
+    "verse": "« Portez les fardeaux les uns des autres, et vous accomplirez ainsi la loi de Christ. »"
+   },
+   {
+    "say": "Quelqu’un comme moi n’a rien à donner.",
+    "truth": "Pierre a dit que chacun a quelque chose dont les autres ont besoin.",
+    "ref": "1 Pierre 4:10",
+    "verse": "« Comme de bons dispensateurs des diverses grâces de Dieu, que chacun de vous mette au service des autres le don qu’il a reçu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous êtes aimé, et on a besoin de vous. Marchez avec Jésus-Christ, et laissez d’autres marcher avec vous."
+  }
+ }
+}

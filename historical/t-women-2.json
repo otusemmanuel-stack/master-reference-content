@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God speaks only to men.",
+    "truth": "Anna was a prophetess. She knew the baby in the temple and told everyone about Him.",
+    "ref": "Luke 2:38",
+    "verse": "“And she coming in that instant gave thanks likewise unto the Lord, and spake of him to all them that looked for redemption in Jerusalem.”"
+   },
+   {
+    "say": "A woman’s witness counts for less.",
+    "truth": "A whole town listened to the woman at the well.",
+    "ref": "John 4:39",
+    "verse": "“And many of the Samaritans of that city believed on him for the saying of the woman, which testified, He told me all that ever I did.”"
+   },
+   {
+    "say": "Spiritual gifts are not for women.",
+    "truth": "Alma said who receives God’s word.",
+    "ref": "Alma 32:23",
+    "verse": "“he imparteth his word by angels unto men, yea, not only men but women also”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God needs the faith, the voice and the gifts of His daughters. Jesus Christ honoured women, and so must we."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu ne parle qu’aux hommes.",
+    "truth": "Anne était prophétesse. Elle a reconnu l’enfant au temple et a parlé de lui à tous.",
+    "ref": "Luc 2:38",
+    "verse": "« Étant survenue, elle aussi, à cette même heure, elle louait Dieu, et elle parlait de Jésus à tous ceux qui attendaient la délivrance de Jérusalem. »"
+   },
+   {
+    "say": "Le témoignage d’une femme compte moins.",
+    "truth": "Toute une ville a écouté la femme du puits.",
+    "ref": "Jean 4:39",
+    "verse": "« Plusieurs Samaritains de cette ville crurent en Jésus à cause de cette déclaration formelle de la femme : Il m’a dit tout ce que j’ai fait. »"
+   },
+   {
+    "say": "Les dons spirituels ne sont pas pour les femmes.",
+    "truth": "Alma a dit qui reçoit la parole de Dieu.",
+    "ref": "Alma 32:23",
+    "verse": "« il communique sa parole par des anges aux hommes, oui, non seulement aux hommes, mais aussi aux femmes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a besoin de la foi, de la voix et des dons de ses filles. Jésus-Christ honorait les femmes, et nous devons faire de même."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Anger shows that I am strong.",
+    "truth": "Solomon thought that staying calm is wiser.",
+    "ref": "Proverbs 14:29",
+    "verse": "“He that is slow to wrath is of great understanding: but he that is hasty of spirit exalteth folly.”"
+   },
+   {
+    "say": "I was born with this temper, so I cannot help it.",
+    "truth": "Paul told the Saints that it can be put away.",
+    "ref": "Ephesians 4:31",
+    "verse": "“Let all bitterness, and wrath, and anger, and clamour, and evil speaking, be put away from you, with all malice”"
+   },
+   {
+    "say": "My anger only hurts me.",
+    "truth": "A city without walls leaves everyone inside unsafe.",
+    "ref": "Proverbs 25:28",
+    "verse": "“He that hath no rule over his own spirit is like a city that is broken down, and without walls.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You can be strong and gentle at the same time. Jesus Christ was. If someone at home is in danger, get help today."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La colère montre que je suis fort.",
+    "truth": "Salomon pensait que rester calme est plus sage.",
+    "ref": "Proverbes 14:29",
+    "verse": "« Celui qui est lent à la colère a une grande intelligence, Mais celui qui est prompt à s’emporter proclame sa folie. »"
+   },
+   {
+    "say": "Je suis né avec ce caractère, je n’y peux rien.",
+    "truth": "Paul a dit aux saints qu’on peut s’en défaire.",
+    "ref": "Éphésiens 4:31",
+    "verse": "« Que toute amertume, toute animosité, toute colère, toute clameur, toute calomnie, et toute espèce de méchanceté, disparaissent du milieu de vous. »"
+   },
+   {
+    "say": "Ma colère ne fait de mal qu’à moi.",
+    "truth": "Une ville sans murailles met en danger tous ceux qui y vivent.",
+    "ref": "Proverbes 25:28",
+    "verse": "« Comme une ville forcée et sans murailles, Ainsi est l’homme qui n’est pas maître de lui-même. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "On peut être fort et doux à la fois. Jésus-Christ l’était. Si quelqu’un est en danger à la maison, cherchez de l’aide aujourd’hui."
+  }
+ }
+}

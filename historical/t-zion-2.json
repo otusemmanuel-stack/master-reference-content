@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Zion is only a city on a map.",
+    "truth": "The Savior promised to be wherever His people gather.",
+    "ref": "Matthew 18:20",
+    "verse": "“For where two or three are gathered together in my name, there am I in the midst of them.”"
+   },
+   {
+    "say": "God loves one country more than others.",
+    "truth": "David saw every nation coming to Him.",
+    "ref": "Psalm 86:9",
+    "verse": "“All nations whom thou hast made shall come and worship before thee, O Lord; and shall glorify thy name.”"
+   },
+   {
+    "say": "Old Jerusalem no longer matters to God.",
+    "truth": "Zechariah heard His promise about it.",
+    "ref": "Zechariah 8:3",
+    "verse": "“I am returned unto Zion, and will dwell in the midst of Jerusalem: and Jerusalem shall be called a city of truth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Zion begins in the heart and in the home. Jesus Christ is building it wherever His people love one another."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Sion n’est qu’une ville sur une carte.",
+    "truth": "Le Sauveur a promis d’être partout où son peuple se rassemble.",
+    "ref": "Matthieu 18:20",
+    "verse": "« Car là où deux ou trois sont assemblés en mon nom, je suis au milieu d’eux. »"
+   },
+   {
+    "say": "Dieu aime un pays plus que les autres.",
+    "truth": "David a vu toutes les nations venir à lui.",
+    "ref": "Psaumes 86:9",
+    "verse": "« Toutes les nations que tu as faites viendront Se prosterner devant ta face, Seigneur, Et rendre gloire à ton nom. »"
+   },
+   {
+    "say": "L’ancienne Jérusalem ne compte plus pour Dieu.",
+    "truth": "Zacharie a entendu sa promesse à son sujet.",
+    "ref": "Zacharie 8:3",
+    "verse": "« Je retourne à Sion, et je veux habiter au milieu de Jérusalem. Jérusalem sera appelée ville fidèle »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Sion commence dans le cœur et au foyer. Jésus-Christ la bâtit partout où son peuple s’aime."
+  }
+ }
+}

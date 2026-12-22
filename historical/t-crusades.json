@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Christ needs soldiers to defend Him.",
+    "truth": "Zechariah heard how God does His work.",
+    "ref": "Zechariah 4:6",
+    "verse": "“Then he answered and spake unto me, saying, This is the word of the LORD unto Zerubbabel, saying, Not by might, nor by power, but by my spirit, saith the LORD of hosts.”"
+   },
+   {
+    "say": "God is pleased when His enemies are destroyed.",
+    "truth": "Two disciples wanted fire to fall on a village. He told them no.",
+    "ref": "Luke 9:56",
+    "verse": "“For the Son of man is not come to destroy men’s lives, but to save them”"
+   },
+   {
+    "say": "Christians today carry that guilt.",
+    "truth": "Each person answers for his own acts. We learn from the past.",
+    "ref": "Ezekiel 18:20",
+    "verse": "“The soul that sinneth, it shall die. The son shall not bear the iniquity of the father, neither shall the father bear the iniquity of the son: the righteousness of the righteous shall be upon him, and the wickedness of the wicked shall be upon him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No one can bring people to Jesus Christ with a sword. He draws them with love."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le Christ a besoin de soldats pour le défendre.",
+    "truth": "Zacharie a entendu comment Dieu fait son œuvre.",
+    "ref": "Zacharie 4:6",
+    "verse": "« Alors il reprit et me dit : C’est ici la parole que l’Éternel adresse à Zorobabel : Ce n’est ni par la puissance ni par la force, mais c’est par mon esprit, dit l’Éternel des armées. »"
+   },
+   {
+    "say": "Dieu est content quand ses ennemis sont détruits.",
+    "truth": "Deux disciples voulaient que le feu tombe sur un village. Il leur a dit non.",
+    "ref": "Luc 9:56",
+    "verse": "« Car le Fils de l’homme est venu, non pour perdre les âmes des hommes, mais pour les sauver »"
+   },
+   {
+    "say": "Les chrétiens d’aujourd’hui portent cette faute.",
+    "truth": "Chacun répond de ses propres actes. Nous apprenons du passé.",
+    "ref": "Ézéchiel 18:20",
+    "verse": "« L’âme qui pèche, c’est celle qui mourra. Le fils ne portera pas l’iniquité de son père, et le père ne portera pas l’iniquité de son fils. La justice du juste sera sur lui, et la méchanceté du méchant sera sur lui. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Personne ne peut amener les gens à Jésus-Christ par l’épée. Il les attire par l’amour."
+  }
+ }
+}

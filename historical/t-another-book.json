@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Another book makes the Bible less important.",
+    "truth": "Nephi risked his life to keep the scriptures his family had. His people always treasured them.",
+    "ref": "1 Nephi 5:21",
+    "verse": "“And we had obtained the records which the Lord had commanded us, and searched them and found that they were desirable; yea, even of great worth unto us, insomuch that we could preserve the commandments of the Lord unto our children.”"
+   },
+   {
+    "say": "God gave His word to one nation only.",
+    "truth": "Paul told people in Lystra that God never left any nation without a sign of Him.",
+    "ref": "Acts 14:17",
+    "verse": "“Nevertheless he left not himself without witness, in that he did good, and gave us rain from heaven, and fruitful seasons, filling our hearts with food and gladness.”"
+   },
+   {
+    "say": "I need a scholar to tell me if it is true.",
+    "truth": "The Savior gave a test that anyone can try.",
+    "ref": "John 7:17",
+    "verse": "“If any man will do his will, he shall know of the doctrine, whether it be of God, or whether I speak of myself.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every book of scripture has one purpose: to help us know Jesus Christ and come to Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un autre livre rend la Bible moins importante.",
+    "truth": "Néphi a risqué sa vie pour garder les Écritures de sa famille. Son peuple les a toujours chéries.",
+    "ref": "1 Néphi 5:21",
+    "verse": "« Et nous avions obtenu les annales comme le Seigneur nous l’avait commandé et les avions sondées et avions découvert qu’elles étaient désirables, oui, d’une grande valeur pour nous, étant donné que nous pouvions préserver les commandements du Seigneur pour nos enfants. »"
+   },
+   {
+    "say": "Dieu n’a donné sa parole qu’à une seule nation.",
+    "truth": "Paul a dit aux gens de Lystre que Dieu n’a laissé aucune nation sans un signe de lui.",
+    "ref": "Actes 14:17",
+    "verse": "« quoiqu’il n’ait cessé de rendre témoignage de ce qu’il est, en faisant du bien, en vous dispensant du ciel les pluies et les saisons fertiles, en vous donnant la nourriture avec abondance et en remplissant vos cœurs de joie. »"
+   },
+   {
+    "say": "Il me faut un savant pour me dire si c’est vrai.",
+    "truth": "Le Sauveur a donné une épreuve que chacun peut essayer.",
+    "ref": "Jean 7:17",
+    "verse": "« Si quelqu’un veut faire sa volonté, il connaîtra si ma doctrine est de Dieu, ou si je parle de mon chef. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque livre d’Écriture a un seul but : nous aider à connaître Jésus-Christ et à venir à lui."
+  }
+ }
+}

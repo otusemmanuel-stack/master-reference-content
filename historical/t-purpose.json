@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Life is about getting more.",
+    "truth": "A king tried it, and he wrote down how he felt.",
+    "ref": "Ecclesiastes 2:11",
+    "verse": "“Then I looked on all the works that my hands had wrought, and on the labour that I had laboured to do: and, behold, all was vanity and vexation of spirit, and there was no profit under the sun.”"
+   },
+   {
+    "say": "If life is hard, I have failed.",
+    "truth": "Peter compared trials to fire that makes gold pure.",
+    "ref": "1 Peter 1:7",
+    "verse": "“That the trial of your faith, being much more precious than of gold that perisheth, though it be tried with fire, might be found unto praise and honour and glory at the appearing of Jesus Christ”"
+   },
+   {
+    "say": "My life is too small to matter.",
+    "truth": "Esther thought that she could do nothing. Her cousin saw more.",
+    "ref": "Esther 4:14",
+    "verse": "“who knoweth whether thou art come to the kingdom for such a time as this”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are here to grow, to love, and to come home to God through Jesus Christ. That is a plan full of joy."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La vie, c’est avoir toujours plus.",
+    "truth": "Un roi a essayé, et il a écrit ce qu’il a ressenti.",
+    "ref": "Ecclésiaste 2:11",
+    "verse": "« Puis, j’ai considéré tous les ouvrages que mes mains avaient faits, et la peine que j’avais prise à les exécuter ; et voici, tout est vanité et poursuite du vent, et il n’y a aucun avantage à tirer de ce qu’on fait sous le soleil. »"
+   },
+   {
+    "say": "Si la vie est dure, j’ai échoué.",
+    "truth": "Pierre a comparé les épreuves au feu qui purifie l’or.",
+    "ref": "1 Pierre 1:7",
+    "verse": "« afin que l’épreuve de votre foi, plus précieuse que l’or périssable (qui cependant est éprouvé par le feu), ait pour résultat la louange, la gloire et l’honneur, lorsque Jésus-Christ apparaîtra »"
+   },
+   {
+    "say": "Ma vie est trop petite pour compter.",
+    "truth": "Esther pensait ne rien pouvoir faire. Son cousin voyait plus loin.",
+    "ref": "Esther 4:14",
+    "verse": "« qui sait si ce n’est pas pour un temps comme celui-ci que tu es parvenue à la royauté »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous êtes ici pour grandir, aimer et retourner à Dieu par Jésus-Christ. C’est un plan rempli de joie."
+  }
+ }
+}

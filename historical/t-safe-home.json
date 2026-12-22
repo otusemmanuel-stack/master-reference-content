@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Leaving a dangerous home shows a lack of faith.",
+    "truth": "Saul threw a spear at David. David got away, and he was right to do so.",
+    "ref": "1 Samuel 19:10",
+    "verse": "“And Saul sought to smite David even to the wall with the javelin, but he slipped away out of Saul’s presence, and he smote the javelin into the wall: and David fled, and escaped that night.”"
+   },
+   {
+    "say": "A wife must accept it, because the husband leads.",
+    "truth": "Leading never means hurting. Paul told husbands how to treat a wife.",
+    "ref": "Ephesians 5:28",
+    "verse": "“So ought men to love their wives as their own bodies. He that loveth his wife loveth himself.”"
+   },
+   {
+    "say": "It is a family matter, so others should keep quiet.",
+    "truth": "Scripture asks us to speak for those who cannot.",
+    "ref": "Proverbs 31:8",
+    "verse": "“Open thy mouth for the dumb in the cause of all such as are appointed to destruction.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "If you are being hurt, get to safety and tell the police or someone you trust today. Jesus Christ does not ask you to stay in danger."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Quitter un foyer dangereux, c’est manquer de foi.",
+    "truth": "Saül a lancé une lance contre David. David s’est enfui, et il a eu raison.",
+    "ref": "1 Samuel 19:10",
+    "verse": "« et Saül voulut le frapper avec sa lance contre la paroi. Mais David se détourna de lui, et Saül frappa de sa lance la paroi. David prit la fuite et s’échappa pendant la nuit. »"
+   },
+   {
+    "say": "Une femme doit l’accepter, car le mari dirige.",
+    "truth": "Diriger ne veut jamais dire faire du mal. Paul a dit aux maris comment traiter leur femme.",
+    "ref": "Éphésiens 5:28",
+    "verse": "« C’est ainsi que les maris doivent aimer leurs femmes comme leurs propres corps. Celui qui aime sa femme s’aime lui-même. »"
+   },
+   {
+    "say": "C’est une affaire de famille, les autres doivent se taire.",
+    "truth": "Les Écritures nous demandent de parler pour ceux qui ne le peuvent pas.",
+    "ref": "Proverbes 31:8",
+    "verse": "« Ouvre ta bouche pour le muet, Pour la cause de tous les délaissés. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Si l’on vous fait du mal, mettez-vous en sécurité et parlez-en aujourd’hui à la police ou à une personne de confiance. Jésus-Christ ne vous demande pas de rester en danger."
+  }
+ }
+}

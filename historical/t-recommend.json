@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The questions are meant to embarrass me.",
+    "truth": "David asked God to look into his heart, because he wanted to be better.",
+    "ref": "Psalm 139:23",
+    "verse": "“Search me, O God, and know my heart: try me, and know my thoughts”"
+   },
+   {
+    "say": "I can say what they want to hear.",
+    "truth": "The Lord sees the truth, and He loves an honest heart.",
+    "ref": "Proverbs 12:22",
+    "verse": "“Lying lips are abomination to the LORD: but they that deal truly are his delight.”"
+   },
+   {
+    "say": "My old sins will be held against me.",
+    "truth": "Ezekiel wrote what happens when a person repents.",
+    "ref": "Ezekiel 18:22",
+    "verse": "“All his transgressions that he hath committed, they shall not be mentioned unto him: in his righteousness that he hath done he shall live.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The questions are an invitation. Answer honestly, begin where you are, and Jesus Christ will help with the rest."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les questions sont là pour me gêner.",
+    "truth": "David a demandé à Dieu de sonder son cœur, car il voulait devenir meilleur.",
+    "ref": "Psaumes 139:23",
+    "verse": "« Sonde-moi, ô Dieu, et connais mon cœur ! Éprouve-moi, et connais mes pensées ! »"
+   },
+   {
+    "say": "Je peux dire ce qu’ils veulent entendre.",
+    "truth": "Le Seigneur voit la vérité, et il aime un cœur honnête.",
+    "ref": "Proverbes 12:22",
+    "verse": "« Les lèvres fausses sont en horreur à l’Éternel, Mais ceux qui agissent avec vérité lui sont agréables. »"
+   },
+   {
+    "say": "On me reprochera mes anciens péchés.",
+    "truth": "Ézéchiel a écrit ce qui arrive quand une personne se repent.",
+    "ref": "Ézéchiel 18:22",
+    "verse": "« Toutes les transgressions qu’il a commises seront oubliées ; il vivra, à cause de la justice qu’il a pratiquée. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ces questions sont une invitation. Répondez honnêtement, commencez là où vous êtes, et Jésus-Christ vous aidera pour le reste."
+  }
+ }
+}

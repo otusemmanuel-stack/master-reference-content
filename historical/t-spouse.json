@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "There is only one right person, and I may miss her or him.",
+    "truth": "The Lord once told some sisters in Israel that they could choose.",
+    "ref": "Numbers 36:6",
+    "verse": "“Let them marry to whom they think best”"
+   },
+   {
+    "say": "A nice face is enough.",
+    "truth": "Kindness shows. Look at how Rebekah treated a tired stranger and his camels.",
+    "ref": "Genesis 24:19",
+    "verse": "“And when she had done giving him drink, she said, I will draw water for thy camels also, until they have done drinking.”"
+   },
+   {
+    "say": "I should wait for God to tell me, and not think about it.",
+    "truth": "Even when God had guided the whole journey, Rebekah was asked, and she chose.",
+    "ref": "Genesis 24:58",
+    "verse": "“And they called Rebekah, and said unto her, Wilt thou go with this man? And she said, I will go.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God trusts you to think, to pray and to choose. Look for someone who is walking toward Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il n’y a qu’une seule bonne personne, et je risque de la manquer.",
+    "truth": "Le Seigneur a dit un jour à des sœurs en Israël qu’elles pouvaient choisir.",
+    "ref": "Nombres 36:6",
+    "verse": "« elles se marieront à qui elles voudront »"
+   },
+   {
+    "say": "Un beau visage suffit.",
+    "truth": "La bonté se voit. Regardez comment Rebecca a traité un étranger fatigué et ses chameaux.",
+    "ref": "Genèse 24:19",
+    "verse": "« Quand elle eut achevé de lui donner à boire, elle dit : Je puiserai aussi pour tes chameaux, jusqu’à ce qu’ils aient assez bu. »"
+   },
+   {
+    "say": "Je dois attendre que Dieu me le dise, sans réfléchir.",
+    "truth": "Même quand Dieu avait guidé tout le voyage, on a demandé son avis à Rebecca, et elle a choisi.",
+    "ref": "Genèse 24:58",
+    "verse": "« Ils appelèrent donc Rebecca, et lui dirent : Veux-tu aller avec cet homme ? Elle répondit : J’irai. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu vous fait confiance pour réfléchir, prier et choisir. Cherchez quelqu’un qui marche vers Jésus-Christ."
+  }
+ }
+}

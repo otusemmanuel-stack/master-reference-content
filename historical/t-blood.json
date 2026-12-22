@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I must suffer to pay for what I did.",
+    "truth": "Peter said what paid for us.",
+    "ref": "1 Peter 1:19",
+    "verse": "“But with the precious blood of Christ, as of a lamb without blemish and without spot”"
+   },
+   {
+    "say": "God wants me to punish myself.",
+    "truth": "David had done terrible wrong. He learned what God accepts.",
+    "ref": "Psalm 51:17",
+    "verse": "“The sacrifices of God are a broken spirit: a broken and a contrite heart, O God, thou wilt not despise.”"
+   },
+   {
+    "say": "His sacrifice may not be enough for me.",
+    "truth": "It was made once, for all.",
+    "ref": "Hebrews 10:10",
+    "verse": "“By the which will we are sanctified through the offering of the body of Jesus Christ once for all.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The price has been paid in full, once, by Jesus Christ. You do not have to hurt yourself or anyone else. Come to Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je dois souffrir pour payer ce que j’ai fait.",
+    "truth": "Pierre a dit ce qui a payé pour nous.",
+    "ref": "1 Pierre 1:19",
+    "verse": "« mais par le sang précieux de Christ, comme d’un agneau sans défaut et sans tache »"
+   },
+   {
+    "say": "Dieu veut que je me punisse.",
+    "truth": "David avait fait un mal terrible. Il a appris ce que Dieu accepte.",
+    "ref": "Psaumes 51:17",
+    "verse": "« Les sacrifices qui sont agréables à Dieu, c’est un esprit brisé : O Dieu ! tu ne dédaignes pas un cœur brisé et contrit. »"
+   },
+   {
+    "say": "Son sacrifice n’est peut-être pas suffisant pour moi.",
+    "truth": "Il a été fait une fois pour toutes.",
+    "ref": "Hébreux 10:10",
+    "verse": "« C’est en vertu de cette volonté que nous sommes sanctifiés, par l’offrande du corps de Jésus-Christ, une fois pour toutes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le prix a été payé en entier, une fois, par Jésus-Christ. Vous n’avez pas à vous faire du mal, ni à en faire à quelqu’un. Venez à lui."
+  }
+ }
+}

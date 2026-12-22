@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A man may decide to start it again.",
+    "truth": "No one may. The Lord’s law for a husband is plain.",
+    "ref": "Doctrine and Covenants 42:22",
+    "verse": "“Thou shalt love thy wife with all thy heart, and shalt cleave unto her and none else.”"
+   },
+   {
+    "say": "If God ends something, it was a mistake.",
+    "truth": "Daniel praised God for this very power.",
+    "ref": "Daniel 2:21",
+    "verse": "“And he changeth the times and the seasons: he removeth kings, and setteth up kings: he giveth wisdom unto the wise, and knowledge to them that know understanding”"
+   },
+   {
+    "say": "I must understand all of it before I can trust God.",
+    "truth": "Some things from the past are hard. Solomon showed where to stand.",
+    "ref": "Proverbs 3:5",
+    "verse": "“Trust in the LORD with all thine heart; and lean not unto thine own understanding.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God gives the direction for each time. What never changes is the promise to be true, and our trust in Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un homme peut décider de recommencer.",
+    "truth": "Personne ne le peut. La loi du Seigneur pour un mari est claire.",
+    "ref": "Doctrine et Alliances 42:22",
+    "verse": "« Tu aimeras ta femme de tout ton cœur, et tu t’attacheras à elle et à personne d’autre. »"
+   },
+   {
+    "say": "Si Dieu met fin à une chose, c’était une erreur.",
+    "truth": "Daniel a loué Dieu pour ce pouvoir même.",
+    "ref": "Daniel 2:21",
+    "verse": "« C’est lui qui change les temps et les circonstances, qui renverse et qui établit les rois, qui donne la sagesse aux sages et la science à ceux qui ont de l’intelligence. »"
+   },
+   {
+    "say": "Je dois tout comprendre avant de faire confiance à Dieu.",
+    "truth": "Certaines choses du passé sont difficiles. Salomon a montré où se tenir.",
+    "ref": "Proverbes 3:5",
+    "verse": "« Confie-toi en l’Éternel de tout ton cœur, Et ne t’appuie pas sur ta sagesse »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu donne la direction pour chaque époque. Ce qui ne change jamais, c’est la promesse d’être fidèle, et notre confiance en Jésus-Christ."
+  }
+ }
+}

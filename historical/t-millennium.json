@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Everyone will be forced to believe.",
+    "truth": "God invites. He does not force.",
+    "ref": "Revelation 22:17",
+    "verse": "“And the Spirit and the bride say, Come. And let him that heareth say, Come. And let him that is athirst come. And whosoever will, let him take the water of life freely.”"
+   },
+   {
+    "say": "There will be nothing to do.",
+    "truth": "Isaiah saw people building and planting.",
+    "ref": "Isaiah 65:21",
+    "verse": "“And they shall build houses, and inhabit them; and they shall plant vineyards, and eat the fruit of them.”"
+   },
+   {
+    "say": "Life will still be as short as it is now.",
+    "truth": "Isaiah compared our days then to the life of a tree.",
+    "ref": "Isaiah 65:22",
+    "verse": "“for as the days of a tree are the days of my people, and mine elect shall long enjoy the work of their hands”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Peace is coming, because the Prince of Peace is coming. We can begin to live that way now, with Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Tout le monde sera forcé de croire.",
+    "truth": "Dieu invite. Il ne force pas.",
+    "ref": "Apocalypse 22:17",
+    "verse": "« Et l’Esprit et l’épouse disent : Viens. Et que celui qui entend dise : Viens. Et que celui qui a soif vienne ; que celui qui veut, prenne de l’eau de la vie, gratuitement. »"
+   },
+   {
+    "say": "Il n’y aura rien à faire.",
+    "truth": "Ésaïe a vu des gens bâtir et planter.",
+    "ref": "Ésaïe 65:21",
+    "verse": "« Ils bâtiront des maisons et les habiteront ; Ils planteront des vignes et en mangeront le fruit. »"
+   },
+   {
+    "say": "La vie sera toujours aussi courte.",
+    "truth": "Ésaïe a comparé nos jours d’alors à la vie d’un arbre.",
+    "ref": "Ésaïe 65:22",
+    "verse": "« Car les jours de mon peuple seront comme les jours des arbres, Et mes élus jouiront de l’œuvre de leurs mains »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La paix vient, parce que le Prince de la paix vient. Nous pouvons commencer à vivre ainsi dès maintenant, avec Jésus-Christ."
+  }
+ }
+}

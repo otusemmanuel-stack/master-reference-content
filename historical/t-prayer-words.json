@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I do not know how to pray well enough.",
+    "truth": "One man would not even lift up his eyes. God heard his few words.",
+    "ref": "Luke 18:13",
+    "verse": "“And the publican, standing afar off, would not lift up so much as his eyes unto heaven, but smote upon his breast, saying, God be merciful to me a sinner.”"
+   },
+   {
+    "say": "A good prayer must be long.",
+    "truth": "Peter’s prayer on the water had three words.",
+    "ref": "Matthew 14:30",
+    "verse": "“But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.”"
+   },
+   {
+    "say": "God only listens when I kneel in a church.",
+    "truth": "Jonah prayed from the worst place of all.",
+    "ref": "Jonah 2:1",
+    "verse": "“Then Jonah prayed unto the LORD his God out of the fish’s belly”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You do not need perfect words. Talk to your Father honestly, in the name of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je ne sais pas assez bien prier.",
+    "truth": "Un homme n’osait même pas lever les yeux. Dieu a entendu ses quelques mots.",
+    "ref": "Luc 18:13",
+    "verse": "« Le publicain, se tenant à distance, n’osait même pas lever les yeux au ciel ; mais il se frappait la poitrine, en disant : O Dieu, sois apaisé envers moi, qui suis un pécheur. »"
+   },
+   {
+    "say": "Une bonne prière doit être longue.",
+    "truth": "La prière de Pierre sur l’eau n’avait que quelques mots.",
+    "ref": "Matthieu 14:30",
+    "verse": "« Mais, voyant que le vent était fort, il eut peur ; et, comme il commençait à enfoncer, il s’écria : Seigneur, sauve-moi ! »"
+   },
+   {
+    "say": "Dieu n’écoute que lorsque je suis à genoux dans une église.",
+    "truth": "Jonas a prié depuis le pire des endroits.",
+    "ref": "Jonas 2:1",
+    "verse": "« Jonas, dans le ventre du poisson, pria l’Éternel, son Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous n’avez pas besoin de mots parfaits. Parlez à votre Père honnêtement, au nom de Jésus-Christ."
+  }
+ }
+}

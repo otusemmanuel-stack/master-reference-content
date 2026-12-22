@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It matters only one day a year.",
+    "truth": "Peter called it a hope that lives.",
+    "ref": "1 Peter 1:3",
+    "verse": "“Blessed be the God and Father of our Lord Jesus Christ, which according to his abundant mercy hath begotten us again unto a lively hope by the resurrection of Jesus Christ from the dead”"
+   },
+   {
+    "say": "He rose, but that has nothing to do with my grave.",
+    "truth": "Paul tied the two together.",
+    "ref": "2 Corinthians 4:14",
+    "verse": "“Knowing that he which raised up the Lord Jesus shall raise up us also by Jesus, and shall present us with you.”"
+   },
+   {
+    "say": "He may have died again.",
+    "truth": "He told John plainly.",
+    "ref": "Revelation 1:18",
+    "verse": "“I am he that liveth, and was dead; and, behold, I am alive for evermore, Amen; and have the keys of hell and of death.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every Sunday is a small Easter. Because Jesus Christ lives, we will live too."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Cela ne compte qu’un jour par an.",
+    "truth": "Pierre en a parlé comme d’une espérance vivante.",
+    "ref": "1 Pierre 1:3",
+    "verse": "« Béni soit Dieu, le Père de notre Seigneur Jésus-Christ, qui, selon sa grande miséricorde, nous a régénérés, pour une espérance vivante, par la résurrection de Jésus-Christ d’entre les morts »"
+   },
+   {
+    "say": "Il est ressuscité, mais cela n’a rien à voir avec ma tombe.",
+    "truth": "Paul a lié les deux.",
+    "ref": "2 Corinthiens 4:14",
+    "verse": "« sachant que celui qui a ressuscité le Seigneur Jésus nous ressuscitera aussi avec Jésus, et nous fera paraître avec vous en sa présence. »"
+   },
+   {
+    "say": "Il est peut-être mort de nouveau.",
+    "truth": "Il l’a dit clairement à Jean.",
+    "ref": "Apocalypse 1:18",
+    "verse": "« et le vivant. J’étais mort ; et voici, je suis vivant aux siècles des siècles. Je tiens les clefs de la mort et du séjour des morts. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque dimanche est une petite fête de Pâques. Parce que Jésus-Christ vit, nous vivrons aussi."
+  }
+ }
+}

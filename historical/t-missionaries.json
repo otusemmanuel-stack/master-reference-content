@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They only want numbers.",
+    "truth": "One person is enough to make heaven glad.",
+    "ref": "Luke 15:10",
+    "verse": "“Likewise, I say unto you, there is joy in the presence of the angels of God over one sinner that repenteth.”"
+   },
+   {
+    "say": "They are too young to teach me anything.",
+    "truth": "Paul told young Timothy not to worry about that.",
+    "ref": "1 Timothy 4:12",
+    "verse": "“Let no man despise thy youth; but be thou an example of the believers, in word, in conversation, in charity, in spirit, in faith, in purity.”"
+   },
+   {
+    "say": "If I let them in, I must agree with everything.",
+    "truth": "God Himself invites us to talk it over.",
+    "ref": "Isaiah 1:18",
+    "verse": "“Come now, and let us reason together, saith the LORD: though your sins be as scarlet, they shall be as white as snow; though they be red like crimson, they shall be as wool.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Missionaries come as friends with good news. You are free to listen, to ask, and to find Jesus Christ for yourself."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils ne veulent que des chiffres.",
+    "truth": "Une seule personne suffit à réjouir le ciel.",
+    "ref": "Luc 15:10",
+    "verse": "« De même, je vous le dis, il y a de la joie devant les anges de Dieu pour un seul pécheur qui se repent. »"
+   },
+   {
+    "say": "Ils sont trop jeunes pour m’apprendre quelque chose.",
+    "truth": "Paul a dit au jeune Timothée de ne pas s’en inquiéter.",
+    "ref": "1 Timothée 4:12",
+    "verse": "« Que personne ne méprise ta jeunesse ; mais sois un modèle pour les fidèles, en parole, en conduite, en charité, en foi, en pureté. »"
+   },
+   {
+    "say": "Si je les laisse entrer, je dois tout accepter.",
+    "truth": "Dieu lui-même nous invite à en parler.",
+    "ref": "Ésaïe 1:18",
+    "verse": "« Venez et plaidons ! dit l’Éternel. Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige ; S’ils sont rouges comme la pourpre, ils deviendront comme la laine. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les missionnaires viennent en amis avec une bonne nouvelle. Vous êtes libre d’écouter, de demander et de trouver Jésus-Christ vous-même."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God is pleased when people suffer.",
+    "truth": "Micah wrote what really pleases Him.",
+    "ref": "Micah 7:18",
+    "verse": "“Who is a God like unto thee, that pardoneth iniquity, and passeth by the transgression of the remnant of his heritage? he retaineth not his anger for ever, because he delighteth in mercy.”"
+   },
+   {
+    "say": "Money can shorten a dead person’s suffering.",
+    "truth": "Peter was angry when a man tried to pay for a gift of God.",
+    "ref": "Acts 8:20",
+    "verse": "“But Peter said unto him, Thy money perish with thee, because thou hast thought that the gift of God may be purchased with money.”"
+   },
+   {
+    "say": "No one can help those who have died.",
+    "truth": "Isaiah saw a Deliverer who opens prison doors.",
+    "ref": "Isaiah 42:7",
+    "verse": "“To open the blind eyes, to bring out the prisoners from the prison, and them that sit in darkness out of the prison house.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s justice is real, and so is His mercy. Jesus Christ went even to the world of spirits to open the prison."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu est content quand les gens souffrent.",
+    "truth": "Michée a écrit ce qui lui plaît vraiment.",
+    "ref": "Michée 7:18",
+    "verse": "« Quel Dieu est semblable à toi, Qui pardonnes l’iniquité, qui oublies les péchés Du reste de ton héritage ? Il ne garde pas sa colère à toujours, Car il prend plaisir à la miséricorde. »"
+   },
+   {
+    "say": "L’argent peut raccourcir la souffrance d’un mort.",
+    "truth": "Pierre s’est indigné quand un homme a voulu payer un don de Dieu.",
+    "ref": "Actes 8:20",
+    "verse": "« Mais Pierre lui dit : Que ton argent périsse avec toi, puisque tu as cru que le don de Dieu s’acquérait à prix d’argent ! »"
+   },
+   {
+    "say": "Personne ne peut aider ceux qui sont morts.",
+    "truth": "Ésaïe a vu un Libérateur qui ouvre les portes de la prison.",
+    "ref": "Ésaïe 42:7",
+    "verse": "« Pour ouvrir les yeux des aveugles, Pour faire sortir de prison le captif, Et de leur cachot ceux qui habitent dans les ténèbres. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La justice de Dieu est réelle, et sa miséricorde aussi. Jésus-Christ est allé jusque dans le monde des esprits pour ouvrir la prison."
+  }
+ }
+}

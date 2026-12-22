@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If the date is not certain, it is wrong to celebrate.",
+    "truth": "Paul let people keep a day, if they keep it for the Lord.",
+    "ref": "Romans 14:6",
+    "verse": "“He that regardeth the day, regardeth it unto the Lord”"
+   },
+   {
+    "say": "It is mostly about buying presents.",
+    "truth": "Paul thanked God for the one that no money can buy.",
+    "ref": "2 Corinthians 9:15",
+    "verse": "“Thanks be unto God for his unspeakable gift.”"
+   },
+   {
+    "say": "Without money we cannot have a real Christmas.",
+    "truth": "The first one had very little.",
+    "ref": "Luke 2:7",
+    "verse": "“And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The date is not the gift. The gift is Jesus Christ, and we can thank God for Him every day."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si la date n’est pas certaine, il est mal de fêter.",
+    "truth": "Paul laissait chacun observer un jour, si c’est pour le Seigneur.",
+    "ref": "Romains 14:6",
+    "verse": "« Celui qui distingue entre les jours agit ainsi pour le Seigneur »"
+   },
+   {
+    "say": "C’est surtout une affaire de cadeaux.",
+    "truth": "Paul a remercié Dieu pour celui qu’aucun argent ne peut acheter.",
+    "ref": "2 Corinthiens 9:15",
+    "verse": "« Grâces soient rendues à Dieu pour son don ineffable ! »"
+   },
+   {
+    "say": "Sans argent, pas de vrai Noël.",
+    "truth": "Le premier était très simple.",
+    "ref": "Luc 2:7",
+    "verse": "« et elle enfanta son fils premier-né. Elle l’emmaillota, et le coucha dans une crèche, parce qu’il n’y avait pas de place pour eux dans l’hôtellerie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La date n’est pas le cadeau. Le cadeau, c’est Jésus-Christ, et nous pouvons remercier Dieu pour lui chaque jour."
+  }
+ }
+}

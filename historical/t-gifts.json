@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Other people’s gifts are better than mine.",
+    "truth": "They are meant to be different.",
+    "ref": "Romans 12:6",
+    "verse": "“Having then gifts differing according to the grace that is given to us”"
+   },
+   {
+    "say": "A gift is something to show.",
+    "truth": "Without love it is only noise.",
+    "ref": "1 Corinthians 13:1",
+    "verse": "“Though I speak with the tongues of men and of angels, and have not charity, I am become as sounding brass, or a tinkling cymbal.”"
+   },
+   {
+    "say": "If I cannot see my gift, I have none.",
+    "truth": "Paul told Timothy to wake up the gift he already had.",
+    "ref": "2 Timothy 1:6",
+    "verse": "“Wherefore I put thee in remembrance that thou stir up the gift of God, which is in thee by the putting on of my hands.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God has given you something that someone else needs. Use it, and people will see Jesus Christ in what you do."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les dons des autres sont meilleurs que les miens.",
+    "truth": "Ils sont faits pour être différents.",
+    "ref": "Romains 12:6",
+    "verse": "« Puisque nous avons des dons différents, selon la grâce qui nous a été accordée »"
+   },
+   {
+    "say": "Un don est fait pour être montré.",
+    "truth": "Sans amour, ce n’est que du bruit.",
+    "ref": "1 Corinthiens 13:1",
+    "verse": "« Quand je parlerais les langues des hommes et des anges, si je n’ai pas la charité, je suis un airain qui résonne, ou une cymbale qui retentit. »"
+   },
+   {
+    "say": "Si je ne vois pas mon don, je n’en ai pas.",
+    "truth": "Paul a dit à Timothée de réveiller le don qu’il avait déjà.",
+    "ref": "2 Timothée 1:6",
+    "verse": "« C’est pourquoi je t’exhorte à ranimer le don de Dieu que tu as reçu par l’imposition de mes mains. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu vous a donné quelque chose dont quelqu’un d’autre a besoin. Utilisez-le, et l’on verra Jésus-Christ dans ce que vous faites."
+  }
+ }
+}

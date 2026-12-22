@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Without tongues, the Spirit is not there.",
+    "truth": "Paul listed what the Spirit grows in a person.",
+    "ref": "Galatians 5:22",
+    "verse": "“But the fruit of the Spirit is love, joy, peace, longsuffering, gentleness, goodness, faith”"
+   },
+   {
+    "say": "It does not matter if no one understands.",
+    "truth": "When Ezra’s helpers read the scriptures aloud, they made sure that everyone followed.",
+    "ref": "Nehemiah 8:8",
+    "verse": "“So they read in the book in the law of God distinctly, and gave the sense, and caused them to understand the reading.”"
+   },
+   {
+    "say": "The best gift is the one that people notice most.",
+    "truth": "Paul named the greatest one, and it is quiet.",
+    "ref": "1 Corinthians 13:13",
+    "verse": "“And now abideth faith, hope, charity, these three; but the greatest of these is charity.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The surest sign of the Spirit is a life that becomes more like the life of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Sans les langues, l’Esprit n’est pas là.",
+    "truth": "Paul a énuméré ce que l’Esprit fait grandir en nous.",
+    "ref": "Galates 5:22",
+    "verse": "« Mais le fruit de l’Esprit, c’est l’amour, la joie, la paix, la patience, la bonté, la bénignité, la fidélité »"
+   },
+   {
+    "say": "Peu importe si personne ne comprend.",
+    "truth": "Quand les aides d’Esdras lisaient les Écritures à haute voix, ils veillaient à ce que tous comprennent.",
+    "ref": "Néhémie 8:8",
+    "verse": "« Ils lisaient distinctement dans le livre de la loi de Dieu, et ils en donnaient le sens pour faire comprendre ce qu’ils avaient lu. »"
+   },
+   {
+    "say": "Le meilleur don est celui qu’on remarque le plus.",
+    "truth": "Paul a nommé le plus grand, et il est discret.",
+    "ref": "1 Corinthiens 13:13",
+    "verse": "« Maintenant donc ces trois choses demeurent : la foi, l’espérance, la charité ; mais la plus grande de ces choses, c’est la charité. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le signe le plus sûr de l’Esprit est une vie qui ressemble de plus en plus à celle de Jésus-Christ."
+  }
+ }
+}

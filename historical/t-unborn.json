@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A child who is not born yet is not known to God.",
+    "truth": "When Mary came to visit, Elizabeth felt her unborn son move for joy.",
+    "ref": "Luke 1:44",
+    "verse": "“For, lo, as soon as the voice of thy salutation sounded in mine ears, the babe leaped in my womb for joy.”"
+   },
+   {
+    "say": "A woman who has had an abortion can never be forgiven.",
+    "truth": "Micah wrote of a God who loves to show mercy.",
+    "ref": "Micah 7:19",
+    "verse": "“He will turn again, he will have compassion upon us; he will subdue our iniquities; and thou wilt cast all their sins into the depths of the sea.”"
+   },
+   {
+    "say": "A frightened mother should be left to face it alone.",
+    "truth": "She needs people who will help her, not people who judge.",
+    "ref": "Isaiah 35:4",
+    "verse": "“Say to them that are of a fearful heart, Be strong, fear not”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Life is a gift from God, and so is mercy. If this has touched your life, Jesus Christ is not far from you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un enfant qui n’est pas encore né n’est pas connu de Dieu.",
+    "truth": "Quand Marie est venue la voir, Élisabeth a senti son enfant bouger de joie.",
+    "ref": "Luc 1:44",
+    "verse": "« Car voici, aussitôt que la voix de ta salutation a frappé mon oreille, l’enfant a tressailli d’allégresse dans mon sein. »"
+   },
+   {
+    "say": "Une femme qui a avorté ne pourra jamais être pardonnée.",
+    "truth": "Michée a parlé d’un Dieu qui aime faire miséricorde.",
+    "ref": "Michée 7:19",
+    "verse": "« Il aura encore compassion de nous, Il mettra sous ses pieds nos iniquités ; Tu jetteras au fond de la mer tous leurs péchés. »"
+   },
+   {
+    "say": "Une mère qui a peur doit être laissée seule.",
+    "truth": "Elle a besoin de gens qui l’aident, et non de gens qui la jugent.",
+    "ref": "Ésaïe 35:4",
+    "verse": "« Dites à ceux qui ont le cœur troublé : Prenez courage, ne craignez point »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La vie est un don de Dieu, et la miséricorde aussi. Si cela a touché votre vie, Jésus-Christ n’est pas loin de vous."
+  }
+ }
+}

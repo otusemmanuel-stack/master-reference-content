@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If it has not been found, it was never there.",
+    "truth": "New things are found every year. It is wise to wait before giving a final answer.",
+    "ref": "Proverbs 18:13",
+    "verse": "“He that answereth a matter before he heareth it, it is folly and shame unto him.”"
+   },
+   {
+    "say": "If I could touch the proof, I would have faith.",
+    "truth": "A father asked the Savior to heal his son. He believed before he had seen anything.",
+    "ref": "John 4:50",
+    "verse": "“Jesus saith unto him, Go thy way; thy son liveth. And the man believed the word that Jesus had spoken unto him, and he went his way.”"
+   },
+   {
+    "say": "The main question is where it happened.",
+    "truth": "Nephi said what he most wanted from his readers.",
+    "ref": "2 Nephi 33:10",
+    "verse": "“hearken unto these words and believe in Christ”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The book was not written to teach us about maps or metals. It was written to bring us to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si on ne l’a pas trouvé, cela n’a jamais existé.",
+    "truth": "On découvre des choses nouvelles chaque année. Il est sage d’attendre avant de donner une réponse finale.",
+    "ref": "Proverbes 18:13",
+    "verse": "« Celui qui répond avant d’avoir écouté Fait un acte de folie et s’attire la confusion. »"
+   },
+   {
+    "say": "Si je pouvais toucher la preuve, j’aurais la foi.",
+    "truth": "Un père a demandé au Sauveur de guérir son fils. Il a cru avant d’avoir rien vu.",
+    "ref": "Jean 4:50",
+    "verse": "« Va, lui dit Jésus, ton fils vit. Et cet homme crut à la parole que Jésus lui avait dite, et il s’en alla. »"
+   },
+   {
+    "say": "La grande question est de savoir où cela s’est passé.",
+    "truth": "Néphi a dit ce qu’il voulait surtout de ses lecteurs.",
+    "ref": "2 Néphi 33:10",
+    "verse": "« écoutez ces paroles et croyez au Christ »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce livre n’a pas été écrit pour nous parler de cartes ou de métaux. Il a été écrit pour nous conduire à Jésus-Christ."
+  }
+ }
+}

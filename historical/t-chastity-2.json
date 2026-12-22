@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God thinks intimacy is dirty.",
+    "truth": "The first husband and wife felt no shame.",
+    "ref": "Genesis 2:25",
+    "verse": "“And they were both naked, the man and his wife, and were not ashamed.”"
+   },
+   {
+    "say": "I am ruined forever.",
+    "truth": "God does not keep a list of what He has forgiven.",
+    "ref": "Isaiah 43:25",
+    "verse": "“I, even I, am he that blotteth out thy transgressions for mine own sake, and will not remember thy sins.”"
+   },
+   {
+    "say": "This law belongs to another age.",
+    "truth": "The first Saints lived among the same temptations. Paul taught them the same law.",
+    "ref": "Titus 2:12",
+    "verse": "“Teaching us that, denying ungodliness and worldly lusts, we should live soberly, righteously, and godly, in this present world”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God guards this gift because it is precious. And when someone falls, Jesus Christ makes clean, fully and truly."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu pense que l’intimité est sale.",
+    "truth": "Le premier mari et la première femme n’avaient pas honte.",
+    "ref": "Genèse 2:25",
+    "verse": "« L’homme et sa femme étaient tous deux nus, et ils n’en avaient point honte. »"
+   },
+   {
+    "say": "Je suis perdu pour toujours.",
+    "truth": "Dieu ne garde pas la liste de ce qu’il a pardonné.",
+    "ref": "Ésaïe 43:25",
+    "verse": "« C’est moi, moi qui efface tes transgressions pour l’amour de moi, Et je ne me souviendrai plus de tes péchés. »"
+   },
+   {
+    "say": "Cette loi appartient à une autre époque.",
+    "truth": "Les premiers saints vivaient au milieu des mêmes tentations. Paul leur a enseigné la même loi.",
+    "ref": "Tite 2:12",
+    "verse": "« Elle nous enseigne à renoncer à l’impiété et aux convoitises mondaines, et à vivre dans le siècle présent selon la sagesse, la justice et la piété »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu protège ce don parce qu’il est précieux. Et quand quelqu’un tombe, Jésus-Christ purifie, pleinement et vraiment."
+  }
+ }
+}

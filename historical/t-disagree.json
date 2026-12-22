@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I must win the argument.",
+    "truth": "James gave an order to follow: ears first.",
+    "ref": "James 1:19",
+    "verse": "“Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath”"
+   },
+   {
+    "say": "It can wait until next week.",
+    "truth": "The Savior said to make peace first, even before giving to God.",
+    "ref": "Matthew 5:24",
+    "verse": "“Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.”"
+   },
+   {
+    "say": "I should keep a list of what went wrong.",
+    "truth": "Love lets go of the list.",
+    "ref": "1 Corinthians 13:5",
+    "verse": "“Doth not behave itself unseemly, seeketh not her own, is not easily provoked, thinketh no evil”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are on the same side. Listen first, speak softly, and ask Jesus Christ to help you both."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je dois avoir le dernier mot.",
+    "truth": "Jacques a donné un ordre à suivre : les oreilles d’abord.",
+    "ref": "Jacques 1:19",
+    "verse": "« Sachez-le, mes frères bien-aimés. Ainsi, que tout homme soit prompt à écouter, lent à parler, lent à se mettre en colère »"
+   },
+   {
+    "say": "Cela peut attendre la semaine prochaine.",
+    "truth": "Le Sauveur a dit de faire la paix d’abord, même avant de donner à Dieu.",
+    "ref": "Matthieu 5:24",
+    "verse": "« laisse là ton offrande devant l’autel, et va d’abord te réconcilier avec ton frère ; puis, viens présenter ton offrande. »"
+   },
+   {
+    "say": "Je devrais garder la liste de tout ce qui n’a pas été.",
+    "truth": "L’amour abandonne la liste.",
+    "ref": "1 Corinthiens 13:5",
+    "verse": "« elle ne fait rien de malhonnête, elle ne cherche point son intérêt, elle ne s’irrite point, elle ne soupçonne point le mal »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous êtes dans le même camp. Écoutez d’abord, parlez doucement, et demandez à Jésus-Christ de vous aider tous les deux."
+  }
+ }
+}

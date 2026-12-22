@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Planning shows a lack of faith.",
+    "truth": "The Savior spoke of a man who counted before he built.",
+    "ref": "Luke 14:28",
+    "verse": "“For which of you, intending to build a tower, sitteth not down first, and counteth the cost, whether he have sufficient to finish it?”"
+   },
+   {
+    "say": "Debt is a normal way to live.",
+    "truth": "Paul told the Saints to owe only one thing.",
+    "ref": "Romans 13:8",
+    "verse": "“Owe no man any thing, but to love one another: for he that loveth another hath fulfilled the law.”"
+   },
+   {
+    "say": "We will be happy when we have more.",
+    "truth": "A simple meal with love is better.",
+    "ref": "Proverbs 15:17",
+    "verse": "“Better is a dinner of herbs where love is, than a stalled ox and hatred therewith.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Money is a tool. Plan together, be honest, and keep Jesus Christ ahead of it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Faire un budget, c’est manquer de foi.",
+    "truth": "Le Sauveur a parlé d’un homme qui calcule avant de bâtir.",
+    "ref": "Luc 14:28",
+    "verse": "« Car, lequel de vous, s’il veut bâtir une tour, ne s’assied d’abord pour calculer la dépense et voir s’il a de quoi la terminer »"
+   },
+   {
+    "say": "La dette est une façon normale de vivre.",
+    "truth": "Paul a dit aux saints de ne devoir qu’une seule chose.",
+    "ref": "Romains 13:8",
+    "verse": "« Ne devez rien à personne, si ce n’est de vous aimer les uns les autres ; car celui qui aime les autres a accompli la loi. »"
+   },
+   {
+    "say": "Nous serons heureux quand nous aurons plus.",
+    "truth": "Un repas simple avec de l’amour vaut mieux.",
+    "ref": "Proverbes 15:17",
+    "verse": "« Mieux vaut de l’herbe pour nourriture, là où règne l’amour, Qu’un bœuf engraissé, si la haine est là. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’argent est un outil. Faites vos projets ensemble, soyez honnêtes, et placez Jésus-Christ avant lui."
+  }
+ }
+}

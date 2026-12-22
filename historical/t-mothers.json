@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A good woman never earns or manages money.",
+    "truth": "Lydia had a business. She was the first person in Philippi to believe Paul.",
+    "ref": "Acts 16:14",
+    "verse": "“And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us: whose heart the Lord opened, that she attended unto the things which were spoken of Paul.”"
+   },
+   {
+    "say": "Home and children are only her work.",
+    "truth": "A husband is asked to give himself too.",
+    "ref": "Ephesians 5:25",
+    "verse": "“Husbands, love your wives, even as Christ also loved the church, and gave himself for it”"
+   },
+   {
+    "say": "Caring for a small child is small work.",
+    "truth": "The Savior saw it differently.",
+    "ref": "Matthew 18:5",
+    "verse": "“And whoso shall receive one such little child in my name receiveth me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Each family’s needs are different. What children need most is a home full of love, with Jesus Christ in it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une bonne épouse ne gagne ni ne gère jamais d’argent.",
+    "truth": "Lydie avait un commerce. Elle a été la première à croire Paul à Philippes.",
+    "ref": "Actes 16:14",
+    "verse": "« L’une d’elles, nommée Lydie, marchande de pourpre, de la ville de Thyatire, était une femme craignant Dieu, et elle écoutait. Le Seigneur lui ouvrit le cœur, pour qu’elle fût attentive à ce que disait Paul. »"
+   },
+   {
+    "say": "La maison et les enfants, c’est seulement son travail à elle.",
+    "truth": "Le mari est aussi appelé à se donner.",
+    "ref": "Éphésiens 5:25",
+    "verse": "« Maris, aimez vos femmes, comme Christ a aimé l’Église, et s’est livré lui-même pour elle »"
+   },
+   {
+    "say": "S’occuper d’un petit enfant est un petit travail.",
+    "truth": "Le Sauveur le voyait autrement.",
+    "ref": "Matthieu 18:5",
+    "verse": "« Et quiconque reçoit en mon nom un petit enfant comme celui-ci, me reçoit moi-même. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les besoins de chaque famille sont différents. Ce dont les enfants ont le plus besoin, c’est d’un foyer rempli d’amour, avec Jésus-Christ."
+  }
+ }
+}

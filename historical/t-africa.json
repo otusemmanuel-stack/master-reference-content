@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Christianity is a white man’s religion.",
+    "truth": "African people were part of God’s people from early on. Moses himself had an Ethiopian wife.",
+    "ref": "Numbers 12:1",
+    "verse": "“for he had married an Ethiopian woman”"
+   },
+   {
+    "say": "Africa only received, and never gave.",
+    "truth": "A teacher from Alexandria in Egypt helped the first Saints greatly.",
+    "ref": "Acts 18:24",
+    "verse": "“And a certain Jew named Apollos, born at Alexandria, an eloquent man, and mighty in the scriptures, came to Ephesus.”"
+   },
+   {
+    "say": "God did not think of Africa in His plan.",
+    "truth": "Isaiah heard what God calls Egypt.",
+    "ref": "Isaiah 19:25",
+    "verse": "“Whom the LORD of hosts shall bless, saying, Blessed be Egypt my people, and Assyria the work of my hands, and Israel mine inheritance.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Africa has been part of this story from the start. Jesus Christ belongs to every nation."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le christianisme est la religion des Blancs.",
+    "truth": "Des Africains ont fait partie du peuple de Dieu très tôt. Moïse lui-même avait une épouse éthiopienne.",
+    "ref": "Nombres 12:1",
+    "verse": "« Marie et Aaron parlèrent contre Moïse au sujet de la femme éthiopienne »"
+   },
+   {
+    "say": "L’Afrique n’a fait que recevoir, sans jamais donner.",
+    "truth": "Un maître d’Alexandrie, en Égypte, a beaucoup aidé les premiers saints.",
+    "ref": "Actes 18:24",
+    "verse": "« Un Juif nommé Apollos, originaire d’Alexandrie, homme éloquent et versé dans les Écritures, vint à Éphèse. »"
+   },
+   {
+    "say": "Dieu n’a pas pensé à l’Afrique dans son plan.",
+    "truth": "Ésaïe a entendu comment Dieu appelle l’Égypte.",
+    "ref": "Ésaïe 19:25",
+    "verse": "« L’Éternel des armées les bénira, en disant : Bénis soient l’Égypte, mon peuple, Et l’Assyrie, œuvre de mes mains, Et Israël, mon héritage ! »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’Afrique fait partie de cette histoire depuis le début. Jésus-Christ appartient à toutes les nations."
+  }
+ }
+}

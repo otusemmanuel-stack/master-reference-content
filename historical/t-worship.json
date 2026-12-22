@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Quiet means that the Spirit is not there.",
+    "truth": "Isaiah found strength in it.",
+    "ref": "Isaiah 30:15",
+    "verse": "“in quietness and in confidence shall be your strength”"
+   },
+   {
+    "say": "God hears loud prayers better.",
+    "truth": "Hannah prayed without a sound, and God answered.",
+    "ref": "1 Samuel 1:13",
+    "verse": "“Now Hannah, she spake in her heart; only her lips moved, but her voice was not heard: therefore Eli thought she had been drunken.”"
+   },
+   {
+    "say": "A hymn only fills the time.",
+    "truth": "Two men in prison sang in the middle of the night. It was their prayer.",
+    "ref": "Acts 16:25",
+    "verse": "“And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Quiet can be full of joy. Whether we sing or sit still, we come to be near Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le calme veut dire que l’Esprit n’est pas là.",
+    "truth": "Ésaïe y a trouvé de la force.",
+    "ref": "Ésaïe 30:15",
+    "verse": "« C’est dans le calme et la confiance que sera votre force »"
+   },
+   {
+    "say": "Dieu entend mieux les prières fortes.",
+    "truth": "Anne a prié sans un bruit, et Dieu a répondu.",
+    "ref": "1 Samuel 1:13",
+    "verse": "« Anne parlait dans son cœur, et ne faisait que remuer les lèvres, mais on n’entendait point sa voix. Éli pensa qu’elle était ivre »"
+   },
+   {
+    "say": "Un cantique ne fait que remplir le temps.",
+    "truth": "Deux hommes en prison ont chanté au milieu de la nuit. C’était leur prière.",
+    "ref": "Actes 16:25",
+    "verse": "« Vers le milieu de la nuit, Paul et Silas priaient et chantaient les louanges de Dieu, et les prisonniers les entendaient. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le silence peut être plein de joie. Que nous chantions ou restions calmes, nous venons pour être près de Jésus-Christ."
+  }
+ }
+}

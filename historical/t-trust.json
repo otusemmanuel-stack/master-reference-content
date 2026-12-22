@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Saying sorry is enough.",
+    "truth": "John the Baptist asked for something people can see.",
+    "ref": "Luke 3:8",
+    "verse": "“Bring forth therefore fruits worthy of repentance”"
+   },
+   {
+    "say": "If I forgive, I must trust again today.",
+    "truth": "Forgiving can start now. Trust needs time.",
+    "ref": "Ecclesiastes 3:3",
+    "verse": "“A time to kill, and a time to heal; a time to break down, and a time to build up”"
+   },
+   {
+    "say": "A person who was unfaithful can never change.",
+    "truth": "God said this to a people who had been unfaithful to Him.",
+    "ref": "Hosea 14:4",
+    "verse": "“I will heal their backsliding, I will love them freely: for mine anger is turned away from him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Trust grows back slowly, by small honest acts. Jesus Christ can heal the one who was hurt and the one who did the hurting."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dire pardon suffit.",
+    "truth": "Jean-Baptiste a demandé quelque chose qu’on peut voir.",
+    "ref": "Luc 3:8",
+    "verse": "« Produisez donc des fruits dignes de la repentance »"
+   },
+   {
+    "say": "Si je pardonne, je dois refaire confiance dès aujourd’hui.",
+    "truth": "Le pardon peut commencer maintenant. La confiance a besoin de temps.",
+    "ref": "Ecclésiaste 3:3",
+    "verse": "« un temps pour tuer, et un temps pour guérir ; un temps pour abattre, et un temps pour bâtir »"
+   },
+   {
+    "say": "Une personne infidèle ne pourra jamais changer.",
+    "truth": "Dieu a dit ceci à un peuple qui lui avait été infidèle.",
+    "ref": "Osée 14:4",
+    "verse": "« Je réparerai leur infidélité, J’aurai pour eux un amour sincère ; Car ma colère s’est détournée d’eux. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La confiance revient lentement, par de petits actes honnêtes. Jésus-Christ peut guérir celui qui a été blessé et celui qui a blessé."
+  }
+ }
+}

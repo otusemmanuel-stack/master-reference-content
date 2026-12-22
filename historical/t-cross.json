@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Without a cross, people do not love the Savior.",
+    "truth": "He gave another sign for His disciples.",
+    "ref": "John 13:35",
+    "verse": "“By this shall all men know that ye are my disciples, if ye have love one to another.”"
+   },
+   {
+    "say": "Wearing one keeps me safe.",
+    "truth": "Our safety is in the Lord Himself.",
+    "ref": "Psalm 18:2",
+    "verse": "“The LORD is my rock, and my fortress, and my deliverer; my God, my strength, in whom I will trust; my buckler, and the horn of my salvation, and my high tower.”"
+   },
+   {
+    "say": "His death is the end of the story.",
+    "truth": "An angel told the women why the tomb was empty.",
+    "ref": "Matthew 28:6",
+    "verse": "“He is not here: for he is risen, as he said. Come, see the place where the Lord lay.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We look past the cross to the empty tomb. Jesus Christ lives, and our lives should show it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Sans croix, on n’aime pas le Sauveur.",
+    "truth": "Il a donné un autre signe pour ses disciples.",
+    "ref": "Jean 13:35",
+    "verse": "« A ceci tous connaîtront que vous êtes mes disciples, si vous avez de l’amour les uns pour les autres. »"
+   },
+   {
+    "say": "En porter une me protège.",
+    "truth": "Notre sécurité est dans le Seigneur lui-même.",
+    "ref": "Psaumes 18:2",
+    "verse": "« Éternel, mon rocher, ma forteresse, mon libérateur ! Mon Dieu, mon rocher, où je trouve un abri ! Mon bouclier, la force qui me sauve, ma haute retraite ! »"
+   },
+   {
+    "say": "Sa mort est la fin de l’histoire.",
+    "truth": "Un ange a dit aux femmes pourquoi le tombeau était vide.",
+    "ref": "Matthieu 28:6",
+    "verse": "« Il n’est point ici ; il est ressuscité, comme il l’avait dit. Venez, voyez le lieu où il était couché »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous regardons au-delà de la croix, vers le tombeau vide. Jésus-Christ vit, et notre vie doit le montrer."
+  }
+ }
+}

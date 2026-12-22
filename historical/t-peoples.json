@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Blood decides who belongs to God.",
+    "truth": "Paul said what makes a person a child of Abraham.",
+    "ref": "Galatians 3:29",
+    "verse": "“And if ye be Christ’s, then are ye Abraham’s seed, and heirs according to the promise.”"
+   },
+   {
+    "say": "God only watched over Israel.",
+    "truth": "Amos told Israel that God had led other nations too.",
+    "ref": "Amos 9:7",
+    "verse": "“Have not I brought up Israel out of the land of Egypt? and the Philistines from Caphtor, and the Syrians from Kir”"
+   },
+   {
+    "say": "It was right to take land from native peoples and treat them badly.",
+    "truth": "God spoke clearly about such things.",
+    "ref": "Zechariah 7:10",
+    "verse": "“And oppress not the widow, nor the fatherless, the stranger, nor the poor; and let none of you imagine evil against his brother in your heart.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No people is forgotten or second-best. Jesus Christ knows every nation, and every family in it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est le sang qui décide qui appartient à Dieu.",
+    "truth": "Paul a dit ce qui fait d’une personne un enfant d’Abraham.",
+    "ref": "Galates 3:29",
+    "verse": "« Et si vous êtes à Christ, vous êtes donc la postérité d’Abraham, héritiers selon la promesse. »"
+   },
+   {
+    "say": "Dieu ne veillait que sur Israël.",
+    "truth": "Amos a dit à Israël que Dieu avait aussi conduit d’autres nations.",
+    "ref": "Amos 9:7",
+    "verse": "« N’ai-je pas fait sortir Israël du pays d’Égypte, Comme les Philistins de Caphtor et les Syriens de Kir »"
+   },
+   {
+    "say": "Il était juste de prendre la terre des peuples autochtones et de les maltraiter.",
+    "truth": "Dieu a parlé clairement de ces choses.",
+    "ref": "Zacharie 7:10",
+    "verse": "« N’opprimez pas la veuve et l’orphelin, l’étranger et le pauvre, Et ne méditez pas l’un contre l’autre le mal dans vos cœurs. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucun peuple n’est oublié ni de second rang. Jésus-Christ connaît chaque nation, et chaque famille qui la compose."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Little faith is useless.",
+    "truth": "When the Apostles asked for more, He spoke of a tiny seed.",
+    "ref": "Luke 17:6",
+    "verse": "“And the Lord said, If ye had faith as a grain of mustard seed, ye might say unto this sycamine tree, Be thou plucked up by the root, and be thou planted in the sea; and it should obey you.”"
+   },
+   {
+    "say": "With faith I will always get what I ask.",
+    "truth": "Three young men trusted God even if He did not save them from the fire.",
+    "ref": "Daniel 3:18",
+    "verse": "“But if not, be it known unto thee, O king, that we will not serve thy gods, nor worship the golden image which thou hast set up.”"
+   },
+   {
+    "say": "Real faith never fails.",
+    "truth": "The Savior prayed for Peter before Peter fell.",
+    "ref": "Luke 22:32",
+    "verse": "“But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Faith is not about how strong we are. It is about whom we trust, and Jesus Christ can be trusted."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une petite foi ne sert à rien.",
+    "truth": "Quand les apôtres en ont demandé davantage, il a parlé d’une toute petite graine.",
+    "ref": "Luc 17:6",
+    "verse": "« Et le Seigneur dit : Si vous aviez de la foi comme un grain de sénevé, vous diriez à ce sycomore : Déracine-toi, et plante-toi dans la mer ; et il vous obéirait. »"
+   },
+   {
+    "say": "Avec la foi, j’obtiendrai toujours ce que je demande.",
+    "truth": "Trois jeunes gens faisaient confiance à Dieu même s’il ne les sauvait pas du feu.",
+    "ref": "Daniel 3:18",
+    "verse": "« Sinon, sache, ô roi, que nous ne servirons pas tes dieux, et que nous n’adorerons pas la statue d’or que tu as élevée. »"
+   },
+   {
+    "say": "Une vraie foi ne tombe jamais.",
+    "truth": "Le Sauveur a prié pour Pierre avant sa chute.",
+    "ref": "Luc 22:32",
+    "verse": "« Mais j’ai prié pour toi, afin que ta foi ne défaille point ; et toi, quand tu seras converti, affermis tes frères. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La foi ne dépend pas de notre force. Elle dépend de celui en qui nous avons confiance, et Jésus-Christ est digne de confiance."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The first Apostles had no wives.",
+    "truth": "Mark tells us about the family of Simon Peter.",
+    "ref": "Mark 1:30",
+    "verse": "“But Simon’s wife’s mother lay sick of a fever, and anon they tell him of her.”"
+   },
+   {
+    "say": "Church work is more important than family.",
+    "truth": "Paul used very strong words about this.",
+    "ref": "1 Timothy 5:8",
+    "verse": "“But if any provide not for his own, and specially for those of his own house, he hath denied the faith, and is worse than an infidel.”"
+   },
+   {
+    "say": "A wife would hold him back.",
+    "truth": "God said why He gave Adam a companion.",
+    "ref": "Genesis 2:18",
+    "verse": "“And the LORD God said, It is not good that the man should be alone; I will make him an help meet for him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Home comes first. A leader who follows Jesus Christ starts by loving the people at his own table."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les premiers apôtres n’avaient pas d’épouse.",
+    "truth": "Marc nous parle de la famille de Simon Pierre.",
+    "ref": "Marc 1:30",
+    "verse": "« La belle-mère de Simon était couchée, ayant la fièvre ; et aussitôt on parla d’elle à Jésus. »"
+   },
+   {
+    "say": "Le travail de l’Église est plus important que la famille.",
+    "truth": "Paul a employé des mots très forts à ce sujet.",
+    "ref": "1 Timothée 5:8",
+    "verse": "« Si quelqu’un n’a pas soin des siens, et principalement de ceux de sa famille, il a renié la foi, et il est pire qu’un infidèle. »"
+   },
+   {
+    "say": "Une épouse le retarderait.",
+    "truth": "Dieu a dit pourquoi il a donné une compagne à Adam.",
+    "ref": "Genèse 2:18",
+    "verse": "« L’Éternel Dieu dit : Il n’est pas bon que l’homme soit seul ; je lui ferai une aide semblable à lui. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le foyer vient en premier. Un dirigeant qui suit Jésus-Christ commence par aimer ceux qui sont à sa propre table."
+  }
+ }
+}

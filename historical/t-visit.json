@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He came only to be seen.",
+    "truth": "He asked for the sick first.",
+    "ref": "3 Nephi 17:7",
+    "verse": "“Have ye any that are sick among you? Bring them hither”"
+   },
+   {
+    "say": "In a great crowd, children are forgotten.",
+    "truth": "He stopped for them, and He took His time.",
+    "ref": "3 Nephi 17:21",
+    "verse": "“And when he had said these words, he wept, and the multitude bare record of it, and he took their little children, one by one, and blessed them, and prayed unto the Father for them.”"
+   },
+   {
+    "say": "He wanted only good people there.",
+    "truth": "He told the disciples to keep the door open.",
+    "ref": "3 Nephi 18:32",
+    "verse": "“unto such shall ye continue to minister; for ye know not but what they will return and repent”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He came to one crowd in the Americas, but He looked at each person. Jesus Christ sees you in the same way."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il est venu seulement pour être vu.",
+    "truth": "Il a d’abord demandé les malades.",
+    "ref": "3 Néphi 17:7",
+    "verse": "« En avez-vous parmi vous qui sont malades ? Amenez-les ici »"
+   },
+   {
+    "say": "Dans une grande foule, on oublie les enfants.",
+    "truth": "Il s’est arrêté pour eux, et il a pris son temps.",
+    "ref": "3 Néphi 17:21",
+    "verse": "« Et lorsqu’il eut dit ces paroles, il pleura, et la multitude en témoigna, et il prit leurs petits enfants, un par un, et les bénit, et pria le Père pour eux. »"
+   },
+   {
+    "say": "Il ne voulait que des gens bons.",
+    "truth": "Il a dit aux disciples de garder la porte ouverte.",
+    "ref": "3 Néphi 18:32",
+    "verse": "« vous continuerez à servir de telles personnes ; car vous ne savez pas si elles ne reviendront pas et ne se repentiront pas »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il est venu vers une foule en Amérique, mais il a regardé chaque personne. Jésus-Christ vous voit de la même manière."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I had a bad week, so I should stay home.",
+    "truth": "The Savior came for hungry people.",
+    "ref": "Matthew 5:6",
+    "verse": "“Blessed are they which do hunger and thirst after righteousness: for they shall be filled.”"
+   },
+   {
+    "say": "If we do it often, it loses its meaning.",
+    "truth": "We need mercy as often as we need food.",
+    "ref": "Lamentations 3:23",
+    "verse": "“They are new every morning: great is thy faithfulness.”"
+   },
+   {
+    "say": "It is only remembering, and nothing happens in me.",
+    "truth": "Those who turn to the Lord receive new strength.",
+    "ref": "Isaiah 40:31",
+    "verse": "“But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Each week we may begin again. The bread and the water help us remember Jesus Christ, who never forgets us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "J’ai eu une mauvaise semaine, donc je devrais rester chez moi.",
+    "truth": "Le Sauveur est venu pour ceux qui ont faim.",
+    "ref": "Matthieu 5:6",
+    "verse": "« Heureux ceux qui ont faim et soif de la justice, car ils seront rassasiés ! »"
+   },
+   {
+    "say": "Si on le fait souvent, cela perd son sens.",
+    "truth": "Nous avons besoin de miséricorde aussi souvent que de nourriture.",
+    "ref": "Lamentations 3:23",
+    "verse": "« Elles se renouvellent chaque matin. Oh ! que ta fidélité est grande ! »"
+   },
+   {
+    "say": "C’est seulement un souvenir, et rien ne se passe en moi.",
+    "truth": "Ceux qui se tournent vers le Seigneur reçoivent une force nouvelle.",
+    "ref": "Ésaïe 40:31",
+    "verse": "« Mais ceux qui se confient en l’Éternel renouvellent leur force. Ils prennent le vol comme les aigles ; Ils courent, et ne se lassent point, Ils marchent, et ne se fatiguent point. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque semaine, nous pouvons recommencer. Le pain et l’eau nous aident à nous souvenir de Jésus-Christ, qui ne nous oublie jamais."
+  }
+ }
+}

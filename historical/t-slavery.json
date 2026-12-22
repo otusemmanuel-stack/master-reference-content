@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The Bible never speaks against taking people as slaves.",
+    "truth": "The law of Moses gave the heaviest penalty for stealing a person to sell him.",
+    "ref": "Deuteronomy 24:7",
+    "verse": "“If a man be found stealing any of his brethren of the children of Israel, and maketh merchandise of him, or selleth him; then that thief shall die; and thou shalt put evil away from among you.”"
+   },
+   {
+    "say": "God was content to let it last.",
+    "truth": "Isaiah said what God wants from His people.",
+    "ref": "Isaiah 58:6",
+    "verse": "“to undo the heavy burdens, and to let the oppressed go free, and that ye break every yoke”"
+   },
+   {
+    "say": "God does not hear people who are oppressed.",
+    "truth": "He heard Israel in Egypt.",
+    "ref": "Exodus 2:24",
+    "verse": "“And God heard their groaning, and God remembered his covenant with Abraham, with Isaac, and with Jacob.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No person was made to be owned. Jesus Christ came to set people free."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La Bible ne condamne jamais le fait de prendre des gens comme esclaves.",
+    "truth": "La loi de Moïse prévoyait la peine la plus lourde pour celui qui volait un homme afin de le vendre.",
+    "ref": "Deutéronome 24:7",
+    "verse": "« Si l’on trouve un homme qui ait dérobé l’un de ses frères, l’un des enfants d’Israël, qui en ait fait son esclave ou qui l’ait vendu, ce voleur sera puni de mort. Tu ôteras ainsi le mal du milieu de toi. »"
+   },
+   {
+    "say": "Dieu acceptait que cela dure.",
+    "truth": "Ésaïe a dit ce que Dieu attend de son peuple.",
+    "ref": "Ésaïe 58:6",
+    "verse": "« Détache les chaînes de la méchanceté, Dénoue les liens de la servitude, Renvoie libres les opprimés, Et que l’on rompe toute espèce de joug »"
+   },
+   {
+    "say": "Dieu n’entend pas les opprimés.",
+    "truth": "Il a entendu Israël en Égypte.",
+    "ref": "Exode 2:24",
+    "verse": "« Dieu entendit leurs gémissements, et se souvint de son alliance avec Abraham, Isaac et Jacob. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucune personne n’a été faite pour être possédée. Jésus-Christ est venu libérer les gens."
+  }
+ }
+}

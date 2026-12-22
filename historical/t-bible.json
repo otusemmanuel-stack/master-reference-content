@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It fell from heaven as one finished book.",
+    "truth": "Jeremiah spoke, and his friend Baruch wrote it down with ink.",
+    "ref": "Jeremiah 36:4",
+    "verse": "“Then Jeremiah called Baruch the son of Neriah: and Baruch wrote from the mouth of Jeremiah all the words of the LORD, which he had spoken unto him, upon a roll of a book.”"
+   },
+   {
+    "say": "It is too old to help me.",
+    "truth": "Paul said why it was written.",
+    "ref": "Romans 15:4",
+    "verse": "“For whatsoever things were written aforetime were written for our learning, that we through patience and comfort of the scriptures might have hope.”"
+   },
+   {
+    "say": "Only a pastor can read it properly.",
+    "truth": "Ordinary people in Berea read it every day to check what they were told.",
+    "ref": "Acts 17:11",
+    "verse": "“These were more noble than those in Thessalonica, in that they received the word with all readiness of mind, and searched the scriptures daily, whether those things were so.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Many hands wrote it, over many years, and it points to one Person: Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Elle est tombée du ciel comme un seul livre achevé.",
+    "truth": "Jérémie parlait, et son ami Baruc écrivait.",
+    "ref": "Jérémie 36:4",
+    "verse": "« Jérémie appela Baruc, fils de Nérija ; et Baruc écrivit dans un livre, sous la dictée de Jérémie, toutes les paroles que l’Éternel avait dites à Jérémie. »"
+   },
+   {
+    "say": "Elle est trop vieille pour m’aider.",
+    "truth": "Paul a dit pourquoi elle a été écrite.",
+    "ref": "Romains 15:4",
+    "verse": "« Or, tout ce qui a été écrit d’avance l’a été pour notre instruction, afin que, par la patience, et par la consolation que donnent les Écritures, nous possédions l’espérance. »"
+   },
+   {
+    "say": "Seul un pasteur peut bien la lire.",
+    "truth": "Des gens ordinaires de Bérée la lisaient chaque jour pour vérifier ce qu’on leur disait.",
+    "ref": "Actes 17:11",
+    "verse": "« Ces Juifs avaient des sentiments plus nobles que ceux de Thessalonique ; ils reçurent la parole avec beaucoup d’empressement, et ils examinaient chaque jour les Écritures, pour voir si ce qu’on leur disait était exact. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Beaucoup de mains l’ont écrite, pendant de longues années, et elle montre une seule Personne : Jésus-Christ."
+  }
+ }
+}

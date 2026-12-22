@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "My gift is too small to count.",
+    "truth": "Paul told the Saints in Corinth not to worry about that.",
+    "ref": "2 Corinthians 8:12",
+    "verse": "“For if there be first a willing mind, it is accepted according to that a man hath, and not according to that he hath not.”"
+   },
+   {
+    "say": "God needs my money.",
+    "truth": "Everything is already His.",
+    "ref": "Psalm 50:10",
+    "verse": "“For every beast of the forest is mine, and the cattle upon a thousand hills.”"
+   },
+   {
+    "say": "God only looks at the amount.",
+    "truth": "When Israel built the holy tent, He asked for one thing first.",
+    "ref": "Exodus 35:5",
+    "verse": "“Take ye from among you an offering unto the LORD: whosoever is of a willing heart, let him bring it, an offering of the LORD; gold, and silver, and brass”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A gift given with love is never small. We give because Jesus Christ gave everything for us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Mon don est trop petit pour compter.",
+    "truth": "Paul a dit aux saints de Corinthe de ne pas s’en inquiéter.",
+    "ref": "2 Corinthiens 8:12",
+    "verse": "« La bonne volonté, quand elle existe, est agréable en raison de ce qu’elle peut avoir à sa disposition, et non de ce qu’elle n’a pas. »"
+   },
+   {
+    "say": "Dieu a besoin de mon argent.",
+    "truth": "Tout est déjà à lui.",
+    "ref": "Psaumes 50:10",
+    "verse": "« Car tous les animaux des forêts sont à moi, Toutes les bêtes des montagnes par milliers »"
+   },
+   {
+    "say": "Dieu ne regarde que la somme.",
+    "truth": "Quand Israël a construit la tente sainte, il a demandé d’abord une chose.",
+    "ref": "Exode 35:5",
+    "verse": "« Prenez sur ce qui vous appartient une offrande pour l’Éternel. Tout homme dont le cœur est bien disposé apportera en offrande à l’Éternel : de l’or, de l’argent et de l’airain »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un don fait avec amour n’est jamais petit. Nous donnons parce que Jésus-Christ a tout donné pour nous."
+  }
+ }
+}

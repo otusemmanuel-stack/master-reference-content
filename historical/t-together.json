@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Marriage is only a paper.",
+    "truth": "Malachi said who stands as witness.",
+    "ref": "Malachi 2:14",
+    "verse": "“Yet ye say, Wherefore? Because the LORD hath been witness between thee and the wife of thy youth, against whom thou hast dealt treacherously: yet is she thy companion, and the wife of thy covenant.”"
+   },
+   {
+    "say": "We need to try it first, to be sure.",
+    "truth": "Real love can wait. Jacob waited for Rachel.",
+    "ref": "Genesis 29:20",
+    "verse": "“And Jacob served seven years for Rachel; and they seemed unto him but a few days, for the love he had to her.”"
+   },
+   {
+    "say": "It is too late for us to do it right.",
+    "truth": "God said this to people who had been far from Him.",
+    "ref": "Joel 2:13",
+    "verse": "“And rend your heart, and not your garments, and turn unto the LORD your God: for he is gracious and merciful, slow to anger, and of great kindness, and repenteth him of the evil.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God wants love to be safe. If you have started another way, Jesus Christ can help you begin again."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le mariage n’est qu’un papier.",
+    "truth": "Malachie a dit qui en est le témoin.",
+    "ref": "Malachie 2:14",
+    "verse": "« Et vous dites : Pourquoi ?… Parce que l’Éternel a été témoin entre toi et la femme de ta jeunesse, A laquelle tu es infidèle, Bien qu’elle soit ta compagne et la femme de ton alliance. »"
+   },
+   {
+    "say": "Il faut essayer d’abord, pour être sûrs.",
+    "truth": "Le vrai amour sait attendre. Jacob a attendu Rachel.",
+    "ref": "Genèse 29:20",
+    "verse": "« Ainsi Jacob servit sept années pour Rachel : et elles furent à ses yeux comme quelques jours, parce qu’il l’aimait. »"
+   },
+   {
+    "say": "Il est trop tard pour bien faire.",
+    "truth": "Dieu a dit ceci à des gens qui avaient été loin de lui.",
+    "ref": "Joël 2:13",
+    "verse": "« Déchirez vos cœurs et non vos vêtements, Et revenez à l’Éternel, votre Dieu ; Car il est compatissant et miséricordieux, Lent à la colère et riche en bonté, Et il se repent des maux qu’il envoie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu veut que l’amour soit en sécurité. Si vous avez commencé autrement, Jésus-Christ peut vous aider à recommencer."
+  }
+ }
+}

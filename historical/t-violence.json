@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "These stories let us use violence for God.",
+    "truth": "When Peter drew a sword, the Savior stopped him.",
+    "ref": "Matthew 26:52",
+    "verse": "“Then said Jesus unto him, Put up again thy sword into his place: for all they that take the sword shall perish with the sword.”"
+   },
+   {
+    "say": "God had no pity on other nations.",
+    "truth": "He asked Jonah a question about the people of Nineveh.",
+    "ref": "Jonah 4:11",
+    "verse": "“And should not I spare Nineveh, that great city, wherein are more than sixscore thousand persons that cannot discern between their right hand and their left hand; and also much cattle?”"
+   },
+   {
+    "say": "God wants war.",
+    "truth": "Isaiah saw what He is working toward.",
+    "ref": "Isaiah 2:4",
+    "verse": "“they shall beat their swords into plowshares, and their spears into pruninghooks: nation shall not lift up sword against nation, neither shall they learn war any more”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "If a story in the Old Testament is hard, hold it next to the life of Jesus Christ. He shows us what God is like."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ces récits nous permettent d’être violents pour Dieu.",
+    "truth": "Quand Pierre a tiré une épée, le Sauveur l’a arrêté.",
+    "ref": "Matthieu 26:52",
+    "verse": "« Alors Jésus lui dit : Remets ton épée à sa place ; car tous ceux qui prendront l’épée périront par l’épée. »"
+   },
+   {
+    "say": "Dieu n’avait pas pitié des autres nations.",
+    "truth": "Il a posé à Jonas une question sur les habitants de Ninive.",
+    "ref": "Jonas 4:11",
+    "verse": "« Et moi, je n’aurais pas pitié de Ninive, la grande ville, dans laquelle se trouvent plus de cent vingt mille hommes qui ne savent pas distinguer leur droite de leur gauche, et des animaux en grand nombre ! »"
+   },
+   {
+    "say": "Dieu veut la guerre.",
+    "truth": "Ésaïe a vu ce vers quoi il travaille.",
+    "ref": "Ésaïe 2:4",
+    "verse": "« De leurs glaives ils forgeront des hoyaux, Et de leurs lances des serpes : Une nation ne tirera plus l’épée contre une autre, Et l’on n’apprendra plus la guerre »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Si un récit de l’Ancien Testament est difficile, placez-le à côté de la vie de Jésus-Christ. Il nous montre comment Dieu est."
+  }
+ }
+}

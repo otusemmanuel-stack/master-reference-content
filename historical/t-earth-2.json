@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The earth will be destroyed, so how we treat it does not matter.",
+    "truth": "God’s first task for Adam was to look after the garden.",
+    "ref": "Genesis 2:15",
+    "verse": "“And the LORD God took the man, and put him into the garden of Eden to dress it and to keep it.”"
+   },
+   {
+    "say": "One day the earth will be gone forever.",
+    "truth": "It will be changed, not lost.",
+    "ref": "Ecclesiastes 1:4",
+    "verse": "“One generation passeth away, and another generation cometh: but the earth abideth for ever.”"
+   },
+   {
+    "say": "Heaven is far away in the clouds.",
+    "truth": "David said where the humble will live.",
+    "ref": "Psalm 37:11",
+    "verse": "“But the meek shall inherit the earth; and shall delight themselves in the abundance of peace.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "This earth is God’s gift and our future home. Because of Jesus Christ, it will be made new."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La terre sera détruite, donc notre façon de la traiter ne compte pas.",
+    "truth": "La première tâche que Dieu a donnée à Adam était de prendre soin du jardin.",
+    "ref": "Genèse 2:15",
+    "verse": "« L’Éternel Dieu prit l’homme, et le plaça dans le jardin d’Éden pour le cultiver et pour le garder. »"
+   },
+   {
+    "say": "Un jour, la terre disparaîtra pour toujours.",
+    "truth": "Elle sera changée, mais pas perdue.",
+    "ref": "Ecclésiaste 1:4",
+    "verse": "« Une génération s’en va, une autre vient, et la terre subsiste toujours. »"
+   },
+   {
+    "say": "Le ciel est très loin, dans les nuages.",
+    "truth": "David a dit où vivront les humbles.",
+    "ref": "Psaumes 37:11",
+    "verse": "« Les misérables possèdent le pays, Et ils jouissent abondamment de la paix. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Cette terre est le don de Dieu et notre future demeure. Grâce à Jésus-Christ, elle sera renouvelée."
+  }
+ }
+}

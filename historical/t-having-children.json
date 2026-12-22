@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Couples without children have been forgotten by God.",
+    "truth": "Hannah thought so, and she cried to Him. He heard her.",
+    "ref": "1 Samuel 1:10",
+    "verse": "“And she was in bitterness of soul, and prayed unto the LORD, and wept sore.”"
+   },
+   {
+    "say": "The number of children shows how strong our faith is.",
+    "truth": "Paul told the Saints to stop measuring each other.",
+    "ref": "Romans 14:13",
+    "verse": "“Let us not therefore judge one another any more: but judge this rather, that no man put a stumblingblock or an occasion to fall in his brother’s way.”"
+   },
+   {
+    "say": "A husband and wife should not enjoy being close.",
+    "truth": "Scripture tells husbands to be glad.",
+    "ref": "Ecclesiastes 9:9",
+    "verse": "“Live joyfully with the wife whom thou lovest”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "This is between husband, wife and God. No one else may judge it, and Jesus Christ understands every longing."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les couples sans enfant ont été oubliés de Dieu.",
+    "truth": "Anne le pensait, et elle a crié vers lui. Il l’a entendue.",
+    "ref": "1 Samuel 1:10",
+    "verse": "« Et, l’amertume dans l’âme, elle pria l’Éternel et versa des pleurs. »"
+   },
+   {
+    "say": "Le nombre d’enfants montre la force de notre foi.",
+    "truth": "Paul a dit aux saints de cesser de se juger les uns les autres.",
+    "ref": "Romains 14:13",
+    "verse": "« Ne nous jugeons donc plus les uns les autres ; mais pensez plutôt à ne rien faire qui soit pour votre frère une pierre d’achoppement ou une occasion de chute. »"
+   },
+   {
+    "say": "Un mari et une femme ne devraient pas aimer être proches.",
+    "truth": "Les Écritures disent aux maris de se réjouir.",
+    "ref": "Ecclésiaste 9:9",
+    "verse": "« Jouis de la vie avec la femme que tu aimes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Cela se décide entre le mari, la femme et Dieu. Personne d’autre ne peut en juger, et Jésus-Christ comprend chaque désir."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A man without a white shirt is less welcome.",
+    "truth": "James warned the Saints about treating people by their clothes.",
+    "ref": "James 2:3",
+    "verse": "“And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool”"
+   },
+   {
+    "say": "If I look clean, I am ready.",
+    "truth": "David thought of his hands and of his life.",
+    "ref": "Psalm 26:6",
+    "verse": "“I will wash mine hands in innocency: so will I compass thine altar, O LORD”"
+   },
+   {
+    "say": "White has no meaning in scripture.",
+    "truth": "Peter, James and John saw it on the mountain.",
+    "ref": "Matthew 17:2",
+    "verse": "“And was transfigured before them: and his face did shine as the sun, and his raiment was white as the light.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Clean clothes are a quiet way to show respect. What makes the moment holy is Jesus Christ, not the shirt."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un homme sans chemise blanche est moins bien accueilli.",
+    "truth": "Jacques a averti les saints de ne pas traiter les gens selon leurs habits.",
+    "ref": "Jacques 2:3",
+    "verse": "« si, tournant vos regards vers celui qui porte l’habit magnifique, vous lui dites : Toi, assieds-toi ici à cette place d’honneur ! et si vous dites au pauvre : Toi, tiens-toi là debout ! ou bien : Assieds-toi au-dessous de mon marchepied ! »"
+   },
+   {
+    "say": "Si j’ai l’air propre, je suis prêt.",
+    "truth": "David pensait à ses mains et à sa vie.",
+    "ref": "Psaumes 26:6",
+    "verse": "« Je lave mes mains dans l’innocence, Et je vais autour de ton autel, ô Éternel ! »"
+   },
+   {
+    "say": "Le blanc n’a pas de sens dans les Écritures.",
+    "truth": "Pierre, Jacques et Jean l’ont vu sur la montagne.",
+    "ref": "Matthieu 17:2",
+    "verse": "« Il fut transfiguré devant eux ; son visage resplendit comme le soleil, et ses vêtements devinrent blancs comme la lumière. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Des vêtements propres sont une façon discrète de montrer du respect. Ce qui rend ce moment saint, c’est Jésus-Christ, et non la chemise."
+  }
+ }
+}

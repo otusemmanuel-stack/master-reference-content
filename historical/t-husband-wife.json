@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The husband is the boss.",
+    "truth": "The Savior told His leaders not to act like the rulers of the nations.",
+    "ref": "Matthew 20:26",
+    "verse": "“But it shall not be so among you: but whosoever will be great among you, let him be your minister”"
+   },
+   {
+    "say": "When the feeling fades, the marriage is over.",
+    "truth": "Paul described a love that we choose.",
+    "ref": "1 Corinthians 13:7",
+    "verse": "“Beareth all things, believeth all things, hopeth all things, endureth all things.”"
+   },
+   {
+    "say": "Two are not better than one.",
+    "truth": "Solomon saw how much more two can do.",
+    "ref": "Ecclesiastes 4:9",
+    "verse": "“Two are better than one; because they have a good reward for their labour.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Marriage is two people serving each other and God. With Jesus Christ between them, love can grow all their lives."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le mari est le chef.",
+    "truth": "Le Sauveur a dit à ses dirigeants de ne pas agir comme les chefs des nations.",
+    "ref": "Matthieu 20:26",
+    "verse": "« Il n’en sera pas de même au milieu de vous. Mais quiconque veut être grand parmi vous, qu’il soit votre serviteur »"
+   },
+   {
+    "say": "Quand le sentiment diminue, le mariage est fini.",
+    "truth": "Paul a décrit un amour que l’on choisit.",
+    "ref": "1 Corinthiens 13:7",
+    "verse": "« elle excuse tout, elle croit tout, elle espère tout, elle supporte tout. »"
+   },
+   {
+    "say": "À deux, ce n’est pas mieux que seul.",
+    "truth": "Salomon a vu combien deux personnes peuvent faire davantage.",
+    "ref": "Ecclésiaste 4:9",
+    "verse": "« Deux valent mieux qu’un, parce qu’ils retirent un bon salaire de leur travail. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le mariage, c’est deux personnes qui se servent l’une l’autre et servent Dieu. Avec Jésus-Christ entre elles, l’amour peut grandir toute la vie."
+  }
+ }
+}

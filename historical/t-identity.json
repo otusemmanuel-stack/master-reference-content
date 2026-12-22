@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "There is no place for me with God.",
+    "truth": "The Savior made a promise to anyone who comes.",
+    "ref": "John 6:37",
+    "verse": "“All that the Father giveth me shall come to me; and him that cometh to me I will in no wise cast out.”"
+   },
+   {
+    "say": "I may be unkind to someone I do not understand.",
+    "truth": "Paul left no room for that.",
+    "ref": "Ephesians 4:32",
+    "verse": "“And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ’s sake hath forgiven you.”"
+   },
+   {
+    "say": "My body was a mistake.",
+    "truth": "Job’s young friend knew where life comes from.",
+    "ref": "Job 33:4",
+    "verse": "“The spirit of God hath made me, and the breath of the Almighty hath given me life.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every person is a child of God, and must be treated like one. Jesus Christ knows each heart fully."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il n’y a pas de place pour moi auprès de Dieu.",
+    "truth": "Le Sauveur a fait une promesse à quiconque vient.",
+    "ref": "Jean 6:37",
+    "verse": "« Tous ceux que le Père me donne viendront à moi, et je ne mettrai pas dehors celui qui vient à moi »"
+   },
+   {
+    "say": "Je peux être dur envers quelqu’un que je ne comprends pas.",
+    "truth": "Paul n’a laissé aucune place à cela.",
+    "ref": "Éphésiens 4:32",
+    "verse": "« Soyez bons les uns envers les autres, compatissants, vous pardonnant réciproquement, comme Dieu vous a pardonné en Christ. »"
+   },
+   {
+    "say": "Mon corps est une erreur.",
+    "truth": "Le jeune ami de Job savait d’où vient la vie.",
+    "ref": "Job 33:4",
+    "verse": "« L’esprit de Dieu m’a créé, Et le souffle du Tout-Puissant m’anime. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque personne est un enfant de Dieu et doit être traitée comme telle. Jésus-Christ connaît pleinement chaque cœur."
+  }
+ }
+}

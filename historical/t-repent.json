@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God is tired of forgiving me.",
+    "truth": "The Lord told Alma how often He will do it.",
+    "ref": "Mosiah 26:30",
+    "verse": "“Yea, and as often as my people repent will I forgive them their trespasses against me.”"
+   },
+   {
+    "say": "It is only for people with big sins.",
+    "truth": "John included himself.",
+    "ref": "1 John 1:8",
+    "verse": "“If we say that we have no sin, we deceive ourselves, and the truth is not in us.”"
+   },
+   {
+    "say": "It will be easier next year.",
+    "truth": "We do not own next year.",
+    "ref": "Proverbs 27:1",
+    "verse": "“Boast not thyself of to morrow; for thou knowest not what a day may bring forth.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Repentance is not a punishment. It is turning around, and finding Jesus Christ already coming to meet you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu est fatigué de me pardonner.",
+    "truth": "Le Seigneur a dit à Alma combien de fois il le fera.",
+    "ref": "Mosiah 26:30",
+    "verse": "« Oui, et toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi. »"
+   },
+   {
+    "say": "C’est seulement pour ceux qui ont de grands péchés.",
+    "truth": "Jean s’est inclus lui-même.",
+    "ref": "1 Jean 1:8",
+    "verse": "« Si nous disons que nous n’avons pas de péché, nous nous séduisons nous-mêmes, et la vérité n’est point en nous. »"
+   },
+   {
+    "say": "Ce sera plus facile l’an prochain.",
+    "truth": "L’an prochain ne nous appartient pas.",
+    "ref": "Proverbes 27:1",
+    "verse": "« Ne te vante pas du lendemain, Car tu ne sais pas ce qu’un jour peut enfanter. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le repentir n’est pas une punition. C’est faire demi-tour, et trouver Jésus-Christ qui vient déjà à votre rencontre."
+  }
+ }
+}

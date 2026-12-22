@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "No man of God in the Bible ever shaved.",
+    "truth": "Joseph did, before he met the king of Egypt.",
+    "ref": "Genesis 41:14",
+    "verse": "“Then Pharaoh sent and called Joseph, and they brought him hastily out of the dungeon: and he shaved himself, and changed his raiment, and came in unto Pharaoh.”"
+   },
+   {
+    "say": "A shaved face makes a man clean before God.",
+    "truth": "The Savior told the leaders which side to wash first.",
+    "ref": "Matthew 23:26",
+    "verse": "“Thou blind Pharisee, cleanse first that which is within the cup and platter, that the outside of them may be clean also.”"
+   },
+   {
+    "say": "Then how I present myself does not matter.",
+    "truth": "Paul gave a simple rule for all such things.",
+    "ref": "Colossians 3:17",
+    "verse": "“And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Hair and beards come and go with custom. Jesus Christ asks for a clean heart."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Aucun homme de Dieu dans la Bible ne s’est jamais rasé.",
+    "truth": "Joseph l’a fait, avant de rencontrer le roi d’Égypte.",
+    "ref": "Genèse 41:14",
+    "verse": "« Pharaon fit appeler Joseph. On le fit sortir en hâte de prison. Il se rasa, changea de vêtements, et se rendit vers Pharaon. »"
+   },
+   {
+    "say": "Un visage rasé rend un homme pur devant Dieu.",
+    "truth": "Le Sauveur a dit aux chefs quel côté laver en premier.",
+    "ref": "Matthieu 23:26",
+    "verse": "« Pharisien aveugle ! nettoie premièrement l’intérieur de la coupe et du plat, afin que l’extérieur aussi devienne net. »"
+   },
+   {
+    "say": "Alors ma façon de me présenter ne compte pas.",
+    "truth": "Paul a donné une règle simple pour toutes ces choses.",
+    "ref": "Colossiens 3:17",
+    "verse": "« Et quoi que vous fassiez, en parole ou en œuvre, faites tout au nom du Seigneur Jésus, en rendant par lui des actions de grâces à Dieu le Père. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les cheveux et les barbes changent avec les coutumes. Jésus-Christ demande un cœur pur."
+  }
+ }
+}

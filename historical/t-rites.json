@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If other nations had something like it, it was copied from them.",
+    "truth": "Paul told the Greeks that people everywhere were reaching for God.",
+    "ref": "Acts 17:27",
+    "verse": "“That they should seek the Lord, if haply they might feel after him, and find him, though he be not far from every one of us”"
+   },
+   {
+    "say": "God would never use a form that others know.",
+    "truth": "Paul used the words of Greek poets to teach.",
+    "ref": "Acts 17:28",
+    "verse": "“For in him we live, and move, and have our being; as certain also of your own poets have said, For we are also his offspring.”"
+   },
+   {
+    "say": "Then every religion is the same.",
+    "truth": "Some light is found in many places. The full light is one Person.",
+    "ref": "John 8:12",
+    "verse": "“Then spake Jesus again unto them, saying, I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Truth leaves traces in many places. Jesus Christ is the One they were waiting for."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si d’autres nations avaient quelque chose de semblable, cela a été copié.",
+    "truth": "Paul a dit aux Grecs que partout les hommes cherchaient Dieu.",
+    "ref": "Actes 17:27",
+    "verse": "« il a voulu qu’ils cherchassent le Seigneur, et qu’ils s’efforçassent de le trouver en tâtonnant, bien qu’il ne soit pas loin de chacun de nous »"
+   },
+   {
+    "say": "Dieu n’emploierait jamais une forme que d’autres connaissent.",
+    "truth": "Paul s’est servi des paroles de poètes grecs pour enseigner.",
+    "ref": "Actes 17:28",
+    "verse": "« car en lui nous avons la vie, le mouvement, et l’être. C’est ce qu’ont dit aussi quelques-uns de vos poètes : De lui nous sommes la race… »"
+   },
+   {
+    "say": "Alors toutes les religions se valent.",
+    "truth": "On trouve de la lumière en beaucoup d’endroits. La pleine lumière est une seule Personne.",
+    "ref": "Jean 8:12",
+    "verse": "« Jésus leur parla de nouveau, et dit : Je suis la lumière du monde ; celui qui me suit ne marchera pas dans les ténèbres, mais il aura la lumière de la vie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La vérité laisse des traces en beaucoup d’endroits. Jésus-Christ est celui qu’elles attendaient."
+  }
+ }
+}

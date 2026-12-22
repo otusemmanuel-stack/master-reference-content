@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God has no more use for me.",
+    "truth": "He is near to people in pain.",
+    "ref": "Psalm 147:3",
+    "verse": "“He healeth the broken in heart, and bindeth up their wounds.”"
+   },
+   {
+    "say": "My children are ruined.",
+    "truth": "Isaiah gave parents this hope.",
+    "ref": "Isaiah 54:13",
+    "verse": "“And all thy children shall be taught of the LORD; and great shall be the peace of thy children.”"
+   },
+   {
+    "say": "Every quarrel is a reason to leave.",
+    "truth": "Most trouble can be worked through with love and time. Danger and abuse are different.",
+    "ref": "Colossians 3:14",
+    "verse": "“And above all these things put on charity, which is the bond of perfectness.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is close to people whose homes have broken. Jesus Christ can heal parents and children, and give them a new start."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu n’a plus besoin de moi.",
+    "truth": "Il est proche de ceux qui souffrent.",
+    "ref": "Psaumes 147:3",
+    "verse": "« Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures. »"
+   },
+   {
+    "say": "Mes enfants sont perdus.",
+    "truth": "Ésaïe a donné cet espoir aux parents.",
+    "ref": "Ésaïe 54:13",
+    "verse": "« Tous tes fils seront disciples de l’Éternel, Et grande sera la prospérité de tes fils. »"
+   },
+   {
+    "say": "Chaque dispute est une raison de partir.",
+    "truth": "La plupart des difficultés se surmontent avec de l’amour et du temps. Le danger et les mauvais traitements, c’est différent.",
+    "ref": "Colossiens 3:14",
+    "verse": "« Mais par-dessus toutes ces choses revêtez-vous de la charité, qui est le lien de la perfection. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est proche de ceux dont le foyer s’est brisé. Jésus-Christ peut guérir parents et enfants, et leur donner un nouveau départ."
+  }
+ }
+}

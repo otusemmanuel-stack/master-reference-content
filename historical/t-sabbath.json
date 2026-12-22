@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is a sad day of rules.",
+    "truth": "The psalmist woke up glad.",
+    "ref": "Psalm 118:24",
+    "verse": "“This is the day which the LORD hath made; we will rejoice and be glad in it.”"
+   },
+   {
+    "say": "If someone needs help, it must wait until Monday.",
+    "truth": "The Savior asked the leaders what they would do for an animal.",
+    "ref": "Luke 14:5",
+    "verse": "“And answered them, saying, Which of you shall have an ass or an ox fallen into a pit, and will not straightway pull him out on the sabbath day?”"
+   },
+   {
+    "say": "If I stop work for one day, I will fall behind.",
+    "truth": "The Savior told people who worried about food and clothes what to put first.",
+    "ref": "Matthew 6:33",
+    "verse": "“But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Sabbath is a gift. It gives us time for God, for family, and for Jesus Christ to refresh us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est un jour triste, plein de règles.",
+    "truth": "Le psalmiste se réveillait joyeux.",
+    "ref": "Psaumes 118:24",
+    "verse": "« C’est ici la journée que l’Éternel a faite : Qu’elle soit pour nous un sujet d’allégresse et de joie ! »"
+   },
+   {
+    "say": "Si quelqu’un a besoin d’aide, il faut attendre lundi.",
+    "truth": "Le Sauveur a demandé aux chefs ce qu’ils feraient pour un animal.",
+    "ref": "Luc 14:5",
+    "verse": "« Puis il leur dit : Lequel de vous, si son fils ou son bœuf tombe dans un puits, ne l’en retirera pas aussitôt, le jour du sabbat ? »"
+   },
+   {
+    "say": "Si j’arrête de travailler un jour, je prendrai du retard.",
+    "truth": "Le Sauveur a dit à ceux qui s’inquiétaient de la nourriture et des vêtements quoi mettre en premier.",
+    "ref": "Matthieu 6:33",
+    "verse": "« Cherchez premièrement le royaume et la justice de Dieu ; et toutes ces choses vous seront données par-dessus. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le sabbat est un cadeau. Il nous donne du temps pour Dieu, pour la famille, et pour que Jésus-Christ nous renouvelle."
+  }
+ }
+}

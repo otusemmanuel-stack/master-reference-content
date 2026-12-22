@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They take away my freedom.",
+    "truth": "The psalmist found the opposite.",
+    "ref": "Psalm 119:45",
+    "verse": "“And I will walk at liberty: for I seek thy precepts.”"
+   },
+   {
+    "say": "God gave them for His own benefit.",
+    "truth": "He told Israel what He wished for them.",
+    "ref": "Isaiah 48:18",
+    "verse": "“O that thou hadst hearkened to my commandments! then had thy peace been as a river, and thy righteousness as the waves of the sea”"
+   },
+   {
+    "say": "Small things do not matter.",
+    "truth": "The Savior said that small things show who we are.",
+    "ref": "Luke 16:10",
+    "verse": "“He that is faithful in that which is least is faithful also in much: and he that is unjust in the least is unjust also in much.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s commandments are the words of a Father who wants us safe. Jesus Christ kept them all, and He helps us keep them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils m’enlèvent ma liberté.",
+    "truth": "Le psalmiste a découvert le contraire.",
+    "ref": "Psaumes 119:45",
+    "verse": "« Je marcherai au large, Car je recherche tes ordonnances. »"
+   },
+   {
+    "say": "Dieu les a donnés pour son propre intérêt.",
+    "truth": "Il a dit à Israël ce qu’il souhaitait pour lui.",
+    "ref": "Ésaïe 48:18",
+    "verse": "« Oh ! si tu étais attentif à mes commandements ! Ton bien-être serait comme un fleuve, Et ton bonheur comme les flots de la mer »"
+   },
+   {
+    "say": "Les petites choses ne comptent pas.",
+    "truth": "Le Sauveur a dit que les petites choses montrent qui nous sommes.",
+    "ref": "Luc 16:10",
+    "verse": "« Celui qui est fidèle dans les moindres choses l’est aussi dans les grandes, et celui qui est injuste dans les moindres choses l’est aussi dans les grandes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les commandements de Dieu sont les paroles d’un Père qui nous veut en sécurité. Jésus-Christ les a tous gardés, et il nous aide à les garder."
+  }
+ }
+}

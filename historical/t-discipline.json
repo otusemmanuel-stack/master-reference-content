@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is meant to shame people.",
+    "truth": "Paul told the Saints how to treat a man who had been corrected.",
+    "ref": "2 Corinthians 2:7",
+    "verse": "“So that contrariwise ye ought rather to forgive him, and comfort him, lest perhaps such a one should be swallowed up with overmuch sorrow.”"
+   },
+   {
+    "say": "A person who is removed can never come home.",
+    "truth": "The Savior told of a father who saw his son from far away.",
+    "ref": "Luke 15:20",
+    "verse": "“And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.”"
+   },
+   {
+    "say": "If God corrects me, He has stopped loving me.",
+    "truth": "The risen Lord said the opposite.",
+    "ref": "Revelation 3:19",
+    "verse": "“As many as I love, I rebuke and chasten: be zealous therefore, and repent.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The door is made to open. Jesus Christ is waiting on the other side, and He is glad when anyone comes back."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le but est de faire honte.",
+    "truth": "Paul a dit aux saints comment traiter un homme qui avait été corrigé.",
+    "ref": "2 Corinthiens 2:7",
+    "verse": "« en sorte que vous devez bien plutôt lui pardonner et le consoler, de peur qu’il ne soit accablé par une tristesse excessive. »"
+   },
+   {
+    "say": "Une personne exclue ne pourra jamais revenir.",
+    "truth": "Le Sauveur a parlé d’un père qui a vu son fils de loin.",
+    "ref": "Luc 15:20",
+    "verse": "« Et il se leva, et alla vers son père. Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa. »"
+   },
+   {
+    "say": "Si Dieu me corrige, il ne m’aime plus.",
+    "truth": "Le Seigneur ressuscité a dit le contraire.",
+    "ref": "Apocalypse 3:19",
+    "verse": "« Moi, je reprends et je châtie tous ceux que j’aime. Aie donc du zèle, et repens-toi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La porte est faite pour s’ouvrir. Jésus-Christ attend de l’autre côté, et il se réjouit quand quelqu’un revient."
+  }
+ }
+}

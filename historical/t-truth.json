@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Each person has his own truth.",
+    "truth": "The Savior told Pilate why He was born.",
+    "ref": "John 18:37",
+    "verse": "“To this end was I born, and for this cause came I into the world, that I should bear witness unto the truth. Every one that is of the truth heareth my voice”"
+   },
+   {
+    "say": "Truth changes with the times.",
+    "truth": "The Savior said what will still stand at the end.",
+    "ref": "Matthew 24:35",
+    "verse": "“Heaven and earth shall pass away, but my words shall not pass away.”"
+   },
+   {
+    "say": "If it is true, it will feel pleasant.",
+    "truth": "A good friend sometimes says what hurts.",
+    "ref": "Proverbs 27:6",
+    "verse": "“Faithful are the wounds of a friend; but the kisses of an enemy are deceitful.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Truth has a name and a face. When you follow Jesus Christ, you walk in it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Chacun a sa vérité.",
+    "truth": "Le Sauveur a dit à Pilate pourquoi il était né.",
+    "ref": "Jean 18:37",
+    "verse": "« Je suis né et je suis venu dans le monde pour rendre témoignage à la vérité. Quiconque est de la vérité écoute ma voix »"
+   },
+   {
+    "say": "La vérité change avec le temps.",
+    "truth": "Le Sauveur a dit ce qui restera à la fin.",
+    "ref": "Matthieu 24:35",
+    "verse": "« Le ciel et la terre passeront, mais mes paroles ne passeront point. »"
+   },
+   {
+    "say": "Si c’est vrai, ce sera agréable.",
+    "truth": "Un bon ami dit parfois ce qui fait mal.",
+    "ref": "Proverbes 27:6",
+    "verse": "« Les blessures d’un ami prouvent sa fidélité, Mais les baisers d’un ennemi sont trompeurs. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La vérité a un nom et un visage. En suivant Jésus-Christ, vous y marchez."
+  }
+ }
+}

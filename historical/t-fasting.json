@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "People should know that I am fasting.",
+    "truth": "The Savior said to look cheerful.",
+    "ref": "Matthew 6:17",
+    "verse": "“But thou, when thou fastest, anoint thine head, and wash thy face”"
+   },
+   {
+    "say": "Being hungry is what pleases God.",
+    "truth": "He asked Israel for whom they were really doing it.",
+    "ref": "Zechariah 7:5",
+    "verse": "“Speak unto all the people of the land, and to the priests, saying, When ye fasted and mourned in the fifth and seventh month, even those seventy years, did ye at all fast unto me, even to me?”"
+   },
+   {
+    "say": "Someone who is sick must fast too.",
+    "truth": "God wants a loving heart more than an outward act.",
+    "ref": "Hosea 6:6",
+    "verse": "“For I desired mercy, and not sacrifice; and the knowledge of God more than burnt offerings.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Fasting is for drawing near to God and helping the poor. If your health does not allow it, Jesus Christ still accepts your prayer and your gift."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les gens doivent savoir que je jeûne.",
+    "truth": "Le Sauveur a dit de garder un air joyeux.",
+    "ref": "Matthieu 6:17",
+    "verse": "« Mais quand tu jeûnes, parfume ta tête et lave ton visage »"
+   },
+   {
+    "say": "C’est la faim qui plaît à Dieu.",
+    "truth": "Il a demandé à Israël pour qui il le faisait vraiment.",
+    "ref": "Zacharie 7:5",
+    "verse": "« Dis à tout le peuple du pays et aux sacrificateurs : Quand vous avez jeûné et pleuré au cinquième et au septième mois, et cela depuis soixante-dix ans, est-ce pour moi que vous avez jeûné ? »"
+   },
+   {
+    "say": "Une personne malade doit jeûner aussi.",
+    "truth": "Dieu veut un cœur aimant plus qu’un acte extérieur.",
+    "ref": "Osée 6:6",
+    "verse": "« Car j’aime la piété et non les sacrifices, Et la connaissance de Dieu plus que les holocaustes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le jeûne sert à se rapprocher de Dieu et à aider les pauvres. Si votre santé ne le permet pas, Jésus-Christ accepte quand même votre prière et votre don."
+  }
+ }
+}

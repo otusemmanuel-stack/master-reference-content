@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A man of God must stay out of public life.",
+    "truth": "Joseph of Egypt served a whole nation.",
+    "ref": "Genesis 41:40",
+    "verse": "“Thou shalt be over my house, and according unto thy word shall all my people be ruled: only in the throne will I be greater than thou.”"
+   },
+   {
+    "say": "God does not care about people’s rights.",
+    "truth": "He spoke about it to the Saints after they had lost their homes.",
+    "ref": "Doctrine and Covenants 101:79",
+    "verse": "“Therefore, it is not right that any man should be in bondage one to another.”"
+   },
+   {
+    "say": "Any leader will do.",
+    "truth": "The Lord said what kind of people to look for.",
+    "ref": "Doctrine and Covenants 98:10",
+    "verse": "“Wherefore, honest men and wise men should be sought for diligently, and good men and wise men ye should observe to uphold; otherwise whatsoever is less than these cometh of evil.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Laws and leaders matter because people matter. Our deepest hope is still in Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un homme de Dieu doit rester loin de la vie publique.",
+    "truth": "Joseph a servi toute une nation en Égypte.",
+    "ref": "Genèse 41:40",
+    "verse": "« Je t’établis sur ma maison, et tout mon peuple obéira à tes ordres. Le trône seul m’élèvera au-dessus de toi. »"
+   },
+   {
+    "say": "Dieu ne se soucie pas des droits des gens.",
+    "truth": "Il en a parlé aux saints après qu’ils eurent perdu leurs maisons.",
+    "ref": "Doctrine et Alliances 101:79",
+    "verse": "« C’est pourquoi, il n’est pas juste qu’un homme soit asservi à un autre. »"
+   },
+   {
+    "say": "N’importe quel dirigeant convient.",
+    "truth": "Le Seigneur a dit quel genre de personnes chercher.",
+    "ref": "Doctrine et Alliances 98:10",
+    "verse": "« C’est pourquoi, il faut rechercher diligemment des hommes honnêtes et pleins de sagesse, et vous devez veiller à soutenir des hommes bons et pleins de sagesse ; autrement, tout ce qui est moins que ceux-là vient du mal. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les lois et les dirigeants comptent parce que les gens comptent. Notre plus grand espoir reste en Jésus-Christ."
+  }
+ }
+}

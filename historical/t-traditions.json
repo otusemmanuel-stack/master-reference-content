@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If a custom is very old, it must come from God.",
+    "truth": "The Savior met leaders who thought so.",
+    "ref": "Mark 7:8",
+    "verse": "“ye hold the tradition of men”"
+   },
+   {
+    "say": "Every rule of the Old Testament still applies.",
+    "truth": "The risen Lord told the Nephites what had changed.",
+    "ref": "3 Nephi 12:47",
+    "verse": "“Old things are done away, and all things have become new.”"
+   },
+   {
+    "say": "If others worship differently, I should fight them.",
+    "truth": "Paul asked for something better.",
+    "ref": "Romans 14:19",
+    "verse": "“Let us therefore follow after the things which make for peace, and things wherewith one may edify another.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A custom can be old and beautiful. What saves us is Jesus Christ and what He asked us to do."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si une coutume est très ancienne, elle vient de Dieu.",
+    "truth": "Le Sauveur a rencontré des chefs qui le pensaient.",
+    "ref": "Marc 7:8",
+    "verse": "« vous observez la tradition des hommes »"
+   },
+   {
+    "say": "Chaque règle de l’Ancien Testament s’applique encore.",
+    "truth": "Le Seigneur ressuscité a dit aux Néphites ce qui avait changé.",
+    "ref": "3 Néphi 12:47",
+    "verse": "« Les choses anciennes ont pris fin, et toutes choses sont devenues nouvelles. »"
+   },
+   {
+    "say": "Si d’autres adorent autrement, je dois les combattre.",
+    "truth": "Paul a demandé mieux que cela.",
+    "ref": "Romains 14:19",
+    "verse": "« Ainsi donc, recherchons ce qui contribue à la paix et à l’édification mutuelle. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une coutume peut être ancienne et belle. Ce qui nous sauve, c’est Jésus-Christ et ce qu’il nous a demandé."
+  }
+ }
+}

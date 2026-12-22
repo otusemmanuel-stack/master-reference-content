@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A true witness must include everything.",
+    "truth": "John told his readers that he had left things out.",
+    "ref": "John 20:30",
+    "verse": "“And many other signs truly did Jesus in the presence of his disciples, which are not written in this book”"
+   },
+   {
+    "say": "If a verse is hard, the Bible is false.",
+    "truth": "Peter found some of Paul’s letters hard too.",
+    "ref": "2 Peter 3:16",
+    "verse": "“As also in all his epistles, speaking in them of these things; in which are some things hard to be understood, which they that are unlearned and unstable wrest, as they do also the other scriptures, unto their own destruction.”"
+   },
+   {
+    "say": "I must solve every puzzle before I read.",
+    "truth": "It is a lamp. We can walk by it while we learn.",
+    "ref": "Psalm 119:105",
+    "verse": "“Thy word is a lamp unto my feet, and a light unto my path.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Four friends can tell one true story in four ways. Each one helps us see Jesus Christ more clearly."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un vrai témoin doit tout dire.",
+    "truth": "Jean a dit à ses lecteurs qu’il n’avait pas tout écrit.",
+    "ref": "Jean 20:30",
+    "verse": "« Jésus a fait encore, en présence de ses disciples, beaucoup d’autres miracles, qui ne sont pas écrits dans ce livre. »"
+   },
+   {
+    "say": "Si un verset est difficile, la Bible est fausse.",
+    "truth": "Pierre trouvait aussi certaines lettres de Paul difficiles.",
+    "ref": "2 Pierre 3:16",
+    "verse": "« C’est ce qu’il fait dans toutes les lettres, où il parle de ces choses, dans lesquelles il y a des points difficiles à comprendre, dont les personnes ignorantes et mal affermies tordent le sens, comme celui des autres Écritures, pour leur propre ruine. »"
+   },
+   {
+    "say": "Je dois résoudre chaque énigme avant de lire.",
+    "truth": "C’est une lampe. Nous pouvons marcher à sa lumière tout en apprenant.",
+    "ref": "Psaumes 119:105",
+    "verse": "« Ta parole est une lampe à mes pieds, Et une lumière sur mon sentier. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Quatre amis peuvent raconter une même histoire vraie de quatre façons. Chacun nous aide à mieux voir Jésus-Christ."
+  }
+ }
+}

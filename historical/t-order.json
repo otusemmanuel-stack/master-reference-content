@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A plan leaves no room for the Spirit.",
+    "truth": "Before He fed five thousand people, the Savior put them in groups.",
+    "ref": "Luke 9:14",
+    "verse": "“For they were about five thousand men. And he said to his disciples, Make them sit down by fifties in a company.”"
+   },
+   {
+    "say": "A ward is only lines on a map.",
+    "truth": "It is people who belong to one another.",
+    "ref": "Romans 12:5",
+    "verse": "“So we, being many, are one body in Christ, and every one members one of another.”"
+   },
+   {
+    "say": "If I am not there, no one will notice.",
+    "truth": "The Savior spoke of a shepherd who noticed.",
+    "ref": "Luke 15:4",
+    "verse": "“What man of you, having an hundred sheep, if he lose one of them, doth not leave the ninety and nine in the wilderness, and go after that which is lost, until he find it?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Order helps us care for people. The plan matters less than the person, because each one matters to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un programme ne laisse pas de place à l’Esprit.",
+    "truth": "Avant de nourrir cinq mille personnes, le Sauveur les a réparties en groupes.",
+    "ref": "Luc 9:14",
+    "verse": "« Or, il y avait environ cinq mille hommes. Jésus dit à ses disciples : Faites-les asseoir par rangées de cinquante. »"
+   },
+   {
+    "say": "Une paroisse n’est que des lignes sur une carte.",
+    "truth": "Ce sont des gens qui appartiennent les uns aux autres.",
+    "ref": "Romains 12:5",
+    "verse": "« ainsi, nous qui sommes plusieurs, nous formons un seul corps en Christ, et nous sommes tous membres les uns des autres. »"
+   },
+   {
+    "say": "Si je ne suis pas là, personne ne le remarquera.",
+    "truth": "Le Sauveur a parlé d’un berger qui l’a remarqué.",
+    "ref": "Luc 15:4",
+    "verse": "« Quel homme d’entre vous, s’il a cent brebis, et qu’il en perde une, ne laisse les quatre-vingt-dix-neuf autres dans le désert pour aller après celle qui est perdue, jusqu’à ce qu’il la retrouve ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’ordre nous aide à prendre soin des gens. Le programme compte moins que la personne, car chacune compte pour Jésus-Christ."
+  }
+ }
+}

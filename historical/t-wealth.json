@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A rich man must be close to God.",
+    "truth": "Solomon was very rich, and he still gave this warning.",
+    "ref": "Proverbs 11:28",
+    "verse": "“He that trusteth in his riches shall fall; but the righteous shall flourish as a branch.”"
+   },
+   {
+    "say": "Poor people do not have enough faith.",
+    "truth": "James told the Saints what God has given to the poor.",
+    "ref": "James 2:5",
+    "verse": "“Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him?”"
+   },
+   {
+    "say": "It is wrong to have anything.",
+    "truth": "Paul told Timothy what rich people should do.",
+    "ref": "1 Timothy 6:18",
+    "verse": "“That they do good, that they be rich in good works, ready to distribute, willing to communicate”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Our worth is not in our pocket. Jesus Christ was poor, and He was the richest gift the world has known."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un homme riche est forcément proche de Dieu.",
+    "truth": "Salomon était très riche, et il a pourtant donné cet avertissement.",
+    "ref": "Proverbes 11:28",
+    "verse": "« Celui qui se confie dans ses richesses tombera, Mais les justes verdiront comme le feuillage. »"
+   },
+   {
+    "say": "Les pauvres n’ont pas assez de foi.",
+    "truth": "Jacques a dit aux saints ce que Dieu a donné aux pauvres.",
+    "ref": "Jacques 2:5",
+    "verse": "« Écoutez, mes frères bien-aimés : Dieu n’a-t-il pas choisi les pauvres aux yeux du monde, pour qu’ils soient riches en la foi, et héritiers du royaume qu’il a promis à ceux qui l’aiment ? »"
+   },
+   {
+    "say": "Il est mal de posséder quelque chose.",
+    "truth": "Paul a dit à Timothée ce que les riches doivent faire.",
+    "ref": "1 Timothée 6:18",
+    "verse": "« Recommande-leur de faire du bien, d’être riches en bonnes œuvres, d’avoir de la libéralité, de la générosité »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Notre valeur n’est pas dans notre poche. Jésus-Christ était pauvre, et il est le plus riche don que le monde ait connu."
+  }
+ }
+}

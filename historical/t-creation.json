@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The world came about by accident.",
+    "truth": "When we see a house, we know that someone built it.",
+    "ref": "Hebrews 3:4",
+    "verse": "“For every house is builded by some man; but he that built all things is God.”"
+   },
+   {
+    "say": "God made it and then left it alone.",
+    "truth": "The Savior spoke of birds that God feeds.",
+    "ref": "Matthew 6:26",
+    "verse": "“Behold the fowls of the air: for they sow not, neither do they reap, nor gather into barns; yet your heavenly Father feedeth them. Are ye not much better than they?”"
+   },
+   {
+    "say": "It is ours to use as we like.",
+    "truth": "We look after it for the Owner.",
+    "ref": "Psalm 24:1",
+    "verse": "“The earth is the LORD’s, and the fulness thereof; the world, and they that dwell therein.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The One who made the stars also made you. Through Jesus Christ, He is still making things new."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le monde est apparu par accident.",
+    "truth": "Quand nous voyons une maison, nous savons que quelqu’un l’a bâtie.",
+    "ref": "Hébreux 3:4",
+    "verse": "« Chaque maison est construite par quelqu’un, mais celui qui a construit toutes choses, c’est Dieu. »"
+   },
+   {
+    "say": "Dieu l’a faite puis l’a laissée.",
+    "truth": "Le Sauveur a parlé d’oiseaux que Dieu nourrit.",
+    "ref": "Matthieu 6:26",
+    "verse": "« Regardez les oiseaux du ciel : ils ne sèment ni ne moissonnent, et ils n’amassent rien dans des greniers ; et votre Père céleste les nourrit. Ne valez-vous pas beaucoup plus qu’eux ? »"
+   },
+   {
+    "say": "Elle est à nous, et nous en faisons ce que nous voulons.",
+    "truth": "Nous en prenons soin pour son propriétaire.",
+    "ref": "Psaumes 24:1",
+    "verse": "« A l’Éternel la terre et ce qu’elle renferme, Le monde et ceux qui l’habitent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Celui qui a fait les étoiles vous a fait aussi. Par Jésus-Christ, il continue de faire toutes choses nouvelles."
+  }
+ }
+}

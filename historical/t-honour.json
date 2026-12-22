@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "When I am grown, this no longer applies.",
+    "truth": "Solomon was thinking of parents who are old.",
+    "ref": "Proverbs 23:22",
+    "verse": "“Hearken unto thy father that begat thee, and despise not thy mother when she is old.”"
+   },
+   {
+    "say": "To honour them, I must obey even when they ask me to do wrong.",
+    "truth": "We can be respectful and still put God first.",
+    "ref": "Acts 5:29",
+    "verse": "“Then Peter and the other apostles answered and said, We ought to obey God rather than men.”"
+   },
+   {
+    "say": "Kind words are enough.",
+    "truth": "Ruth worked in the fields so that her mother-in-law could eat.",
+    "ref": "Ruth 2:18",
+    "verse": "“And she took it up, and went into the city: and her mother in law saw what she had gleaned: and she brought forth, and gave to her that she had reserved after she was sufficed.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Honour is love that remembers. Jesus Christ cared for His mother, and He helps us care for ours."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Quand je suis adulte, cela ne s’applique plus.",
+    "truth": "Salomon pensait aux parents âgés.",
+    "ref": "Proverbes 23:22",
+    "verse": "« Écoute ton père, lui qui t’a engendré, Et ne méprise pas ta mère, quand elle est devenue vieille. »"
+   },
+   {
+    "say": "Pour les honorer, je dois obéir même s’ils me demandent de mal agir.",
+    "truth": "Nous pouvons rester respectueux et mettre Dieu en premier.",
+    "ref": "Actes 5:29",
+    "verse": "« Pierre et les apôtres répondirent : Il faut obéir à Dieu plutôt qu’aux hommes. »"
+   },
+   {
+    "say": "Des paroles gentilles suffisent.",
+    "truth": "Ruth a travaillé dans les champs pour que sa belle-mère puisse manger.",
+    "ref": "Ruth 2:18",
+    "verse": "« Elle l’emporta et rentra dans la ville, et sa belle-mère vit ce qu’elle avait glané. Elle sortit aussi les restes de son repas, et les lui donna. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Honorer, c’est aimer en se souvenant. Jésus-Christ a pris soin de sa mère, et il nous aide à prendre soin de nos parents."
+  }
+ }
+}

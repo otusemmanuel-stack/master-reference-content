@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A home with one parent is not a full gospel home.",
+    "truth": "Timothy’s faith came to him from his mother and grandmother.",
+    "ref": "2 Timothy 1:5",
+    "verse": "“When I call to remembrance the unfeigned faith that is in thee, which dwelt first in thy grandmother Lois, and thy mother Eunice; and I am persuaded that in thee also.”"
+   },
+   {
+    "say": "God does not see how hard this is.",
+    "truth": "Hagar was alone in the desert with her son.",
+    "ref": "Genesis 21:17",
+    "verse": "“And God heard the voice of the lad; and the angel of God called to Hagar out of heaven, and said unto her, What aileth thee, Hagar? fear not; for God hath heard the voice of the lad where he is.”"
+   },
+   {
+    "say": "I should manage without help.",
+    "truth": "Even Moses needed two friends to hold up his arms.",
+    "ref": "Exodus 17:12",
+    "verse": "“Aaron and Hur stayed up his hands”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Your home is a real home. Jesus Christ walks with you, and you may let others help."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un foyer avec un seul parent n’est pas un vrai foyer chrétien.",
+    "truth": "La foi de Timothée lui est venue de sa mère et de sa grand-mère.",
+    "ref": "2 Timothée 1:5",
+    "verse": "« gardant le souvenir de la foi sincère qui est en toi, qui habita d’abord dans ton aïeule Loïs et dans ta mère Eunice, et qui, j’en suis persuadé, habite aussi en toi. »"
+   },
+   {
+    "say": "Dieu ne voit pas combien c’est difficile.",
+    "truth": "Agar était seule dans le désert avec son fils.",
+    "ref": "Genèse 21:17",
+    "verse": "« Dieu entendit la voix de l’enfant ; et l’ange de Dieu appela du ciel Agar, et lui dit : Qu’as-tu, Agar ? Ne crains point, car Dieu a entendu la voix de l’enfant dans le lieu où il est. »"
+   },
+   {
+    "say": "Je devrais y arriver sans aide.",
+    "truth": "Même Moïse a eu besoin de deux amis pour soutenir ses bras.",
+    "ref": "Exode 17:12",
+    "verse": "« Aaron et Hur soutenaient ses mains »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Votre foyer est un vrai foyer. Jésus-Christ marche avec vous, et vous pouvez accepter de l’aide."
+  }
+ }
+}

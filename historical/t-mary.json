@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If we do not pray to her, we do not respect her.",
+    "truth": "Elizabeth said this to her, and we gladly say it too.",
+    "ref": "Luke 1:42",
+    "verse": "“And she spake out with a loud voice, and said, Blessed art thou among women, and blessed is the fruit of thy womb.”"
+   },
+   {
+    "say": "She wanted people to look to her.",
+    "truth": "She called herself something very humble.",
+    "ref": "Luke 1:38",
+    "verse": "“And Mary said, Behold the handmaid of the Lord; be it unto me according to thy word. And the angel departed from her.”"
+   },
+   {
+    "say": "Her life was easy because God chose her.",
+    "truth": "An old man in the temple told her what was coming.",
+    "ref": "Luke 2:35",
+    "verse": "“(Yea, a sword shall pierce through thy own soul also,) that the thoughts of many hearts may be revealed.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We honour Mary best by doing what she did: she trusted God, and she gave her life to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si nous ne la prions pas, nous ne la respectons pas.",
+    "truth": "Élisabeth lui a dit ceci, et nous le disons volontiers aussi.",
+    "ref": "Luc 1:42",
+    "verse": "« Elle s’écria d’une voix forte : Tu es bénie entre les femmes, et le fruit de ton sein est béni. »"
+   },
+   {
+    "say": "Elle voulait qu’on se tourne vers elle.",
+    "truth": "Elle s’est donné un nom très humble.",
+    "ref": "Luc 1:38",
+    "verse": "« Marie dit : Je suis la servante du Seigneur ; qu’il me soit fait selon ta parole ! Et l’ange la quitta. »"
+   },
+   {
+    "say": "Sa vie était facile parce que Dieu l’avait choisie.",
+    "truth": "Un vieil homme au temple lui a dit ce qui l’attendait.",
+    "ref": "Luc 2:35",
+    "verse": "« et à toi-même une épée te transpercera l’âme, afin que les pensées de beaucoup de cœurs soient dévoilées. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La meilleure façon d’honorer Marie est de faire comme elle : elle a fait confiance à Dieu, et elle a donné sa vie à Jésus-Christ."
+  }
+ }
+}

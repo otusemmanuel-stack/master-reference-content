@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Harsh words make strong children.",
+    "truth": "Jacob had a long road ahead, and he let the children set the pace.",
+    "ref": "Genesis 33:14",
+    "verse": "“I will lead on softly, according as the cattle that goeth before me and the children be able to endure”"
+   },
+   {
+    "say": "If I tell them what to do, that is enough.",
+    "truth": "They follow what we do. Paul told Titus to be an example.",
+    "ref": "Titus 2:7",
+    "verse": "“In all things shewing thyself a pattern of good works: in doctrine shewing uncorruptness, gravity, sincerity”"
+   },
+   {
+    "say": "A child who has left God is lost for good.",
+    "truth": "The Lord spoke to a mother who was crying for hers.",
+    "ref": "Jeremiah 31:17",
+    "verse": "“And there is hope in thine end, saith the LORD, that thy children shall come again to their own border.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Children learn love from the way they are loved. Do your best, say sorry when you must, and trust them to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Des paroles dures rendent les enfants forts.",
+    "truth": "Jacob avait une longue route à faire, et il a suivi le pas des enfants.",
+    "ref": "Genèse 33:14",
+    "verse": "« je suivrai lentement, au pas du troupeau qui me précédera, et au pas des enfants »"
+   },
+   {
+    "say": "Il suffit de leur dire quoi faire.",
+    "truth": "Ils suivent ce que nous faisons. Paul a dit à Tite d’être un exemple.",
+    "ref": "Tite 2:7",
+    "verse": "« te montrant toi-même à tous égards un modèle de bonnes œuvres, et donnant un enseignement pur, digne »"
+   },
+   {
+    "say": "Un enfant qui a quitté Dieu est perdu pour toujours.",
+    "truth": "Le Seigneur a parlé à une mère qui pleurait les siens.",
+    "ref": "Jérémie 31:17",
+    "verse": "« Il y a de l’espérance pour ton avenir, dit l’Éternel ; Tes enfants reviendront dans leur territoire. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les enfants apprennent l’amour par la façon dont on les aime. Faites de votre mieux, demandez pardon quand il le faut, et confiez-les à Jésus-Christ."
+  }
+ }
+}

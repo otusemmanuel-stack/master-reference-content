@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If a man has bad thoughts, it is the woman’s fault.",
+    "truth": "The Savior spoke to the one who looks.",
+    "ref": "Matthew 5:28",
+    "verse": "“But I say unto you, That whosoever looketh on a woman to lust after her hath committed adultery with her already in his heart.”"
+   },
+   {
+    "say": "Modest means poor and dull.",
+    "truth": "Alma’s people had little pride, and they looked good.",
+    "ref": "Alma 1:27",
+    "verse": "“And they did impart of their substance, every man according to that which he had, to the poor, and the needy, and the sick, and the afflicted; and they did not wear costly apparel, yet they were neat and comely.”"
+   },
+   {
+    "say": "My body is something to hide in shame.",
+    "truth": "Paul called it something holy.",
+    "ref": "1 Corinthians 3:16",
+    "verse": "“Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Modesty begins inside. When we know that we belong to God, we dress and act like people Jesus Christ has made free."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si un homme a de mauvaises pensées, c’est la faute de la femme.",
+    "truth": "Le Sauveur s’est adressé à celui qui regarde.",
+    "ref": "Matthieu 5:28",
+    "verse": "« Mais moi, je vous dis que quiconque regarde une femme pour la convoiter a déjà commis un adultère avec elle dans son cœur. »"
+   },
+   {
+    "say": "Pudique veut dire pauvre et terne.",
+    "truth": "Le peuple d’Alma n’était pas orgueilleux, et il était beau à voir.",
+    "ref": "Alma 1:27",
+    "verse": "« Et ils accordaient de leurs biens, chacun selon ce qu’il avait, aux pauvres, et aux nécessiteux, et aux malades, et aux affligés ; et ils ne portaient pas d’habits somptueux, et cependant, ils étaient soignés et beaux. »"
+   },
+   {
+    "say": "Mon corps est une chose honteuse à cacher.",
+    "truth": "Paul en a parlé comme de quelque chose de saint.",
+    "ref": "1 Corinthiens 3:16",
+    "verse": "« Ne savez-vous pas que vous êtes le temple de Dieu, et que l’Esprit de Dieu habite en vous ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La pudeur commence à l’intérieur. Quand nous savons que nous appartenons à Dieu, nous nous habillons et agissons comme des gens que Jésus-Christ a rendus libres."
+  }
+ }
+}
