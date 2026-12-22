@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A spirit is nothing, like air.",
+    "truth": "Joseph Smith taught that a spirit is real.",
+    "ref": "Doctrine and Covenants 131:7",
+    "verse": "“All spirit is matter, but it is more fine or pure, and can only be discerned by purer eyes”"
+   },
+   {
+    "say": "We will not know one another after this life.",
+    "truth": "Friendship and family love go on.",
+    "ref": "Doctrine and Covenants 130:2",
+    "verse": "“that same sociality which exists among us here will exist among us there, only it will be coupled with eternal glory”"
+   },
+   {
+    "say": "Since they are alive, we should try to speak with them.",
+    "truth": "Isaiah warned against going to those who claim to call up the dead. We go to God.",
+    "ref": "Isaiah 8:19",
+    "verse": "“should not a people seek unto their God?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Those we love are not gone. They live, they remain themselves, and Jesus Christ will bring us together again."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un esprit n’est rien, comme de l’air.",
+    "truth": "Joseph Smith a enseigné qu’un esprit est réel.",
+    "ref": "Doctrine et Alliances 131:7",
+    "verse": "« Tout esprit est matière, mais il est plus raffiné ou plus pur et ne peut être discerné que par des yeux plus purs »"
+   },
+   {
+    "say": "Nous ne nous reconnaîtrons pas après cette vie.",
+    "truth": "L’amitié et l’amour familial continuent.",
+    "ref": "Doctrine et Alliances 130:2",
+    "verse": "« cette même sociabilité qui existe parmi nous ici existera parmi nous là-bas, seulement elle sera accompagnée de gloire éternelle »"
+   },
+   {
+    "say": "Puisqu’ils sont vivants, nous devrions essayer de leur parler.",
+    "truth": "Ésaïe a averti de ne pas aller vers ceux qui prétendent évoquer les morts. C’est à Dieu que nous nous adressons.",
+    "ref": "Ésaïe 8:19",
+    "verse": "« Un peuple ne consultera-t-il pas son Dieu ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ceux que nous aimons ne sont pas perdus. Ils vivent, ils restent eux-mêmes, et Jésus-Christ nous réunira."
+  }
+ }
+}

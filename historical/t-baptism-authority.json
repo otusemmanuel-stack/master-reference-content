@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If my heart is sincere, it does not matter how it is done.",
+    "truth": "King Saul meant to honour God in his own way. The prophet Samuel corrected him.",
+    "ref": "1 Samuel 15:22",
+    "verse": "“to obey is better than sacrifice”"
+   },
+   {
+    "say": "A call felt in the heart is all the authority a person needs.",
+    "truth": "Joshua already had the Spirit. Moses still had to lay his hand on him.",
+    "ref": "Numbers 27:18",
+    "verse": "“Take thee Joshua the son of Nun, a man in whom is the spirit, and lay thine hand upon him”"
+   },
+   {
+    "say": "The thief on the cross was not baptized, so no one needs to be.",
+    "truth": "God has a way for those who die without baptism. Paul spoke of it.",
+    "ref": "1 Corinthians 15:29",
+    "verse": "“what shall they do which are baptized for the dead”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God honours every sincere heart, and He asks that heart to obey. His authority is there to bless us, not to shut anyone out."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si mon cœur est sincère, la manière n’a pas d’importance.",
+    "truth": "Le roi Saül voulait honorer Dieu à sa façon. Le prophète Samuel l’a corrigé.",
+    "ref": "1 Samuel 15:22",
+    "verse": "« Voici, l’obéissance vaut mieux que les sacrifices »"
+   },
+   {
+    "say": "Un appel ressenti dans le cœur suffit pour avoir l’autorité.",
+    "truth": "Josué avait déjà l’Esprit. Moïse devait quand même poser la main sur lui.",
+    "ref": "Nombres 27:18",
+    "verse": "« Prends Josué, fils de Nun, homme en qui réside l’esprit ; et tu poseras ta main sur lui. »"
+   },
+   {
+    "say": "Le brigand sur la croix n’a pas été baptisé, donc personne n’en a besoin.",
+    "truth": "Dieu a préparé une voie pour ceux qui meurent sans baptême. Paul en a parlé.",
+    "ref": "1 Corinthiens 15:29",
+    "verse": "« que feraient ceux qui se font baptiser pour les morts »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu respecte tout cœur sincère, et il demande à ce cœur d’obéir. Son autorité existe pour nous bénir, et non pour exclure qui que ce soit."
+  }
+ }
+}

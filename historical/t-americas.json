@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The Bible says to add nothing to it, so there can be no other record.",
+    "truth": "Moses said the same thing long before most of the Bible was written. He forbade people to change God’s word. He did not forbid God to speak.",
+    "ref": "Deuteronomy 4:2",
+    "verse": "“Ye shall not add unto the word which I command you”"
+   },
+   {
+    "say": "God worked only in the land of the Bible.",
+    "truth": "The Lord told Nephi that He remembers people everywhere.",
+    "ref": "2 Nephi 29:7",
+    "verse": "“I bring forth my word unto the children of men, yea, even upon all the nations of the earth”"
+   },
+   {
+    "say": "Jesus Christ was sent only to Israel, so He would not go there.",
+    "truth": "The Nephites came from Jerusalem. He told them who they were.",
+    "ref": "3 Nephi 20:25",
+    "verse": "“ye are of the house of Israel; and ye are of the covenant which the Father made with your fathers”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ is the Savior of every nation. A God who loves all His children would not speak to only one people."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La Bible dit de ne rien y ajouter, donc il ne peut y avoir d’autres annales.",
+    "truth": "Moïse a dit la même chose bien avant que la plus grande partie de la Bible ne soit écrite. Il interdisait aux hommes de changer la parole de Dieu. Il n’interdisait pas à Dieu de parler.",
+    "ref": "Deutéronome 4:2",
+    "verse": "« Vous n’ajouterez rien à ce que je vous prescris »"
+   },
+   {
+    "say": "Dieu n’a agi que dans le pays de la Bible.",
+    "truth": "Le Seigneur a dit à Néphi qu’il se souvient des gens partout.",
+    "ref": "2 Néphi 29:7",
+    "verse": "« je fais parvenir ma parole aux enfants des hommes, oui, à toutes les nations de la terre »"
+   },
+   {
+    "say": "Jésus-Christ n’a été envoyé qu’à Israël, donc il n’y serait pas allé.",
+    "truth": "Les Néphites venaient de Jérusalem. Il leur a dit qui ils étaient.",
+    "ref": "3 Néphi 20:25",
+    "verse": "« vous êtes de la maison d’Israël ; et vous êtes de l’alliance que le Père a faite avec vos pères »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ est le Sauveur de toutes les nations. Un Dieu qui aime tous ses enfants ne parlerait pas à un seul peuple."
+  }
+ }
+}

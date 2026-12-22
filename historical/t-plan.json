@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Life on earth is a punishment for what Adam did.",
+    "truth": "Adam did not see it that way. After he learned about the Savior, he praised God.",
+    "ref": "Moses 5:10",
+    "verse": "“because of my transgression my eyes are opened, and in this life I shall have joy, and again in the flesh I shall see God”"
+   },
+   {
+    "say": "God has already decided who will be saved.",
+    "truth": "Lehi told his son Jacob that the choice is ours.",
+    "ref": "2 Nephi 2:27",
+    "verse": "“they are free to choose liberty and eternal life, through the great Mediator of all men”"
+   },
+   {
+    "say": "If I am suffering, God has forgotten me.",
+    "truth": "Joseph Smith was in a cold jail when the Lord spoke these words to him.",
+    "ref": "Doctrine and Covenants 121:7",
+    "verse": "“My son, peace be unto thy soul; thine adversity and thine afflictions shall be but a small moment”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s plan is a plan of joy, and He never forgets anyone in it. Because of Jesus Christ, each person can choose to come home."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La vie sur la terre est une punition pour ce qu’Adam a fait.",
+    "truth": "Adam ne voyait pas les choses ainsi. Après avoir appris la venue du Sauveur, il a loué Dieu.",
+    "ref": "Moïse 5:10",
+    "verse": "« à cause de ma transgression, mes yeux sont ouverts, et j’aurai de la joie dans cette vie, et je verrai de nouveau Dieu dans la chair. »"
+   },
+   {
+    "say": "Dieu a déjà décidé qui sera sauvé.",
+    "truth": "Léhi a dit à son fils Jacob que le choix nous appartient.",
+    "ref": "2 Néphi 2:27",
+    "verse": "« ils sont libres de choisir la liberté et la vie éternelle, par l’intermédiaire du grand Médiateur de tous les hommes »"
+   },
+   {
+    "say": "Si je souffre, c’est que Dieu m’a oublié.",
+    "truth": "Joseph Smith était dans une prison froide quand le Seigneur lui a dit ces paroles.",
+    "ref": "Doctrine et Alliances 121:7",
+    "verse": "« Mon fils, que la paix soit en ton âme ! Ton adversité et tes afflictions ne seront que pour un peu de temps »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le plan de Dieu est un plan de joie, et il n’y oublie personne. Grâce à Jésus-Christ, chacun peut choisir de rentrer à la maison."
+  }
+ }
+}

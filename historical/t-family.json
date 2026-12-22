@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The husband matters more than the wife.",
+    "truth": "Paul taught that neither one is complete without the other.",
+    "ref": "1 Corinthians 11:11",
+    "verse": "“neither is the man without the woman, neither the woman without the man, in the Lord.”"
+   },
+   {
+    "say": "Children are a burden.",
+    "truth": "Children do bring work and worry. They are also God’s gift.",
+    "ref": "Psalm 127:3",
+    "verse": "“children are an heritage of the LORD”"
+   },
+   {
+    "say": "If my child leaves the faith, all is lost.",
+    "truth": "Alma’s son fought against the Church. His father kept praying, and God sent an angel.",
+    "ref": "Mosiah 27:14",
+    "verse": "“the Lord hath heard the prayers of his people, and also the prayers of his servant, Alma, who is thy father”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No family is perfect, and none is beyond God’s help. He hears a parent’s prayer, and Jesus Christ can bring back those who are lost."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le mari compte plus que la femme.",
+    "truth": "Paul a enseigné que l’un n’est pas complet sans l’autre.",
+    "ref": "1 Corinthiens 11:11",
+    "verse": "« dans le Seigneur, la femme n’est point sans l’homme, ni l’homme sans la femme. »"
+   },
+   {
+    "say": "Les enfants sont un fardeau.",
+    "truth": "Les enfants apportent du travail et des soucis. Ils sont aussi un don de Dieu.",
+    "ref": "Psaumes 127:3",
+    "verse": "« des fils sont un héritage de l’Éternel »"
+   },
+   {
+    "say": "Si mon enfant quitte la foi, tout est perdu.",
+    "truth": "Le fils d’Alma combattait l’Église. Son père a continué de prier, et Dieu a envoyé un ange.",
+    "ref": "Mosiah 27:14",
+    "verse": "« le Seigneur a entendu les prières de son peuple, et aussi les prières de son serviteur Alma, qui est ton père »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucune famille n’est parfaite, et aucune n’est hors de portée de l’aide de Dieu. Il entend la prière d’un parent, et Jésus-Christ peut ramener ceux qui sont perdus."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Water cannot change anything. Faith is enough.",
+    "truth": "Naaman thought the same when a prophet told him to wash in the Jordan. When he obeyed, he was healed.",
+    "ref": "2 Kings 5:14",
+    "verse": "“Then went he down, and dipped himself seven times in Jordan, according to the saying of the man of God: and his flesh came again like unto the flesh of a little child, and he was clean”"
+   },
+   {
+    "say": "A covenant is only words and rules.",
+    "truth": "God wants it to live inside us.",
+    "ref": "Jeremiah 31:33",
+    "verse": "“I will put my law in their inward parts, and write it in their hearts; and will be their God, and they shall be my people”"
+   },
+   {
+    "say": "If I break my covenant, there is no way back.",
+    "truth": "The Lord told Alma how often He is willing to forgive.",
+    "ref": "Mosiah 26:30",
+    "verse": "“as often as my people repent will I forgive them their trespasses against me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God does not ask for hard or strange things. He asks us to trust Him, to act, and to come back each time we fall."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "L’eau ne peut rien changer. La foi suffit.",
+    "truth": "Naaman pensait la même chose quand un prophète lui a dit de se laver dans le Jourdain. Quand il a obéi, il a été guéri.",
+    "ref": "2 Rois 5:14",
+    "verse": "« Il descendit alors et se plongea sept fois dans le Jourdain, selon la parole de l’homme de Dieu ; et sa chair redevint comme la chair d’un jeune enfant, et il fut pur »"
+   },
+   {
+    "say": "Une alliance n’est que des mots et des règles.",
+    "truth": "Dieu veut qu’elle vive en nous.",
+    "ref": "Jérémie 31:33",
+    "verse": "« Je mettrai ma loi au dedans d’eux, Je l’écrirai dans leur cœur ; Et je serai leur Dieu, Et ils seront mon peuple »"
+   },
+   {
+    "say": "Si je romps mon alliance, il n’y a pas de retour possible.",
+    "truth": "Le Seigneur a dit à Alma combien de fois il est prêt à pardonner.",
+    "ref": "Mosiah 26:30",
+    "verse": "« toutes les fois que mon peuple se repentira, je lui pardonnerai ses offenses envers moi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne demande pas des choses difficiles ou étranges. Il nous demande de lui faire confiance, d’agir et de revenir chaque fois que nous tombons."
+  }
+ }
+}

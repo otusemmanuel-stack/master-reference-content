@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God loves me only when I obey.",
+    "truth": "Paul wrote that His love came first.",
+    "ref": "Romans 5:8",
+    "verse": "“while we were yet sinners, Christ died for us.”"
+   },
+   {
+    "say": "Jesus Christ did away with the commandments.",
+    "truth": "He answered this Himself in the Sermon on the Mount.",
+    "ref": "Matthew 5:17",
+    "verse": "“I am not come to destroy, but to fulfil.”"
+   },
+   {
+    "say": "Small things do not matter to God.",
+    "truth": "How we treat small things shows who we are.",
+    "ref": "Luke 16:10",
+    "verse": "“He that is faithful in that which is least is faithful also in much”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God loved us before we ever obeyed Him. Obedience is how we answer that love, in small things as well as great ones."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu ne m’aime que quand j’obéis.",
+    "truth": "Paul a écrit que son amour est venu en premier.",
+    "ref": "Romains 5:8",
+    "verse": "« lorsque nous étions encore des pécheurs, Christ est mort pour nous. »"
+   },
+   {
+    "say": "Jésus-Christ a supprimé les commandements.",
+    "truth": "Il a répondu lui-même dans le sermon sur la montagne.",
+    "ref": "Matthieu 5:17",
+    "verse": "« je suis venu non pour abolir, mais pour accomplir. »"
+   },
+   {
+    "say": "Les petites choses ne comptent pas pour Dieu.",
+    "truth": "Notre façon de traiter les petites choses montre qui nous sommes.",
+    "ref": "Luc 16:10",
+    "verse": "« Celui qui est fidèle dans les moindres choses l’est aussi dans les grandes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu nous a aimés avant même que nous lui obéissions. L’obéissance est notre réponse à cet amour, dans les petites choses comme dans les grandes."
+  }
+ }
+}

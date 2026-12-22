@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God helps only after I have done everything perfectly.",
+    "truth": "In the Savior’s parable, the father ran to his son while the son was still on the road.",
+    "ref": "Luke 15:20",
+    "verse": "“when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him”"
+   },
+   {
+    "say": "“All we can do” means I must never fail.",
+    "truth": "A Lamanite king explained what it meant for his people: to repent.",
+    "ref": "Alma 24:11",
+    "verse": "“it was all we could do to repent sufficiently before God”"
+   },
+   {
+    "say": "Once I am saved, I can never fall.",
+    "truth": "That is why we keep praying and keep holding on.",
+    "ref": "Doctrine and Covenants 20:32",
+    "verse": "“there is a possibility that man may fall from grace and depart from the living God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God does not stand far off, waiting for us to be perfect. He runs to meet us, and He asks us to stay with Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu n’aide que lorsque j’ai tout fait parfaitement.",
+    "truth": "Dans la parabole du Sauveur, le père court vers son fils alors qu’il est encore en chemin.",
+    "ref": "Luc 15:20",
+    "verse": "« Comme il était encore loin, son père le vit et fut ému de compassion, il courut se jeter à son cou et le baisa »"
+   },
+   {
+    "say": "« Tout ce que nous pouvons faire » veut dire que je ne dois jamais échouer.",
+    "truth": "Un roi lamanite a expliqué ce que cela voulait dire pour son peuple : se repentir.",
+    "ref": "Alma 24:11",
+    "verse": "« c’était tout ce que nous pouvions faire pour nous repentir suffisamment devant Dieu »"
+   },
+   {
+    "say": "Une fois sauvé, je ne peux plus tomber.",
+    "truth": "C’est pourquoi nous continuons de prier et de tenir bon.",
+    "ref": "Doctrine et Alliances 20:32",
+    "verse": "« il est possible que l’homme déchoie de la grâce et se détourne du Dieu vivant. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne reste pas au loin en attendant que nous soyons parfaits. Il court à notre rencontre, et il nous demande de rester avec lui."
+  }
+ }
+}

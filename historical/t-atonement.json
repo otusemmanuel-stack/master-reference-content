@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Jesus Christ had no choice. His life was taken from Him.",
+    "truth": "He gave it because He wanted to save us.",
+    "ref": "John 10:18",
+    "verse": "“No man taketh it from me, but I lay it down of myself. I have power to lay it down, and I have power to take it again”"
+   },
+   {
+    "say": "My sins are too many for God to forgive.",
+    "truth": "The Lord made this promise to a people who had turned far away from Him.",
+    "ref": "Isaiah 1:18",
+    "verse": "“though your sins be as scarlet, they shall be as white as snow”"
+   },
+   {
+    "say": "He has paid already, so I do not need to change.",
+    "truth": "Helaman taught his sons that the Savior came to free us from sin, not to leave us in it.",
+    "ref": "Helaman 5:10",
+    "verse": "“he should not come to redeem them in their sins, but to redeem them from their sins.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ gave Himself freely. No one has gone too far to come back, and no one who comes back stays the same."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Jésus-Christ n’avait pas le choix. On lui a pris sa vie.",
+    "truth": "Il l’a donnée parce qu’il voulait nous sauver.",
+    "ref": "Jean 10:18",
+    "verse": "« Personne ne me l’ôte, mais je la donne de moi-même ; j’ai le pouvoir de la donner, et j’ai le pouvoir de la reprendre »"
+   },
+   {
+    "say": "Mes péchés sont trop nombreux pour que Dieu me pardonne.",
+    "truth": "Le Seigneur a fait cette promesse à un peuple qui s’était beaucoup éloigné de lui.",
+    "ref": "Ésaïe 1:18",
+    "verse": "« Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige »"
+   },
+   {
+    "say": "Il a déjà payé, donc je n’ai pas besoin de changer.",
+    "truth": "Hélaman a enseigné à ses fils que le Sauveur est venu nous libérer du péché, et non nous y laisser.",
+    "ref": "Hélaman 5:10",
+    "verse": "« il ne viendrait pas le racheter dans ses péchés, mais le racheter de ses péchés. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ s’est donné librement. Personne n’est allé trop loin pour revenir, et celui qui revient ne reste pas le même."
+  }
+ }
+}

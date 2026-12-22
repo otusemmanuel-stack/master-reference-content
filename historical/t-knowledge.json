@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God answers with something great that no one can miss.",
+    "truth": "Elijah saw wind, an earthquake and fire, but the Lord was not in them.",
+    "ref": "1 Kings 19:12",
+    "verse": "“after the fire a still small voice.”"
+   },
+   {
+    "say": "Education weakens faith.",
+    "truth": "Jacob warned the proud, then he added this.",
+    "ref": "2 Nephi 9:29",
+    "verse": "“to be learned is good if they hearken unto the counsels of God.”"
+   },
+   {
+    "say": "Asking questions shows a lack of faith.",
+    "truth": "When Laman and Lemuel did not understand, Nephi told them what to do with their question.",
+    "ref": "1 Nephi 15:8",
+    "verse": "“Have ye inquired of the Lord?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Bring God your questions, use your mind, and listen for a quiet answer. He wants you to know that Jesus Christ lives."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu répond par quelque chose de grand que personne ne peut manquer.",
+    "truth": "Élie a vu le vent, un tremblement de terre et le feu, mais l’Éternel n’y était pas.",
+    "ref": "1 Rois 19:12",
+    "verse": "« après le feu, un murmure doux et léger. »"
+   },
+   {
+    "say": "Les études affaiblissent la foi.",
+    "truth": "Jacob a averti les orgueilleux, puis il a ajouté ceci.",
+    "ref": "2 Néphi 9:29",
+    "verse": "« être instruit est une bonne chose si on écoute les recommandations de Dieu. »"
+   },
+   {
+    "say": "Poser des questions montre un manque de foi.",
+    "truth": "Quand Laman et Lémuel ne comprenaient pas, Néphi leur a montré quoi faire de leur question.",
+    "ref": "1 Néphi 15:8",
+    "verse": "« Avez-vous interrogé le Seigneur ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Apportez vos questions à Dieu, servez-vous de votre intelligence et écoutez la réponse, souvent discrète. Il veut que vous sachiez que Jésus-Christ vit."
+  }
+ }
+}

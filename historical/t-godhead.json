@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "“One” must mean one person.",
+    "truth": "A husband and wife are called one, yet they are still two people. “One” can mean fully united.",
+    "ref": "Genesis 2:24",
+    "verse": "“and they shall be one flesh.”"
+   },
+   {
+    "say": "Three persons means worshipping many gods.",
+    "truth": "Paul taught the Saints in Corinth to worship the Father, through one Lord, Jesus Christ.",
+    "ref": "1 Corinthians 8:6",
+    "verse": "“But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him”"
+   },
+   {
+    "say": "The Father and the Son are the same person in two forms.",
+    "truth": "As Stephen was dying, he saw both of them at the same time.",
+    "ref": "Acts 7:56",
+    "verse": "“Behold, I see the heavens opened, and the Son of man standing on the right hand of God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You do not have to choose between one God and three persons. The Father, the Son and the Holy Ghost are three, and they work as one."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "« Un » veut forcément dire une seule personne.",
+    "truth": "Un mari et une femme sont appelés un, et pourtant ils restent deux personnes. « Un » peut vouloir dire parfaitement unis.",
+    "ref": "Genèse 2:24",
+    "verse": "« et ils deviendront une seule chair. »"
+   },
+   {
+    "say": "Trois personnes, c’est adorer plusieurs dieux.",
+    "truth": "Paul a enseigné aux saints de Corinthe à adorer le Père, par un seul Seigneur, Jésus-Christ.",
+    "ref": "1 Corinthiens 8:6",
+    "verse": "« pour nous il n’y a qu’un seul Dieu, le Père, de qui viennent toutes choses et pour qui nous sommes, et un seul Seigneur, Jésus-Christ, par qui sont toutes choses et par qui nous sommes »"
+   },
+   {
+    "say": "Le Père et le Fils sont la même personne sous deux formes.",
+    "truth": "Au moment de mourir, Étienne les a vus tous les deux en même temps.",
+    "ref": "Actes 7:56",
+    "verse": "« je vois les cieux ouverts, et le Fils de l’homme debout à la droite de Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il ne faut pas choisir entre un seul Dieu et trois personnes. Le Père, le Fils et le Saint-Esprit sont trois, et ils agissent comme un."
+  }
+ }
+}

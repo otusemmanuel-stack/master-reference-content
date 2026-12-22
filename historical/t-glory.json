@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The lowest kingdom is a place of torment.",
+    "truth": "Even that kingdom has a glory greater than anything we know here.",
+    "ref": "Doctrine and Covenants 76:89",
+    "verse": "“the glory of the telestial, which surpasses all understanding”"
+   },
+   {
+    "say": "If everyone receives something, it does not matter how I live.",
+    "truth": "A person must be ready for the glory he receives.",
+    "ref": "Doctrine and Covenants 88:22",
+    "verse": "“he who is not able to abide the law of a celestial kingdom cannot abide a celestial glory.”"
+   },
+   {
+    "say": "I came to Jesus Christ late, so I will receive less.",
+    "truth": "In His parable, the workers hired in the last hour were paid the same as the first.",
+    "ref": "Matthew 20:14",
+    "verse": "“I will give unto this last, even as unto thee.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is far more generous than we think. He wants to give us the highest glory, and Jesus Christ helps us become ready to receive it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le royaume le plus bas est un lieu de tourment.",
+    "truth": "Même ce royaume a une gloire plus grande que tout ce que nous connaissons ici.",
+    "ref": "Doctrine et Alliances 76:89",
+    "verse": "« la gloire des télestes, qui défie toute compréhension. »"
+   },
+   {
+    "say": "Si chacun reçoit quelque chose, ma façon de vivre ne compte pas.",
+    "truth": "Une personne doit être prête pour la gloire qu’elle reçoit.",
+    "ref": "Doctrine et Alliances 88:22",
+    "verse": "« celui qui n’est pas capable de se conformer à la loi d’un royaume céleste ne peut pas supporter une gloire céleste. »"
+   },
+   {
+    "say": "Je suis venu tard à Jésus-Christ, donc je recevrai moins.",
+    "truth": "Dans sa parabole, les ouvriers embauchés à la dernière heure reçoivent autant que les premiers.",
+    "ref": "Matthieu 20:14",
+    "verse": "« Je veux donner à ce dernier autant qu’à toi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est bien plus généreux que nous ne le pensons. Il veut nous donner la plus haute gloire, et Jésus-Christ nous aide à devenir prêts à la recevoir."
+  }
+ }
+}

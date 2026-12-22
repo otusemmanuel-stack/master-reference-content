@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A prophet is someone who tells the future.",
+    "truth": "Sometimes he does. But his first work is to bear witness of Jesus Christ.",
+    "ref": "Revelation 19:10",
+    "verse": "“the testimony of Jesus is the spirit of prophecy.”"
+   },
+   {
+    "say": "Prophets ended when Jesus Christ came.",
+    "truth": "Years after He rose, there were prophets in the Church at Antioch.",
+    "ref": "Acts 13:1",
+    "verse": "“there were in the church that was at Antioch certain prophets and teachers”"
+   },
+   {
+    "say": "The Bible warns of false prophets, so there can be no true ones.",
+    "truth": "Jesus Christ gave that warning, and He also promised to send true prophets.",
+    "ref": "Matthew 23:34",
+    "verse": "“behold, I send unto you prophets”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A true prophet does not point to himself. He points to Jesus Christ, today as in every age."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un prophète est quelqu’un qui prédit l’avenir.",
+    "truth": "Cela arrive. Mais sa première œuvre est de rendre témoignage de Jésus-Christ.",
+    "ref": "Apocalypse 19:10",
+    "verse": "« le témoignage de Jésus est l’esprit de la prophétie. »"
+   },
+   {
+    "say": "Les prophètes ont cessé quand Jésus-Christ est venu.",
+    "truth": "Des années après sa résurrection, il y avait des prophètes dans l’Église d’Antioche.",
+    "ref": "Actes 13:1",
+    "verse": "« Il y avait dans l’Église d’Antioche des prophètes et des docteurs »"
+   },
+   {
+    "say": "La Bible avertit au sujet des faux prophètes, donc il ne peut plus y en avoir de vrais.",
+    "truth": "Jésus-Christ a donné cet avertissement, et il a aussi promis d’envoyer de vrais prophètes.",
+    "ref": "Matthieu 23:34",
+    "verse": "« voici, je vous envoie des prophètes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un vrai prophète ne se met pas lui-même en avant. Il montre Jésus-Christ, aujourd’hui comme à chaque époque."
+  }
+ }
+}

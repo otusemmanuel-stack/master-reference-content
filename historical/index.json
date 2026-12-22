@@ -19,15 +19,6 @@
    ],
    "kind": "history"
   },
-  "Is Priesthood Authority from God Found in Only One Church?": {
-   "id": "one-priesthood-authority",
-   "v": 8,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "Did Jesus Christ Establish an Organized Church, or Is Personal Faith Enough?": {
    "id": "christ-organized-church",
    "v": 8,
@@ -55,15 +46,6 @@
    ],
    "kind": "history"
   },
-  "Why Does the Church Claim to Be the Only True and Living Church?": {
-   "id": "only-true-church",
-   "v": 8,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "How did infant baptism begin, and is it supported by scripture?": {
    "id": "infant-baptism",
    "v": 9,
@@ -72,33 +54,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "Why Is Baptism by Priesthood Authority Necessary?": {
-   "id": "baptism-authority",
-   "v": 8,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was Christ's Church Already Organized Before the Day of Pentecost?": {
-   "id": "church-before-pentecost",
-   "v": 8,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Does Christ's Church Need Apostles and Prophets Today?": {
-   "id": "apostles-prophets-needed",
-   "v": 8,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "Did the Loss of Christ's Original Church Mean That God Had Failed?": {
    "id": "god-not-failed",
@@ -271,186 +226,6 @@
    ],
    "kind": "history"
   },
-  "Is there a pre-mortal life? Where is that in the Bible?": {
-   "id": "premortal-life",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was there a Council in Heaven before this world was created?": {
-   "id": "council-war-heaven",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was there a literal war in heaven before this world began?": {
-   "id": "council-war-heaven",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is there free agency when God already knows what we will do?": {
-   "id": "foreordination-agency",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did God choose us before we were born? Doesn't that destroy equality?": {
-   "id": "foreordination-agency",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "The Fall of Adam: Why Was It Necessary in God's Plan?": {
-   "id": "fall-and-redeemer",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "The Two Deaths of the Fall: Physical Death and Spiritual Death": {
-   "id": "two-deaths",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "The Infinite Atonement of Jesus Christ: What Does Infinite Mean?": {
-   "id": "infinite-atonement",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was Jesus Christ Jehovah in the Old Testament?": {
-   "id": "jehovah-elohim",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Elohim and Jehovah: What Do These Names Mean?": {
-   "id": "jehovah-elohim",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is Jesus Christ the Literal Son of God?": {
-   "id": "literal-son",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?": {
-   "id": "sermon-mount",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was the Lord's Prayer meant to be repeated word for word?": {
-   "id": "lords-prayer",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "The Unforgivable Sin: What Is Blasphemy Against the Holy Ghost?": {
-   "id": "unforgivable-sin",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did Christ Suffer for Our Sins in Gethsemane Before the Cross?": {
-   "id": "gethsemane",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why is the sacrament taken every Sunday? Isn't that too frequent?": {
-   "id": "sacrament-instituted",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why is the Lord's Supper not observed with fermented wine? Didn't Christ use wine at the Last Supper?": {
-   "id": "sacrament-instituted",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did Jesus Christ really rise physically from the dead? What is the evidence?": {
-   "id": "resurrection-real",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the resurrection literal and physical? Don't we rise as spirits?": {
-   "id": "resurrection-real",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is Spirit Prison a literal place or a state of mind?": {
-   "id": "spirit-prison",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "How were the twelve apostles of Jesus Christ killed?": {
    "id": "apostles-deaths",
    "v": 3,
@@ -459,33 +234,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?": {
-   "id": "christ-americas",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?": {
-   "id": "christ-americas",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?": {
-   "id": "christ-americas",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "Joseph Smith's First Vision: The Foundation of the Restoration": {
    "id": "first-vision-jtc",
@@ -514,87 +262,6 @@
    ],
    "kind": "history"
   },
-  "Will there be a literal millennium with Christ reigning on earth for a thousand years?": {
-   "id": "millennium-return",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?": {
-   "id": "millennium-return",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage": {
-   "id": "marriage-after-death",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What does the Bible say about divorce and remarriage? Does God forgive broken marriages?": {
-   "id": "divorce-teaching",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Was Jesus Christ Baptized When He Had No Sin?": {
-   "id": "baptism-of-jesus",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was Jesus Christ Really Born of a Virgin?": {
-   "id": "virgin-birth",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Did Jesus Christ Teach in Parables?": {
-   "id": "why-parables",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Did Moses and Elijah Appear to Jesus Christ on the Mount of Transfiguration?": {
-   "id": "transfiguration",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Did Jesus Christ Wash His Disciples' Feet?": {
-   "id": "washing-feet",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "Why Was the Trial of Jesus Christ Unlawful?": {
    "id": "trial-unlawful",
    "v": 3,
@@ -603,609 +270,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "Are there three degrees of glory? Doesn't everyone just go to heaven or hell?": {
-   "id": "degrees-of-glory",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Do the sun, moon, and stars represent different kingdoms of glory? Isn't that reading too much into Paul?": {
-   "id": "degrees-of-glory",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?": {
-   "id": "spirit-world",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What does the Bible actually teach about life after death?": {
-   "id": "spirit-world",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the resurrection physical and universal? Some believe only in spiritual resurrection.": {
-   "id": "resurrection-universal",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Where did the image of hell as eternal fire come from, and what does the Bible actually teach?": {
-   "id": "endless-punishment",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will the earth itself be renewed and become a celestial sphere? Where is that in the Bible?": {
-   "id": "earth-celestial",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the earth itself a living creation that feels the effects of righteousness and sin?": {
-   "id": "earth-celestial",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?": {
-   "id": "new-jerusalem",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will Christ return to Independence, Missouri as well as Jerusalem?": {
-   "id": "new-jerusalem",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the significance of Jerusalem in the Bible and in the last days?": {
-   "id": "new-jerusalem",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Can the Dead Receive the Gospel?": {
-   "id": "gospel-for-dead",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can the Dead Receive the Gospel? Understanding Salvation in the Spirit World": {
-   "id": "gospel-for-dead",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can Those Who Never Heard the Gospel Be Saved?": {
-   "id": "gospel-for-dead",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How can God be no respecter of persons if only a small part of humanity has heard the gospel in this life?": {
-   "id": "gospel-for-dead",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Can Ordinances for the Dead Respect Their Agency?": {
-   "id": "gospel-for-dead",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Happens to Children Who Die Before Baptism?": {
-   "id": "children-baptism",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Is Eight the Age of Accountability?": {
-   "id": "children-baptism",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will Temple Work and Missionary Work Continue During the Millennium?": {
-   "id": "temple-millennium",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?": {
-   "id": "temple-millennium",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the Holy Ghost a Person or Just an Influence?": {
-   "id": "holy-ghost-person",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Does the Holy Ghost Not Have a Body of Flesh and Bones?": {
-   "id": "holy-ghost-person",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are Baptism and Confirmation Both Necessary?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Is the Gift of the Holy Ghost Conferred?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Does It Mean to Receive the Holy Ghost as a Constant Companion?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Is the Priesthood Conferred by the Laying on of Hands?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can the Holy Ghost Testify of Truth Before Baptism?": {
-   "id": "holy-ghost-witness",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is a Spiritual Witness from God or Simply an Emotional Feeling?": {
-   "id": "holy-ghost-witness",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was the Holy Ghost not available in full before Christ's resurrection?": {
-   "id": "holy-ghost-before-resurrection",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Did Elijah Fulfill Malachi's Prophecy?": {
-   "id": "elijah-malachi",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Difference Between the Aaronic and Melchizedek Priesthoods?": {
-   "id": "aaronic-melchizedek",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?": {
-   "id": "aaronic-melchizedek",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?": {
-   "id": "priesthood-keys",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?": {
-   "id": "priesthood-keys",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Are Patriarchal Blessings Inspired by God or Just Predictions About the Future?": {
-   "id": "patriarchal-blessings",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Purpose of a Patriarchal Blessing, and How Is It Different from a Horoscope?": {
-   "id": "patriarchal-blessings",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are People Assigned a Tribe of Israel in Patriarchal Blessings? Is It Literal or Symbolic?": {
-   "id": "patriarchal-blessings",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Does God Still Call Living Prophets When We Already Have the Bible?": {
-   "id": "living-prophets",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does the Bible Teach Us to Follow Living Prophets?": {
-   "id": "living-prophets",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Do We Need Living Apostles When We Already Have Their Writings?": {
-   "id": "living-prophets",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "If God Never Changes, Why Does He Continue to Give New Revelation?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does \"The Faith Once Delivered\" Mean Revelation Has Ended?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does God Still Speak Through Dreams, Visions and Personal Revelation?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "If God speaks to prophets, why doesn't He reveal everything clearly to everyone?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is a Dispensation?": {
-   "id": "dispensations",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the Fulness of Times?": {
-   "id": "dispensations",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does God Have a Body? Understanding the Bible's Description of God.": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Are there three separate Gods? Isn't that polytheism?": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Pray to Heavenly Father Instead of Praying to Jesus Christ?": {
-   "id": "pray-to-father",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Are Jesus Christ and Satan brothers? How is that possible?": {
-   "id": "elder-brother",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was the gospel preached to Adam? Isn't the gospel a New Testament concept?": {
-   "id": "gospel-to-adam",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does man have a spirit that is separate from the body?": {
-   "id": "spirit-and-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Grace and Works: What Does Salvation Actually Require?": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does the Bible actually teach that faith alone saves?": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Faith and Works: Why Paul and James Agree": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will We Be Judged by Our Works? Understanding Faith, Grace and Judgment": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Do Latter-day Saints believe in salvation by grace or by works?": {
-   "id": "grace-and-works",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does the Bible Support the Doctrine That Families Can Be Together Forever?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can Those Who Never Marry in This Life Receive the Blessings of Eternal Marriage?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Does the Gospel Teach About Marrying Someone of a Different Faith?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Are Children Connected to the Eternal Family Through Temple Sealing?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?": {
-   "id": "holy-spirit-of-promise",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?": {
-   "id": "holy-spirit-of-promise",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "Has the Bible Been Altered Over Time? What Does This Mean for God's Word?": {
    "id": "bible-altered",
@@ -1225,33 +289,6 @@
    ],
    "kind": "history"
   },
-  "Why Do I Need My Own Testimony When the Church Already Has One?": {
-   "id": "personal-testimony",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Does It Really Mean to Know That the Church Is True?": {
-   "id": "personal-testimony",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Can I Pray and Receive a Personal Witness of the Truth?": {
-   "id": "personal-testimony",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "How Can We Know Joseph Smith Was a Prophet Despite Opposition?": {
    "id": "joseph-smith-opposition",
    "v": 2,
@@ -1260,42 +297,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "What Is the Light of Christ, and How Is It Different from the Holy Ghost?": {
-   "id": "light-of-christ",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Difference Between Immortality and Eternal Life?": {
-   "id": "immortality-eternal-life",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Is Death Part of God's Plan?": {
-   "id": "death-gods-plan",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Does Scripture Require Two or Three Witnesses?": {
-   "id": "two-or-three-witnesses",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "How Did Baptism Grow from a Simple Act into a Long Ceremony?": {
    "id": "baptism-early-ceremony",
@@ -1306,60 +307,6 @@
    ],
    "kind": "history"
   },
-  "Why Did Early Writers Struggle to Explain the Baptism of a Sinless Jesus?": {
-   "id": "baptism-sinless-jesus",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Godhead?": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Does God the Father Have a Body? Is Spirit Higher Than Flesh?": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why does the Bible say God is a Spirit if He also has a body?": {
-   "id": "god-body",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Atonement of Jesus Christ?": {
-   "id": "infinite-atonement",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What roles does Jesus Christ fill in our salvation?": {
-   "id": "infinite-atonement",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "What Is the Restoration of the Gospel?": {
    "id": "fullness-restored",
    "v": 8,
@@ -1368,159 +315,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "What Are Prophets and Why Is Revelation Needed Today?": {
-   "id": "living-prophets",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why believe in a prophet who receives revelation that cannot be verified?": {
-   "id": "living-prophets",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Are Priesthood Keys?": {
-   "id": "priesthood-keys",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Are Ordinances and Covenants?": {
-   "id": "holy-spirit-of-promise",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What does it mean to make one's calling and election sure?": {
-   "id": "holy-spirit-of-promise",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are Marriage and Family Central to God's Plan?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why did God ordain marriage and family?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What can a single person do who wants to marry and cannot?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the plan of happiness, and where do families fit?": {
-   "id": "temple-marriage-exaltation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How Can a Person Acquire Spiritual Knowledge?": {
-   "id": "personal-testimony",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the spirit world near the earth? Where is that in the Bible?": {
-   "id": "spirit-world",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?": {
-   "id": "degrees-of-glory",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can someone eventually move from the Telestial Kingdom to the Celestial Kingdom over eternity?": {
-   "id": "degrees-of-glory",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "How will everyone be judged?": {
-   "id": "degrees-of-glory",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Is Baptism Required to Join the Church?": {
-   "id": "baptism-of-jesus",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Holy Ghost's Role in Forgiveness After Baptism?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What does it mean to be born again?": {
-   "id": "gift-holy-ghost",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "What Does Baptism Symbolize in Scripture?": {
    "id": "baptism-immersion-changed",
@@ -1539,42 +333,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "Does the Book of Mormon Violate the Bible's Warning Against Adding to Scripture?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "If the Bible Is Complete, Why Does God Continue to Reveal His Word?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Are the Book of Mormon, Doctrine and Covenants and Pearl of Great Price Needed Alongside the Bible?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Does God Reveal His Truth Gradually, Line upon Line?": {
-   "id": "continuing-revelation",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "Did Joseph Smith Really Translate the Book of Mormon by the Power of God?": {
    "id": "golden-plates",
@@ -1621,222 +379,6 @@
    ],
    "kind": "history"
   },
-  "Predestination and Foreordination: Does God Decide Our Eternal Destiny?": {
-   "id": "foreordination-agency",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is Satan a real being with real power? Isn't evil just an absence of good?": {
-   "id": "council-war-heaven",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Must moral agency be preserved at all costs, even allowing wickedness?": {
-   "id": "council-war-heaven",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What does the Bible teach about Satan, and how much power does he actually have?": {
-   "id": "council-war-heaven",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?": {
-   "id": "literal-son",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the Light of Christ, and how is it different from the Holy Ghost?": {
-   "id": "light-of-christ",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is truth, and how can anyone know it?": {
-   "id": "holy-ghost-witness",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the purpose of life on earth?": {
-   "id": "premortal-life",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Did we live with God before we were born? Doesn't the Bible say God forms us in the womb?": {
-   "id": "premortal-life",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Was baptism practised in every age, from Adam on?": {
-   "id": "gospel-to-adam",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is eternal life, and how is it different from immortality?": {
-   "id": "immortality-eternal-life",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why is water used in the sacrament instead of wine?": {
-   "id": "sacrament-instituted",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Who may take the sacrament, and how should one prepare?": {
-   "id": "sacrament-instituted",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why does God ask us to seek out our ancestors?": {
-   "id": "elijah-malachi",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Was the Kirtland Temple, and What Happened There?": {
-   "id": "elijah-malachi",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will everyone be resurrected?": {
-   "id": "resurrection-universal",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What are the two resurrections, and who comes forth in each?": {
-   "id": "resurrection-universal",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What are the signs before the Second Coming?": {
-   "id": "millennium-return",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What will the Millennium be like?": {
-   "id": "millennium-return",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will Christ appear more than once before His Second Coming?": {
-   "id": "new-jerusalem",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is the gathering of Israel literal? Isn't that symbolic?": {
-   "id": "new-jerusalem",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Will everyone join the Church during the Millennium?": {
-   "id": "temple-millennium",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What is the final state of the earth?": {
-   "id": "earth-celestial",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Is divorce ever right? What is \"just cause\"?": {
-   "id": "divorce-teaching",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
   "Why Are There Several Accounts of Joseph Smith's First Vision?": {
    "id": "first-vision-jtc",
    "v": 2,
@@ -1845,78 +387,6 @@
     "fr"
    ],
    "kind": "history"
-  },
-  "What is the origin of Easter, and what does the resurrection mean for Christians?": {
-   "id": "resurrection-real",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Can Sin Separate Us from God's Presence Forever?": {
-   "id": "two-deaths",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness": {
-   "id": "unforgivable-sin",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why Do Adam and Eve Matter to Temple Worship?": {
-   "id": "fall-and-redeemer",
-   "v": 2,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Plan of Salvation?": {
-   "id": "plan-of-salvation",
-   "v": 1,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Are the Commandments of God and Why Does He Give Them?": {
-   "id": "why-commandments",
-   "v": 1,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "Why does God give commandments?": {
-   "id": "why-commandments",
-   "v": 1,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
-  },
-  "What Is the Baptismal Covenant?": {
-   "id": "baptismal-covenant",
-   "v": 1,
-   "langs": [
-    "en",
-    "fr"
-   ],
-   "kind": "teaching"
   },
   "What is the origin of Sunday worship, and why do some Christians still keep Saturday as the Sabbath?": {
    "id": "sunday-worship",
@@ -1935,6 +405,128 @@
     "fr"
    ],
    "kind": "history"
+  }
+ },
+ "teaching": {
+  "What Is the Godhead?": {
+   "id": "t-godhead",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Is the Plan of Salvation?": {
+   "id": "t-plan",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Is the Atonement of Jesus Christ?": {
+   "id": "t-atonement",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Are Prophets and Why Is Revelation Needed Today?": {
+   "id": "t-prophets",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Are Priesthood Keys?": {
+   "id": "t-keys",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Are Ordinances and Covenants?": {
+   "id": "t-ordinances",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Why Are Marriage and Family Central to God's Plan?": {
+   "id": "t-family",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "What Are the Commandments of God and Why Does He Give Them?": {
+   "id": "t-commandments",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "How Can a Person Acquire Spiritual Knowledge?": {
+   "id": "t-knowledge",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Are there three degrees of glory? Doesn't everyone just go to heaven or hell?": {
+   "id": "t-glory",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Why Is Baptism by Priesthood Authority Necessary?": {
+   "id": "t-baptism-authority",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?": {
+   "id": "t-spirit-world",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?": {
+   "id": "t-americas",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Grace and Works: What Does Salvation Actually Require?": {
+   "id": "t-grace",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  "Does the Bible Teach Us to Follow Living Prophets?": {
+   "id": "t-living-prophets",
+   "v": 1,
+   "langs": [
+    "en",
+    "fr"
+   ]
   }
  }
 }

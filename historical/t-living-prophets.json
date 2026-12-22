@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Following a prophet means worshipping a man.",
+    "truth": "When Cornelius bowed down before him, Peter would not allow it.",
+    "ref": "Acts 10:26",
+    "verse": "“Stand up; I myself also am a man.”"
+   },
+   {
+    "say": "If he were a true prophet, everyone would accept him.",
+    "truth": "The people of Nazareth turned away the Savior Himself.",
+    "ref": "Matthew 13:57",
+    "verse": "“A prophet is not without honour, save in his own country, and in his own house.”"
+   },
+   {
+    "say": "Listening to a prophet brings no real help.",
+    "truth": "King Jehoshaphat said this as his people faced a great army, and the Lord saved them.",
+    "ref": "2 Chronicles 20:20",
+    "verse": "“believe his prophets, so shall ye prosper.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We worship God alone. We listen to His prophets because they lead us to Jesus Christ, even when the world does not honour them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Suivre un prophète, c’est adorer un homme.",
+    "truth": "Quand Corneille s’est prosterné devant lui, Pierre ne l’a pas accepté.",
+    "ref": "Actes 10:26",
+    "verse": "« Lève-toi ; moi aussi, je suis un homme. »"
+   },
+   {
+    "say": "S’il était un vrai prophète, tout le monde l’accepterait.",
+    "truth": "Les gens de Nazareth ont rejeté le Sauveur lui-même.",
+    "ref": "Matthieu 13:57",
+    "verse": "« Un prophète n’est méprisé que dans sa patrie et dans sa maison. »"
+   },
+   {
+    "say": "Écouter un prophète n’apporte aucune aide réelle.",
+    "truth": "Le roi Josaphat a dit ceci alors que son peuple affrontait une grande armée, et l’Éternel les a sauvés.",
+    "ref": "2 Chroniques 20:20",
+    "verse": "« confiez-vous en ses prophètes, et vous réussirez. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous n’adorons que Dieu. Nous écoutons ses prophètes parce qu’ils nous conduisent à Jésus-Christ, même quand le monde ne les honore pas."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Anyone who uses the name of Jesus Christ has His authority.",
+    "truth": "Seven sons of a man named Sceva tried to cast out an evil spirit without authority. The spirit answered them.",
+    "ref": "Acts 19:15",
+    "verse": "“Jesus I know, and Paul I know; but who are ye?”"
+   },
+   {
+    "say": "“Keys” is a word with no real power behind it.",
+    "truth": "Long before Peter, the Lord used a key to show the right to open and to close.",
+    "ref": "Isaiah 22:22",
+    "verse": "“he shall open, and none shall shut; and he shall shut, and none shall open.”"
+   },
+   {
+    "say": "A leader who holds keys may use them as he pleases.",
+    "truth": "The power leaves when a person stops living righteously.",
+    "ref": "Doctrine and Covenants 121:36",
+    "verse": "“the powers of heaven cannot be controlled nor handled only upon the principles of righteousness.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Good intentions are not enough to act in God’s name. The right must be given, and the person who holds it must live worthy of it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Toute personne qui emploie le nom de Jésus-Christ a son autorité.",
+    "truth": "Les sept fils d’un homme nommé Scéva ont essayé de chasser un mauvais esprit sans autorité. L’esprit leur a répondu.",
+    "ref": "Actes 19:15",
+    "verse": "« Je connais Jésus, et je sais qui est Paul ; mais vous, qui êtes-vous ? »"
+   },
+   {
+    "say": "« Clés » est un mot sans pouvoir réel.",
+    "truth": "Bien avant Pierre, le Seigneur s’est servi d’une clé pour montrer le droit d’ouvrir et de fermer.",
+    "ref": "Ésaïe 22:22",
+    "verse": "« Quand il ouvrira, nul ne fermera ; Quand il fermera, nul n’ouvrira. »"
+   },
+   {
+    "say": "Un dirigeant qui détient des clés peut s’en servir comme il veut.",
+    "truth": "Le pouvoir s’en va quand la personne cesse de vivre avec droiture.",
+    "ref": "Doctrine et Alliances 121:36",
+    "verse": "« les pouvoirs du ciel ne peuvent être maîtrisés ou utilisés que selon les principes de la justice. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "De bonnes intentions ne suffisent pas pour agir au nom de Dieu. Le droit doit être donné, et celui qui le détient doit en être digne."
+  }
+ }
+}
