@@ -1,21 +1,33 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Bible and what was lost",
-  "intro": "The Bible is the word of God as far as it is translated correctly. Nephi saw that plain and precious parts would be taken away before it went to the Gentiles.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The Bible is the word of God as far as it is translated correctly. Its history shows both loss and God’s care.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
     "label": "WHAT NEPHI SAW",
-    "text": "Nephi saw that after the book left the Jews, many plain and precious things were taken away. Because of this, he said, many stumble."
+    "text": "Nephi saw that many plain and precious things would be taken away from the book, and that many would stumble."
    },
    {
-    "label": "TRANSLATION AND CARE",
-    "text": "Joseph Fielding Smith taught that errors came from faulty translation, yet the hand of the Lord has been over the book. It has come down to us in remarkable condition."
+    "label": "AD 303",
+    "text": "Emperor Diocletian ordered Christian scriptures to be burned. Faithful people hid copies and saved them."
    },
    {
-    "label": "A CHECK AGAINST OTHER SCRIPTURE",
-    "text": "He taught that, guided by the Book of Mormon, the Doctrine and Covenants and the Spirit of the Lord, it is not hard to see where errors lie. The Church uses the King James Version."
+    "label": "LATE 1300s",
+    "text": "John Wycliffe’s followers put the whole Bible into English from Latin, itself a translation."
+   },
+   {
+    "label": "1526 TO 1611",
+    "text": "Tyndale went back to Greek and Hebrew. His work shaped the King James Version."
+   },
+   {
+    "label": "MARCH 1830",
+    "text": "The Book of Mormon was published as another witness of Jesus Christ."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "We love the Bible and trust it. What was lost, God gave back. The Book of Mormon and modern revelation restore plain truths and prove that the Bible’s witness of Jesus Christ is true."
    }
   ],
   "chips": [
@@ -24,35 +36,60 @@
     "note": "Book of Mormon"
    },
    {
+    "label": "1 Nephi 13:40",
+    "note": "Book of Mormon"
+   },
+   {
     "label": "Articles of Faith 1:8",
     "note": "Pearl of Great Price"
    },
    {
-    "label": "2 Nephi 29:3–6",
-    "note": "Book of Mormon"
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Religious Studies Center, Brigham Young University."
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 10",
-    "note": "Books the Lord approves"
+    "label": "Kent P. Jackson",
+    "note": "“The English Bible: A Very Short History,” The King James Bible and the Restoration. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "President M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, January 2020."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "La Bible et ce qui a été perdu",
-  "intro": "La Bible est la parole de Dieu dans la mesure où elle est traduite correctement. Néphi a vu que des parties claires et précieuses en seraient retranchées avant qu’elle parvienne aux Gentils.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "La Bible est la parole de Dieu dans la mesure où elle est traduite correctement. Son histoire montre à la fois des pertes et le soin de Dieu.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
     "label": "CE QUE NÉPHI A VU",
-    "text": "Néphi a vu qu’après avoir quitté les Juifs, le livre a perdu beaucoup de choses claires et précieuses. À cause de cela, a-t-il dit, beaucoup trébuchent."
+    "text": "Néphi a vu que beaucoup de choses claires et précieuses seraient ôtées du livre, et que beaucoup trébucheraient."
    },
    {
-    "label": "TRADUCTION ET PROTECTION",
-    "text": "Joseph Fielding Smith a enseigné que les erreurs viennent de traductions défectueuses, mais que la main du Seigneur a été sur ce livre. Il nous est parvenu dans un état remarquable."
+    "label": "AN 303",
+    "text": "L’empereur Dioclétien a ordonné de brûler les Écritures des chrétiens. Des fidèles en ont caché et sauvé des exemplaires."
    },
    {
-    "label": "UN REPÈRE AVEC LES AUTRES ÉCRITURES",
-    "text": "Il a enseigné que, guidé par le Livre de Mormon, Doctrine et Alliances et l’Esprit du Seigneur, il n’est pas difficile de voir où se trouvent les erreurs. L’Église utilise la version du roi Jacques."
+    "label": "FIN DES ANNÉES 1300",
+    "text": "Les disciples de John Wycliffe ont mis toute la Bible en anglais à partir du latin, lui-même une traduction."
+   },
+   {
+    "label": "1526 À 1611",
+    "text": "Tyndale est revenu au grec et à l’hébreu. Son travail a façonné la version du roi Jacques."
+   },
+   {
+    "label": "MARS 1830",
+    "text": "Le Livre de Mormon a été publié comme un autre témoin de Jésus-Christ."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Nous aimons la Bible et nous lui faisons confiance. Ce qui était perdu, Dieu l’a rendu. Le Livre de Mormon et la révélation moderne rétablissent des vérités claires et prouvent que le témoignage de la Bible sur Jésus-Christ est vrai."
    }
   ],
   "chips": [
@@ -61,17 +98,30 @@
     "note": "Livre de Mormon"
    },
    {
+    "label": "1 Néphi 13:40",
+    "note": "Livre de Mormon"
+   },
+   {
     "label": "Articles de foi 1:8",
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "2 Néphi 29:3–6",
-    "note": "Livre de Mormon"
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Centre d’études religieuses, université Brigham Young."
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 10",
-    "note": "Les livres que le Seigneur approuve"
+    "label": "Kent P. Jackson",
+    "note": "“The English Bible: A Very Short History,” The King James Bible and the Restoration. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, janvier 2020."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

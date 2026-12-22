@@ -1,69 +1,127 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "How Rome came to lead",
-  "intro": "In the first churches, no church ruled over the others. Over time, rank and councils grew, and the bishop of Rome claimed supremacy.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Peter held the keys of the kingdom as an apostle of Jesus Christ. The office of pope grew up later, over many centuries.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "EARLY CHURCHES",
-    "text": "Each church stood on its own. Bishops were equal, and any deference to older churches was voluntary."
+    "label": "FIRST CENTURY",
+    "text": "Apostles led the whole Church. Bishops led only their own local Saints."
    },
    {
-    "label": "RANK GREW",
-    "text": "Bishops of large cities took higher titles. Church councils began to give orders."
+    "label": "100s",
+    "text": "With the apostles gone, each church stood on its own, and its bishop was equal to the others."
    },
    {
-    "label": "ROME",
-    "text": "The bishop of Rome claimed to be the successor of Peter. Scripture names the Church’s officers and shows Peter given the keys."
+    "label": "200s",
+    "text": "Bishops of large cities took higher rank. Church councils began to give orders."
+   },
+   {
+    "label": "EARLY 300s",
+    "text": "The bishop of Rome still had no more authority than those of Alexandria or Antioch."
+   },
+   {
+    "label": "400s",
+    "text": "Bishops of Rome began to use the title of pope. Leo I, from 440 to 461, claimed strongly to lead all the others."
+   },
+   {
+    "label": "1000s",
+    "text": "The choice of the pope was given to the cardinals, as it is today."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "A bishop is a local office. It never held the keys of an apostle. Those keys came back when Peter, James and John gave them to Joseph Smith and Oliver Cowdery."
    }
   ],
   "chips": [
-   {
-    "label": "Ephesians 4:11",
-    "note": "New Testament"
-   },
    {
     "label": "Matthew 16:18–19",
     "note": "New Testament"
    },
    {
+    "label": "Ephesians 4:11",
+    "note": "New Testament"
+   },
+   {
+    "label": "Doctrine and Covenants 27:12–13",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, no. 2."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Early church government and the bishops of Rome (paragraphs 4–8)"
+    "note": "Early church government and the bishops of Rome"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Comment Rome en est venue à diriger",
-  "intro": "Dans les premières Églises, aucune Église ne dominait les autres. Avec le temps, le rang et les conciles ont grandi, et l’évêque de Rome a revendiqué la suprématie.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Comment Rome est venue à diriger",
+  "intro": "Pierre détenait les clés du royaume en tant qu’apôtre de Jésus-Christ. L’office de pape s’est formé plus tard, au fil des siècles.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "PREMIÈRES ÉGLISES",
-    "text": "Chaque Église tenait debout seule. Les évêques étaient égaux, et la déférence envers les Églises plus anciennes était volontaire."
+    "label": "PREMIER SIÈCLE",
+    "text": "Les apôtres dirigeaient toute l’Église. Les évêques ne dirigeaient que les saints de leur ville."
    },
    {
-    "label": "LE RANG A GRANDI",
-    "text": "Les évêques des grandes villes ont pris des titres plus élevés. Les conciles ont commencé à donner des ordres."
+    "label": "ANNÉES 100",
+    "text": "Les apôtres partis, chaque Église était indépendante, et son évêque était l’égal des autres."
    },
    {
-    "label": "ROME",
-    "text": "L’évêque de Rome a prétendu être le successeur de Pierre. L’Écriture nomme les responsables de l’Église et montre que les clés ont été données à Pierre."
+    "label": "ANNÉES 200",
+    "text": "Les évêques des grandes villes ont pris un rang plus élevé. Les conciles ont commencé à donner des ordres."
+   },
+   {
+    "label": "DÉBUT DES ANNÉES 300",
+    "text": "L’évêque de Rome n’avait pas encore plus d’autorité que ceux d’Alexandrie ou d’Antioche."
+   },
+   {
+    "label": "ANNÉES 400",
+    "text": "Les évêques de Rome ont commencé à porter le titre de pape. Léon Ier, de 440 à 461, a fortement affirmé diriger tous les autres."
+   },
+   {
+    "label": "ANNÉES 1000",
+    "text": "Le choix du pape a été confié aux cardinaux, comme aujourd’hui."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’évêque a un office local. Il n’a jamais détenu les clés d’un apôtre. Ces clés sont revenues quand Pierre, Jacques et Jean les ont données à Joseph Smith et à Oliver Cowdery."
    }
   ],
   "chips": [
-   {
-    "label": "Éphésiens 4:11",
-    "note": "Nouveau Testament"
-   },
    {
     "label": "Matthieu 16:18–19",
     "note": "Nouveau Testament"
    },
    {
+    "label": "Éphésiens 4:11",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Doctrine et Alliances 27:12–13",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, n° 2."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Le gouvernement de l’Église primitive et les évêques de Rome (paragraphes 4–8)"
+    "note": "Le gouvernement de l’Église primitive et les évêques de Rome"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

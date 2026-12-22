@@ -1,77 +1,127 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "A restoration, not a repair",
-  "intro": "In 1820 a boy asked which church was right. He was told to join none of them. Heavenly messengers then restored what was missing.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Other churches teach many true things. The fulness, with its keys and ordinances, came back in a few short years.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE QUESTION",
-    "text": "Joseph Smith asked God which church to join. He was told to join none."
+    "label": "SPRING 1820",
+    "text": "The Father and the Son appeared to Joseph Smith."
    },
    {
-    "label": "WHAT RETURNED",
-    "text": "The priesthood came back with its authority, by heavenly ministration."
+    "label": "SEPTEMBER 1823",
+    "text": "The angel Moroni told him of a record that held the fulness of the everlasting gospel."
    },
    {
-    "label": "THE FULLNESS",
-    "text": "God planned to gather all things in one in the dispensation of the fulness of times."
+    "label": "1829",
+    "text": "John the Baptist restored the Aaronic Priesthood. Peter, James and John restored the Melchizedek Priesthood."
+   },
+   {
+    "label": "1830",
+    "text": "The Book of Mormon was published in March. The Church was organized on April 6."
+   },
+   {
+    "label": "1835",
+    "text": "Twelve apostles were called again."
+   },
+   {
+    "label": "APRIL 3, 1836",
+    "text": "Moses, Elias and Elijah gave the keys of the gathering, of the gospel of Abraham and of the sealing power."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Truth is found in many places, and we are glad for it. The keys to baptize, to give the gift of the Holy Ghost and to seal families are found where God restored them."
    }
   ],
   "chips": [
-   {
-    "label": "Joseph Smith—History 1:18–19",
-    "note": "Pearl of Great Price"
-   },
    {
     "label": "Ephesians 1:10",
     "note": "New Testament"
    },
    {
-    "label": "Revelation 14:6–7",
+    "label": "Acts 3:19–21",
     "note": "New Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The sequel of the apostasy (paragraphs 31–33)"
+    "label": "Joseph Smith—History 1:34",
+    "note": "Pearl of Great Price"
+   },
+   {
+    "label": "Doctrine and Covenants 27:12–13",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Doctrine and Covenants 110:11–16",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Un rétablissement, pas une réparation",
-  "intro": "En 1820, un garçon a demandé quelle Église était la vraie. On lui a dit de n’en rejoindre aucune. Des messagers célestes ont ensuite rétabli ce qui manquait.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "D’autres églises enseignent beaucoup de vérités. La plénitude, avec ses clés et ses ordonnances, est revenue en quelques années.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA QUESTION",
-    "text": "Joseph Smith a demandé à Dieu quelle Église rejoindre. On lui a dit de n’en rejoindre aucune."
+    "label": "PRINTEMPS 1820",
+    "text": "Le Père et le Fils sont apparus à Joseph Smith."
    },
    {
-    "label": "CE QUI EST REVENU",
-    "text": "La prêtrise est revenue avec son autorité, par ministère céleste."
+    "label": "SEPTEMBRE 1823",
+    "text": "L’ange Moroni lui a parlé d’annales contenant la plénitude de l’Évangile éternel."
    },
    {
-    "label": "LA PLÉNITUDE",
-    "text": "Dieu avait prévu de réunir toutes choses en un dans la dispensation de la plénitude des temps."
+    "label": "1829",
+    "text": "Jean-Baptiste a rétabli la Prêtrise d’Aaron. Pierre, Jacques et Jean ont rétabli la Prêtrise de Melchisédek."
+   },
+   {
+    "label": "1830",
+    "text": "Le Livre de Mormon a été publié en mars. L’Église a été organisée le 6 avril."
+   },
+   {
+    "label": "1835",
+    "text": "Douze apôtres ont été appelés de nouveau."
+   },
+   {
+    "label": "3 AVRIL 1836",
+    "text": "Moïse, Élias et Élie ont donné les clés du rassemblement, de l’Évangile d’Abraham et du pouvoir de scellement."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La vérité se trouve en beaucoup d’endroits, et nous nous en réjouissons. Les clés pour baptiser, conférer le don du Saint-Esprit et sceller les familles se trouvent là où Dieu les a rétablies."
    }
   ],
   "chips": [
-   {
-    "label": "Joseph Smith, Histoire 1:18–19",
-    "note": "Perle de Grand Prix"
-   },
    {
     "label": "Éphésiens 1:10",
     "note": "Nouveau Testament"
    },
    {
-    "label": "Apocalypse 14:6–7",
+    "label": "Actes 3:19–21",
     "note": "Nouveau Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La suite de l’apostasie (paragraphes 31–33)"
+    "label": "Joseph Smith, Histoire 1:34",
+    "note": "Perle de Grand Prix"
+   },
+   {
+    "label": "Doctrine et Alliances 27:12–13",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Doctrine et Alliances 110:11–16",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

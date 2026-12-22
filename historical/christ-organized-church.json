@@ -1,26 +1,46 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "A Church with apostles and authority",
-  "intro": "Jesus Christ did not leave only a message. He organized a Church. He ordained twelve apostles, then seventy more, and gave them real authority.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Jesus Christ did not leave only a message. He called people, gave them authority and built a Church.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
     "label": "THE TWELVE",
-    "text": "He chose twelve and ordained them to preach and to heal."
+    "text": "After a night of prayer, He chose twelve and named them apostles."
+   },
+   {
+    "label": "THE KEYS",
+    "text": "He promised Peter the keys of the kingdom of heaven."
    },
    {
     "label": "THE SEVENTY",
-    "text": "He sent seventy out in pairs. They returned saying that even devils were subject to them in His name."
+    "text": "He sent seventy others out, two by two, to teach and to heal."
    },
    {
-    "label": "ITS PURPOSE",
-    "text": "Apostles and prophets were given until all come to the unity of the faith."
+    "label": "AFTER HE ROSE",
+    "text": "The eleven chose Matthias to take the place of Judas, so there were twelve again."
+   },
+   {
+    "label": "AS IT GREW",
+    "text": "Elders, bishops and deacons were called in each place where there were Saints."
+   },
+   {
+    "label": "APRIL 6, 1830",
+    "text": "The same Church was organized again, and in 1835 twelve apostles were called."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Personal faith matters, and Jesus Christ asks for it. But He also gave ordinances that need priesthood authority. That is why faith in Him leads us into His Church."
    }
   ],
   "chips": [
    {
-    "label": "Luke 6:13",
+    "label": "Luke 6:12–13",
+    "note": "New Testament"
+   },
+   {
+    "label": "Matthew 16:18–19",
     "note": "New Testament"
    },
    {
@@ -28,36 +48,69 @@
     "note": "New Testament"
    },
    {
+    "label": "Acts 1:23–26",
+    "note": "New Testament"
+   },
+   {
     "label": "Ephesians 4:11–13",
     "note": "New Testament"
    },
    {
+    "label": "Doctrine and Covenants 20:1",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 1",
-    "note": "The calling of the twelve and the seventy (paragraphs 13–15)"
+    "note": "The calling of the Twelve and the Seventy"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Une Église avec des apôtres et de l’autorité",
-  "intro": "Jésus-Christ n’a pas laissé seulement un message. Il a organisé une Église. Il a ordonné douze apôtres, puis soixante-dix autres, et leur a donné une autorité réelle.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Une Église avec des apôtres et une autorité",
+  "intro": "Jésus-Christ n’a pas laissé seulement un message. Il a appelé des hommes, leur a donné l’autorité et a bâti une Église.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
     "label": "LES DOUZE",
-    "text": "Il en a choisi douze et les a ordonnés pour prêcher et pour guérir."
+    "text": "Après une nuit de prière, il en a choisi douze et les a nommés apôtres."
+   },
+   {
+    "label": "LES CLÉS",
+    "text": "Il a promis à Pierre les clés du royaume des cieux."
    },
    {
     "label": "LES SOIXANTE-DIX",
-    "text": "Il a envoyé soixante-dix disciples deux par deux. Ils sont revenus en disant que même les démons leur étaient soumis en son nom."
+    "text": "Il en a envoyé soixante-dix autres, deux à deux, pour enseigner et guérir."
    },
    {
-    "label": "SON BUT",
-    "text": "Des apôtres et des prophètes ont été donnés jusqu’à ce que tous parviennent à l’unité de la foi."
+    "label": "APRÈS SA RÉSURRECTION",
+    "text": "Les onze ont choisi Matthias pour prendre la place de Judas, et ils ont de nouveau été douze."
+   },
+   {
+    "label": "PENDANT SA CROISSANCE",
+    "text": "Des anciens, des évêques et des diacres ont été appelés partout où il y avait des saints."
+   },
+   {
+    "label": "6 AVRIL 1830",
+    "text": "La même Église a été organisée de nouveau, et en 1835 douze apôtres ont été appelés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La foi personnelle est importante, et Jésus-Christ la demande. Mais il a aussi donné des ordonnances qui exigent l’autorité de la prêtrise. C’est pourquoi la foi en lui nous conduit dans son Église."
    }
   ],
   "chips": [
    {
-    "label": "Luc 6:13",
+    "label": "Luc 6:12–13",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Matthieu 16:18–19",
     "note": "Nouveau Testament"
    },
    {
@@ -65,13 +118,26 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "Actes 1:23–26",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "Éphésiens 4:11–13",
     "note": "Nouveau Testament"
    },
    {
+    "label": "Doctrine et Alliances 20:1",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 1",
-    "note": "L’appel des douze et des soixante-dix (paragraphes 13–15)"
+    "note": "L’appel des Douze et des soixante-dix"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

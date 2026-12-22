@@ -1,61 +1,143 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Greek philosophy and the Godhead",
-  "intro": "John wrote that the Word was with God and was God. Later teachers read this through Greek philosophy, and a long dispute about the Son began.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The New Testament shows the Father, the Son and the Holy Ghost as three who are one in purpose. Later councils described God in another way.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE IDEA",
-    "text": "The philosophy of the day described a Deity and a Logos. Christians enlarged this to three members, adding the Holy Ghost."
+    "label": "AT HIS BAPTISM",
+    "text": "Jesus Christ stood in the water, the Spirit came down, and the Father spoke from heaven."
    },
    {
-    "label": "THE DISPUTE",
-    "text": "Bitter and lasting arguments followed about the power of each member, above all the Son."
+    "label": "100s",
+    "text": "Teachers began to explain God with ideas from Greek philosophy, and arguments followed."
    },
    {
-    "label": "THE COUNCIL",
-    "text": "A council settled the matter by a creed. Even so, the Church was not united in purpose or action."
+    "label": "EARLY 300s",
+    "text": "In Alexandria, Bishop Alexander and Arius disagreed. Was the Son equal to the Father, or was He created?"
+   },
+   {
+    "label": "AD 325",
+    "text": "Constantine called the bishops to Nicaea to settle it. They rejected Arius and wrote a creed."
+   },
+   {
+    "label": "LATER",
+    "text": "More councils changed and added to the creed over the next century."
+   },
+   {
+    "label": "1820",
+    "text": "Joseph Smith saw the Father and the Son as two separate persons."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "No creed was needed when God Himself appeared. The Father and the Son have bodies of flesh and bones, the Holy Ghost is a personage of Spirit, and the three are perfectly united."
    }
   ],
   "chips": [
    {
-    "label": "John 1:1, 14",
+    "label": "Matthew 3:16–17",
     "note": "New Testament"
    },
    {
+    "label": "John 17:20–23",
+    "note": "New Testament"
+   },
+   {
+    "label": "Joseph Smith—History 1:17",
+    "note": "Pearl of Great Price"
+   },
+   {
+    "label": "Doctrine and Covenants 130:22",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Kent P. Jackson",
+    "note": "“Are Christians Christians?” No Weapon Shall Prosper. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Elder Jeffrey R. Holland",
+    "note": "“The Only True God and Jesus Christ Whom He Hath Sent,” general conference, October 2007."
+   },
+   {
+    "label": "The Nature of the Godhead",
+    "note": "“The Fulness of the Gospel: The Nature of the Godhead,” Ensign, January 2006."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 7",
-    "note": "Philosophy mixed with the gospel, and the council (paragraphs 12–20)"
+    "note": "Philosophy mixed with the gospel, and the council"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "La philosophie grecque et la Divinité",
-  "intro": "Jean a écrit que la Parole était avec Dieu et était Dieu. Plus tard, des docteurs ont lu ce verset à travers la philosophie grecque, et une longue dispute sur le Fils a commencé.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Le Nouveau Testament montre le Père, le Fils et le Saint-Esprit comme trois êtres unis dans leur dessein. Plus tard, des conciles ont décrit Dieu autrement.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "L’IDÉE",
-    "text": "La philosophie de l’époque décrivait une Divinité et un Logos. Les chrétiens ont élargi cette idée à trois membres, en y ajoutant le Saint-Esprit."
+    "label": "À SON BAPTÊME",
+    "text": "Jésus-Christ était dans l’eau, l’Esprit est descendu, et le Père a parlé du ciel."
    },
    {
-    "label": "LA DISPUTE",
-    "text": "De vives et longues querelles ont suivi sur le pouvoir de chaque membre, surtout celui du Fils."
+    "label": "ANNÉES 100",
+    "text": "Des maîtres ont commencé à expliquer Dieu avec des idées de la philosophie grecque, et des disputes ont suivi."
    },
    {
-    "label": "LE CONCILE",
-    "text": "Un concile a réglé la question par un credo. Malgré cela, l’Église n’était pas unie dans son but ni dans son action."
+    "label": "DÉBUT DES ANNÉES 300",
+    "text": "À Alexandrie, l’évêque Alexandre et Arius étaient en désaccord. Le Fils était-il égal au Père, ou avait-il été créé ?"
+   },
+   {
+    "label": "AN 325",
+    "text": "Constantin a réuni les évêques à Nicée pour régler la question. Ils ont rejeté Arius et rédigé un credo."
+   },
+   {
+    "label": "ENSUITE",
+    "text": "D’autres conciles ont modifié et complété le credo au cours du siècle suivant."
+   },
+   {
+    "label": "1820",
+    "text": "Joseph Smith a vu le Père et le Fils, deux personnes distinctes."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Aucun credo n’était nécessaire quand Dieu lui-même est apparu. Le Père et le Fils ont un corps de chair et d’os, le Saint-Esprit est un personnage d’esprit, et les trois sont parfaitement unis."
    }
   ],
   "chips": [
    {
-    "label": "Jean 1:1, 14",
+    "label": "Matthieu 3:16–17",
     "note": "Nouveau Testament"
    },
    {
+    "label": "Jean 17:20–23",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Joseph Smith, Histoire 1:17",
+    "note": "Perle de Grand Prix"
+   },
+   {
+    "label": "Doctrine et Alliances 130:22",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Kent P. Jackson",
+    "note": "“Are Christians Christians?” No Weapon Shall Prosper. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Jeffrey R. Holland",
+    "note": "“The Only True God and Jesus Christ Whom He Hath Sent,” conférence générale, octobre 2007."
+   },
+   {
+    "label": "The Nature of the Godhead",
+    "note": "“The Fulness of the Gospel: The Nature of the Godhead,” Ensign, janvier 2006."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 7",
-    "note": "La philosophie mêlée à l’Évangile, et le concile (paragraphes 12–20)"
+    "note": "La philosophie mêlée à l’Évangile, et le concile"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

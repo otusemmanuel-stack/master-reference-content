@@ -1,21 +1,33 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "The Father and the Son appear to Joseph Smith",
-  "intro": "In the spring of 1820 a boy not quite fifteen went into a grove to pray. Talmage records that the Father and the Son appeared to him.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Joseph Smith was about fourteen when he saw God the Father and Jesus Christ. He told it more than once, and four of his own accounts remain.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE QUESTION",
-    "text": "Joseph was troubled by the strife among the churches. He could not tell which was right, so he asked God."
+    "label": "SPRING 1820",
+    "text": "He prayed in a grove near his home in New York State. A light above the brightness of the sun came down, and he saw two Personages."
    },
    {
-    "label": "THE VISION",
-    "text": "The Father pointed to the Son and said, “This is My Beloved Son. Hear Him!”"
+    "label": "1832",
+    "text": "He wrote his first known account by hand. It tells of the forgiveness he received."
    },
    {
-    "label": "A RARE WITNESS",
-    "text": "Talmage noted that after the visit to the Nephites, the Father’s voice is not recorded again among men until the spring of 1820."
+    "label": "1835",
+    "text": "He told a visitor in Kirtland, Ohio, and his scribe wrote it in his journal."
+   },
+   {
+    "label": "1838",
+    "text": "He began the history that is now scripture in the Pearl of Great Price."
+   },
+   {
+    "label": "1842",
+    "text": "He wrote of it again for a newspaper editor, and the Church printed it."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Each account adds detail, as when any honest person tells a true story more than once. All agree that the heavens opened and that Joseph Smith was answered. He saw God the Father and His Son, Jesus Christ."
    }
   ],
   "chips": [
@@ -24,35 +36,48 @@
     "note": "New Testament"
    },
    {
-    "label": "Joseph Smith—History 1:11–17",
+    "label": "Joseph Smith—History 1:11–20",
     "note": "Pearl of Great Price"
    },
    {
-    "label": "James E. Talmage, Jesus the Christ, ch. 41",
-    "note": "A new dispensation and the First Vision (pp. 758–762)"
+    "label": "First Vision Accounts",
+    "note": "Gospel Topics Essays, The Church of Jesus Christ of Latter-day Saints."
    },
    {
-    "label": "James E. Talmage, Jesus the Christ, ch. 4",
-    "note": "The Father’s voice in 1820 (pp. 39–40)"
+    "label": "James E. Talmage, Jesus the Christ, ch. 41",
+    "note": "A new dispensation and the First Vision"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Le Père et le Fils apparaissent à Joseph Smith",
-  "intro": "Au printemps de 1820, un garçon de presque quinze ans est allé prier dans un bosquet. Talmage rapporte que le Père et le Fils lui sont apparus.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Joseph Smith avait environ quatorze ans quand il a vu Dieu le Père et Jésus-Christ. Il l’a raconté plus d’une fois, et quatre de ses propres récits nous restent.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA QUESTION",
-    "text": "Joseph était troublé par les disputes entre les Églises. Il ne savait pas laquelle avait raison, alors il a demandé à Dieu."
+    "label": "PRINTEMPS 1820",
+    "text": "Il a prié dans un bosquet près de chez lui, dans l’État de New York. Une lumière plus brillante que le soleil est descendue, et il a vu deux Personnages."
    },
    {
-    "label": "LA VISION",
-    "text": "Le Père a désigné le Fils et a dit : « Celui-ci est mon Fils bien-aimé. Écoute-le ! »"
+    "label": "1832",
+    "text": "Il a écrit de sa main son premier récit connu. Il y parle du pardon qu’il a reçu."
    },
    {
-    "label": "UN TÉMOIGNAGE RARE",
-    "text": "Talmage a fait remarquer qu’après la visite aux Néphites, la voix du Père n’est plus consignée parmi les hommes avant le printemps de 1820."
+    "label": "1835",
+    "text": "Il l’a raconté à un visiteur à Kirtland, en Ohio, et son secrétaire l’a noté dans son journal."
+   },
+   {
+    "label": "1838",
+    "text": "Il a commencé l’histoire qui fait aujourd’hui partie de la Perle de Grand Prix."
+   },
+   {
+    "label": "1842",
+    "text": "Il l’a écrit de nouveau pour un rédacteur de journal, et l’Église l’a imprimé."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Chaque récit ajoute des détails, comme lorsqu’une personne honnête raconte plus d’une fois une histoire vraie. Tous s’accordent à dire que les cieux se sont ouverts et que Joseph Smith a reçu une réponse. Il a vu Dieu le Père et son Fils, Jésus-Christ."
    }
   ],
   "chips": [
@@ -61,17 +86,18 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "Joseph Smith, Histoire 1:11–17",
+    "label": "Joseph Smith, Histoire 1:11–20",
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "James E. Talmage, Jesus the Christ, ch. 41",
-    "note": "Une nouvelle dispensation et la première vision (p. 758–762)"
+    "label": "First Vision Accounts",
+    "note": "Essais sur des sujets de l’Évangile, l’Église de Jésus-Christ des Saints des Derniers Jours."
    },
    {
-    "label": "James E. Talmage, Jesus the Christ, ch. 4",
-    "note": "La voix du Père en 1820 (p. 39–40)"
+    "label": "James E. Talmage, Jesus the Christ, ch. 41",
+    "note": "Une nouvelle dispensation et la Première Vision"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

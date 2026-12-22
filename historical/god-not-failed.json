@@ -1,69 +1,127 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "God foreknew, and allowed agency",
-  "intro": "The apostasy did not catch God by surprise. People were free to choose, and God had a plan to bring the gospel back.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The apostasy did not surprise God. He told His prophets about it, and He had already planned the way back.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "FOREKNOWN",
-    "text": "The persecutions and the rise of an apostate church were foreknown to the Lord."
+    "label": "ABOUT 600 BC",
+    "text": "Nephi saw in vision what would happen to the Church of the Lamb, and saw its return."
    },
    {
-    "label": "AGENCY",
-    "text": "God permitted full scope to human agency. That does not mean the evil was His will."
+    "label": "PETER’S PROMISE",
+    "text": "Peter said that Jesus Christ would not come again until the times of restitution of all things."
    },
    {
-    "label": "THE PROMISE",
-    "text": "He foretold a famine of hearing His words, and then the gospel returning."
+    "label": "1300s TO 1500s",
+    "text": "Wycliffe, Tyndale and Luther gave people the scriptures in their own languages."
+   },
+   {
+    "label": "1620 TO 1750",
+    "text": "Many people left Europe for North America to worship freely."
+   },
+   {
+    "label": "1820",
+    "text": "In a land where he was free to ask, Joseph Smith prayed, and God answered."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God does not force anyone to stay faithful. People used their agency to turn away, but God never left them. He prepared the world step by step, and then restored all that was lost."
    }
   ],
   "chips": [
+   {
+    "label": "1 Nephi 13:5–6, 34",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Acts 3:19–21",
+    "note": "New Testament"
+   },
    {
     "label": "Amos 8:11–12",
     "note": "Old Testament"
    },
    {
-    "label": "Revelation 14:6–7",
-    "note": "New Testament"
+    "label": "Doctrine and Covenants 1:15–17",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "President M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, January 2020."
+   },
+   {
+    "label": "Prelude to the Restoration",
+    "note": "Latter-day Saint History: 1815–1846 Teacher Material, lesson 1."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The overruling power in the apostasy (paragraphs 19)"
+    "note": "The overruling power in the apostasy"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Dieu le savait et a laissé le libre arbitre",
-  "intro": "L’apostasie n’a pas pris Dieu par surprise. Les gens étaient libres de choisir, et Dieu avait un plan pour rapporter l’Évangile.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Dieu savait d’avance et a respecté le libre arbitre",
+  "intro": "L’apostasie n’a pas surpris Dieu. Il en a parlé à ses prophètes, et il avait déjà préparé le retour.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "PRÉVU",
-    "text": "Les persécutions et la naissance d’une Église apostate étaient connues du Seigneur d’avance."
+    "label": "VERS 600 AV. J.-C.",
+    "text": "Néphi a vu en vision ce qui arriverait à l’Église de l’Agneau, et il a vu son retour."
    },
    {
-    "label": "LE LIBRE ARBITRE",
-    "text": "Dieu a laissé libre cours au libre arbitre des hommes. Cela ne veut pas dire que le mal était sa volonté."
+    "label": "LA PROMESSE DE PIERRE",
+    "text": "Pierre a dit que Jésus-Christ ne reviendrait pas avant les temps du rétablissement de toutes choses."
    },
    {
-    "label": "LA PROMESSE",
-    "text": "Il a annoncé une famine d’entendre ses paroles, puis le retour de l’Évangile."
+    "label": "ANNÉES 1300 À 1500",
+    "text": "Wycliffe, Tyndale et Luther ont donné aux gens les Écritures dans leur propre langue."
+   },
+   {
+    "label": "1620 À 1750",
+    "text": "Beaucoup de gens ont quitté l’Europe pour l’Amérique du Nord afin d’adorer librement."
+   },
+   {
+    "label": "1820",
+    "text": "Dans un pays où il était libre de demander, Joseph Smith a prié, et Dieu a répondu."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu ne force personne à rester fidèle. Des hommes ont utilisé leur libre arbitre pour se détourner, mais Dieu ne les a jamais abandonnés. Il a préparé le monde étape par étape, puis il a rétabli tout ce qui était perdu."
    }
   ],
   "chips": [
+   {
+    "label": "1 Néphi 13:5–6, 34",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Actes 3:19–21",
+    "note": "Nouveau Testament"
+   },
    {
     "label": "Amos 8:11–12",
     "note": "Ancien Testament"
    },
    {
-    "label": "Apocalypse 14:6–7",
-    "note": "Nouveau Testament"
+    "label": "Doctrine et Alliances 1:15–17",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, janvier 2020."
+   },
+   {
+    "label": "Prelude to the Restoration",
+    "note": "Latter-day Saint History: 1815–1846 Teacher Material, leçon 1."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La puissance qui domine l’apostasie (paragraphes 19)"
+    "note": "La puissance souveraine de Dieu dans l’apostasie"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

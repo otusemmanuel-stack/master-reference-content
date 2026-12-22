@@ -1,21 +1,33 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "When baptism moved to infants",
-  "intro": "In the early Church, people were baptized after they believed and repented. In time, infant baptism was accepted as the normal practice.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The first Saints were baptized after they believed and repented. Baptizing infants came later, and it was disputed.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "EARLY CHURCH",
-    "text": "Peter told the believers to repent and be baptized."
+    "label": "AT PENTECOST",
+    "text": "Peter told those who believed to repent and be baptized."
    },
    {
-    "label": "THE CHANGE",
-    "text": "Infant baptism was accepted as orthodox, and it was probably older than the records show."
+    "label": "200s",
+    "text": "Infant baptism came to be accepted as right. Leaders debated whether to wait even eight days after birth."
    },
    {
-    "label": "WHAT SCRIPTURE TIES TO BAPTISM",
-    "text": "Faith and repentance come first. A small child cannot yet repent."
+    "label": "ABOUT AD 400–421",
+    "text": "In the Americas, Mormon wrote to his son Moroni that it is solemn mockery before God to baptize little children."
+   },
+   {
+    "label": "1500s",
+    "text": "Some reformers in Europe rejected infant baptism and taught baptism after conversion."
+   },
+   {
+    "label": "NOVEMBER 1831",
+    "text": "The Lord revealed that children are to be baptized when eight years old."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Little children are alive in Christ through His Atonement. They cannot sin and do not need baptism. Baptism is for those old enough to repent and make a covenant with God."
    }
   ],
   "chips": [
@@ -28,27 +40,56 @@
     "note": "New Testament"
    },
    {
+    "label": "Moroni 8:8–12",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Doctrine and Covenants 68:25–27",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Noel B. Reynolds",
+    "note": "Review of Baptism in the Early Church, BYU Studies, vol. 51, no. 1."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changes in the baptismal ordinance (paragraphs 10–14)"
+    "note": "Changes in the baptismal ordinance"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Quand le baptême est passé aux petits enfants",
-  "intro": "Dans l’Église primitive, on était baptisé après avoir cru et s’être repenti. Avec le temps, le baptême des petits enfants est devenu la pratique courante.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Quand le baptême est passé aux nourrissons",
+  "intro": "Les premiers saints étaient baptisés après avoir cru et s’être repentis. Le baptême des nourrissons est venu plus tard et a été contesté.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "ÉGLISE PRIMITIVE",
-    "text": "Pierre a dit aux croyants de se repentir et d’être baptisés."
+    "label": "À LA PENTECÔTE",
+    "text": "Pierre a dit à ceux qui croyaient de se repentir et d’être baptisés."
    },
    {
-    "label": "LE CHANGEMENT",
-    "text": "Le baptême des petits enfants a été accepté comme orthodoxe, et il est probablement plus ancien que les documents ne le montrent."
+    "label": "ANNÉES 200",
+    "text": "Le baptême des nourrissons a fini par être accepté. Des dirigeants débattaient même s’il fallait attendre huit jours après la naissance."
    },
    {
-    "label": "CE QUE L’ÉCRITURE LIE AU BAPTÊME",
-    "text": "La foi et le repentir passent d’abord. Un petit enfant ne peut pas encore se repentir."
+    "label": "VERS 400–421",
+    "text": "Aux Amériques, Mormon a écrit à son fils Moroni que c’est une moquerie solennelle devant Dieu que de baptiser les petits enfants."
+   },
+   {
+    "label": "ANNÉES 1500",
+    "text": "En Europe, certains réformateurs ont rejeté le baptême des nourrissons et ont enseigné le baptême après la conversion."
+   },
+   {
+    "label": "NOVEMBRE 1831",
+    "text": "Le Seigneur a révélé que les enfants doivent être baptisés à l’âge de huit ans."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les petits enfants sont vivants dans le Christ grâce à son expiation. Ils ne peuvent pas pécher et n’ont pas besoin du baptême. Le baptême est pour ceux qui sont assez âgés pour se repentir et faire alliance avec Dieu."
    }
   ],
   "chips": [
@@ -61,9 +102,26 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "Moroni 8:8–12",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Doctrine et Alliances 68:25–27",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Noel B. Reynolds",
+    "note": "Compte rendu de Baptism in the Early Church, BYU Studies, vol. 51, n° 1."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changements dans l’ordonnance du baptême (paragraphes 10–14)"
+    "note": "Changements dans l’ordonnance du baptême"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

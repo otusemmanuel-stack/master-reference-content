@@ -1,77 +1,119 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "The priesthood lost and restored",
-  "intro": "The priesthood is the authority to act in God’s name. The apostles held it. It was lost from among men after them, and it was returned in the last days.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The priesthood is the authority to act in God’s name. It was lost after the apostles, and heavenly messengers brought it back.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "PROMISED",
-    "text": "Prophets saw that God would set up His kingdom in the last days."
+    "label": "THE TWELVE",
+    "text": "Jesus Christ ordained twelve apostles and gave Peter the keys of the kingdom."
    },
    {
-    "label": "LOST",
-    "text": "Once it was taken from among men, no human power could restore it."
+    "label": "AFTER THEM",
+    "text": "The apostles were killed, and the line was broken. No one was left with the keys to pass on."
    },
    {
-    "label": "RESTORED",
-    "text": "In 1829 John the Baptist conferred the Aaronic Priesthood on Joseph Smith and Oliver Cowdery. Later Peter, James and John conferred the Melchizedek Priesthood."
+    "label": "MAY 15, 1829",
+    "text": "John the Baptist conferred the Aaronic Priesthood on Joseph Smith and Oliver Cowdery."
+   },
+   {
+    "label": "SOON AFTER",
+    "text": "Peter, James and John conferred the Melchizedek Priesthood on them near the Susquehanna River."
+   },
+   {
+    "label": "1835",
+    "text": "The Quorum of the Twelve Apostles was organized in Kirtland, Ohio."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Melchizedek Priesthood is on the earth today. It came by the laying on of hands from the same men Jesus Christ ordained, and it has continued without a break since then."
    }
   ],
   "chips": [
    {
-    "label": "Daniel 2:44",
-    "note": "Old Testament"
+    "label": "Matthew 16:19",
+    "note": "New Testament"
    },
    {
-    "label": "Doctrine and Covenants 13",
+    "label": "Doctrine and Covenants 13:1",
     "note": "Doctrine and Covenants"
    },
    {
-    "label": "Doctrine and Covenants 27:12",
+    "label": "Doctrine and Covenants 27:12–13",
     "note": "Doctrine and Covenants"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The sequel of the apostasy (paragraphs 30–33)"
+    "label": "Doctrine and Covenants 128:20",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "La prêtrise perdue puis rétablie",
-  "intro": "La prêtrise est l’autorité d’agir au nom de Dieu. Les apôtres la détenaient. Elle a disparu du milieu des hommes après eux, puis elle a été rendue dans les derniers jours.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "La prêtrise perdue et rétablie",
+  "intro": "La prêtrise est l’autorité d’agir au nom de Dieu. Elle a été perdue après les apôtres, et des messagers célestes l’ont ramenée.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "PROMIS",
-    "text": "Les prophètes ont vu que Dieu établirait son royaume dans les derniers jours."
+    "label": "LES DOUZE",
+    "text": "Jésus-Christ a établi douze apôtres et a donné à Pierre les clés du royaume."
    },
    {
-    "label": "PERDUE",
-    "text": "Une fois retirée du milieu des hommes, aucune puissance humaine ne pouvait la rétablir."
+    "label": "APRÈS EUX",
+    "text": "Les apôtres ont été tués, et la lignée a été rompue. Il ne restait personne ayant les clés à transmettre."
    },
    {
-    "label": "RÉTABLIE",
-    "text": "En 1829, Jean-Baptiste a conféré la Prêtrise d’Aaron à Joseph Smith et à Oliver Cowdery. Plus tard, Pierre, Jacques et Jean ont conféré la Prêtrise de Melchisédek."
+    "label": "15 MAI 1829",
+    "text": "Jean-Baptiste a conféré la Prêtrise d’Aaron à Joseph Smith et à Oliver Cowdery."
+   },
+   {
+    "label": "PEU APRÈS",
+    "text": "Pierre, Jacques et Jean leur ont conféré la Prêtrise de Melchisédek près de la rivière Susquehanna."
+   },
+   {
+    "label": "1835",
+    "text": "Le Collège des douze apôtres a été organisé à Kirtland, en Ohio."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "La Prêtrise de Melchisédek est sur la terre aujourd’hui. Elle est venue par l’imposition des mains des hommes mêmes que Jésus-Christ avait ordonnés, et elle s’est poursuivie sans interruption depuis."
    }
   ],
   "chips": [
    {
-    "label": "Daniel 2:44",
-    "note": "Ancien Testament"
+    "label": "Matthieu 16:19",
+    "note": "Nouveau Testament"
    },
    {
-    "label": "Doctrine et Alliances 13",
+    "label": "Doctrine et Alliances 13:1",
     "note": "Doctrine et Alliances"
    },
    {
-    "label": "Doctrine et Alliances 27:12",
+    "label": "Doctrine et Alliances 27:12–13",
     "note": "Doctrine et Alliances"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La suite de l’apostasie (paragraphes 30–33)"
+    "label": "Doctrine et Alliances 128:20",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

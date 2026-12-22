@@ -1,69 +1,111 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "How worship changed",
-  "intro": "The first Saints worshipped in spirit and in truth, and kept it simple. Over the next centuries, worship took on forms the apostles had not taught.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The first Saints met simply, to pray, to teach and to take the sacrament. New forms were added little by little.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "EARLY WORSHIP",
-    "text": "They continued in the apostles’ doctrine, fellowship, the breaking of bread and prayers."
+    "label": "THE FIRST SAINTS",
+    "text": "They continued in the apostles’ doctrine, in fellowship, in breaking bread and in prayers."
    },
    {
-    "label": "THE CHANGES",
-    "text": "Philosophic speeches replaced fervent testimony. Applause was allowed, and incense became common."
+    "label": "100s",
+    "text": "New rites were added to please people used to the ceremonies of the temples around them."
    },
    {
-    "label": "LATER",
-    "text": "Images were adored in worship, and respect for the martyrs grew into something close to worship."
+    "label": "200s",
+    "text": "Polished speeches took the place of testimony, and crowds applauded the speaker. Incense became common."
+   },
+   {
+    "label": "300s",
+    "text": "Images and pictures were given a place in worship."
+   },
+   {
+    "label": "700s",
+    "text": "Efforts to stop the worship of images led to civil war."
+   },
+   {
+    "label": "1830",
+    "text": "The Lord directed that the restored Church meet often to take the sacrament, and that the Holy Ghost guide its meetings."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Worship is not a show. God seeks those who worship Him in spirit and in truth. The restored Church returned to simple meetings centered on Jesus Christ."
    }
   ],
   "chips": [
+   {
+    "label": "Acts 2:42",
+    "note": "New Testament"
+   },
    {
     "label": "John 4:23",
     "note": "New Testament"
    },
    {
-    "label": "Matthew 15:8–9",
-    "note": "New Testament"
+    "label": "Doctrine and Covenants 20:45, 75",
+    "note": "Doctrine and Covenants"
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changes in the form of worship (paragraphs 5–7)"
+    "note": "Changes in the form of worship"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Comment le culte a changé",
-  "intro": "Les premiers saints adoraient en esprit et en vérité, et gardaient le culte simple. Au cours des siècles suivants, le culte a pris des formes que les apôtres n’avaient pas enseignées.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Les premiers saints se réunissaient simplement pour prier, enseigner et prendre la Sainte-Cène. De nouvelles formes se sont ajoutées peu à peu.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "CULTE PRIMITIF",
-    "text": "Ils persévéraient dans l’enseignement des apôtres, la communion fraternelle, la fraction du pain et les prières."
+    "label": "LES PREMIERS SAINTS",
+    "text": "Ils persévéraient dans l’enseignement des apôtres, dans la communion fraternelle, dans la fraction du pain et dans les prières."
    },
    {
-    "label": "LES CHANGEMENTS",
-    "text": "Des discours philosophiques ont remplacé le témoignage fervent. Les applaudissements ont été admis, et l’encens est devenu courant."
+    "label": "ANNÉES 100",
+    "text": "De nouveaux rites ont été ajoutés pour plaire à des gens habitués aux cérémonies des temples voisins."
    },
    {
-    "label": "PLUS TARD",
-    "text": "Des images ont été adorées dans le culte, et le respect envers les martyrs est devenu proche de l’adoration."
+    "label": "ANNÉES 200",
+    "text": "Des discours recherchés ont remplacé le témoignage, et la foule applaudissait l’orateur. L’encens est devenu courant."
+   },
+   {
+    "label": "ANNÉES 300",
+    "text": "Des images et des tableaux ont reçu une place dans le culte."
+   },
+   {
+    "label": "ANNÉES 700",
+    "text": "Les efforts pour arrêter le culte des images ont mené à une guerre civile."
+   },
+   {
+    "label": "1830",
+    "text": "Le Seigneur a demandé que l’Église rétablie se réunisse souvent pour prendre la Sainte-Cène et que le Saint-Esprit guide ses réunions."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le culte n’est pas un spectacle. Dieu cherche ceux qui l’adorent en esprit et en vérité. L’Église rétablie est revenue à des réunions simples, centrées sur Jésus-Christ."
    }
   ],
   "chips": [
+   {
+    "label": "Actes 2:42",
+    "note": "Nouveau Testament"
+   },
    {
     "label": "Jean 4:23",
     "note": "Nouveau Testament"
    },
    {
-    "label": "Matthieu 15:8–9",
-    "note": "Nouveau Testament"
+    "label": "Doctrine et Alliances 20:45, 75",
+    "note": "Doctrine et Alliances"
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changements dans la forme du culte (paragraphes 5–7)"
+    "note": "Changements dans la forme du culte"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

@@ -1,21 +1,33 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "Why the plates were returned",
-  "intro": "Joseph Smith returned the plates to the angel, as he was commanded. They were never meant to be the proof of the Book of Mormon.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The plates were real. Joseph Smith was not the only one who saw them. When the work was done, he gave them back as commanded.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "RETURNED AS COMMANDED",
-    "text": "Joseph Smith wrote that he delivered the plates to the messenger, who has them in his charge to this day. Joseph Fielding Smith taught that Moroni has been their guardian."
+    "label": "SEPTEMBER 1823",
+    "text": "Moroni showed him where the plates lay in a hill near his home, but did not let him take them."
    },
    {
-    "label": "GOD’S WAYS ARE HIGHER",
-    "text": "The Lord said, “My thoughts are not your thoughts, neither are your ways my ways.” Joseph Fielding Smith taught that public display would have led to endless disputes, not faith."
+    "label": "SEPT. 22, 1827",
+    "text": "After four years of preparation, Joseph received them. Moroni warned him to guard them with care."
    },
    {
-    "label": "THE WITNESS GOD GIVES",
-    "text": "Moroni promised that anyone can ask God if the book is true. Ether taught that people receive no witness until after the trial of their faith."
+    "label": "JUNE 1829",
+    "text": "The translation was finished. An angel showed the plates to the Three Witnesses. Eight more men held them in their hands."
+   },
+   {
+    "label": "AFTERWARD",
+    "text": "Moroni called for the plates, and Joseph gave them back to him."
+   },
+   {
+    "label": "MARCH 1830",
+    "text": "The Book of Mormon was published for all the world to read."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God gave eleven other witnesses, and He gave us the book. Gold in a museum could not give anyone faith. The Holy Ghost can, to every person who reads and asks God."
    }
   ],
   "chips": [
@@ -24,39 +36,56 @@
     "note": "Pearl of Great Price"
    },
    {
-    "label": "Isaiah 55:8–9",
-    "note": "Old Testament"
+    "label": "2 Nephi 27:12–14",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "Ether 5:2–4",
+    "note": "Book of Mormon"
    },
    {
     "label": "Moroni 10:4–5",
     "note": "Book of Mormon"
    },
    {
-    "label": "Ether 12:6",
-    "note": "Book of Mormon"
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 12",
-    "note": "Why the plates were returned to Moroni"
+    "label": "The Testimony of the Three Witnesses and the Eight Witnesses",
+    "note": "Book of Mormon, opening pages"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Pourquoi les plaques ont été rendues",
-  "intro": "Joseph Smith a rendu les plaques à l’ange, comme il en avait reçu le commandement. Elles n’ont jamais été destinées à être la preuve du Livre de Mormon.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Les plaques étaient réelles. Joseph Smith n’a pas été le seul à les voir. Une fois l’œuvre faite, il les a rendues comme il lui était commandé.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "RENDUES COMME COMMANDÉ",
-    "text": "Joseph Smith a écrit qu’il a remis les plaques au messager, qui les a sous sa garde jusqu’à ce jour. Joseph Fielding Smith a enseigné que Moroni en a été le gardien."
+    "label": "SEPTEMBRE 1823",
+    "text": "Moroni lui a montré où se trouvaient les plaques, dans une colline près de chez lui, mais ne l’a pas laissé les prendre."
    },
    {
-    "label": "LES VOIES DE DIEU SONT PLUS HAUTES",
-    "text": "Le Seigneur a dit : « Mes pensées ne sont pas vos pensées, et vos voies ne sont pas mes voies. » Joseph Fielding Smith a enseigné qu’une exposition publique aurait causé d’interminables disputes, non la foi."
+    "label": "22 SEPT. 1827",
+    "text": "Après quatre ans de préparation, Joseph les a reçues. Moroni l’a averti de les garder avec soin."
    },
    {
-    "label": "LE TÉMOIGNAGE QUE DIEU DONNE",
-    "text": "Moroni a promis que chacun peut demander à Dieu si le livre est vrai. Éther a enseigné qu’on ne reçoit aucun témoignage avant d’avoir mis sa foi à l’épreuve."
+    "label": "JUIN 1829",
+    "text": "La traduction était terminée. Un ange a montré les plaques aux trois témoins. Huit autres hommes les ont tenues dans leurs mains."
+   },
+   {
+    "label": "ENSUITE",
+    "text": "Moroni a réclamé les plaques, et Joseph les lui a rendues."
+   },
+   {
+    "label": "MARS 1830",
+    "text": "Le Livre de Mormon a été publié pour que le monde entier le lise."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu a donné onze autres témoins, et il nous a donné le livre. De l’or dans un musée ne pourrait donner la foi à personne. Le Saint-Esprit le peut, à toute personne qui lit et demande à Dieu."
    }
   ],
   "chips": [
@@ -65,21 +94,26 @@
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "Ésaïe 55:8–9",
-    "note": "Ancien Testament"
+    "label": "2 Néphi 27:12–14",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "Éther 5:2–4",
+    "note": "Livre de Mormon"
    },
    {
     "label": "Moroni 10:4–5",
     "note": "Livre de Mormon"
    },
    {
-    "label": "Éther 12:6",
-    "note": "Livre de Mormon"
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 3, ch. 12",
-    "note": "Pourquoi les plaques ont été rendues à Moroni"
+    "label": "Le témoignage des trois témoins et des huit témoins",
+    "note": "Livre de Mormon, premières pages"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

@@ -1,24 +1,40 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Baptism by immersion, then and since",
-  "intro": "In the Church Christ established, baptism was by immersion. A person was baptized soon after believing and repenting, by one holding priesthood authority. Later the mode and the timing were changed.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Baptism began as immersion, right after a person believed and repented. The change to sprinkling came later.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "EARLY CHURCH",
-    "text": "Philip baptized the Ethiopian at once. Both went down into the water."
+    "label": "THE PATTERN",
+    "text": "Jesus Christ came up out of the water. Philip and the Ethiopian both went down into the water."
    },
    {
-    "label": "THE CHANGE",
-    "text": "Sprinkling was allowed in place of immersion. The ordinance was also delayed, then applied to infants."
+    "label": "100s",
+    "text": "Baptism was held back for set feasts, and a long time of training was required first."
    },
    {
-    "label": "WHY IT MATTERS",
-    "text": "Immersion pictures death, burial and rising to new life."
+    "label": "200s",
+    "text": "Sprinkling was allowed in place of immersion for the sick. Bishop Cyprian of Carthage defended it."
+   },
+   {
+    "label": "LATER",
+    "text": "Immersion stayed the usual way for several centuries, but in time sprinkling became common."
+   },
+   {
+    "label": "MAY 15, 1829",
+    "text": "John the Baptist restored the authority to baptize by immersion for the remission of sins."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Immersion pictures the death, burial and Resurrection of Jesus Christ. Sprinkling loses that meaning. God restored both the right way to baptize and the authority to do it."
    }
   ],
   "chips": [
+   {
+    "label": "Matthew 3:16",
+    "note": "New Testament"
+   },
    {
     "label": "Acts 8:36–39",
     "note": "New Testament"
@@ -28,34 +44,59 @@
     "note": "New Testament"
    },
    {
-    "label": "Matthew 3:16",
-    "note": "New Testament"
+    "label": "Doctrine and Covenants 13:1",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Doctrine and Covenants 20:72–74",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Noel B. Reynolds",
+    "note": "Review of Baptism in the Early Church, BYU Studies, vol. 51, no. 1."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changes in the baptismal ordinance (paragraphs 10–14)"
+    "note": "Changes in the baptismal ordinance"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Le baptême par immersion, hier et depuis",
-  "intro": "Dans l’Église établie par Jésus-Christ, le baptême se faisait par immersion. On était baptisé peu après avoir cru et s’être repenti, par quelqu’un qui détenait l’autorité de la prêtrise. Plus tard, la manière et le moment ont été changés.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Le baptême par immersion, autrefois et depuis",
+  "intro": "Le baptême était au début une immersion, dès qu’une personne croyait et se repentait. Le passage à l’aspersion est venu plus tard.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "ÉGLISE PRIMITIVE",
-    "text": "Philippe a baptisé l’Éthiopien aussitôt. Tous deux sont descendus dans l’eau."
+    "label": "LE MODÈLE",
+    "text": "Jésus-Christ est sorti de l’eau. Philippe et l’Éthiopien sont tous deux descendus dans l’eau."
    },
    {
-    "label": "LE CHANGEMENT",
-    "text": "L’aspersion a été permise à la place de l’immersion. L’ordonnance a aussi été retardée, puis appliquée aux petits enfants."
+    "label": "ANNÉES 100",
+    "text": "Le baptême a été réservé à certaines fêtes, et une longue préparation était exigée d’abord."
    },
    {
-    "label": "POURQUOI C’EST IMPORTANT",
-    "text": "L’immersion représente la mort, l’ensevelissement et la résurrection à une vie nouvelle."
+    "label": "ANNÉES 200",
+    "text": "L’aspersion a été permise à la place de l’immersion pour les malades. Cyprien, évêque de Carthage, l’a défendue."
+   },
+   {
+    "label": "PLUS TARD",
+    "text": "L’immersion est restée la manière habituelle pendant plusieurs siècles, mais avec le temps l’aspersion s’est répandue."
+   },
+   {
+    "label": "15 MAI 1829",
+    "text": "Jean-Baptiste a rétabli l’autorité de baptiser par immersion pour la rémission des péchés."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’immersion représente la mort, l’ensevelissement et la résurrection de Jésus-Christ. L’aspersion perd ce sens. Dieu a rétabli à la fois la bonne manière de baptiser et l’autorité de le faire."
    }
   ],
   "chips": [
+   {
+    "label": "Matthieu 3:16",
+    "note": "Nouveau Testament"
+   },
    {
     "label": "Actes 8:36–39",
     "note": "Nouveau Testament"
@@ -65,13 +106,22 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "Matthieu 3:16",
-    "note": "Nouveau Testament"
+    "label": "Doctrine et Alliances 13:1",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Doctrine et Alliances 20:72–74",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Noel B. Reynolds",
+    "note": "Compte rendu de Baptism in the Early Church, BYU Studies, vol. 51, n° 1."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Changements dans l’ordonnance du baptême (paragraphes 10–14)"
+    "note": "Changements dans l’ordonnance du baptême"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

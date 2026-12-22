@@ -1,69 +1,127 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "What followed the apostasy",
-  "intro": "When the apostles and prophets were gone, the Church lost its authority and much of its truth. Reformers later prepared the way, but authority had to be restored.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "When the apostles were gone, the Church lost its keys and much of its truth. The effects lasted for centuries.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE FAMINE",
-    "text": "A famine of hearing the words of the Lord. No one spoke for God, and pure doctrine and ordinances were lost."
+    "label": "FORETOLD",
+    "text": "Amos saw a famine in the land, a famine of hearing the words of the Lord."
    },
    {
-    "label": "A DARK TIME",
-    "text": "Long centuries of ignorance, with limits placed on reading scripture."
+    "label": "AD 313",
+    "text": "Constantine made Christian worship lawful. The state now had a hand in the affairs of the church."
    },
    {
-    "label": "THE REFORMERS",
-    "text": "Wycliffe, Huss and Luther spoke out. Only the Restoration brought back priesthood authority."
+    "label": "FROM THE 900s",
+    "text": "Learning fell away in much of Europe. Most people could not read, and few could study scripture."
+   },
+   {
+    "label": "LATE 1300s",
+    "text": "John Wycliffe spoke against corruption and began the first English translation of the Bible."
+   },
+   {
+    "label": "1517",
+    "text": "Martin Luther wrote ninety-five theses against the sale of indulgences."
+   },
+   {
+    "label": "1820",
+    "text": "God the Father and Jesus Christ appeared to Joseph Smith."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The reformers loved the truth and prepared the way. But courage and study could not bring back priesthood keys. God Himself had to restore them, and He did."
    }
   ],
   "chips": [
    {
-    "label": "Amos 8:11",
+    "label": "Amos 8:11–12",
     "note": "Old Testament"
    },
    {
-    "label": "Doctrine and Covenants 1:15",
+    "label": "Doctrine and Covenants 1:15–17",
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, June 1999."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 4–5",
+    "note": "The end of pagan persecution, and Constantine"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "Results of the apostasy and its sequel (paragraphs 1–6, 32)"
+    "note": "Results of the apostasy and its sequel"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Ce qui a suivi l’apostasie",
-  "intro": "Quand les apôtres et les prophètes ont disparu, l’Église a perdu son autorité et une grande partie de sa vérité. Des réformateurs ont ensuite préparé la voie, mais l’autorité devait être rétablie.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Quand les apôtres n’ont plus été là, l’Église a perdu ses clés et une grande partie de la vérité. Les effets ont duré des siècles.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA FAMINE",
-    "text": "Une famine d’entendre les paroles du Seigneur. Personne ne parlait pour Dieu, et la doctrine pure et les ordonnances ont été perdues."
+    "label": "ANNONCÉ",
+    "text": "Amos a vu une famine dans le pays, la faim et la soif d’entendre les paroles de l’Éternel."
    },
    {
-    "label": "UNE ÉPOQUE SOMBRE",
-    "text": "De longs siècles d’ignorance, avec des limites à la lecture des Écritures."
+    "label": "AN 313",
+    "text": "Constantin a rendu le culte chrétien légal. L’État avait désormais la main dans les affaires de l’église."
    },
    {
-    "label": "LES RÉFORMATEURS",
-    "text": "Wycliffe, Hus et Luther ont pris la parole. Seul le Rétablissement a rendu l’autorité de la prêtrise."
+    "label": "À PARTIR DES ANNÉES 900",
+    "text": "L’instruction a reculé dans une grande partie de l’Europe. La plupart des gens ne savaient pas lire, et peu pouvaient étudier les Écritures."
+   },
+   {
+    "label": "FIN DES ANNÉES 1300",
+    "text": "John Wycliffe s’est élevé contre la corruption et a commencé la première traduction de la Bible en anglais."
+   },
+   {
+    "label": "1517",
+    "text": "Martin Luther a écrit quatre-vingt-quinze thèses contre la vente des indulgences."
+   },
+   {
+    "label": "1820",
+    "text": "Dieu le Père et Jésus-Christ sont apparus à Joseph Smith."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les réformateurs aimaient la vérité et ont préparé le chemin. Mais le courage et l’étude ne pouvaient pas ramener les clés de la prêtrise. Dieu lui-même devait les rétablir, et il l’a fait."
    }
   ],
   "chips": [
    {
-    "label": "Amos 8:11",
+    "label": "Amos 8:11–12",
     "note": "Ancien Testament"
    },
    {
-    "label": "Doctrine et Alliances 1:15",
+    "label": "Doctrine et Alliances 1:15–17",
     "note": "Doctrine et Alliances"
    },
    {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, juin 1999."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 4–5",
+    "note": "La fin de la persécution païenne, et Constantin"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "Résultats de l’apostasie et sa suite (paragraphes 1–6, 32)"
+    "note": "Les résultats de l’apostasie et sa suite"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

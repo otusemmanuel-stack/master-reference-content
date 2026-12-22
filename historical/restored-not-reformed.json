@@ -1,69 +1,143 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Restored, not reformed",
-  "intro": "Reform can correct what exists. Authority that has been lost cannot be repaired by people. It has to be given again by God.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Reformers tried to correct the church they knew. They could not give back an authority that was no longer on the earth.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE NEED",
-    "text": "Once the priesthood was taken from among men, no human power could restore it."
+    "label": "LATE 1300s",
+    "text": "John Wycliffe spoke out against corruption and was condemned for it."
    },
    {
-    "label": "THE ANSWER",
-    "text": "Joseph Smith asked which church to join. He was told to join none."
+    "label": "EARLY 1400s",
+    "text": "John Huss of Bohemia called for change and was put to death."
    },
    {
-    "label": "THE RESULT",
-    "text": "The Father and the Son appeared, and the priesthood came back with all its authority."
+    "label": "1517",
+    "text": "Martin Luther challenged the sale of indulgences. The Reformation spread across Europe."
+   },
+   {
+    "label": "1534",
+    "text": "England broke from Rome, by an act of parliament and not by revelation."
+   },
+   {
+    "label": "1820",
+    "text": "Joseph Smith asked God which church to join. He was told to join none of them."
+   },
+   {
+    "label": "1829",
+    "text": "Heavenly messengers brought back the priesthood."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "You can repair a house that is standing. You cannot repair keys that are gone. They had to come again from God, and they did, through those who held them before."
    }
   ],
   "chips": [
+   {
+    "label": "Acts 3:19–21",
+    "note": "New Testament"
+   },
    {
     "label": "Joseph Smith—History 1:18–19",
     "note": "Pearl of Great Price"
    },
    {
-    "label": "Doctrine and Covenants 13",
+    "label": "Doctrine and Covenants 13:1",
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "Doctrine and Covenants 27:12–13",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, June 1999."
+   },
+   {
+    "label": "President M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, January 2020."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The sequel of the apostasy (paragraphs 30–32)"
+    "note": "The reformers, and the sequel of the apostasy"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Rétabli, pas réformé",
-  "intro": "Une réforme peut corriger ce qui existe. Une autorité perdue ne peut pas être réparée par les hommes. Dieu doit la donner de nouveau.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Rétablie, pas réformée",
+  "intro": "Les réformateurs ont essayé de corriger l’église qu’ils connaissaient. Ils ne pouvaient pas rendre une autorité qui n’était plus sur la terre.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LE BESOIN",
-    "text": "Une fois la prêtrise retirée du milieu des hommes, aucune puissance humaine ne pouvait la rétablir."
+    "label": "FIN DES ANNÉES 1300",
+    "text": "John Wycliffe a dénoncé la corruption et a été condamné pour cela."
    },
    {
-    "label": "LA RÉPONSE",
-    "text": "Joseph Smith a demandé quelle Église rejoindre. On lui a dit de n’en rejoindre aucune."
+    "label": "DÉBUT DES ANNÉES 1400",
+    "text": "Jean Hus, en Bohême, a demandé des changements et a été mis à mort."
    },
    {
-    "label": "LE RÉSULTAT",
-    "text": "Le Père et le Fils sont apparus, et la prêtrise est revenue avec toute son autorité."
+    "label": "1517",
+    "text": "Martin Luther a contesté la vente des indulgences. La Réforme s’est répandue en Europe."
+   },
+   {
+    "label": "1534",
+    "text": "L’Angleterre s’est séparée de Rome, par une loi du parlement et non par révélation."
+   },
+   {
+    "label": "1820",
+    "text": "Joseph Smith a demandé à Dieu à quelle église se joindre. Il lui a été dit de ne se joindre à aucune."
+   },
+   {
+    "label": "1829",
+    "text": "Des messagers célestes ont ramené la prêtrise."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "On peut réparer une maison qui est debout. On ne peut pas réparer des clés disparues. Elles devaient revenir de Dieu, et elles sont revenues par ceux qui les détenaient auparavant."
    }
   ],
   "chips": [
+   {
+    "label": "Actes 3:19–21",
+    "note": "Nouveau Testament"
+   },
    {
     "label": "Joseph Smith, Histoire 1:18–19",
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "Doctrine et Alliances 13",
+    "label": "Doctrine et Alliances 13:1",
     "note": "Doctrine et Alliances"
    },
    {
+    "label": "Doctrine et Alliances 27:12–13",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "Preparing for the Restoration",
+    "note": "“Preparing for the Restoration,” Ensign, juin 1999."
+   },
+   {
+    "label": "M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, janvier 2020."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La suite de l’apostasie (paragraphes 30–32)"
+    "note": "Les réformateurs, et la suite de l’apostasie"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

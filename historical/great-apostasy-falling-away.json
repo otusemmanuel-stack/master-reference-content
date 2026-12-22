@@ -1,28 +1,36 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "The apostles saw it coming",
-  "intro": "Before they died, the apostles warned the early Saints about a turning away from the truth. Paul, Peter and Jude each wrote about it while the Church was still growing.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Before they died, the apostles said a falling away would come. The letters of the leaders who lived after them show that it did.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "TO TIMOTHY",
-    "text": "A time will come when people will not endure sound doctrine. They will gather teachers who say what they want to hear."
+    "label": "PAUL",
+    "text": "He told the Saints of Thessalonica that the day of Christ would not come unless a falling away came first."
    },
    {
-    "label": "TO THESSALONICA",
-    "text": "The day of Christ would not come unless a falling away came first."
+    "label": "PETER",
+    "text": "He warned that false teachers would come among the Saints and bring in false doctrine."
    },
    {
-    "label": "PETER AND JUDE",
-    "text": "False teachers would rise up among the Saints. The apostles told them to remember the warning."
+    "label": "ABOUT AD 95",
+    "text": "Clement of Rome wrote to Corinth, where members had put their rightful leaders out of office."
+   },
+   {
+    "label": "ABOUT AD 107–110",
+    "text": "Ignatius and Polycarp both wrote to warn the churches against false teaching."
+   },
+   {
+    "label": "BY THE 300s",
+    "text": "The apostles were long dead, and the keys they held were gone."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The Church did fall away, just as scripture foretold. Yet the Savior’s promise did not fail. The gates of hell did not win, because God restored His Church and it will not be taken away again."
    }
   ],
   "chips": [
-   {
-    "label": "2 Timothy 4:3–4",
-    "note": "New Testament"
-   },
    {
     "label": "2 Thessalonians 2:3",
     "note": "New Testament"
@@ -32,38 +40,63 @@
     "note": "New Testament"
    },
    {
-    "label": "Jude 1:17–19",
+    "label": "2 Timothy 4:3–4",
     "note": "New Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 2",
-    "note": "The apostasy predicted (paragraphs 26–33)"
+    "label": "Matthew 16:18",
+    "note": "New Testament"
+   },
+   {
+    "label": "Daniel 2:44",
+    "note": "Old Testament"
+   },
+   {
+    "label": "Matthew J. Grey",
+    "note": "“The Apostolic Fathers as Witnesses to the Early Christian Apostasy,” Religious Educator, vol. 6, no. 1, 2005. Brigham Young University."
+   },
+   {
+    "label": "Stephen E. Robinson",
+    "note": "“Early Christianity and 1 Nephi 13–14,” A Book of Mormon Treasury. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, no. 2."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Les apôtres l'avaient annoncé",
-  "intro": "Avant de mourir, les apôtres ont averti les premiers saints qu'on s'éloignerait de la vérité. Paul, Pierre et Jude en ont tous parlé alors que l'Église grandissait encore.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Les apôtres l’ont vue venir",
+  "intro": "Avant de mourir, les apôtres ont dit qu’une apostasie viendrait. Les lettres des dirigeants qui ont vécu après eux montrent qu’elle est venue.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "À TIMOTHÉE",
-    "text": "Un temps viendra où les gens ne supporteront plus la saine doctrine. Ils s'entoureront de maîtres qui disent ce qu'ils aiment entendre."
+    "label": "PAUL",
+    "text": "Il a dit aux saints de Thessalonique que le jour du Christ ne viendrait pas sans que l’apostasie arrive auparavant."
    },
    {
-    "label": "THESSALONIQUE",
-    "text": "Le jour du Christ ne viendrait pas sans que l'apostasie soit arrivée auparavant."
+    "label": "PIERRE",
+    "text": "Il a averti que de faux docteurs viendraient parmi les saints et introduiraient de fausses doctrines."
    },
    {
-    "label": "PIERRE ET JUDE",
-    "text": "De faux docteurs s'élèveraient parmi les saints. Les apôtres leur ont demandé de se souvenir de l'avertissement."
+    "label": "VERS L’AN 95",
+    "text": "Clément de Rome a écrit à Corinthe, où des membres avaient chassé leurs dirigeants légitimes."
+   },
+   {
+    "label": "VERS 107–110",
+    "text": "Ignace et Polycarpe ont tous deux écrit pour avertir les Églises contre les faux enseignements."
+   },
+   {
+    "label": "AVANT LES ANNÉES 300",
+    "text": "Les apôtres étaient morts depuis longtemps, et les clés qu’ils détenaient avaient disparu."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’Église s’est bien éloignée, comme les Écritures l’avaient annoncé. Pourtant la promesse du Sauveur n’a pas échoué. Les portes du séjour des morts n’ont pas gagné, car Dieu a rétabli son Église et elle ne sera plus ôtée."
    }
   ],
   "chips": [
-   {
-    "label": "2 Timothée 4:3–4",
-    "note": "Nouveau Testament"
-   },
    {
     "label": "2 Thessaloniciens 2:3",
     "note": "Nouveau Testament"
@@ -73,13 +106,30 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "Jude 1:17–19",
+    "label": "2 Timothée 4:3–4",
     "note": "Nouveau Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 2",
-    "note": "L’apostasie annoncée (paragraphes 26–33)"
+    "label": "Matthieu 16:18",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Daniel 2:44",
+    "note": "Ancien Testament"
+   },
+   {
+    "label": "Matthew J. Grey",
+    "note": "“The Apostolic Fathers as Witnesses to the Early Christian Apostasy,” Religious Educator, vol. 6, n° 1, 2005. Université Brigham Young."
+   },
+   {
+    "label": "Stephen E. Robinson",
+    "note": "“Early Christianity and 1 Nephi 13–14,” A Book of Mormon Treasury. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, n° 2."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

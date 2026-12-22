@@ -1,21 +1,29 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Reverence that grew into worship",
-  "intro": "Early Christians honored the martyrs. Over time, that respect grew into a devotion that Talmage describes as worship.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The first Christians honoured those who died for their faith. Over time, that respect grew into something the apostles never taught.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "AT FIRST",
-    "text": "Respect was shown to the remains of the martyrs."
+    "label": "THE PATTERN",
+    "text": "Jesus Christ taught His disciples to pray to the Father in His name."
    },
    {
-    "label": "IT GREW",
-    "text": "The respect became superstitious reverence, and people made pilgrimages to the martyrs’ tombs."
+    "label": "AD 64 TO 313",
+    "text": "Many Christians were put to death. Their graves were cared for with respect."
    },
    {
-    "label": "SCRIPTURE",
-    "text": "The Savior taught us to pray to the Father in His name."
+    "label": "300s",
+    "text": "People travelled to the tombs of the martyrs. Ashes and dust from them were sold as a cure for sickness."
+   },
+   {
+    "label": "300s TO 400s",
+    "text": "Images were placed in churches, and people bowed before them."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Honouring faithful people is right. Praying to them is not. Prayer is addressed to God the Father, in the name of Jesus Christ, who is the only Mediator between God and man."
    }
   ],
   "chips": [
@@ -28,27 +36,40 @@
     "note": "New Testament"
    },
    {
+    "label": "Revelation 19:10",
+    "note": "New Testament"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "Reverence for martyrs (paragraphs 5)"
+    "note": "Reverence for martyrs, and images"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Le respect devenu adoration",
-  "intro": "Les premiers chrétiens honoraient les martyrs. Avec le temps, ce respect est devenu une dévotion que Talmage décrit comme de l’adoration.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Un respect devenu culte",
+  "intro": "Les premiers chrétiens honoraient ceux qui mouraient pour leur foi. Avec le temps, ce respect est devenu quelque chose que les apôtres n’ont jamais enseigné.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "AU DÉBUT",
-    "text": "On témoignait du respect aux restes des martyrs."
+    "label": "LE MODÈLE",
+    "text": "Jésus-Christ a enseigné à ses disciples à prier le Père en son nom."
    },
    {
-    "label": "IL A GRANDI",
-    "text": "Ce respect est devenu une vénération superstitieuse, et l’on faisait des pèlerinages aux tombeaux des martyrs."
+    "label": "DE L’AN 64 À 313",
+    "text": "Beaucoup de chrétiens ont été mis à mort. On prenait soin de leurs tombes avec respect."
    },
    {
-    "label": "L’ÉCRITURE",
-    "text": "Le Sauveur nous a appris à prier le Père en son nom."
+    "label": "ANNÉES 300",
+    "text": "Des gens se rendaient aux tombes des martyrs. On vendait des cendres et de la poussière comme remède contre la maladie."
+   },
+   {
+    "label": "ANNÉES 300 À 400",
+    "text": "Des images ont été placées dans les églises, et des gens se prosternaient devant elles."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Honorer les personnes fidèles est juste. Leur adresser des prières ne l’est pas. La prière s’adresse à Dieu le Père, au nom de Jésus-Christ, le seul Médiateur entre Dieu et les hommes."
    }
   ],
   "chips": [
@@ -61,9 +82,14 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "Apocalypse 19:10",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "La vénération des martyrs (paragraphes 5)"
+    "note": "Le respect des martyrs, et les images"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

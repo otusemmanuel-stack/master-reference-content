@@ -1,21 +1,37 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Scripture kept from the people",
-  "intro": "Rules were made that limited who could read and explain scripture. This describes a practice of the past, and not every church today.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "For a long time, ordinary people in much of Europe could not read scripture in their own language. Brave men gave their lives to change that.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE RULES",
-    "text": "The Council of Trent limited reading of scripture. Only the church was said to have the right to decide its meaning."
+    "label": "LATE 1300s",
+    "text": "John Wycliffe and his followers made the first complete Bible in English, from the Latin."
    },
    {
-    "label": "WYCLIFFE",
-    "text": "John Wycliffe opposed the limits and translated the Bible into English."
+    "label": "1408",
+    "text": "Church leaders at Oxford banned translating the Bible without permission."
    },
    {
-    "label": "THE SCRIPTURES SAY",
-    "text": "The Savior said, “Search the scriptures.” The Bereans searched them daily."
+    "label": "1526",
+    "text": "William Tyndale’s English New Testament, made from the Greek, was sold in England."
+   },
+   {
+    "label": "1534",
+    "text": "Martin Luther’s German Bible was printed."
+   },
+   {
+    "label": "1536",
+    "text": "Tyndale was put to death for his work."
+   },
+   {
+    "label": "1611",
+    "text": "The King James Version was published. Much of it came from Tyndale."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "God wants every person to search the scriptures. He raised up these men to open the way. Two centuries later a boy could read James 1:5 at home, and pray about it."
    }
   ],
   "chips": [
@@ -28,31 +44,56 @@
     "note": "New Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Restrictions on reading scripture (paragraphs 21)"
+    "label": "Joseph Smith—History 1:11–13",
+    "note": "Pearl of Great Price"
+   },
+   {
+    "label": "President M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, January 2020."
+   },
+   {
+    "label": "Kent P. Jackson",
+    "note": "“The English Bible: A Very Short History,” The King James Bible and the Restoration. Religious Studies Center, Brigham Young University."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "John Wycliffe (paragraphs 3)"
+    "note": "John Wycliffe"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Les Écritures tenues loin du peuple",
-  "intro": "Des règles ont limité qui pouvait lire et expliquer les Écritures. Cela décrit une pratique du passé, et pas toutes les Églises aujourd’hui.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Pendant longtemps, en Europe, beaucoup de gens ordinaires ne pouvaient pas lire les Écritures dans leur langue. Des hommes courageux ont donné leur vie pour changer cela.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LES RÈGLES",
-    "text": "Le concile de Trente a limité la lecture des Écritures. On disait que seule l’Église avait le droit d’en décider le sens."
+    "label": "FIN DES ANNÉES 1300",
+    "text": "John Wycliffe et ses disciples ont fait la première Bible complète en anglais, à partir du latin."
    },
    {
-    "label": "WYCLIFFE",
-    "text": "John Wycliffe s’est opposé à ces limites et a traduit la Bible en anglais."
+    "label": "1408",
+    "text": "Des dirigeants d’église réunis à Oxford ont interdit de traduire la Bible sans autorisation."
    },
    {
-    "label": "CE QUE DISENT LES ÉCRITURES",
-    "text": "Le Sauveur a dit : « Sondez les Écritures. » Les Béréens les examinaient chaque jour."
+    "label": "1526",
+    "text": "Le Nouveau Testament anglais de William Tyndale, traduit du grec, se vendait en Angleterre."
+   },
+   {
+    "label": "1534",
+    "text": "La Bible allemande de Martin Luther a été imprimée."
+   },
+   {
+    "label": "1536",
+    "text": "Tyndale a été mis à mort pour son travail."
+   },
+   {
+    "label": "1611",
+    "text": "La version du roi Jacques a été publiée. Une grande partie venait de Tyndale."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Dieu veut que chacun sonde les Écritures. Il a suscité ces hommes pour ouvrir le chemin. Deux siècles plus tard, un garçon pouvait lire Jacques 1:5 chez lui et prier à ce sujet."
    }
   ],
   "chips": [
@@ -65,13 +106,22 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Restrictions sur la lecture des Écritures (paragraphes 21)"
+    "label": "Joseph Smith, Histoire 1:11–13",
+    "note": "Perle de Grand Prix"
+   },
+   {
+    "label": "M. Russell Ballard",
+    "note": "“How the Lord Prepared the World for the Restoration,” Ensign, janvier 2020."
+   },
+   {
+    "label": "Kent P. Jackson",
+    "note": "“The English Bible: A Very Short History,” The King James Bible and the Restoration. Centre d’études religieuses, université Brigham Young."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "John Wycliffe (paragraphes 3)"
+    "note": "John Wycliffe"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

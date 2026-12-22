@@ -1,21 +1,33 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Persecution from outside, harm from within",
-  "intro": "The early Church was persecuted hard, and many stood firm. The deeper damage came when the leaders fell and false teachers were freed to spread their ideas.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The early Saints suffered for nearly three hundred years. Persecution took their leaders, but it did not destroy their faith.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "TWO SIDES",
-    "text": "The Church was persecuted by the Jews and by the pagans."
+    "label": "AT FIRST",
+    "text": "Some Jewish leaders in Jerusalem put the apostles in prison. King Herod killed James."
    },
    {
-    "label": "THE LEADERS",
-    "text": "The blows fell first on the apostles and leaders. The strong men who stood for Christ were the first to fall."
+    "label": "AD 64",
+    "text": "Nero blamed the Christians for the fire that burned Rome, and many were put to death."
    },
    {
-    "label": "WITHIN",
-    "text": "With them gone, false teachers inside the Church were free to spread their ideas."
+    "label": "AD 250",
+    "text": "Under Emperor Decius, persecution was ordered across the whole empire for the first time."
+   },
+   {
+    "label": "AD 303",
+    "text": "Diocletian ordered Christian scriptures to be burned. Many believers hid their copies to save them."
+   },
+   {
+    "label": "AD 313",
+    "text": "Constantine made Christian worship lawful, and the great persecutions ended."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The blows fell on the leaders first. With the apostles gone, false teachers inside the Church were free to change it. That inner change did more harm than any emperor."
    }
   ],
   "chips": [
@@ -24,31 +36,64 @@
     "note": "New Testament"
    },
    {
+    "label": "Acts 5:17–18",
+    "note": "New Testament"
+   },
+   {
+    "label": "Acts 12:1–2",
+    "note": "New Testament"
+   },
+   {
     "label": "Acts 20:29–30",
     "note": "New Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 4",
-    "note": "Persecution as an external cause (paragraphs 4–7)"
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 4–5",
+    "note": "Persecution, and Constantine"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "La persécution du dehors, le mal du dedans",
-  "intro": "L’Église primitive a été durement persécutée, et beaucoup sont restés fermes. Le plus grand dommage est venu quand les dirigeants sont tombés et que les faux docteurs ont été libres de répandre leurs idées.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "La persécution au dehors, le mal au dedans",
+  "intro": "Les premiers saints ont souffert pendant près de trois cents ans. La persécution leur a pris leurs dirigeants, mais elle n’a pas détruit leur foi.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "DEUX CÔTÉS",
-    "text": "L’Église était persécutée par les Juifs et par les païens."
+    "label": "AU DÉBUT",
+    "text": "Certains dirigeants juifs de Jérusalem ont mis les apôtres en prison. Le roi Hérode a tué Jacques."
    },
    {
-    "label": "LES DIRIGEANTS",
-    "text": "Les coups sont tombés d’abord sur les apôtres et les dirigeants. Les hommes forts qui défendaient le Christ ont été les premiers à tomber."
+    "label": "AN 64",
+    "text": "Néron a accusé les chrétiens de l’incendie qui a ravagé Rome, et beaucoup ont été mis à mort."
    },
    {
-    "label": "DU DEDANS",
-    "text": "Eux disparus, les faux docteurs à l’intérieur de l’Église étaient libres de répandre leurs idées."
+    "label": "AN 250",
+    "text": "Sous l’empereur Dèce, la persécution a été ordonnée dans tout l’empire pour la première fois."
+   },
+   {
+    "label": "AN 303",
+    "text": "Dioclétien a ordonné de brûler les Écritures des chrétiens. Beaucoup de croyants ont caché leurs exemplaires pour les sauver."
+   },
+   {
+    "label": "AN 313",
+    "text": "Constantin a rendu le culte chrétien légal, et les grandes persécutions ont pris fin."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les coups ont d’abord frappé les dirigeants. Les apôtres partis, les faux docteurs dans l’Église étaient libres de la changer. Ce changement intérieur a fait plus de mal que n’importe quel empereur."
    }
   ],
   "chips": [
@@ -57,13 +102,34 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "Actes 5:17–18",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Actes 12:1–2",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "Actes 20:29–30",
     "note": "Nouveau Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 4",
-    "note": "La persécution comme cause extérieure (paragraphes 4–7)"
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Luke Drake",
+    "note": "“Christianity in the Second Century,” New Testament History, Culture, and Society. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 4–5",
+    "note": "La persécution, et Constantin"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

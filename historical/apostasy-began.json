@@ -1,21 +1,29 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "The turning away had already begun",
-  "intro": "The apostles did not only warn about the future. They wrote about false teaching that was already in the Church while they lived.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The apostles did more than warn about the future. They wrote about trouble that was already in the Church while they lived.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "TO GALATIA",
+    "label": "IN GALATIA",
     "text": "Paul marvelled that the Saints were so soon turning to another gospel."
    },
    {
-    "label": "JUDE",
-    "text": "Certain men had crept in unawares and were turning the grace of God into licence."
+    "label": "IN CORINTH",
+    "text": "Members had split into groups. Some said they followed Paul, others Apollos, others Peter."
    },
    {
-    "label": "THE SEVEN CHURCHES",
-    "text": "When nearly all the apostles were gone, only seven churches were in a condition to receive John’s message."
+    "label": "JUDE’S LETTER",
+    "text": "Jude warned that ungodly men had crept in unnoticed and were denying the Lord Jesus Christ."
+   },
+   {
+    "label": "ABOUT AD 96",
+    "text": "John was banished to the isle of Patmos. There the Lord told the Saints of Ephesus that they had left their first love and must repent."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The apostasy began inside the Church while apostles were still correcting it. Once they were gone, no one on earth held the keys to set the whole Church in order."
    }
   ],
   "chips": [
@@ -24,35 +32,56 @@
     "note": "New Testament"
    },
    {
+    "label": "1 Corinthians 1:10–13",
+    "note": "New Testament"
+   },
+   {
     "label": "Jude 1:4",
     "note": "New Testament"
    },
    {
-    "label": "Revelation 2:4",
+    "label": "Revelation 1:9",
     "note": "New Testament"
    },
    {
+    "label": "Revelation 2:4–5",
+    "note": "New Testament"
+   },
+   {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 3",
-    "note": "The early stages of the apostasy (paragraphs 2–15)"
+    "note": "The early stages of the apostasy"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Le détournement avait déjà commencé",
-  "intro": "Les apôtres n’ont pas seulement mis en garde contre l’avenir. Ils ont écrit sur de faux enseignements qui existaient déjà dans l’Église de leur vivant.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "L’éloignement avait déjà commencé",
+  "intro": "Les apôtres n’ont pas seulement averti au sujet de l’avenir. Ils ont écrit au sujet de problèmes déjà présents dans l’Église de leur vivant.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "AUX GALATES",
+    "label": "EN GALATIE",
     "text": "Paul s’étonnait que les saints se détournent si vite vers un autre évangile."
    },
    {
-    "label": "JUDE",
-    "text": "Certains hommes s’étaient glissés parmi les saints et changeaient la grâce de Dieu en dissolution."
+    "label": "À CORINTHE",
+    "text": "Des membres s’étaient divisés en groupes. Les uns disaient suivre Paul, d’autres Apollos, d’autres Pierre."
    },
    {
-    "label": "LES SEPT ÉGLISES",
-    "text": "Quand presque tous les apôtres avaient disparu, seules sept Églises étaient en état de recevoir le message de Jean."
+    "label": "LA LETTRE DE JUDE",
+    "text": "Jude a averti que des impies s’étaient glissés parmi les saints et reniaient le Seigneur Jésus-Christ."
+   },
+   {
+    "label": "VERS L’AN 96",
+    "text": "Jean a été banni sur l’île de Patmos. Là, le Seigneur a dit aux saints d’Éphèse qu’ils avaient abandonné leur premier amour et devaient se repentir."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’apostasie a commencé dans l’Église alors que des apôtres la corrigeaient encore. Une fois les apôtres partis, personne sur la terre ne détenait les clés pour mettre en ordre toute l’Église."
    }
   ],
   "chips": [
@@ -61,17 +90,30 @@
     "note": "Nouveau Testament"
    },
    {
+    "label": "1 Corinthiens 1:10–13",
+    "note": "Nouveau Testament"
+   },
+   {
     "label": "Jude 1:4",
     "note": "Nouveau Testament"
    },
    {
-    "label": "Apocalypse 2:4",
+    "label": "Apocalypse 1:9",
     "note": "Nouveau Testament"
    },
    {
+    "label": "Apocalypse 2:4–5",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 3",
-    "note": "Les premières étapes de l’apostasie (paragraphes 2–15)"
+    "note": "Les premières étapes de l’apostasie"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

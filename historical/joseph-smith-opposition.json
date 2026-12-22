@@ -1,30 +1,46 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "A prophet despite opposition",
-  "intro": "The angel Moroni told Joseph Smith that his name would be had for good and evil among all nations. Opposition followed the earlier prophets as well.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Moroni told Joseph Smith that his name would be had for good and evil among all nations. His life shows it.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "WHAT THE LORD TOLD HIM",
-    "text": "The Lord said that fools shall have him in derision and hell shall rage against him, yet the pure in heart shall seek counsel and authority from his hand."
+    "label": "1820",
+    "text": "A preacher treated his vision with contempt. Joseph was only a boy, yet he would not deny it."
    },
    {
-    "label": "WHAT JOSEPH KNEW",
-    "text": "Joseph Smith wrote that he had seen a vision, he knew it, and he could not deny it, even if he was hated and persecuted for saying so."
+    "label": "SEPTEMBER 1823",
+    "text": "Moroni told him that his name would be spoken of for good and evil."
    },
    {
-    "label": "WHAT FOLLOWED",
-    "text": "Joseph Fielding Smith taught that no man can found a religion in harmony with revealed truth without revelation. He taught that Joseph Smith’s claims were too positive to allow for deception."
+    "label": "MARCH 24, 1832",
+    "text": "A mob dragged him from his house in Hiram, Ohio, and covered him with tar and feathers. He preached the next day."
+   },
+   {
+    "label": "DEC. 1838 TO APRIL 1839",
+    "text": "He was held in Liberty Jail. There the Lord told him that all these things would give him experience and be for his good."
+   },
+   {
+    "label": "JUNE 27, 1844",
+    "text": "He and his brother Hyrum were killed by a mob in Carthage Jail, Illinois."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Opposition does not prove that a man is a prophet. His fruits do. Read the Book of Mormon, ask God, and the Holy Ghost will show you that Joseph Smith was called of God."
    }
   ],
   "chips": [
    {
-    "label": "Doctrine and Covenants 122:1–2",
-    "note": "Doctrine and Covenants"
+    "label": "Matthew 5:11–12",
+    "note": "New Testament"
    },
    {
-    "label": "Joseph Smith—History 1:25",
+    "label": "Matthew 7:16–20",
+    "note": "New Testament"
+   },
+   {
+    "label": "Joseph Smith—History 1:21–25",
     "note": "Pearl of Great Price"
    },
    {
@@ -32,40 +48,65 @@
     "note": "Pearl of Great Price"
    },
    {
-    "label": "Matthew 5:11–12",
-    "note": "New Testament"
+    "label": "Doctrine and Covenants 122:7",
+    "note": "Doctrine and Covenants"
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 12",
-    "note": "Joseph Smith: prophet of the Restoration"
+    "label": "Doctrine and Covenants 135:1",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "BYU Studies",
+    "note": "“Legal Chronology of Joseph Smith,” Sustaining the Law."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Un prophète malgré l’opposition",
-  "intro": "L’ange Moroni a dit à Joseph Smith que son nom serait connu en bien et en mal parmi toutes les nations. L’opposition a aussi suivi les prophètes précédents.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Moroni a dit à Joseph Smith que son nom serait connu en bien et en mal parmi toutes les nations. Sa vie le montre.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "CE QUE LE SEIGNEUR LUI A DIT",
-    "text": "Le Seigneur a dit que les insensés se moqueraient de lui et que l’enfer se déchaînerait contre lui, mais que les cœurs purs chercheraient conseil et autorité de sa main."
+    "label": "1820",
+    "text": "Un prédicateur a traité sa vision avec mépris. Joseph n’était qu’un garçon, pourtant il ne l’a pas niée."
    },
    {
-    "label": "CE QUE JOSEPH SAVAIT",
-    "text": "Joseph Smith a écrit qu’il avait eu une vision, qu’il le savait et qu’il ne pouvait le nier, même s’il était haï et persécuté pour l’avoir dit."
+    "label": "SEPTEMBRE 1823",
+    "text": "Moroni lui a dit que l’on parlerait de son nom en bien et en mal."
    },
    {
-    "label": "CE QUI A SUIVI",
-    "text": "Joseph Fielding Smith a enseigné que nul ne peut fonder une religion en accord avec la vérité révélée sans révélation. Il a enseigné que les affirmations de Joseph Smith étaient trop nettes pour permettre une tromperie."
+    "label": "24 MARS 1832",
+    "text": "Une foule l’a traîné hors de chez lui à Hiram, en Ohio, et l’a couvert de goudron et de plumes. Il a prêché le lendemain."
+   },
+   {
+    "label": "DÉC. 1838 À AVRIL 1839",
+    "text": "Il a été enfermé dans la prison de Liberty. Là, le Seigneur lui a dit que toutes ces choses lui donneraient de l’expérience et seraient pour son bien."
+   },
+   {
+    "label": "27 JUIN 1844",
+    "text": "Son frère Hyrum et lui ont été tués par une foule dans la prison de Carthage, en Illinois."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "L’opposition ne prouve pas qu’un homme est prophète. Ses fruits le prouvent. Lisez le Livre de Mormon, demandez à Dieu, et le Saint-Esprit vous montrera que Joseph Smith a été appelé de Dieu."
    }
   ],
   "chips": [
    {
-    "label": "Doctrine et Alliances 122:1–2",
-    "note": "Doctrine et Alliances"
+    "label": "Matthieu 5:11–12",
+    "note": "Nouveau Testament"
    },
    {
-    "label": "Joseph Smith, Histoire 1:25",
+    "label": "Matthieu 7:16–20",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Joseph Smith, Histoire 1:21–25",
     "note": "Perle de Grand Prix"
    },
    {
@@ -73,13 +114,22 @@
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "Matthieu 5:11–12",
-    "note": "Nouveau Testament"
+    "label": "Doctrine et Alliances 122:7",
+    "note": "Doctrine et Alliances"
    },
    {
-    "label": "Joseph Fielding Smith, Doctrines of Salvation, vol. 1, ch. 12",
-    "note": "Joseph Smith : prophète du rétablissement"
+    "label": "Doctrine et Alliances 135:1",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "BYU Studies",
+    "note": "“Legal Chronology of Joseph Smith,” Sustaining the Law."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

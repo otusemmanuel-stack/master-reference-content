@@ -1,21 +1,33 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "The answer that settled the question",
-  "intro": "A boy’s question showed that the Church had to be restored with authority from heaven.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The Restoration did not start with a debate or a council. It started with a boy’s prayer.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE QUESTION",
-    "text": "Joseph Smith asked God which of the churches was right."
+    "label": "BEFORE 1820",
+    "text": "Churches near Joseph Smith’s home competed for members. His own family was divided among them."
    },
    {
-    "label": "THE REPLY",
-    "text": "He was told to join none of them."
+    "label": "JAMES 1:5",
+    "text": "He read that anyone who lacks wisdom can ask God. No verse ever touched him more."
    },
    {
-    "label": "THE SEQUEL",
-    "text": "The Father and the Son appeared, and the holy priesthood with all its powers was brought again to earth."
+    "label": "SPRING 1820",
+    "text": "He went into the woods to pray aloud for the first time. The Father and the Son appeared to him."
+   },
+   {
+    "label": "THE ANSWER",
+    "text": "He asked which church was right. He was told to join none of them."
+   },
+   {
+    "label": "AFTER",
+    "text": "A preacher told him that visions had ended with the apostles. Joseph would not deny what he had seen."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "In one morning we learn that God lives, that the Father and the Son are two separate persons, that heaven is open, and that the Church had to be restored. All that followed stands on this."
    }
   ],
   "chips": [
@@ -24,31 +36,48 @@
     "note": "New Testament"
    },
    {
-    "label": "Joseph Smith—History 1:18–19",
+    "label": "Joseph Smith—History 1:5–20",
     "note": "Pearl of Great Price"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The sequel of the apostasy (paragraphs 31–32)"
+    "label": "Joseph Smith—History 1:21–25",
+    "note": "Pearl of Great Price"
+   },
+   {
+    "label": "First Vision Accounts",
+    "note": "Gospel Topics Essays, The Church of Jesus Christ of Latter-day Saints."
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "La réponse qui a réglé la question",
-  "intro": "La question d’un garçon a montré que l’Église devait être rétablie avec une autorité venue du ciel.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Le Rétablissement n’a pas commencé par un débat ni par un concile. Il a commencé par la prière d’un garçon.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA QUESTION",
-    "text": "Joseph Smith a demandé à Dieu laquelle des Églises était la vraie."
+    "label": "AVANT 1820",
+    "text": "Les églises près de chez Joseph Smith se disputaient les membres. Sa propre famille était partagée entre elles."
+   },
+   {
+    "label": "JACQUES 1:5",
+    "text": "Il a lu que celui qui manque de sagesse peut demander à Dieu. Aucun verset ne l’a jamais touché davantage."
+   },
+   {
+    "label": "PRINTEMPS 1820",
+    "text": "Il est allé dans les bois prier à voix haute pour la première fois. Le Père et le Fils lui sont apparus."
    },
    {
     "label": "LA RÉPONSE",
-    "text": "On lui a dit de n’en rejoindre aucune."
+    "text": "Il a demandé quelle église avait raison. Il lui a été dit de ne se joindre à aucune."
    },
    {
-    "label": "LA SUITE",
-    "text": "Le Père et le Fils sont apparus, et la sainte prêtrise avec tous ses pouvoirs a été rapportée sur la terre."
+    "label": "ENSUITE",
+    "text": "Un prédicateur lui a dit que les visions avaient cessé avec les apôtres. Joseph n’a pas voulu nier ce qu’il avait vu."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "En un seul matin, nous apprenons que Dieu vit, que le Père et le Fils sont deux personnes distinctes, que les cieux sont ouverts et que l’Église devait être rétablie. Tout ce qui a suivi repose là-dessus."
    }
   ],
   "chips": [
@@ -57,13 +86,18 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "Joseph Smith, Histoire 1:18–19",
+    "label": "Joseph Smith, Histoire 1:5–20",
     "note": "Perle de Grand Prix"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La suite de l’apostasie (paragraphes 31–32)"
+    "label": "Joseph Smith, Histoire 1:21–25",
+    "note": "Perle de Grand Prix"
+   },
+   {
+    "label": "First Vision Accounts",
+    "note": "Essais sur des sujets de l’Évangile, l’Église de Jésus-Christ des Saints des Derniers Jours."
    }
-  ]
+  ],
+  "timeline": true
  }
 }

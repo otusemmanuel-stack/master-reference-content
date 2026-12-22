@@ -1,21 +1,33 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "Forgiveness for sale",
-  "intro": "An indulgence was a pardon given for the merits of another person. It came to be sold for money.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "An indulgence was a pardon granted by the church for the punishment of sin. In time it was sold for money.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE PRACTICE",
-    "text": "The sins of one person were said to be forgiven because of the merits of another, and this could be bought."
+    "label": "1100s",
+    "text": "Indulgences became an organized trade. At first bishops granted them, and later the popes did."
    },
    {
-    "label": "TETZEL",
-    "text": "In sixteenth-century Germany, John Tetzel sold indulgences. People were told that once they paid, their salvation was certain."
+    "label": "EARLY 1500s",
+    "text": "John Tetzel sold them in Germany. People believed that their money made salvation certain and freed souls from purgatory."
    },
    {
-    "label": "LUTHER",
-    "text": "In 1517 Martin Luther wrote ninety-five theses against the practice."
+    "label": "1517",
+    "text": "Martin Luther, a monk and teacher, wrote ninety-five theses against the practice."
+   },
+   {
+    "label": "1521",
+    "text": "Called before a council at Worms, he refused to take back his words unless scripture proved him wrong."
+   },
+   {
+    "label": "1545 TO 1563",
+    "text": "The Catholic Council of Trent rejected the worst abuses."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Forgiveness cannot be bought. Jesus Christ paid for our sins with His own blood. It comes through faith in Him, repentance, baptism and the gift of the Holy Ghost."
    }
   ],
   "chips": [
@@ -28,31 +40,52 @@
     "note": "Old Testament"
    },
    {
+    "label": "2 Nephi 26:27",
+    "note": "Book of Mormon"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Papal indulgences (paragraphs 15–17)"
+    "note": "Papal indulgences"
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The Reformation (paragraphs 6)"
+    "note": "The Reformation"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Le pardon à vendre",
-  "intro": "Une indulgence était un pardon accordé pour les mérites d’une autre personne. Elle en est venue à être vendue contre de l’argent.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Une indulgence était une remise, accordée par l’église, de la peine due au péché. Avec le temps, elle a été vendue contre de l’argent.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA PRATIQUE",
-    "text": "On disait que les péchés d’une personne étaient pardonnés grâce aux mérites d’une autre, et cela pouvait s’acheter."
+    "label": "ANNÉES 1100",
+    "text": "Les indulgences sont devenues un commerce organisé. Les évêques les accordaient d’abord, puis les papes."
    },
    {
-    "label": "TETZEL",
-    "text": "Dans l’Allemagne du seizième siècle, John Tetzel vendait des indulgences. On disait aux gens qu’une fois payé, leur salut était certain."
+    "label": "DÉBUT DES ANNÉES 1500",
+    "text": "Jean Tetzel en vendait en Allemagne. Les gens croyaient que leur argent rendait le salut certain et libérait des âmes du purgatoire."
    },
    {
-    "label": "LUTHER",
-    "text": "En 1517, Martin Luther a écrit quatre-vingt-quinze thèses contre cette pratique."
+    "label": "1517",
+    "text": "Martin Luther, moine et professeur, a écrit quatre-vingt-quinze thèses contre cette pratique."
+   },
+   {
+    "label": "1521",
+    "text": "Convoqué devant une assemblée à Worms, il a refusé de se rétracter à moins que les Écritures ne lui donnent tort."
+   },
+   {
+    "label": "1545 À 1563",
+    "text": "Le concile catholique de Trente a rejeté les pires abus."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le pardon ne s’achète pas. Jésus-Christ a payé pour nos péchés de son propre sang. Le pardon vient par la foi en lui, le repentir, le baptême et le don du Saint-Esprit."
    }
   ],
   "chips": [
@@ -65,13 +98,22 @@
     "note": "Ancien Testament"
    },
    {
+    "label": "2 Néphi 26:27",
+    "note": "Livre de Mormon"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Les indulgences papales (paragraphes 15–17)"
+    "note": "Les indulgences papales"
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La Réforme (paragraphes 6)"
+    "note": "La Réforme"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

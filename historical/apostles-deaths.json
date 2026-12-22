@@ -1,34 +1,50 @@
 {
- "v": 1,
+ "v": 2,
  "en": {
   "title": "What the record says about the apostles’ deaths",
-  "intro": "Scripture records only a few deaths among the apostles. Talmage says most of them died as martyrs.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Scripture records only a few of these deaths. For the others there is only later tradition.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "JAMES AND JUDAS",
-    "text": "Herod killed James, the brother of John, with the sword. Judas ended his own life, and Matthias was chosen to take his place."
+    "label": "JUDAS",
+    "text": "He betrayed Jesus Christ and then ended his own life. Matthias was chosen to take his place."
    },
    {
-    "label": "MOST WERE MARTYRS",
-    "text": "Talmage taught that most of the apostles entered the gates of martyrdom. Scripture does not tell how each one died."
+    "label": "JAMES",
+    "text": "Herod killed James, the brother of John, with the sword. His is the only martyrdom among the Twelve told in the book of Acts."
    },
    {
-    "label": "JOHN",
-    "text": "John was banished to the isle of Patmos for the word of God. The Lord said John would tarry until He comes."
+    "label": "AD 64",
+    "text": "Nero turned on the Christians of Rome. Tradition says Peter was crucified there under his rule."
+   },
+   {
+    "label": "PAUL",
+    "text": "From prison Paul wrote that he was ready to be offered, and that the time of his departure was at hand."
+   },
+   {
+    "label": "ABOUT AD 96",
+    "text": "John was banished to Patmos. The Lord had promised that he would tarry until He comes in His glory."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "These men sealed their witness of Jesus Christ with their lives. When they were gone and not replaced, the keys they held were no longer among the people."
    }
   ],
   "chips": [
-   {
-    "label": "Acts 12:1–2",
-    "note": "New Testament"
-   },
    {
     "label": "Matthew 27:3–5",
     "note": "New Testament"
    },
    {
     "label": "Acts 1:23–26",
+    "note": "New Testament"
+   },
+   {
+    "label": "Acts 12:1–2",
+    "note": "New Testament"
+   },
+   {
+    "label": "2 Timothy 4:6–7",
     "note": "New Testament"
    },
    {
@@ -40,40 +56,61 @@
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
+   },
+   {
     "label": "James E. Talmage, Jesus the Christ, ch. 38",
-    "note": "The close of the apostolic ministry (pp. 717)"
+    "note": "The close of the apostolic ministry"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Ce que le récit dit de la mort des apôtres",
-  "intro": "Les Écritures ne rapportent que quelques morts parmi les apôtres. Talmage dit que la plupart sont morts en martyrs.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Ce que disent les récits sur la mort des apôtres",
+  "intro": "Les Écritures ne rapportent que quelques-unes de ces morts. Pour les autres, il n’existe qu’une tradition plus tardive.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "JACQUES ET JUDAS",
-    "text": "Hérode a fait mourir Jacques, frère de Jean, par l’épée. Judas s’est donné la mort, et Matthias a été choisi pour prendre sa place."
+    "label": "JUDAS",
+    "text": "Il a trahi Jésus-Christ, puis a mis fin à ses jours. Matthias a été choisi pour prendre sa place."
    },
    {
-    "label": "LA PLUPART, MARTYRS",
-    "text": "Talmage a enseigné que la plupart des apôtres sont entrés par la porte du martyre. Les Écritures ne disent pas comment chacun est mort."
+    "label": "JACQUES",
+    "text": "Hérode a fait mourir par l’épée Jacques, frère de Jean. C’est le seul martyre parmi les Douze que raconte le livre des Actes."
    },
    {
-    "label": "JEAN",
-    "text": "Jean a été exilé dans l’île de Patmos à cause de la parole de Dieu. Le Seigneur a dit que Jean resterait jusqu’à son retour."
+    "label": "AN 64",
+    "text": "Néron s’en est pris aux chrétiens de Rome. La tradition dit que Pierre y a été crucifié sous son règne."
+   },
+   {
+    "label": "PAUL",
+    "text": "De sa prison, Paul a écrit qu’il servait déjà de libation et que le moment de son départ approchait."
+   },
+   {
+    "label": "VERS L’AN 96",
+    "text": "Jean a été banni à Patmos. Le Seigneur lui avait promis qu’il demeurerait jusqu’à ce qu’il vienne dans sa gloire."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Ces hommes ont scellé de leur vie leur témoignage de Jésus-Christ. Quand ils sont partis sans être remplacés, les clés qu’ils détenaient n’étaient plus parmi le peuple."
    }
   ],
   "chips": [
-   {
-    "label": "Actes 12:1–2",
-    "note": "Nouveau Testament"
-   },
    {
     "label": "Matthieu 27:3–5",
     "note": "Nouveau Testament"
    },
    {
     "label": "Actes 1:23–26",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Actes 12:1–2",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "2 Timothée 4:6–7",
     "note": "Nouveau Testament"
    },
    {
@@ -85,9 +122,14 @@
     "note": "Doctrine et Alliances"
    },
    {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
     "label": "James E. Talmage, Jesus the Christ, ch. 38",
-    "note": "La fin du ministère apostolique (p. 717)"
+    "note": "La fin du ministère apostolique"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

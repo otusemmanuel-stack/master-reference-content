@@ -1,21 +1,37 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "How the apostasy came",
-  "intro": "God does not force people to stay faithful. The apostles warned that the Church would be pressed from outside and changed from within.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The apostasy did not come in one day. It came over many years, step by step.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "FORETOLD",
-    "text": "Paul told the Ephesian elders that grievous wolves would enter in, and that men would rise from among them speaking perverse things."
+    "label": "THE WARNING",
+    "text": "Paul told the elders of Ephesus that grievous wolves would enter in, and that men among them would speak perverse things."
    },
    {
-    "label": "FROM OUTSIDE",
-    "text": "Persecution pressed hard on the Saints."
+    "label": "AD 64",
+    "text": "Emperor Nero blamed the Christians for the burning of Rome. The apostles were killed, until only John was left."
    },
    {
-    "label": "FROM INSIDE",
-    "text": "Gospel truths were mixed with human philosophy. Ordinances and Church organization were changed without authority."
+    "label": "ABOUT AD 95",
+    "text": "Members in Corinth removed their rightful leaders and put others in their place."
+   },
+   {
+    "label": "ABOUT AD 107",
+    "text": "Ignatius of Antioch, on his way to die in Rome, wrote to warn the churches about false teachers."
+   },
+   {
+    "label": "AD 303",
+    "text": "Emperor Diocletian ordered the Christian scriptures to be burned."
+   },
+   {
+    "label": "AD 325",
+    "text": "Emperor Constantine called the Council of Nicaea. Church leaders debated the nature of God and wrote a creed."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The apostles were gone, and the priesthood keys were lost, long before any emperor joined the Church. Good people still sought God, but no council could give the keys back. God restored them through Joseph Smith."
    }
   ],
   "chips": [
@@ -24,31 +40,68 @@
     "note": "New Testament"
    },
    {
-    "label": "2 Timothy 4:3–4",
+    "label": "2 Thessalonians 2:3",
     "note": "New Testament"
    },
    {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Matthew J. Grey",
+    "note": "“The Apostolic Fathers as Witnesses to the Early Christian Apostasy,” Religious Educator, vol. 6, no. 1, 2005. Brigham Young University."
+   },
+   {
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Stephen E. Robinson",
+    "note": "“Early Christianity and 1 Nephi 13–14,” A Book of Mormon Treasury. Religious Studies Center, Brigham Young University."
+   },
+   {
+    "label": "Elder Jeffrey R. Holland",
+    "note": "“The Only True God and Jesus Christ Whom He Hath Sent,” general conference, October 2007."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 4–9",
-    "note": "Causes of the apostasy, outside and within (paragraphs various)"
+    "note": "Causes of the apostasy, outside and within"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Comment l’apostasie est arrivée",
-  "intro": "Dieu ne force personne à rester fidèle. Les apôtres ont averti que l’Église serait pressée du dehors et changée du dedans.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "L’apostasie n’est pas venue en un jour. Elle est venue au fil des années, étape par étape.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "ANNONCÉ",
-    "text": "Paul a dit aux anciens d’Éphèse que des loups cruels entreraient parmi eux, et que des hommes se lèveraient du milieu d’eux en enseignant des choses pernicieuses."
+    "label": "L’AVERTISSEMENT",
+    "text": "Paul a dit aux anciens d’Éphèse que des loups cruels s’introduiraient parmi eux, et que des hommes parmi eux enseigneraient des choses pernicieuses."
    },
    {
-    "label": "DU DEHORS",
-    "text": "La persécution a pesé lourdement sur les saints."
+    "label": "AN 64",
+    "text": "L’empereur Néron a accusé les chrétiens de l’incendie de Rome. Les apôtres ont été tués, jusqu’à ce qu’il ne reste que Jean."
    },
    {
-    "label": "DU DEDANS",
-    "text": "Les vérités de l’Évangile ont été mêlées à la philosophie humaine. Les ordonnances et l’organisation de l’Église ont été changées sans autorité."
+    "label": "VERS L’AN 95",
+    "text": "Des membres de Corinthe ont écarté leurs dirigeants légitimes et en ont mis d’autres à leur place."
+   },
+   {
+    "label": "VERS L’AN 107",
+    "text": "Ignace d’Antioche, en route vers la mort à Rome, a écrit aux Églises pour les avertir contre les faux docteurs."
+   },
+   {
+    "label": "AN 303",
+    "text": "L’empereur Dioclétien a ordonné de brûler les Écritures des chrétiens."
+   },
+   {
+    "label": "AN 325",
+    "text": "L’empereur Constantin a convoqué le concile de Nicée. Des dirigeants d’Église ont débattu de la nature de Dieu et ont rédigé un credo."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Les apôtres n’étaient plus là, et les clés de la prêtrise étaient perdues, bien avant qu’un empereur ne se joigne à l’Église. Des gens de bien cherchaient encore Dieu, mais aucun concile ne pouvait rendre ces clés. Dieu les a rétablies par l’intermédiaire de Joseph Smith."
    }
   ],
   "chips": [
@@ -57,13 +110,34 @@
     "note": "Nouveau Testament"
    },
    {
-    "label": "2 Timothée 4:3–4",
+    "label": "2 Thessaloniciens 2:3",
     "note": "Nouveau Testament"
    },
    {
+    "label": "W. Jeffrey Marsh",
+    "note": "“Twilight in the Early Church,” Go Ye into All the World. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Matthew J. Grey",
+    "note": "“The Apostolic Fathers as Witnesses to the Early Christian Apostasy,” Religious Educator, vol. 6, n° 1, 2005. Université Brigham Young."
+   },
+   {
+    "label": "Daniel Becerra",
+    "note": "“The Canonization of the New Testament,” Learn of Me. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Stephen E. Robinson",
+    "note": "“Early Christianity and 1 Nephi 13–14,” A Book of Mormon Treasury. Centre d’études religieuses, université Brigham Young."
+   },
+   {
+    "label": "Jeffrey R. Holland",
+    "note": "“The Only True God and Jesus Christ Whom He Hath Sent,” conférence générale, octobre 2007."
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 4–9",
-    "note": "Causes de l’apostasie, extérieures et intérieures (paragraphes various)"
+    "note": "Les causes de l’apostasie, extérieures et intérieures"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

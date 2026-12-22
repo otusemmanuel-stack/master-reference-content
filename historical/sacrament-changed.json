@@ -1,21 +1,33 @@
 {
- "v": 8,
+ "v": 9,
  "en": {
   "title": "How the sacrament changed",
-  "intro": "Jesus Christ gave the sacrament as bread and a cup in remembrance of Him. After the apostles were gone, it was changed.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "Jesus Christ gave the sacrament as a simple ordinance. Over the centuries it became something else.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE BEGINNING",
-    "text": "Bread and a cup, taken in remembrance of Him."
+    "label": "THE LAST SUPPER",
+    "text": "He gave His disciples bread and the cup, and asked them to do this in remembrance of Him."
    },
    {
-    "label": "THE CHANGES",
-    "text": "Long prayers, pomp and costly vessels were added, and some people were shut out of the service."
+    "label": "200s",
+    "text": "Long prayers, pomp and vessels of gold and silver were added. Some people were shut out."
    },
    {
-    "label": "LATER",
-    "text": "Belief that the bread and wine become actual flesh and blood was made binding. In time only the bread was given to the people."
+    "label": "800s",
+    "text": "It was openly taught that the bread and wine turn into real flesh and blood."
+   },
+   {
+    "label": "1215",
+    "text": "Pope Innocent III made that belief binding on the whole church. Later, the people were given only the bread."
+   },
+   {
+    "label": "1830",
+    "text": "The Lord gave the restored Church the exact prayers for the bread and the cup."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "The bread and the cup are emblems of the body and blood of Jesus Christ. We take them to remember His Atonement and to renew our covenants. He was offered once, for all."
    }
   ],
   "chips": [
@@ -28,27 +40,44 @@
     "note": "Doctrine and Covenants"
    },
    {
+    "label": "Moroni 4:1–3",
+    "note": "Book of Mormon"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "The sacrament perverted (paragraphs 15–18)"
+    "note": "The sacrament perverted"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Comment la Sainte-Cène a changé",
-  "intro": "Jésus-Christ a donné la Sainte-Cène sous la forme de pain et d’une coupe, en souvenir de Lui. Après la disparition des apôtres, elle a été changée.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "Jésus-Christ a donné la Sainte-Cène comme une ordonnance simple. Au fil des siècles, elle est devenue autre chose.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "AU DÉBUT",
-    "text": "Du pain et une coupe, pris en souvenir de Lui."
+    "label": "LE DERNIER REPAS",
+    "text": "Il a donné à ses disciples le pain et la coupe, et leur a demandé de faire cela en mémoire de lui."
    },
    {
-    "label": "LES CHANGEMENTS",
-    "text": "De longues prières, de la pompe et des vases coûteux ont été ajoutés, et certains ont été exclus du service."
+    "label": "ANNÉES 200",
+    "text": "De longues prières, du faste et des vases d’or et d’argent ont été ajoutés. Certaines personnes étaient exclues."
    },
    {
-    "label": "PLUS TARD",
-    "text": "La croyance que le pain et le vin deviennent la chair et le sang mêmes a été rendue contraignante. Avec le temps, seul le pain a été donné au peuple."
+    "label": "ANNÉES 800",
+    "text": "On enseignait ouvertement que le pain et le vin deviennent réellement de la chair et du sang."
+   },
+   {
+    "label": "1215",
+    "text": "Le pape Innocent III a rendu cette croyance obligatoire pour toute l’église. Plus tard, on n’a donné au peuple que le pain."
+   },
+   {
+    "label": "1830",
+    "text": "Le Seigneur a donné à l’Église rétablie les prières exactes pour le pain et la coupe."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Le pain et la coupe sont les emblèmes du corps et du sang de Jésus-Christ. Nous les prenons pour nous souvenir de son expiation et renouveler nos alliances. Il s’est offert une seule fois, pour tous."
    }
   ],
   "chips": [
@@ -61,9 +90,14 @@
     "note": "Doctrine et Alliances"
    },
    {
+    "label": "Moroni 4:1–3",
+    "note": "Livre de Mormon"
+   },
+   {
     "label": "James E. Talmage, The Great Apostasy, ch. 8",
-    "note": "La Sainte-Cène altérée (paragraphes 15–18)"
+    "note": "La Sainte-Cène pervertie"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

@@ -1,69 +1,135 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
-  "title": "Divisions were foretold",
-  "intro": "Christ built one Church. The apostles warned that men would rise up and draw disciples away, and that divisions would follow.",
-  "pointsLabel": "KEY POINTS",
+  "title": "One Church became many",
+  "intro": "Jesus Christ built one Church. Without apostles to keep it united, it divided again and again.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "FORETOLD",
-    "text": "Paul told the Ephesian elders that men would rise from among them and draw disciples after themselves."
+    "label": "THE PLAN",
+    "text": "Paul taught one Lord, one faith and one baptism. Apostles and prophets were given to bring unity."
    },
    {
-    "label": "ONE FAITH",
-    "text": "The Church was meant to have one Lord, one faith and one baptism."
+    "label": "EAST AND WEST",
+    "text": "The bishops of Rome and Constantinople argued for centuries over who should lead. In the end they separated."
    },
    {
-    "label": "THE REMEDY",
-    "text": "Authority returned from heaven, so that the Church could be established again."
+    "label": "1517",
+    "text": "Martin Luther’s protest in Germany began the Reformation."
+   },
+   {
+    "label": "1534",
+    "text": "The English parliament made King Henry VIII head of the Church of England."
+   },
+   {
+    "label": "BY 1820",
+    "text": "Joseph Smith heard many churches near his home, each saying it was right."
+   },
+   {
+    "label": "APRIL 6, 1830",
+    "text": "The Church of Jesus Christ was organized again, by revelation."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "Many of these people were sincere and did much good. But people cannot agree their way back to one Church. God restored it, with apostles and prophets to unite all who come to Jesus Christ."
    }
   ],
   "chips": [
-   {
-    "label": "Acts 20:29–30",
-    "note": "New Testament"
-   },
    {
     "label": "Ephesians 4:4–5",
     "note": "New Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 2",
-    "note": "The apostasy predicted (paragraphs 26–28)"
+    "label": "Ephesians 4:11–13",
+    "note": "New Testament"
+   },
+   {
+    "label": "Joseph Smith—History 1:5–10",
+    "note": "Pearl of Great Price"
+   },
+   {
+    "label": "Doctrine and Covenants 20:1",
+    "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 9–10",
+    "note": "Rome and Constantinople, and the Reformation"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
-  "title": "Les divisions avaient été annoncées",
-  "intro": "Le Christ a bâti une seule Église. Les apôtres ont averti que des hommes se lèveraient pour entraîner des disciples à leur suite, et que des divisions suivraient.",
-  "pointsLabel": "POINTS CLÉS",
+  "title": "Une Église devenue plusieurs",
+  "intro": "Jésus-Christ a bâti une seule Église. Sans apôtres pour la garder unie, elle s’est divisée encore et encore.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "ANNONCÉ",
-    "text": "Paul a dit aux anciens d’Éphèse que des hommes se lèveraient du milieu d’eux pour entraîner des disciples après eux."
+    "label": "LE PLAN",
+    "text": "Paul a enseigné un seul Seigneur, une seule foi, un seul baptême. Les apôtres et les prophètes ont été donnés pour apporter l’unité."
    },
    {
-    "label": "UNE SEULE FOI",
-    "text": "L’Église devait avoir un seul Seigneur, une seule foi et un seul baptême."
+    "label": "L’ORIENT ET L’OCCIDENT",
+    "text": "Les évêques de Rome et de Constantinople se sont disputé la première place pendant des siècles. Ils ont fini par se séparer."
    },
    {
-    "label": "LE REMÈDE",
-    "text": "L’autorité est revenue du ciel, afin que l’Église puisse être établie de nouveau."
+    "label": "1517",
+    "text": "La protestation de Martin Luther en Allemagne a commencé la Réforme."
+   },
+   {
+    "label": "1534",
+    "text": "Le parlement anglais a fait du roi Henri VIII le chef de l’Église d’Angleterre."
+   },
+   {
+    "label": "EN 1820",
+    "text": "Joseph Smith entendait près de chez lui plusieurs églises, chacune disant avoir raison."
+   },
+   {
+    "label": "6 AVRIL 1830",
+    "text": "L’Église de Jésus-Christ a été organisée de nouveau, par révélation."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Beaucoup de ces gens étaient sincères et ont fait beaucoup de bien. Mais les hommes ne peuvent pas revenir à une seule Église par des accords. Dieu l’a rétablie, avec des apôtres et des prophètes pour unir tous ceux qui viennent à Jésus-Christ."
    }
   ],
   "chips": [
-   {
-    "label": "Actes 20:29–30",
-    "note": "Nouveau Testament"
-   },
    {
     "label": "Éphésiens 4:4–5",
     "note": "Nouveau Testament"
    },
    {
-    "label": "James E. Talmage, The Great Apostasy, ch. 2",
-    "note": "L’apostasie annoncée (paragraphes 26–28)"
+    "label": "Éphésiens 4:11–13",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Joseph Smith, Histoire 1:5–10",
+    "note": "Perle de Grand Prix"
+   },
+   {
+    "label": "Doctrine et Alliances 20:1",
+    "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
+   },
+   {
+    "label": "James E. Talmage, The Great Apostasy, ch. 9–10",
+    "note": "Rome et Constantinople, et la Réforme"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

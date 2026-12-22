@@ -1,77 +1,127 @@
 {
- "v": 7,
+ "v": 8,
  "en": {
   "title": "Succession or restoration",
-  "intro": "The Catholic Church teaches that authority passed in an unbroken line from Peter. The restored gospel teaches that authority returned from heaven.",
-  "pointsLabel": "KEY POINTS",
+  "intro": "The Catholic Church teaches that authority passed in an unbroken line from Peter. History and revelation show that the keys were lost and had to be restored.",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
-    "label": "THE CLAIM",
-    "text": "Bishops of Rome came to claim the apostleship by lineal succession from Peter."
+    "label": "PETER’S KEYS",
+    "text": "Jesus Christ promised Peter the keys of the kingdom. The Twelve led the whole Church."
    },
    {
-    "label": "THE TEACHING",
-    "text": "The priesthood is not an inheritance from the apostolic age. It was an endowment of a new dispensation, brought by heavenly ministration."
+    "label": "BY AD 100",
+    "text": "Bishops were the highest officers left. A bishop had no authority outside his own area."
    },
    {
-    "label": "THE MESSENGERS",
-    "text": "John the Baptist, then Peter, James and John conferred the priesthood on Joseph Smith and Oliver Cowdery."
+    "label": "400s",
+    "text": "Bishops of Rome claimed to lead all Christians as successors of Peter."
+   },
+   {
+    "label": "1378 TO 1417",
+    "text": "Rival popes ruled at the same time, each claiming to be the true successor. By 1409 there were three."
+   },
+   {
+    "label": "1829",
+    "text": "Peter himself returned with James and John and gave the keys to Joseph Smith and Oliver Cowdery."
+   },
+   {
+    "label": "WHAT THIS MEANS",
+    "text": "If the line had never been broken, Peter would not have needed to come back. The restored Church does not claim its authority from Rome. It received it from Peter, James and John."
    }
   ],
   "chips": [
    {
-    "label": "Doctrine and Covenants 13",
+    "label": "Matthew 16:18–19",
+    "note": "New Testament"
+   },
+   {
+    "label": "Doctrine and Covenants 27:12–13",
     "note": "Doctrine and Covenants"
    },
    {
-    "label": "Doctrine and Covenants 27:12",
+    "label": "Doctrine and Covenants 128:20",
     "note": "Doctrine and Covenants"
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, no. 2."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, September 1978."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Published by The Church of Jesus Christ of Latter-day Saints."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Rome claims supremacy (paragraphs 7)"
-   },
-   {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "The sequel of the apostasy (paragraphs 33)"
+    "note": "Rome claims supremacy, and rival popes"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "Succession ou rétablissement",
-  "intro": "L’Église catholique enseigne que l’autorité s’est transmise sans interruption depuis Pierre. L’Évangile rétabli enseigne que l’autorité est revenue du ciel.",
-  "pointsLabel": "POINTS CLÉS",
+  "intro": "L’Église catholique enseigne que l’autorité s’est transmise sans interruption depuis Pierre. L’histoire et la révélation montrent que les clés ont été perdues et devaient être rétablies.",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
-    "label": "LA PRÉTENTION",
-    "text": "Les évêques de Rome en sont venus à revendiquer l’apostolat par succession directe depuis Pierre."
+    "label": "LES CLÉS DE PIERRE",
+    "text": "Jésus-Christ a promis à Pierre les clés du royaume. Les Douze dirigeaient toute l’Église."
    },
    {
-    "label": "L’ENSEIGNEMENT",
-    "text": "La prêtrise n’est pas un héritage de l’âge apostolique. Elle a été le don d’une nouvelle dispensation, apportée par un ministère céleste."
+    "label": "VERS L’AN 100",
+    "text": "Les évêques étaient les plus hauts dirigeants restants. Un évêque n’avait pas d’autorité hors de sa région."
    },
    {
-    "label": "LES MESSAGERS",
-    "text": "Jean-Baptiste, puis Pierre, Jacques et Jean ont conféré la prêtrise à Joseph Smith et à Oliver Cowdery."
+    "label": "ANNÉES 400",
+    "text": "Les évêques de Rome ont affirmé diriger tous les chrétiens en tant que successeurs de Pierre."
+   },
+   {
+    "label": "1378 À 1417",
+    "text": "Des papes rivaux ont régné en même temps, chacun se disant le vrai successeur. En 1409, ils étaient trois."
+   },
+   {
+    "label": "1829",
+    "text": "Pierre lui-même est revenu avec Jacques et Jean et a donné les clés à Joseph Smith et à Oliver Cowdery."
+   },
+   {
+    "label": "CE QUE CELA SIGNIFIE",
+    "text": "Si la lignée n’avait jamais été rompue, Pierre n’aurait pas eu besoin de revenir. L’Église rétablie ne tient pas son autorité de Rome. Elle l’a reçue de Pierre, Jacques et Jean."
    }
   ],
   "chips": [
    {
-    "label": "Doctrine et Alliances 13",
+    "label": "Matthieu 16:18–19",
+    "note": "Nouveau Testament"
+   },
+   {
+    "label": "Doctrine et Alliances 27:12–13",
     "note": "Doctrine et Alliances"
    },
    {
-    "label": "Doctrine et Alliances 27:12",
+    "label": "Doctrine et Alliances 128:20",
     "note": "Doctrine et Alliances"
+   },
+   {
+    "label": "John Gee",
+    "note": "“Ten Views on the Falling Away,” BYU Studies, vol. 63, n° 2."
+   },
+   {
+    "label": "De Lamar Jensen",
+    "note": "“Seventeen Centuries of Christianity,” Ensign, septembre 1978."
+   },
+   {
+    "label": "Church History Chronology",
+    "note": "Publié par l’Église de Jésus-Christ des Saints des Derniers Jours."
    },
    {
     "label": "James E. Talmage, The Great Apostasy, ch. 9",
-    "note": "Rome revendique la suprématie (paragraphes 7)"
-   },
-   {
-    "label": "James E. Talmage, The Great Apostasy, ch. 10",
-    "note": "La suite de l’apostasie (paragraphes 33)"
+    "note": "Rome revendique la suprématie, et les papes rivaux"
    }
-  ]
+  ],
+  "timeline": true
  }
 }

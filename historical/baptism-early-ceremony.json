@@ -1,9 +1,9 @@
 {
- "v": 2,
+ "v": 3,
  "en": {
   "title": "From a simple act to a long ceremony",
   "intro": "The earliest Christian writings show baptism as a simple act of faith. Over the next centuries, fasting, vigils, exorcism, anointing and white garments were added, and the ordinance became a long ceremony.",
-  "pointsLabel": "KEY POINTS",
+  "pointsLabel": "WHAT HAPPENED",
   "points": [
    {
     "label": "NEW TESTAMENT",
@@ -18,7 +18,7 @@
     "text": "Renouncing Satan, exorcised oil, a stripped candidate, Easter Eve baptisms and a white garment became part of the rite."
    },
    {
-    "label": "WHY IT MATTERS",
+    "label": "WHAT THIS MEANS",
     "text": "Scripture presents baptism as a covenant made in the name of Jesus Christ, complete as the Lord gave it."
    }
   ],
@@ -59,12 +59,13 @@
     "label": "Ambrose of Milan, On the Mysteries",
     "note": "c. AD 390"
    }
-  ]
+  ],
+  "timeline": true
  },
  "fr": {
   "title": "D’un acte simple à une longue cérémonie",
   "intro": "Les plus anciens écrits chrétiens montrent le baptême comme un simple acte de foi. Au fil des siècles, le jeûne, les veillées, l’exorcisme, l’onction et les vêtements blancs ont été ajoutés, et l’ordonnance est devenue une longue cérémonie.",
-  "pointsLabel": "POINTS CLÉS",
+  "pointsLabel": "CE QUI S’EST PASSÉ",
   "points": [
    {
     "label": "NOUVEAU TESTAMENT",
@@ -79,7 +80,7 @@
     "text": "Renoncement à Satan, huile exorcisée, candidat dévêtu, baptêmes la veille de Pâques et vêtement blanc ont fait partie du rite."
    },
    {
-    "label": "POURQUOI C’EST IMPORTANT",
+    "label": "CE QUE CELA SIGNIFIE",
     "text": "Les Écritures présentent le baptême comme une alliance conclue au nom de Jésus-Christ, complète telle que le Seigneur l’a donnée."
    }
   ],
@@ -120,6 +121,7 @@
     "label": "Ambroise de Milan, Sur les mystères",
     "note": "vers 390 apr. J.-C."
    }
-  ]
+  ],
+  "timeline": true
  }
 }
