@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If God knows what I will do, my choice is not real.",
+    "truth": "God warned the city of Nineveh. The people could have laughed. They chose to change, and the city was spared.",
+    "ref": "Jonah 3:5",
+    "verse": "“So the people of Nineveh believed God, and proclaimed a fast, and put on sackcloth, from the greatest of them even to the least of them.”"
+   },
+   {
+    "say": "God has favourites.",
+    "truth": "Nephi taught that everyone starts equal before Him.",
+    "ref": "1 Nephi 17:35",
+    "verse": "“the Lord esteemeth all flesh in one; he that is righteous is favored of God”"
+   },
+   {
+    "say": "Someone chosen before birth cannot fail.",
+    "truth": "Peter told chosen Saints to keep working at it.",
+    "ref": "2 Peter 1:10",
+    "verse": "“Wherefore the rather, brethren, give diligence to make your calling and election sure: for if ye do these things, ye shall never fall”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s knowledge of us is not a cage. It is the care of a Father who sees the road ahead and sends Jesus Christ to walk it with us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si Dieu sait ce que je vais faire, mon choix n’est pas réel.",
+    "truth": "Dieu a averti la ville de Ninive. Le peuple aurait pu se moquer. Il a choisi de changer, et la ville a été épargnée.",
+    "ref": "Jonas 3:5",
+    "verse": "« Les gens de Ninive crurent à Dieu, ils publièrent un jeûne, et se revêtirent de sacs, depuis les plus grands jusqu’aux plus petits. »"
+   },
+   {
+    "say": "Dieu a des préférés.",
+    "truth": "Néphi a enseigné que tous sont égaux devant lui au départ.",
+    "ref": "1 Néphi 17:35",
+    "verse": "« le Seigneur estime toute chair de la même manière ; celui qui est juste est favorisé de Dieu »"
+   },
+   {
+    "say": "Celui qui a été choisi avant de naître ne peut pas échouer.",
+    "truth": "Pierre a dit à des saints élus de continuer leurs efforts.",
+    "ref": "2 Pierre 1:10",
+    "verse": "« C’est pourquoi, frères, appliquez-vous d’autant plus à affermir votre vocation et votre élection ; car, en faisant cela, vous ne broncherez jamais. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La connaissance que Dieu a de nous n’est pas une cage. C’est le soin d’un Père qui voit la route et envoie Jésus-Christ marcher avec nous."
+  }
+ }
+}

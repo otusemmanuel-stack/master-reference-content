@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The Church is a building.",
+    "truth": "It is people.",
+    "ref": "1 Corinthians 12:27",
+    "verse": "“Now ye are the body of Christ, and members in particular.”"
+   },
+   {
+    "say": "Three thousand people started the Church at Pentecost.",
+    "truth": "Luke says that they were added to something already there.",
+    "ref": "Acts 2:41",
+    "verse": "“Then they that gladly received his word were baptized: and the same day there were added unto them about three thousand souls.”"
+   },
+   {
+    "say": "Where the Spirit is, there is no need for order.",
+    "truth": "Paul asked for both.",
+    "ref": "1 Corinthians 14:40",
+    "verse": "“Let all things be done decently and in order.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Church belongs to Jesus Christ, and each of us is a part of it that He needs."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "L’Église est un bâtiment.",
+    "truth": "Ce sont des personnes.",
+    "ref": "1 Corinthiens 12:27",
+    "verse": "« Vous êtes le corps de Christ, et vous êtes ses membres, chacun pour sa part. »"
+   },
+   {
+    "say": "Trois mille personnes ont commencé l’Église à la Pentecôte.",
+    "truth": "Luc dit qu’elles ont été ajoutées à ce qui existait déjà.",
+    "ref": "Actes 2:41",
+    "verse": "« Ceux qui acceptèrent sa parole furent baptisés ; et, en ce jour-là, le nombre des disciples s’augmenta d’environ trois mille âmes. »"
+   },
+   {
+    "say": "Là où est l’Esprit, il n’y a pas besoin d’ordre.",
+    "truth": "Paul a demandé les deux.",
+    "ref": "1 Corinthiens 14:40",
+    "verse": "« Mais que tout se fasse avec bienséance et avec ordre. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’Église appartient à Jésus-Christ, et chacun de nous en est une partie dont il a besoin."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Then there is only one person, with two names.",
+    "truth": "After He rose, He spoke to Mary of Someone He was going to.",
+    "ref": "John 20:17",
+    "verse": "“I ascend unto my Father, and your Father; and to my God”"
+   },
+   {
+    "say": "He took the title for His own glory.",
+    "truth": "He never looked for glory for Himself.",
+    "ref": "John 8:50",
+    "verse": "“And I seek not mine own glory: there is one that seeketh and judgeth.”"
+   },
+   {
+    "say": "If He is called Father, He cannot also be our Brother.",
+    "truth": "He is both, in different ways.",
+    "ref": "Hebrews 2:11",
+    "verse": "“For both he that sanctifieth and they who are sanctified are all of one: for which cause he is not ashamed to call them brethren”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ always honours His Father, and He gives new life to all who follow Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Alors il n’y a qu’une personne, avec deux noms.",
+    "truth": "Après sa résurrection, il a parlé à Marie de quelqu’un vers qui il allait.",
+    "ref": "Jean 20:17",
+    "verse": "« je monte vers mon Père et votre Père, vers mon Dieu et votre Dieu. »"
+   },
+   {
+    "say": "Il a pris ce titre pour sa propre gloire.",
+    "truth": "Il n’a jamais cherché la gloire pour lui-même.",
+    "ref": "Jean 8:50",
+    "verse": "« Je ne cherche point ma gloire ; il en est un qui la cherche et qui juge. »"
+   },
+   {
+    "say": "S’il est appelé Père, il ne peut pas être aussi notre Frère.",
+    "truth": "Il est les deux, de façons différentes.",
+    "ref": "Hébreux 2:11",
+    "verse": "« Car celui qui sanctifie et ceux qui sont sanctifiés sont tous issus d’un seul. C’est pourquoi il n’a pas honte de les appeler frères »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ honore toujours son Père, et il donne une vie nouvelle à tous ceux qui le suivent."
+  }
+ }
+}

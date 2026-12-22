@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God is looking for reasons to reject me.",
+    "truth": "He remembers how weak we are.",
+    "ref": "Psalm 103:14",
+    "verse": "“For he knoweth our frame; he remembereth that we are dust.”"
+   },
+   {
+    "say": "The good I do in secret is not seen.",
+    "truth": "God does not forget it.",
+    "ref": "Hebrews 6:10",
+    "verse": "“For God is not unrighteous to forget your work and labour of love, which ye have shewed toward his name, in that ye have ministered to the saints, and do minister.”"
+   },
+   {
+    "say": "Believing is enough, even if nothing changes in me.",
+    "truth": "John asked for a love that people can see.",
+    "ref": "1 John 3:18",
+    "verse": "“My little children, let us not love in word, neither in tongue; but in deed and in truth.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Our Judge is also our Savior. Jesus Christ knows our whole story, and He wants us to come home."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu cherche des raisons de me rejeter.",
+    "truth": "Il se souvient de notre faiblesse.",
+    "ref": "Psaumes 103:14",
+    "verse": "« Car il sait de quoi nous sommes formés, Il se souvient que nous sommes poussière. »"
+   },
+   {
+    "say": "Le bien que je fais en secret n’est pas vu.",
+    "truth": "Dieu ne l’oublie pas.",
+    "ref": "Hébreux 6:10",
+    "verse": "« Car Dieu n’est pas injuste, pour oublier votre travail et l’amour que vous avez montré pour son nom, ayant rendu et rendant encore des services aux saints. »"
+   },
+   {
+    "say": "Croire suffit, même si rien ne change en moi.",
+    "truth": "Jean a demandé un amour qui se voit.",
+    "ref": "1 Jean 3:18",
+    "verse": "« Petits enfants, n’aimons pas en paroles et avec la langue, mais en actions et avec vérité. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Notre Juge est aussi notre Sauveur. Jésus-Christ connaît toute notre histoire, et il veut que nous rentrions à la maison."
+  }
+ }
+}

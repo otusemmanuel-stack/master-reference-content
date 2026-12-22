@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "We may call the dead and ask them for help.",
+    "truth": "Isaiah told Israel to ask God instead.",
+    "ref": "Isaiah 8:19",
+    "verse": "“And when they shall say unto you, Seek unto them that have familiar spirits, and unto wizards that peep, and that mutter: should not a people seek unto their God? for the living to the dead?”"
+   },
+   {
+    "say": "The dead are near, so I should be afraid.",
+    "truth": "Fear does not come from God.",
+    "ref": "2 Timothy 1:7",
+    "verse": "“For God hath not given us the spirit of fear; but of power, and of love, and of a sound mind.”"
+   },
+   {
+    "say": "They no longer think about their families.",
+    "truth": "In the Savior’s story, a man who had died was worried for his brothers.",
+    "ref": "Luke 16:28",
+    "verse": "“For I have five brethren; that he may testify unto them, lest they also come into this place of torment.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Those who have died are in God’s care. We remember them with love, and we put our trust in Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Nous pouvons appeler les morts et leur demander de l’aide.",
+    "truth": "Ésaïe a dit à Israël de consulter plutôt Dieu.",
+    "ref": "Ésaïe 8:19",
+    "verse": "« Si l’on vous dit : Consultez ceux qui évoquent les morts et ceux qui prédisent l’avenir, Qui poussent des sifflements et des soupirs, Répondez : Un peuple ne consultera-t-il pas son Dieu ? S’adressera-t-il aux morts en faveur des vivants ? »"
+   },
+   {
+    "say": "Les morts sont proches, donc je devrais avoir peur.",
+    "truth": "La peur ne vient pas de Dieu.",
+    "ref": "2 Timothée 1:7",
+    "verse": "« Car ce n’est pas un esprit de timidité que Dieu nous a donné, mais un esprit de force, d’amour et de sagesse. »"
+   },
+   {
+    "say": "Ils ne pensent plus à leur famille.",
+    "truth": "Dans le récit du Sauveur, un homme mort s’inquiétait pour ses frères.",
+    "ref": "Luc 16:28",
+    "verse": "« car j’ai cinq frères. C’est pour qu’il leur atteste ces choses, afin qu’ils ne viennent pas aussi dans ce lieu de tourments. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ceux qui sont morts sont entre les mains de Dieu. Nous nous souvenons d’eux avec amour, et nous mettons notre confiance en Jésus-Christ."
+  }
+ }
+}

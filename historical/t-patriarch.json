@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A quiet calling is less important.",
+    "truth": "Paul said the opposite.",
+    "ref": "1 Corinthians 12:22",
+    "verse": "“Nay, much more those members of the body, which seem to be more feeble, are necessary”"
+   },
+   {
+    "say": "One calling is too little work for a man.",
+    "truth": "God looks at how well we do what He gave us.",
+    "ref": "Matthew 25:21",
+    "verse": "“Well done, thou good and faithful servant: thou hast been faithful over a few things”"
+   },
+   {
+    "say": "The patriarch must know me to bless me.",
+    "truth": "Samuel did not know David. The Lord did.",
+    "ref": "1 Samuel 16:7",
+    "verse": "“for the LORD seeth not as man seeth; for man looketh on the outward appearance, but the LORD looketh on the heart”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "There are no small callings. Jesus Christ sees the servant whom few people notice."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un appel discret est moins important.",
+    "truth": "Paul a dit le contraire.",
+    "ref": "1 Corinthiens 12:22",
+    "verse": "« Mais bien plutôt, les membres du corps qui paraissent être les plus faibles sont nécessaires »"
+   },
+   {
+    "say": "Un seul appel est trop peu pour un homme.",
+    "truth": "Dieu regarde comment nous faisons ce qu’il nous a confié.",
+    "ref": "Matthieu 25:21",
+    "verse": "« C’est bien, bon et fidèle serviteur ; tu as été fidèle en peu de chose, je te confierai beaucoup »"
+   },
+   {
+    "say": "Le patriarche doit me connaître pour me bénir.",
+    "truth": "Samuel ne connaissait pas David. Le Seigneur le connaissait.",
+    "ref": "1 Samuel 16:7",
+    "verse": "« L’Éternel ne considère pas ce que l’homme considère ; l’homme regarde à ce qui frappe les yeux, mais l’Éternel regarde au cœur »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il n’y a pas de petit appel. Jésus-Christ voit le serviteur que peu de gens remarquent."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It means we would take God’s place.",
+    "truth": "He will always be our God and Father. All that His children receive still belongs to Him.",
+    "ref": "Doctrine and Covenants 76:59",
+    "verse": "“Wherefore, all things are theirs, whether life or death, or things present, or things to come, all are theirs and they are Christ’s, and Christ is God’s.”"
+   },
+   {
+    "say": "The hope is to own a planet.",
+    "truth": "David said what he longed for.",
+    "ref": "Psalm 17:15",
+    "verse": "“As for me, I will behold thy face in righteousness: I shall be satisfied, when I awake, with thy likeness.”"
+   },
+   {
+    "say": "It is proud even to think of it.",
+    "truth": "A child hopes to grow like his Father. Paul told the Athenians whose children we are.",
+    "ref": "Acts 17:29",
+    "verse": "“Forasmuch then as we are the offspring of God, we ought not to think that the Godhead is like unto gold, or silver, or stone, graven by art and man’s device”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The reward is not a place or a thing. It is to live with God, to love as He loves, and to be changed by Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Cela veut dire que nous prendrions la place de Dieu.",
+    "truth": "Il sera toujours notre Dieu et notre Père. Tout ce que ses enfants reçoivent est toujours à lui.",
+    "ref": "Doctrine et Alliances 76:59",
+    "verse": "« C’est pourquoi tout est à eux, que ce soit la vie ou la mort, les choses qui sont présentes ou les choses qui sont à venir, tout est à eux, et ils sont au Christ, et le Christ est à Dieu. »"
+   },
+   {
+    "say": "L’espoir est de posséder une planète.",
+    "truth": "David a dit ce qu’il désirait.",
+    "ref": "Psaumes 17:15",
+    "verse": "« Pour moi, dans mon innocence, je verrai ta face ; Dès le réveil, je me rassasierai de ton image. »"
+   },
+   {
+    "say": "C’est de l’orgueil d’y penser.",
+    "truth": "Un enfant espère grandir pour ressembler à son Père. Paul a dit aux Athéniens de qui nous sommes les enfants.",
+    "ref": "Actes 17:29",
+    "verse": "« Ainsi donc, étant la race de Dieu, nous ne devons pas croire que la divinité soit semblable à de l’or, à de l’argent, ou à de la pierre, sculptés par l’art et l’industrie de l’homme »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La récompense n’est ni un lieu ni une chose. C’est vivre avec Dieu, aimer comme il aime et être changé par Jésus-Christ."
+  }
+ }
+}

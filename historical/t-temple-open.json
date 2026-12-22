@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If it is not open to all, it must hide something bad.",
+    "truth": "Sacred is not the same as shameful. God asked Israel to treat His house with deep respect.",
+    "ref": "Leviticus 19:30",
+    "verse": "“Ye shall keep my sabbaths, and reverence my sanctuary: I am the LORD.”"
+   },
+   {
+    "say": "The temple is for a chosen few.",
+    "truth": "The Lord told Isaiah whom He wants there.",
+    "ref": "Isaiah 56:7",
+    "verse": "“mine house shall be called an house of prayer for all people”"
+   },
+   {
+    "say": "I must be perfect to go.",
+    "truth": "He asks for clean hands and an honest heart.",
+    "ref": "Psalm 24:4",
+    "verse": "“He that hath clean hands, and a pure heart; who hath not lifted up his soul unto vanity, nor sworn deceitfully.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The temple is not closed to keep people out. It is kept holy so that anyone who prepares can meet God there, through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "S’il n’est pas ouvert à tous, c’est qu’il cache quelque chose de mauvais.",
+    "truth": "Sacré ne veut pas dire honteux. Dieu a demandé à Israël de traiter sa maison avec un profond respect.",
+    "ref": "Lévitique 19:30",
+    "verse": "« Vous observerez mes sabbats, et vous révérerez mon sanctuaire. Je suis l’Éternel. »"
+   },
+   {
+    "say": "Le temple est réservé à quelques élus.",
+    "truth": "Le Seigneur a dit à Ésaïe qui il veut y voir.",
+    "ref": "Ésaïe 56:7",
+    "verse": "« Car ma maison sera appelée une maison de prière pour tous les peuples »"
+   },
+   {
+    "say": "Je dois être parfait pour y aller.",
+    "truth": "Il demande des mains propres et un cœur honnête.",
+    "ref": "Psaumes 24:4",
+    "verse": "« Celui qui a les mains innocentes et le cœur pur ; Celui qui ne livre pas son âme au mensonge, Et qui ne jure pas pour tromper. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le temple n’est pas fermé pour exclure. Il est gardé saint pour que toute personne qui se prépare puisse y rencontrer Dieu, par Jésus-Christ."
+  }
+ }
+}

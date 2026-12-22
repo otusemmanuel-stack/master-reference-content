@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Faith means never asking questions.",
+    "truth": "Mary believed the angel, and she still asked him a question.",
+    "ref": "Luke 1:34",
+    "verse": "“Then said Mary unto the angel, How shall this be, seeing I know not a man?”"
+   },
+   {
+    "say": "A true prophet has no weakness.",
+    "truth": "Elijah stopped the rain, and he was still like us.",
+    "ref": "James 5:17",
+    "verse": "“Elias was a man subject to like passions as we are, and he prayed earnestly that it might not rain: and it rained not on the earth by the space of three years and six months.”"
+   },
+   {
+    "say": "I will follow when I understand everything.",
+    "truth": "Abraham began before he had the whole answer.",
+    "ref": "Hebrews 11:8",
+    "verse": "“By faith Abraham, when he was called to go out into a place which he should after receive for an inheritance, obeyed; and he went out, not knowing whither he went.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God wants both our trust and our thinking. Prophets are men, and they point us to Jesus Christ, who never fails."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La foi veut dire ne jamais poser de questions.",
+    "truth": "Marie a cru l’ange, et elle lui a quand même posé une question.",
+    "ref": "Luc 1:34",
+    "verse": "« Marie dit à l’ange : Comment cela se fera-t-il, puisque je ne connais point d’homme ? »"
+   },
+   {
+    "say": "Un vrai prophète n’a aucune faiblesse.",
+    "truth": "Élie a arrêté la pluie, et il était pourtant comme nous.",
+    "ref": "Jacques 5:17",
+    "verse": "« Élie était un homme de la même nature que nous : il pria avec instance pour qu’il ne plût point, et il ne tomba point de pluie sur la terre pendant trois ans et six mois. »"
+   },
+   {
+    "say": "Je suivrai quand je comprendrai tout.",
+    "truth": "Abraham est parti avant d’avoir toute la réponse.",
+    "ref": "Hébreux 11:8",
+    "verse": "« C’est par la foi qu’Abraham, lors de sa vocation, obéit et partit pour un lieu qu’il devait recevoir en héritage, et qu’il partit sans savoir où il allait. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu veut à la fois notre confiance et notre réflexion. Les prophètes sont des hommes, et ils nous montrent Jésus-Christ, qui ne faillit jamais."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "This is how I was made, and I cannot change.",
+    "truth": "God promised to do the changing.",
+    "ref": "Ezekiel 36:26",
+    "verse": "“A new heart also will I give you, and a new spirit will I put within you: and I will take away the stony heart out of your flesh, and I will give you an heart of flesh.”"
+   },
+   {
+    "say": "I must be perfect now.",
+    "truth": "The Lord told His servants to be patient.",
+    "ref": "Doctrine and Covenants 67:13",
+    "verse": "“Ye are not able to abide the presence of God now, neither the ministering of angels; wherefore, continue in patience until ye are perfected.”"
+   },
+   {
+    "say": "If I try hard enough, I can do it alone.",
+    "truth": "A branch cannot grow by itself.",
+    "ref": "John 15:5",
+    "verse": "“I am the vine, ye are the branches: He that abideth in me, and I in him, the same bringeth forth much fruit: for without me ye can do nothing.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ does not only forgive us. He changes us, one day at a time."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je suis fait ainsi, et je ne peux pas changer.",
+    "truth": "Dieu a promis de nous changer.",
+    "ref": "Ézéchiel 36:26",
+    "verse": "« Je vous donnerai un cœur nouveau, et je mettrai en vous un esprit nouveau ; j’ôterai de votre corps le cœur de pierre, et je vous donnerai un cœur de chair. »"
+   },
+   {
+    "say": "Je dois être parfait maintenant.",
+    "truth": "Le Seigneur a dit à ses serviteurs d’être patients.",
+    "ref": "Doctrine et Alliances 67:13",
+    "verse": "« Vous n’êtes pas capables de supporter actuellement la présence de Dieu ni le ministère d’anges ; c’est pourquoi, persévérez avec patience, jusqu’à ce que vous soyez rendus parfaits. »"
+   },
+   {
+    "say": "Si je fais assez d’efforts, je peux y arriver seul.",
+    "truth": "Un sarment ne peut pas grandir tout seul.",
+    "ref": "Jean 15:5",
+    "verse": "« Je suis le cep, vous êtes les sarments. Celui qui demeure en moi et en qui je demeure porte beaucoup de fruit, car sans moi vous ne pouvez rien faire. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ ne fait pas que nous pardonner. Il nous change, un jour à la fois."
+  }
+ }
+}

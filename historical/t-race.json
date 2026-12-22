@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Black skin is the sign of a curse.",
+    "truth": "That idea is false. Skin tells us nothing about a person’s standing before God.",
+    "ref": "John 7:24",
+    "verse": "“Judge not according to the appearance, but judge righteous judgment.”"
+   },
+   {
+    "say": "Africans came late to the gospel.",
+    "truth": "One of the first people baptized outside Jerusalem was an official from Ethiopia.",
+    "ref": "Acts 8:36",
+    "verse": "“And as they went on their way, they came unto a certain water: and the eunuch said, See, here is water; what doth hinder me to be baptized?”"
+   },
+   {
+    "say": "I can love God and still look down on another race.",
+    "truth": "John said that the two cannot live together.",
+    "ref": "1 John 2:9",
+    "verse": "“He that saith he is in the light, and hateth his brother, is in darkness even until now.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every person of every colour is a child of God. Jesus Christ died for all of us alike."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La peau noire est le signe d’une malédiction.",
+    "truth": "Cette idée est fausse. La peau ne dit rien de la valeur d’une personne devant Dieu.",
+    "ref": "Jean 7:24",
+    "verse": "« Ne jugez pas selon l’apparence, mais jugez selon la justice. »"
+   },
+   {
+    "say": "Les Africains sont arrivés tard à l’Évangile.",
+    "truth": "L’un des premiers baptisés hors de Jérusalem était un haut fonctionnaire d’Éthiopie.",
+    "ref": "Actes 8:36",
+    "verse": "« Comme ils continuaient leur chemin, ils rencontrèrent de l’eau. Et l’eunuque dit : Voici de l’eau ; qu’est-ce qui empêche que je sois baptisé ? »"
+   },
+   {
+    "say": "Je peux aimer Dieu et mépriser une autre race.",
+    "truth": "Jean a dit que les deux ne vont pas ensemble.",
+    "ref": "1 Jean 2:9",
+    "verse": "« Celui qui dit qu’il est dans la lumière, et qui hait son frère, est encore dans les ténèbres. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Toute personne, de toute couleur, est un enfant de Dieu. Jésus-Christ est mort pour nous tous de la même manière."
+  }
+ }
+}

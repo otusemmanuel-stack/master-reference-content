@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "My husband or wife left, so I have lost everything.",
+    "truth": "God’s promises to you do not leave with another person.",
+    "ref": "Isaiah 54:10",
+    "verse": "“For the mountains shall depart, and the hills be removed; but my kindness shall not depart from thee, neither shall the covenant of my peace be removed, saith the LORD that hath mercy on thee.”"
+   },
+   {
+    "say": "A child whose parents were not sealed is worth less.",
+    "truth": "God is a Father to every child.",
+    "ref": "Psalm 27:10",
+    "verse": "“When my father and my mother forsake me, then the LORD will take me up.”"
+   },
+   {
+    "say": "These sorrows can have no good end.",
+    "truth": "The Lord spoke to Saints who had lost homes and peace.",
+    "ref": "Doctrine and Covenants 98:3",
+    "verse": "“Therefore, he giveth this promise unto you, with an immutable covenant that they shall be fulfilled; and all things wherewith you have been afflicted shall work together for your good, and to my name’s glory, saith the Lord.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is more eager to keep families together than we are. Leave the hard questions with Jesus Christ, and stay faithful."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Mon conjoint est parti, donc j’ai tout perdu.",
+    "truth": "Les promesses que Dieu vous a faites ne s’en vont pas avec une autre personne.",
+    "ref": "Ésaïe 54:10",
+    "verse": "« Quand les montagnes s’éloigneraient, Quand les collines chancelleraient, Mon amour ne s’éloignera point de toi, Et mon alliance de paix ne chancellera point, Dit l’Éternel, qui a compassion de toi. »"
+   },
+   {
+    "say": "Un enfant dont les parents n’ont pas été scellés vaut moins.",
+    "truth": "Dieu est un Père pour chaque enfant.",
+    "ref": "Psaumes 27:10",
+    "verse": "« Car mon père et ma mère m’abandonnent, Mais l’Éternel me recueillera. »"
+   },
+   {
+    "say": "Ces peines ne peuvent pas bien finir.",
+    "truth": "Le Seigneur a parlé à des saints qui avaient perdu leur maison et la paix.",
+    "ref": "Doctrine et Alliances 98:3",
+    "verse": "« C’est pourquoi, il vous fait cette promesse avec l’alliance immuable qu’elles seront exaucées ; et toutes les afflictions que vous avez subies concourront à votre bien et à la gloire de mon nom, dit le Seigneur. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu désire garder les familles ensemble encore plus que nous. Confiez les questions difficiles à Jésus-Christ, et restez fidèle."
+  }
+ }
+}

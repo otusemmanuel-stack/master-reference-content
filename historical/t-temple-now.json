@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It can all wait for the Millennium.",
+    "truth": "The Savior worked while He had the day.",
+    "ref": "John 9:4",
+    "verse": "“I must work the works of him that sent me, while it is day: the night cometh, when no man can work.”"
+   },
+   {
+    "say": "One name is too small to matter.",
+    "truth": "Great things start small.",
+    "ref": "Doctrine and Covenants 64:33",
+    "verse": "“Wherefore, be not weary in well-doing, for ye are laying the foundation of a great work. And out of small things proceedeth that which is great.”"
+   },
+   {
+    "say": "Doing this for others is strange.",
+    "truth": "Paul asked us to think of others too.",
+    "ref": "Philippians 2:4",
+    "verse": "“Look not every man on his own things, but every man also on the things of others.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We are not asked to do it all. We are asked to do our part today, with Jesus Christ at our side."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Tout cela peut attendre le millénium.",
+    "truth": "Le Sauveur a travaillé pendant qu’il faisait jour.",
+    "ref": "Jean 9:4",
+    "verse": "« Il faut que je fasse, tandis qu’il est jour, les œuvres de celui qui m’a envoyé ; la nuit vient, où personne ne peut travailler. »"
+   },
+   {
+    "say": "Un seul nom est trop peu pour compter.",
+    "truth": "Les grandes choses commencent petites.",
+    "ref": "Doctrine et Alliances 64:33",
+    "verse": "« C’est pourquoi, ne vous lassez pas de bien faire, car vous posez les fondements d’une grande œuvre. Et c’est des petites choses que sort ce qui est grand. »"
+   },
+   {
+    "say": "Faire cela pour d’autres est étrange.",
+    "truth": "Paul nous a demandé de penser aussi aux autres.",
+    "ref": "Philippiens 2:4",
+    "verse": "« Que chacun de vous, au lieu de considérer ses propres intérêts, considère aussi ceux des autres. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "On ne nous demande pas de tout faire. On nous demande de faire notre part aujourd’hui, avec Jésus-Christ à nos côtés."
+  }
+ }
+}

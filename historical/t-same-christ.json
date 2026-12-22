@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Members put Joseph Smith in the place of Jesus Christ.",
+    "truth": "A prophet is not the foundation. There is only one.",
+    "ref": "1 Corinthians 3:11",
+    "verse": "“For other foundation can no man lay than that is laid, which is Jesus Christ.”"
+   },
+   {
+    "say": "The Book of Mormon speaks of another Christ.",
+    "truth": "Nephi wrote whom his people looked to.",
+    "ref": "2 Nephi 25:26",
+    "verse": "“And we talk of Christ, we rejoice in Christ, we preach of Christ, we prophesy of Christ, and we write according to our prophecies, that our children may know to what source they may look for a remission of their sins.”"
+   },
+   {
+    "say": "To be a Christian, a person must accept the creeds.",
+    "truth": "The first people called Christians lived before any creed.",
+    "ref": "Acts 11:26",
+    "verse": "“the disciples were called Christians first in Antioch.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We follow the Jesus Christ of the Bible, who was born, died and rose again. He is the only One who can save us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les membres mettent Joseph Smith à la place de Jésus-Christ.",
+    "truth": "Un prophète n’est pas le fondement. Il n’y en a qu’un seul.",
+    "ref": "1 Corinthiens 3:11",
+    "verse": "« Car personne ne peut poser un autre fondement que celui qui a été posé, savoir Jésus-Christ. »"
+   },
+   {
+    "say": "Le Livre de Mormon parle d’un autre Christ.",
+    "truth": "Néphi a écrit vers qui son peuple se tournait.",
+    "ref": "2 Néphi 25:26",
+    "verse": "« Et nous parlons du Christ, nous nous réjouissons dans le Christ, nous prêchons le Christ, nous prophétisons concernant le Christ, et nous écrivons selon nos prophéties, afin que nos enfants sachent vers quelle source ils peuvent se tourner pour obtenir la rémission de leurs péchés. »"
+   },
+   {
+    "say": "Pour être chrétien, il faut accepter les credos.",
+    "truth": "Les premiers à être appelés chrétiens ont vécu avant tout credo.",
+    "ref": "Actes 11:26",
+    "verse": "« Ce fut à Antioche que, pour la première fois, les disciples furent appelés chrétiens. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous suivons le Jésus-Christ de la Bible, qui est né, est mort et est ressuscité. Il est le seul qui puisse nous sauver."
+  }
+ }
+}

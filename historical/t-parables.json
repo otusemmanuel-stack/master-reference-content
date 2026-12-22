@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He used parables because He did not care if people understood.",
+    "truth": "He was glad to explain to those who stayed and asked.",
+    "ref": "Mark 4:34",
+    "verse": "“But without a parable spake he not unto them: and when they were alone, he expounded all things to his disciples.”"
+   },
+   {
+    "say": "You must be clever to understand them.",
+    "truth": "He thanked His Father that simple people could.",
+    "ref": "Matthew 11:25",
+    "verse": "“At that time Jesus answered and said, I thank thee, O Father, Lord of heaven and earth, because thou hast hid these things from the wise and prudent, and hast revealed them unto babes.”"
+   },
+   {
+    "say": "They are old stories for another people.",
+    "truth": "Nephi did this with all scripture.",
+    "ref": "1 Nephi 19:23",
+    "verse": "“I did liken all scriptures unto us, that it might be for our profit and learning”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The stories are simple, but they are for you. Ask Jesus Christ what He is saying to you today."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il parlait en paraboles parce qu’il se souciait peu d’être compris.",
+    "truth": "Il expliquait volontiers à ceux qui restaient et demandaient.",
+    "ref": "Marc 4:34",
+    "verse": "« Il ne leur parlait point sans parabole ; mais, en particulier, il expliquait tout à ses disciples. »"
+   },
+   {
+    "say": "Il faut être intelligent pour les comprendre.",
+    "truth": "Il a remercié son Père que les gens simples le puissent.",
+    "ref": "Matthieu 11:25",
+    "verse": "« En ce temps-là, Jésus prit la parole, et dit : Je te loue, Père, Seigneur du ciel et de la terre, de ce que tu as caché ces choses aux sages et aux intelligents, et de ce que tu les as révélées aux enfants. »"
+   },
+   {
+    "say": "Ce sont de vieux récits pour un autre peuple.",
+    "truth": "Néphi faisait ceci avec toutes les Écritures.",
+    "ref": "1 Néphi 19:23",
+    "verse": "« j’appliquais toutes les Écritures à nous, afin que cela fût pour notre profit et notre instruction »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les récits sont simples, mais ils sont pour vous. Demandez à Jésus-Christ ce qu’il vous dit aujourd’hui."
+  }
+ }
+}

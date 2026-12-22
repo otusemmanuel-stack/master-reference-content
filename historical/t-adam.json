@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Angels are another kind of being, not like us.",
+    "truth": "Those sent to this earth are people who belong to it.",
+    "ref": "Doctrine and Covenants 130:5",
+    "verse": "“I answer, Yes. But there are no angels who minister to this earth but those who do belong or have belonged to it.”"
+   },
+   {
+    "say": "It is right to worship a great angel.",
+    "truth": "John fell down before one, and the angel stopped him.",
+    "ref": "Revelation 22:9",
+    "verse": "“Then saith he unto me, See thou do it not: for I am thy fellowservant, and of thy brethren the prophets, and of them which keep the sayings of this book: worship God.”"
+   },
+   {
+    "say": "Adam is our God.",
+    "truth": "Paul named the One we worship and the One who saves us.",
+    "ref": "1 Corinthians 8:6",
+    "verse": "“But to us there is but one God, the Father, of whom are all things, and we in him; and one Lord Jesus Christ, by whom are all things, and we by him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We honour Adam as our first father. We worship God the Father, and we come to Him through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les anges sont d’une autre nature que nous.",
+    "truth": "Ceux qui sont envoyés sur cette terre lui appartiennent.",
+    "ref": "Doctrine et Alliances 130:5",
+    "verse": "« Je réponds : oui. Mais aucun ange ne s’occupe de cette terre en dehors de ceux qui y appartiennent ou qui y ont appartenu. »"
+   },
+   {
+    "say": "Il est juste d’adorer un grand ange.",
+    "truth": "Jean s’est prosterné devant l’un d’eux, et l’ange l’a arrêté.",
+    "ref": "Apocalypse 22:9",
+    "verse": "« Mais il me dit : Garde-toi de le faire ! Je suis ton compagnon de service, et celui de tes frères les prophètes, et de ceux qui gardent les paroles de ce livre. Adore Dieu. »"
+   },
+   {
+    "say": "Adam est notre Dieu.",
+    "truth": "Paul a nommé celui que nous adorons et celui qui nous sauve.",
+    "ref": "1 Corinthiens 8:6",
+    "verse": "« néanmoins pour nous il n’y a qu’un seul Dieu, le Père, de qui viennent toutes choses et pour qui nous sommes, et un seul Seigneur, Jésus-Christ, par qui sont toutes choses et par qui nous sommes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous honorons Adam comme notre premier père. Nous adorons Dieu le Père, et nous venons à lui par Jésus-Christ."
+  }
+ }
+}

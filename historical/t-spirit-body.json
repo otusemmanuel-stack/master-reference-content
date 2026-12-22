@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The body is bad, and only the spirit is good.",
+    "truth": "God looked at all He had made, bodies included.",
+    "ref": "Genesis 1:31",
+    "verse": "“And God saw every thing that he had made, and, behold, it was very good. And the evening and the morning were the sixth day.”"
+   },
+   {
+    "say": "When the body dies, the person is gone.",
+    "truth": "As he was being killed, Stephen knew where he was going.",
+    "ref": "Acts 7:59",
+    "verse": "“And they stoned Stephen, calling upon God, and saying, Lord Jesus, receive my spirit.”"
+   },
+   {
+    "say": "It is my body, so I can do anything with it.",
+    "truth": "Paul reminded the Saints what it cost to save us.",
+    "ref": "1 Corinthians 6:20",
+    "verse": "“For ye are bought with a price: therefore glorify God in your body, and in your spirit, which are God’s.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Your spirit and your body are both gifts from God. Care for both, because Jesus Christ died to save both."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le corps est mauvais, et seul l’esprit est bon.",
+    "truth": "Dieu a regardé tout ce qu’il avait fait, y compris le corps.",
+    "ref": "Genèse 1:31",
+    "verse": "« Dieu vit tout ce qu’il avait fait et voici, cela était très bon. Ainsi, il y eut un soir, et il y eut un matin : ce fut le sixième jour. »"
+   },
+   {
+    "say": "Quand le corps meurt, la personne n’existe plus.",
+    "truth": "Pendant qu’on le tuait, Étienne savait où il allait.",
+    "ref": "Actes 7:59",
+    "verse": "« Et ils lapidaient Étienne, qui priait et disait : Seigneur Jésus, reçois mon esprit ! »"
+   },
+   {
+    "say": "C’est mon corps, donc je peux en faire ce que je veux.",
+    "truth": "Paul a rappelé aux saints ce qu’a coûté notre salut.",
+    "ref": "1 Corinthiens 6:20",
+    "verse": "« Car vous avez été rachetés à un grand prix. Glorifiez donc Dieu dans votre corps et dans votre esprit, qui appartiennent à Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Votre esprit et votre corps sont tous deux des dons de Dieu. Prenez soin des deux, car Jésus-Christ est mort pour sauver les deux."
+  }
+ }
+}

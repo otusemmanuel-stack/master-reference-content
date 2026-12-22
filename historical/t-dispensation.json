@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God started again each time because His plan failed.",
+    "truth": "People turned away. His plan did not change.",
+    "ref": "Isaiah 46:10",
+    "verse": "“My counsel shall stand, and I will do all my pleasure”"
+   },
+   {
+    "say": "The great days of God’s work are in the past.",
+    "truth": "Joel saw something greater for the last days.",
+    "ref": "Joel 2:28",
+    "verse": "“And it shall come to pass afterward, that I will pour out my spirit upon all flesh; and your sons and your daughters shall prophesy, your old men shall dream dreams, your young men shall see visions”"
+   },
+   {
+    "say": "This time too will end in apostasy.",
+    "truth": "Isaiah saw the gospel fill the earth.",
+    "ref": "Isaiah 11:9",
+    "verse": "“They shall not hurt nor destroy in all my holy mountain: for the earth shall be full of the knowledge of the LORD, as the waters cover the sea.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s plan has never failed. We live in the time when He is bringing all of it together in Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu a recommencé chaque fois parce que son plan avait échoué.",
+    "truth": "Les hommes se sont détournés. Son plan n’a pas changé.",
+    "ref": "Ésaïe 46:10",
+    "verse": "« Mes arrêts subsisteront, Et j’exécuterai toute ma volonté. »"
+   },
+   {
+    "say": "Les grands jours de l’œuvre de Dieu sont passés.",
+    "truth": "Joël a vu quelque chose de plus grand pour les derniers jours.",
+    "ref": "Joël 2:28",
+    "verse": "« Après cela, je répandrai mon esprit sur toute chair ; Vos fils et vos filles prophétiseront, Vos vieillards auront des songes, Et vos jeunes gens des visions. »"
+   },
+   {
+    "say": "Cette époque finira aussi dans l’apostasie.",
+    "truth": "Ésaïe a vu l’Évangile remplir la terre.",
+    "ref": "Ésaïe 11:9",
+    "verse": "« Il ne se fera ni tort ni dommage Sur toute ma montagne sainte ; Car la terre sera remplie de la connaissance de l’Éternel, Comme le fond de la mer par les eaux qui le couvrent. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le plan de Dieu n’a jamais échoué. Nous vivons à l’époque où il réunit tout en Jésus-Christ."
+  }
+ }
+}

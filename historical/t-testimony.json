@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I have doubts, I have no testimony.",
+    "truth": "A father said both things to the Savior at once, and his son was healed.",
+    "ref": "Mark 9:24",
+    "verse": "“Lord, I believe; help thou mine unbelief”"
+   },
+   {
+    "say": "I can rely on the faith of my family.",
+    "truth": "In the parable, oil could not be shared at midnight.",
+    "ref": "Matthew 25:9",
+    "verse": "“But the wise answered, saying, Not so; lest there be not enough for us and you: but go ye rather to them that sell, and buy for yourselves.”"
+   },
+   {
+    "say": "Strong emotion is always the Spirit.",
+    "truth": "Feelings can come from many things. The Spirit brings light and understanding.",
+    "ref": "Doctrine and Covenants 11:13",
+    "verse": "“Verily, verily, I say unto you, I will impart unto you of my Spirit, which shall enlighten your mind, which shall fill your soul with joy”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A testimony grows like any living thing. Begin with what you have, and Jesus Christ will make it more."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si j’ai des doutes, je n’ai pas de témoignage.",
+    "truth": "Un père a dit les deux choses à la fois au Sauveur, et son fils a été guéri.",
+    "ref": "Marc 9:24",
+    "verse": "« Je crois ! viens au secours de mon incrédulité »"
+   },
+   {
+    "say": "Je peux m’appuyer sur la foi de ma famille.",
+    "truth": "Dans la parabole, l’huile ne pouvait pas se partager à minuit.",
+    "ref": "Matthieu 25:9",
+    "verse": "« Les sages répondirent : Non ; il n’y en aurait pas assez pour nous et pour vous ; allez plutôt chez ceux qui en vendent, et achetez-en pour vous. »"
+   },
+   {
+    "say": "Une forte émotion vient toujours de l’Esprit.",
+    "truth": "Les émotions peuvent venir de beaucoup de choses. L’Esprit apporte lumière et compréhension.",
+    "ref": "Doctrine et Alliances 11:13",
+    "verse": "« En vérité, en vérité, je te le dis, je te donnerai de mon Esprit, ce qui éclairera ton intelligence, ce qui remplira ton âme de joie »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un témoignage grandit comme tout ce qui vit. Commencez avec ce que vous avez, et Jésus-Christ le fera grandir."
+  }
+ }
+}

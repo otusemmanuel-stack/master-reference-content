@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God condemns people who never heard.",
+    "truth": "Abraham knew God better than that.",
+    "ref": "Genesis 18:25",
+    "verse": "“Shall not the Judge of all the earth do right?”"
+   },
+   {
+    "say": "An ordinance done for the dead forces them.",
+    "truth": "It is an open door. The Savior never forces a door.",
+    "ref": "Revelation 3:20",
+    "verse": "“Behold, I stand at the door, and knock: if any man hear my voice, and open the door, I will come in to him, and will sup with him, and he with me.”"
+   },
+   {
+    "say": "The dead do not need us.",
+    "truth": "We need one another, like parts of one body.",
+    "ref": "1 Corinthians 12:21",
+    "verse": "“And the eye cannot say unto the hand, I have no need of thee: nor again the head to the feet, I have no need of you.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s love reaches past the grave. Jesus Christ makes sure that every person has a true chance to say yes."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu condamne ceux qui n’ont jamais entendu.",
+    "truth": "Abraham connaissait mieux Dieu que cela.",
+    "ref": "Genèse 18:25",
+    "verse": "« Celui qui juge toute la terre n’exercera-t-il pas la justice ? »"
+   },
+   {
+    "say": "Une ordonnance faite pour les morts les oblige.",
+    "truth": "C’est une porte ouverte. Le Sauveur ne force jamais une porte.",
+    "ref": "Apocalypse 3:20",
+    "verse": "« Voici, je me tiens à la porte, et je frappe. Si quelqu’un entend ma voix et ouvre la porte, j’entrerai chez lui, je souperai avec lui, et lui avec moi. »"
+   },
+   {
+    "say": "Les morts n’ont pas besoin de nous.",
+    "truth": "Nous avons besoin les uns des autres, comme les membres d’un corps.",
+    "ref": "1 Corinthiens 12:21",
+    "verse": "« L’œil ne peut pas dire à la main : Je n’ai pas besoin de toi ; ni la tête dire aux pieds : Je n’ai pas besoin de vous. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’amour de Dieu va au-delà de la tombe. Jésus-Christ fait en sorte que chacun ait une vraie occasion de dire oui."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He is only a power, like electricity.",
+    "truth": "A power cannot be made sad. He can.",
+    "ref": "Ephesians 4:30",
+    "verse": "“And grieve not the holy Spirit of God, whereby ye are sealed unto the day of redemption.”"
+   },
+   {
+    "say": "He does not really speak to people.",
+    "truth": "He told Philip exactly what to do.",
+    "ref": "Acts 8:29",
+    "verse": "“Then the Spirit said unto Philip, Go near, and join thyself to this chariot.”"
+   },
+   {
+    "say": "He is only for leaders.",
+    "truth": "Peter told the crowd at Pentecost who may receive this gift.",
+    "ref": "Acts 2:39",
+    "verse": "“For the promise is unto you, and to your children, and to all that are afar off, even as many as the LORD our God shall call.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Holy Ghost knows you and speaks to you. His work is to lead you to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il n’est qu’une force, comme l’électricité.",
+    "truth": "Une force ne peut pas être attristée. Lui, il le peut.",
+    "ref": "Éphésiens 4:30",
+    "verse": "« N’attristez pas le Saint-Esprit de Dieu, par lequel vous avez été scellés pour le jour de la rédemption. »"
+   },
+   {
+    "say": "Il ne parle pas vraiment aux gens.",
+    "truth": "Il a dit à Philippe exactement quoi faire.",
+    "ref": "Actes 8:29",
+    "verse": "« L’Esprit dit à Philippe : Avance, et approche-toi de ce char. »"
+   },
+   {
+    "say": "Il n’est que pour les dirigeants.",
+    "truth": "Pierre a dit à la foule, à la Pentecôte, qui peut recevoir ce don.",
+    "ref": "Actes 2:39",
+    "verse": "« Car la promesse est pour vous, pour vos enfants, et pour tous ceux qui sont au loin, en aussi grand nombre que le Seigneur notre Dieu les appellera. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le Saint-Esprit vous connaît et vous parle. Son œuvre est de vous conduire à Jésus-Christ."
+  }
+ }
+}

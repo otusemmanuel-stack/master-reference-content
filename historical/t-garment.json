@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Sacred clothing has no place in scripture.",
+    "truth": "God asked Moses to have some made.",
+    "ref": "Exodus 28:2",
+    "verse": "“And thou shalt make holy garments for Aaron thy brother for glory and for beauty.”"
+   },
+   {
+    "say": "It works like a charm.",
+    "truth": "Paul used clothing to teach what we should truly put on.",
+    "ref": "Colossians 3:12",
+    "verse": "“Put on therefore, as the elect of God, holy and beloved, bowels of mercies, kindness, humbleness of mind, meekness, longsuffering”"
+   },
+   {
+    "say": "It is fine to joke about what others hold sacred.",
+    "truth": "The Golden Rule covers this too.",
+    "ref": "Matthew 7:12",
+    "verse": "“Therefore all things whatsoever ye would that men should do to you, do ye even so to them: for this is the law and the prophets.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "What we wear is a quiet reminder. The real protection is Jesus Christ, and a life that keeps His covenants."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les vêtements sacrés n’ont pas de place dans les Écritures.",
+    "truth": "Dieu a demandé à Moïse d’en faire faire.",
+    "ref": "Exode 28:2",
+    "verse": "« Tu feras à Aaron, ton frère, des vêtements sacrés, pour marquer sa dignité et pour lui servir de parure. »"
+   },
+   {
+    "say": "C’est comme un porte-bonheur.",
+    "truth": "Paul s’est servi du vêtement pour enseigner ce que nous devons vraiment revêtir.",
+    "ref": "Colossiens 3:12",
+    "verse": "« Ainsi donc, comme des élus de Dieu, saints et bien-aimés, revêtez-vous d’entrailles de miséricorde, de bonté, d’humilité, de douceur, de patience. »"
+   },
+   {
+    "say": "On peut plaisanter sur ce que d’autres tiennent pour sacré.",
+    "truth": "La règle d’or s’applique ici aussi.",
+    "ref": "Matthieu 7:12",
+    "verse": "« Tout ce que vous voulez que les hommes fassent pour vous, faites-le de même pour eux, car c’est la loi et les prophètes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce que nous portons est un rappel discret. La vraie protection est Jésus-Christ, et une vie qui respecte ses alliances."
+  }
+ }
+}

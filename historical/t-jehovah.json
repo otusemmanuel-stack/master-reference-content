@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The God of the Old Testament was only angry.",
+    "truth": "King David knew Him well.",
+    "ref": "Psalm 103:8",
+    "verse": "“The LORD is merciful and gracious, slow to anger, and plenteous in mercy.”"
+   },
+   {
+    "say": "Jesus Christ began at Bethlehem.",
+    "truth": "Micah named the town, and said more.",
+    "ref": "Micah 5:2",
+    "verse": "“But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel; whose goings forth have been from of old, from everlasting.”"
+   },
+   {
+    "say": "Someone else gave the law to Moses.",
+    "truth": "The risen Lord told the Nephites who gave it.",
+    "ref": "3 Nephi 15:5",
+    "verse": "“Behold, I am he that gave the law, and I am he who covenanted with my people Israel; therefore, the law in me is fulfilled, for I have come to fulfil the law; therefore it hath an end.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The God of the Old Testament and the Savior of the New are the same loving Lord, Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le Dieu de l’Ancien Testament n’était que colère.",
+    "truth": "Le roi David le connaissait bien.",
+    "ref": "Psaumes 103:8",
+    "verse": "« L’Éternel est miséricordieux et compatissant, Lent à la colère et riche en bonté »"
+   },
+   {
+    "say": "Jésus-Christ a commencé à Bethléem.",
+    "truth": "Michée a nommé la ville, et il a dit davantage.",
+    "ref": "Michée 5:2",
+    "verse": "« Et toi, Bethléhem Éphrata, Petite entre les milliers de Juda, De toi sortira pour moi Celui qui dominera sur Israël, Et dont l’origine remonte aux temps anciens, Aux jours de l’éternité. »"
+   },
+   {
+    "say": "C’est un autre qui a donné la loi à Moïse.",
+    "truth": "Le Seigneur ressuscité a dit aux Néphites qui l’avait donnée.",
+    "ref": "3 Néphi 15:5",
+    "verse": "« Voici, je suis celui qui a donné la loi, et je suis celui qui a fait alliance avec mon peuple d’Israël ; c’est pourquoi, la loi est accomplie en moi, car je suis venu pour accomplir la loi ; c’est pourquoi elle est finie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le Dieu de l’Ancien Testament et le Sauveur du Nouveau sont le même Seigneur aimant, Jésus-Christ."
+  }
+ }
+}

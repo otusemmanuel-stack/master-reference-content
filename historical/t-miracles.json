@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A miracle breaks the laws of nature.",
+    "truth": "God knows far more than we do. What surprises us does not surprise Him.",
+    "ref": "Romans 11:33",
+    "verse": "“O the depth of the riches both of the wisdom and knowledge of God! how unsearchable are his judgments, and his ways past finding out!”"
+   },
+   {
+    "say": "The more science explains, the less room there is for God.",
+    "truth": "David looked at the sky and saw it the other way.",
+    "ref": "Psalm 19:1",
+    "verse": "“The heavens declare the glory of God; and the firmament sheweth his handywork.”"
+   },
+   {
+    "say": "The day of miracles is over.",
+    "truth": "Moroni wrote to people who said this.",
+    "ref": "Mormon 9:9",
+    "verse": "“For do we not read that God is the same yesterday, today, and forever, and in him there is no variableness neither shadow of changing?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is not a God of the past. Ask in faith, act in faith, and leave the timing to Him. Jesus Christ still has the same power."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un miracle brise les lois de la nature.",
+    "truth": "Dieu en sait bien plus que nous. Ce qui nous surprend ne le surprend pas.",
+    "ref": "Romains 11:33",
+    "verse": "« O profondeur de la richesse, de la sagesse et de la science de Dieu ! Que ses jugements sont insondables, et ses voies incompréhensibles »"
+   },
+   {
+    "say": "Plus la science explique, moins il y a de place pour Dieu.",
+    "truth": "David a regardé le ciel et a vu le contraire.",
+    "ref": "Psaumes 19:1",
+    "verse": "« Les cieux racontent la gloire de Dieu, Et l’étendue manifeste l’œuvre de ses mains »"
+   },
+   {
+    "say": "Le temps des miracles est passé.",
+    "truth": "Moroni a écrit à ceux qui disaient cela.",
+    "ref": "Mormon 9:9",
+    "verse": "« Car ne lisons-nous pas que Dieu est le même hier, aujourd’hui et à jamais, et qu’en lui il n’y a ni variation, ni ombre de changement ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’est pas un Dieu du passé. Demandez avec foi, agissez avec foi, et laissez-lui le moment. Jésus-Christ a toujours le même pouvoir."
+  }
+ }
+}

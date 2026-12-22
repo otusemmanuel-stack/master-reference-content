@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Praying to the Father leaves Jesus Christ out.",
+    "truth": "We pray in His name, and He is the One who acts.",
+    "ref": "John 14:13",
+    "verse": "“And whatsoever ye shall ask in my name, that will I do, that the Father may be glorified in the Son.”"
+   },
+   {
+    "say": "God knows what I need, so I do not have to ask.",
+    "truth": "He knows, and He still wants to hear it from us.",
+    "ref": "Philippians 4:6",
+    "verse": "“Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.”"
+   },
+   {
+    "say": "Someone holier than me should pray for me.",
+    "truth": "Others can pray for us. But the door is open to each of us.",
+    "ref": "Hebrews 4:16",
+    "verse": "“Let us therefore come boldly unto the throne of grace, that we may obtain mercy, and find grace to help in time of need.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Prayer is a child talking to a Father. Jesus Christ opened the way, and we are welcome every time."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Prier le Père met Jésus-Christ de côté.",
+    "truth": "Nous prions en son nom, et c’est lui qui agit.",
+    "ref": "Jean 14:13",
+    "verse": "« et tout ce que vous demanderez en mon nom, je le ferai, afin que le Père soit glorifié dans le Fils. »"
+   },
+   {
+    "say": "Dieu sait ce dont j’ai besoin, donc je n’ai pas à demander.",
+    "truth": "Il le sait, et il veut quand même l’entendre de nous.",
+    "ref": "Philippiens 4:6",
+    "verse": "« Ne vous inquiétez de rien ; mais en toute chose faites connaître vos besoins à Dieu par des prières et des supplications, avec des actions de grâces. »"
+   },
+   {
+    "say": "Une personne plus sainte que moi doit prier pour moi.",
+    "truth": "D’autres peuvent prier pour nous. Mais la porte est ouverte à chacun.",
+    "ref": "Hébreux 4:16",
+    "verse": "« Approchons-nous donc avec assurance du trône de la grâce, afin d’obtenir miséricorde et de trouver grâce, pour être secourus dans nos besoins. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La prière, c’est un enfant qui parle à son Père. Jésus-Christ a ouvert la voie, et nous sommes toujours les bienvenus."
+  }
+ }
+}

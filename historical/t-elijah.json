@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Family records have nothing to do with God.",
+    "truth": "Nehemiah said where the idea came from.",
+    "ref": "Nehemiah 7:5",
+    "verse": "“God put into mine heart to gather together the nobles, and the rulers, and the people, that they might be reckoned by genealogy”"
+   },
+   {
+    "say": "The dead do not know or care.",
+    "truth": "To God they are all alive.",
+    "ref": "Luke 20:38",
+    "verse": "“For he is not a God of the dead, but of the living: for all live unto him.”"
+   },
+   {
+    "say": "There are too many names, so I should not begin.",
+    "truth": "We do our part gladly, and God does the rest.",
+    "ref": "Doctrine and Covenants 123:17",
+    "verse": "“Therefore, dearly beloved brethren, let us cheerfully do all things that lie in our power; and then may we stand still, with the utmost assurance, to see the salvation of God, and for his arm to be revealed.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Our families reach back and forward. Each name we find is a person Jesus Christ knows and loves."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les registres familiaux n’ont rien à voir avec Dieu.",
+    "truth": "Néhémie a dit d’où venait l’idée.",
+    "ref": "Néhémie 7:5",
+    "verse": "« Mon Dieu me mit au cœur d’assembler les grands, les magistrats et le peuple, pour en faire le dénombrement »"
+   },
+   {
+    "say": "Les morts ne savent rien et ne s’en soucient pas.",
+    "truth": "Pour Dieu, ils sont tous vivants.",
+    "ref": "Luc 20:38",
+    "verse": "« Or, Dieu n’est pas Dieu des morts, mais des vivants ; car pour lui tous sont vivants. »"
+   },
+   {
+    "say": "Il y a trop de noms, donc inutile de commencer.",
+    "truth": "Nous faisons notre part avec joie, et Dieu fait le reste.",
+    "ref": "Doctrine et Alliances 123:17",
+    "verse": "« C’est pourquoi, frères tendrement aimés, faisons de bon gré tout ce qui est en notre pouvoir ; alors nous pourrons nous tenir là avec la plus grande assurance pour voir le salut de Dieu, et voir son bras se révéler. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nos familles s’étendent vers le passé et vers l’avenir. Chaque nom que nous trouvons est une personne que Jésus-Christ connaît et aime."
+  }
+ }
+}

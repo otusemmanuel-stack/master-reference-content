@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The signs tell us the date.",
+    "truth": "His last words before He ascended answered this.",
+    "ref": "Acts 1:7",
+    "verse": "“And he said unto them, It is not for you to know the times or the seasons, which the Father hath put in his own power.”"
+   },
+   {
+    "say": "His reign on earth is only a picture.",
+    "truth": "Jeremiah wrote it plainly.",
+    "ref": "Jeremiah 23:5",
+    "verse": "“Behold, the days come, saith the LORD, that I will raise unto David a righteous Branch, and a King shall reign and prosper, and shall execute judgment and justice in the earth.”"
+   },
+   {
+    "say": "We should be afraid of that day.",
+    "truth": "Paul spoke of people who look forward to it.",
+    "ref": "2 Timothy 4:8",
+    "verse": "“Henceforth there is laid up for me a crown of righteousness, which the Lord, the righteous judge, shall give me at that day: and not to me only, but unto all them also that love his appearing.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The day is His. The preparation is ours. Those who love Jesus Christ will be glad to see Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les signes nous donnent la date.",
+    "truth": "Ses dernières paroles avant de monter au ciel ont répondu à cela.",
+    "ref": "Actes 1:7",
+    "verse": "« Il leur répondit : Ce n’est pas à vous de connaître les temps ou les moments que le Père a fixés de sa propre autorité. »"
+   },
+   {
+    "say": "Son règne sur la terre n’est qu’une image.",
+    "truth": "Jérémie l’a écrit clairement.",
+    "ref": "Jérémie 23:5",
+    "verse": "« Voici, les jours viennent, dit l’Éternel, Où je susciterai à David un germe juste ; Il régnera en roi et prospérera, Il pratiquera la justice et l’équité dans le pays. »"
+   },
+   {
+    "say": "Nous devrions avoir peur de ce jour.",
+    "truth": "Paul a parlé de ceux qui l’attendent avec joie.",
+    "ref": "2 Timothée 4:8",
+    "verse": "« Désormais la couronne de justice m’est réservée ; le Seigneur, le juste juge, me la donnera dans ce jour-là, et non seulement à moi, mais encore à tous ceux qui auront aimé son avènement. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le jour lui appartient. La préparation nous appartient. Ceux qui aiment Jésus-Christ seront heureux de le voir."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Knowing the words is enough.",
+    "truth": "James asked for more.",
+    "ref": "James 1:22",
+    "verse": "“But be ye doers of the word, and not hearers only, deceiving your own selves.”"
+   },
+   {
+    "say": "They are for winning arguments.",
+    "truth": "Peter said to answer with gentleness.",
+    "ref": "1 Peter 3:15",
+    "verse": "“be ready always to give an answer to every man that asketh you a reason of the hope that is in you with meekness and fear”"
+   },
+   {
+    "say": "Children are too young to learn them.",
+    "truth": "Timothy learned holy things as a small child.",
+    "ref": "2 Timothy 3:15",
+    "verse": "“And that from a child thou hast known the holy scriptures, which are able to make thee wise unto salvation through faith which is in Christ Jesus.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "These short lines are a beginning. The goal is to know Jesus Christ and live as He taught."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Connaître les mots suffit.",
+    "truth": "Jacques a demandé davantage.",
+    "ref": "Jacques 1:22",
+    "verse": "« Mettez en pratique la parole, et ne vous bornez pas à l’écouter, en vous trompant vous-mêmes par de faux raisonnements. »"
+   },
+   {
+    "say": "Ils servent à gagner des débats.",
+    "truth": "Pierre a dit de répondre avec douceur.",
+    "ref": "1 Pierre 3:15",
+    "verse": "« étant toujours prêts à vous défendre, avec douceur et respect »"
+   },
+   {
+    "say": "Les enfants sont trop jeunes pour les apprendre.",
+    "truth": "Timothée a appris les choses saintes tout petit.",
+    "ref": "2 Timothée 3:15",
+    "verse": "« dès ton enfance, tu connais les saintes lettres, qui peuvent te rendre sage à salut par la foi en Jésus-Christ. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ces courtes phrases sont un début. Le but est de connaître Jésus-Christ et de vivre comme il l’a enseigné."
+  }
+ }
+}

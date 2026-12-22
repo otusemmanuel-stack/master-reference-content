@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A body would limit God.",
+    "truth": "His glorified body is not weak like ours.",
+    "ref": "Jeremiah 32:27",
+    "verse": "“Behold, I am the LORD, the God of all flesh: is there any thing too hard for me?”"
+   },
+   {
+    "say": "“God is a Spirit” means He cannot have a body.",
+    "truth": "Paul said something like it about people who are alive and have bodies.",
+    "ref": "1 Corinthians 6:17",
+    "verse": "“But he that is joined unto the Lord is one spirit.”"
+   },
+   {
+    "say": "He is too far away to hear me.",
+    "truth": "He knows what we will say before we say it.",
+    "ref": "Isaiah 65:24",
+    "verse": "“And it shall come to pass, that before they call, I will answer; and while they are yet speaking, I will hear.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is real, and He is near. He hears you when you pray in the name of Jesus Christ, even before you finish."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un corps limiterait Dieu.",
+    "truth": "Son corps glorifié n’est pas faible comme le nôtre.",
+    "ref": "Jérémie 32:27",
+    "verse": "« Voici, je suis l’Éternel, le Dieu de toute chair. Y a-t-il rien qui soit étonnant de ma part ? »"
+   },
+   {
+    "say": "« Dieu est Esprit » veut dire qu’il ne peut pas avoir de corps.",
+    "truth": "Paul a dit quelque chose de semblable au sujet de personnes vivantes qui ont un corps.",
+    "ref": "1 Corinthiens 6:17",
+    "verse": "« Mais celui qui s’attache au Seigneur est avec lui un seul esprit. »"
+   },
+   {
+    "say": "Il est trop loin pour m’entendre.",
+    "truth": "Il sait ce que nous allons dire avant que nous le disions.",
+    "ref": "Ésaïe 65:24",
+    "verse": "« Avant qu’ils m’invoquent, je répondrai ; Avant qu’ils aient cessé de parler, j’exaucerai. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est réel, et il est proche. Il vous entend quand vous priez au nom de Jésus-Christ, avant même que vous ayez fini."
+  }
+ }
+}

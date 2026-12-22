@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Hearing living prophets means leaving the Bible.",
+    "truth": "A good householder uses both.",
+    "ref": "Matthew 13:52",
+    "verse": "“every scribe which is instructed unto the kingdom of heaven is like unto a man that is an householder, which bringeth forth out of his treasure things new and old.”"
+   },
+   {
+    "say": "If God spoke once, that is enough for all time.",
+    "truth": "Israel could not live on last week’s bread.",
+    "ref": "Exodus 16:21",
+    "verse": "“And they gathered it every morning, every man according to his eating: and when the sun waxed hot, it melted.”"
+   },
+   {
+    "say": "If I saw a prophet or a miracle, believing would be easy.",
+    "truth": "The Savior said that the heart must be willing first.",
+    "ref": "Luke 16:31",
+    "verse": "“And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The same Lord speaks in the old books and by living servants. Both lead to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Écouter des prophètes vivants, c’est quitter la Bible.",
+    "truth": "Un bon maître de maison se sert des deux.",
+    "ref": "Matthieu 13:52",
+    "verse": "« tout scribe instruit de ce qui regarde le royaume des cieux est semblable à un maître de maison qui tire de son trésor des choses nouvelles et des choses anciennes. »"
+   },
+   {
+    "say": "Si Dieu a parlé une fois, cela suffit pour toujours.",
+    "truth": "Israël ne pouvait pas vivre du pain de la semaine passée.",
+    "ref": "Exode 16:21",
+    "verse": "« Tous les matins, chacun ramassait ce qu’il fallait pour sa nourriture ; et quand venait la chaleur du soleil, cela fondait. »"
+   },
+   {
+    "say": "Si je voyais un prophète ou un miracle, croire serait facile.",
+    "truth": "Le Sauveur a dit que le cœur doit d’abord le vouloir.",
+    "ref": "Luc 16:31",
+    "verse": "« Et Abraham lui dit : S’ils n’écoutent pas Moïse et les prophètes, ils ne se laisseront pas persuader quand même quelqu’un des morts ressusciterait. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le même Seigneur parle dans les livres anciens et par des serviteurs vivants. Les deux conduisent à Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Since She is our Mother, we should pray to Her.",
+    "truth": "The Savior taught how families should pray.",
+    "ref": "3 Nephi 18:21",
+    "verse": "“Pray in your families unto the Father, always in my name, that your wives and your children may be blessed.”"
+   },
+   {
+    "say": "I may fill in the missing parts with my own ideas.",
+    "truth": "Scripture asks us not to do that.",
+    "ref": "Proverbs 30:6",
+    "verse": "“Add thou not unto his words, lest he reprove thee, and thou be found a liar.”"
+   },
+   {
+    "say": "A mother’s love teaches us nothing about heaven.",
+    "truth": "The Lord Himself used it to describe His own.",
+    "ref": "Isaiah 66:13",
+    "verse": "“As one whom his mother comforteth, so will I comfort you; and ye shall be comforted in Jerusalem.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We can be glad for what is known and be patient with what is not. We pray to our Father, in the name of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Puisqu’elle est notre Mère, nous devrions la prier.",
+    "truth": "Le Sauveur a enseigné comment les familles doivent prier.",
+    "ref": "3 Néphi 18:21",
+    "verse": "« Priez le Père dans vos familles, toujours en mon nom, afin que vos épouses et vos enfants soient bénis. »"
+   },
+   {
+    "say": "Je peux compléter ce qui manque avec mes propres idées.",
+    "truth": "Les Écritures nous demandent de ne pas le faire.",
+    "ref": "Proverbes 30:6",
+    "verse": "« N’ajoute rien à ses paroles, De peur qu’il ne te reprenne et que tu ne sois trouvé menteur. »"
+   },
+   {
+    "say": "L’amour d’une mère ne nous apprend rien sur le ciel.",
+    "truth": "Le Seigneur lui-même s’en est servi pour décrire le sien.",
+    "ref": "Ésaïe 66:13",
+    "verse": "« Comme un homme que sa mère console, Ainsi je vous consolerai ; Vous serez consolés dans Jérusalem. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous pouvons nous réjouir de ce qui est connu et être patients pour le reste. Nous prions notre Père, au nom de Jésus-Christ."
+  }
+ }
+}

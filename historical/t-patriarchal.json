@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If a promise has not come in this life, the blessing was wrong.",
+    "truth": "Abraham and Sarah died still waiting, and God kept His word.",
+    "ref": "Hebrews 11:13",
+    "verse": "“These all died in faith, not having received the promises, but having seen them afar off”"
+   },
+   {
+    "say": "Some tribes are better than others.",
+    "truth": "The same Lord is rich toward all.",
+    "ref": "Romans 10:12",
+    "verse": "“For there is no difference between the Jew and the Greek: for the same Lord over all is rich unto all that call upon him.”"
+   },
+   {
+    "say": "I should tell everyone what mine says.",
+    "truth": "It is sacred. Mary knew how to treat sacred things.",
+    "ref": "Luke 2:19",
+    "verse": "“But Mary kept all these things, and pondered them in her heart.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A blessing is God’s personal word to you. Its promises are kept through Jesus Christ, in His time."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si une promesse ne s’est pas réalisée dans cette vie, la bénédiction était fausse.",
+    "truth": "Abraham et Sara sont morts en attendant encore, et Dieu a tenu parole.",
+    "ref": "Hébreux 11:13",
+    "verse": "« C’est dans la foi qu’ils sont tous morts, sans avoir obtenu les choses promises ; mais ils les ont vues et saluées de loin »"
+   },
+   {
+    "say": "Certaines tribus sont meilleures que d’autres.",
+    "truth": "Le même Seigneur est riche pour tous.",
+    "ref": "Romains 10:12",
+    "verse": "« Il n’y a aucune différence, en effet, entre le Juif et le Grec, puisqu’ils ont tous un même Seigneur, qui est riche pour tous ceux qui l’invoquent. »"
+   },
+   {
+    "say": "Je devrais dire à tous ce que dit la mienne.",
+    "truth": "Elle est sacrée. Marie savait comment traiter les choses sacrées.",
+    "ref": "Luc 2:19",
+    "verse": "« Marie gardait toutes ces choses, et les repassait dans son cœur. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une bénédiction est la parole personnelle de Dieu pour vous. Ses promesses s’accomplissent par Jésus-Christ, en son temps."
+  }
+ }
+}

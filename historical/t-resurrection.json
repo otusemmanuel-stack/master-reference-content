@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It will be a different body, not mine.",
+    "truth": "Job expected to see God with his own eyes.",
+    "ref": "Job 19:27",
+    "verse": "“Whom I shall see for myself, and mine eyes shall behold, and not another; though my reins be consumed within me.”"
+   },
+   {
+    "say": "People lost at sea or burned cannot rise.",
+    "truth": "John saw every place give back its dead.",
+    "ref": "Revelation 20:13",
+    "verse": "“And the sea gave up the dead which were in it; and death and hell delivered up the dead which were in them: and they were judged every man according to their works.”"
+   },
+   {
+    "say": "Only good people will rise.",
+    "truth": "Paul told a Roman governor that all will.",
+    "ref": "Acts 24:15",
+    "verse": "“And have hope toward God, which they themselves also allow, that there shall be a resurrection of the dead, both of the just and unjust.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Death takes nothing that Jesus Christ cannot give back. We will rise with real bodies, and we will know one another."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce sera un autre corps, pas le mien.",
+    "truth": "Job s’attendait à voir Dieu de ses propres yeux.",
+    "ref": "Job 19:27",
+    "verse": "« Je le verrai, et il me sera favorable ; Mes yeux le verront, et non ceux d’un autre ; Mon âme languit d’attente au dedans de moi. »"
+   },
+   {
+    "say": "Ceux qui sont perdus en mer ou brûlés ne peuvent pas ressusciter.",
+    "truth": "Jean a vu chaque lieu rendre ses morts.",
+    "ref": "Apocalypse 20:13",
+    "verse": "« La mer rendit les morts qui étaient en elle, la mort et le séjour des morts rendirent les morts qui étaient en eux ; et chacun fut jugé selon ses œuvres. »"
+   },
+   {
+    "say": "Seuls les bons ressusciteront.",
+    "truth": "Paul a dit à un gouverneur romain que tous ressusciteront.",
+    "ref": "Actes 24:15",
+    "verse": "« et ayant en Dieu cette espérance, comme ils l’ont eux-mêmes, qu’il y aura une résurrection des justes et des injustes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La mort ne prend rien que Jésus-Christ ne puisse rendre. Nous ressusciterons avec de vrais corps, et nous nous reconnaîtrons."
+  }
+ }
+}

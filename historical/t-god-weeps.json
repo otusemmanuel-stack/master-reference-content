@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A strong God has no feelings.",
+    "truth": "The Savior met a widow who was burying her only son.",
+    "ref": "Luke 7:13",
+    "verse": "“And when the Lord saw her, he had compassion on her, and said unto her, Weep not.”"
+   },
+   {
+    "say": "God watches our pain from far away.",
+    "truth": "David said that He comes close.",
+    "ref": "Psalm 34:18",
+    "verse": "“The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.”"
+   },
+   {
+    "say": "My tears are too small for God to notice.",
+    "truth": "David believed that God kept every one.",
+    "ref": "Psalm 56:8",
+    "verse": "“Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Your tears are seen. God feels them with you, and Jesus Christ came to dry them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un Dieu fort n’a pas de sentiments.",
+    "truth": "Le Sauveur a rencontré une veuve qui enterrait son fils unique.",
+    "ref": "Luc 7:13",
+    "verse": "« Le Seigneur, l’ayant vue, fut ému de compassion pour elle, et lui dit : Ne pleure pas ! »"
+   },
+   {
+    "say": "Dieu regarde notre douleur de loin.",
+    "truth": "David a dit qu’il s’approche.",
+    "ref": "Psaumes 34:18",
+    "verse": "« L’Éternel est près de ceux qui ont le cœur brisé, Et il sauve ceux qui ont l’esprit dans l’abattement. »"
+   },
+   {
+    "say": "Mes larmes sont trop petites pour que Dieu les remarque.",
+    "truth": "David croyait que Dieu gardait chacune d’elles.",
+    "ref": "Psaumes 56:8",
+    "verse": "« Tu comptes les pas de ma vie errante ; Recueille mes larmes dans ton outre : Ne sont-elles pas inscrites dans ton livre ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vos larmes sont vues. Dieu les ressent avec vous, et Jésus-Christ est venu les essuyer."
+  }
+ }
+}

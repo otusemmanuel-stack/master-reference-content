@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "People before Christ did not know about Him.",
+    "truth": "Jacob wrote this hundreds of years before He was born.",
+    "ref": "Jacob 4:4",
+    "verse": "“we knew of Christ, and we had a hope of his glory”"
+   },
+   {
+    "say": "Abraham only looked for a land.",
+    "truth": "He was looking for something no land could give.",
+    "ref": "Hebrews 11:10",
+    "verse": "“For he looked for a city which hath foundations, whose builder and maker is God.”"
+   },
+   {
+    "say": "Animal sacrifices took away sin.",
+    "truth": "They only pointed to the sacrifice that could.",
+    "ref": "Hebrews 10:4",
+    "verse": "“For it is not possible that the blood of bulls and of goats should take away sins.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "From Adam until today, everyone who is saved is saved by Jesus Christ. There has never been another way."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les gens qui ont vécu avant le Christ ne le connaissaient pas.",
+    "truth": "Jacob a écrit ceci des centaines d’années avant sa naissance.",
+    "ref": "Jacob 4:4",
+    "verse": "« nous avions connaissance du Christ et que nous avions l’espérance de sa gloire »"
+   },
+   {
+    "say": "Abraham ne cherchait qu’un pays.",
+    "truth": "Il cherchait ce qu’aucun pays ne pouvait donner.",
+    "ref": "Hébreux 11:10",
+    "verse": "« Car il attendait la cité qui a de solides fondements, celle dont Dieu est l’architecte et le constructeur. »"
+   },
+   {
+    "say": "Les sacrifices d’animaux ôtaient les péchés.",
+    "truth": "Ils annonçaient seulement le sacrifice qui le pouvait.",
+    "ref": "Hébreux 10:4",
+    "verse": "« car il est impossible que le sang des taureaux et des boucs ôte les péchés. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "D’Adam jusqu’à aujourd’hui, tous ceux qui sont sauvés le sont par Jésus-Christ. Il n’y a jamais eu d’autre chemin."
+  }
+ }
+}

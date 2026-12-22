@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Members worship Mormon.",
+    "truth": "Mormon said who he was.",
+    "ref": "3 Nephi 5:13",
+    "verse": "“Behold, I am a disciple of Jesus Christ, the Son of God. I have been called of him to declare his word among his people, that they might have everlasting life.”"
+   },
+   {
+    "say": "A name makes no difference.",
+    "truth": "Peter told the rulers in Jerusalem that one name does.",
+    "ref": "Acts 4:12",
+    "verse": "“Neither is there salvation in any other: for there is none other name under heaven given among men, whereby we must be saved.”"
+   },
+   {
+    "say": "When people use a nickname to mock us, we should be ashamed.",
+    "truth": "The word “Christian” may have begun that way. Peter was not ashamed.",
+    "ref": "1 Peter 4:16",
+    "verse": "“Yet if any man suffer as a Christian, let him not be ashamed; but let him glorify God on this behalf.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The name that matters is His. We try to live so that others think of Jesus Christ when they see us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les membres adorent Mormon.",
+    "truth": "Mormon a dit qui il était.",
+    "ref": "3 Néphi 5:13",
+    "verse": "« Voici, je suis disciple de Jésus-Christ, le Fils de Dieu. J’ai été appelé par lui pour annoncer sa parole parmi son peuple, afin qu’il ait la vie éternelle. »"
+   },
+   {
+    "say": "Un nom ne change rien.",
+    "truth": "Pierre a dit aux chefs de Jérusalem qu’un nom compte.",
+    "ref": "Actes 4:12",
+    "verse": "« Il n’y a de salut en aucun autre ; car il n’y a sous le ciel aucun autre nom qui ait été donné parmi les hommes, par lequel nous devions être sauvés. »"
+   },
+   {
+    "say": "Quand on nous donne un surnom pour se moquer, nous devrions avoir honte.",
+    "truth": "Le mot « chrétien » a peut-être commencé ainsi. Pierre n’en avait pas honte.",
+    "ref": "1 Pierre 4:16",
+    "verse": "« Mais si quelqu’un souffre comme chrétien, qu’il n’en ait point honte, et que plutôt il glorifie Dieu à cause de ce nom. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le nom qui compte est le sien. Nous essayons de vivre de façon que les autres pensent à Jésus-Christ en nous voyant."
+  }
+ }
+}

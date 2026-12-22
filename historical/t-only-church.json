@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God does not hear people of other churches.",
+    "truth": "David said who may call on Him.",
+    "ref": "Psalm 145:18",
+    "verse": "“The LORD is nigh unto all them that call upon him, to all that call upon him in truth.”"
+   },
+   {
+    "say": "Good done by others does not count.",
+    "truth": "The disciples once tried to stop such a man. The Savior told them not to.",
+    "ref": "Mark 9:40",
+    "verse": "“For he that is not against us is on our part.”"
+   },
+   {
+    "say": "Members are better than other people.",
+    "truth": "Paul had a warning for anyone who thinks so.",
+    "ref": "Romans 12:3",
+    "verse": "“to every man that is among you, not to think of himself more highly than he ought to think; but to think soberly”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "This claim is about authority, not about who is a good person. Jesus Christ loves every soul, and He invites all to come."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu n’entend pas les gens des autres églises.",
+    "truth": "David a dit qui peut l’invoquer.",
+    "ref": "Psaumes 145:18",
+    "verse": "« L’Éternel est près de tous ceux qui l’invoquent, De tous ceux qui l’invoquent avec sincérité »"
+   },
+   {
+    "say": "Le bien fait par les autres ne compte pas.",
+    "truth": "Les disciples ont un jour voulu arrêter un tel homme. Le Sauveur leur a dit de ne pas le faire.",
+    "ref": "Marc 9:40",
+    "verse": "« Qui n’est pas contre nous est pour nous. »"
+   },
+   {
+    "say": "Les membres sont meilleurs que les autres.",
+    "truth": "Paul avait un avertissement pour ceux qui le pensent.",
+    "ref": "Romains 12:3",
+    "verse": "« je dis à chacun de vous de n’avoir pas de lui-même une trop haute opinion, mais de revêtir des sentiments modestes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Cette affirmation parle d’autorité, et non de qui est une bonne personne. Jésus-Christ aime chaque âme, et il invite chacun à venir."
+  }
+ }
+}

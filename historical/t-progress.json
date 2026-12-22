@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "In heaven there is nothing to do.",
+    "truth": "John saw people at work.",
+    "ref": "Revelation 22:3",
+    "verse": "“And there shall be no more curse: but the throne of God and of the Lamb shall be in it; and his servants shall serve him”"
+   },
+   {
+    "say": "I can change later, after this life.",
+    "truth": "Amulek begged his people not to wait.",
+    "ref": "Alma 34:31",
+    "verse": "“now is the time and the day of your salvation”"
+   },
+   {
+    "say": "Eternal life only means living a long time.",
+    "truth": "The Savior offered a full life, and not only a long one.",
+    "ref": "John 10:10",
+    "verse": "“I am come that they might have life, and that they might have it more abundantly.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Eternal life is not endless waiting. It is growing, serving and loving with God because of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Au ciel, il n’y a rien à faire.",
+    "truth": "Jean a vu des gens au travail.",
+    "ref": "Apocalypse 22:3",
+    "verse": "« Il n’y aura plus d’anathème. Le trône de Dieu et de l’agneau sera dans la ville ; ses serviteurs le serviront »"
+   },
+   {
+    "say": "Je pourrai changer plus tard, après cette vie.",
+    "truth": "Amulek a supplié son peuple de ne pas attendre.",
+    "ref": "Alma 34:31",
+    "verse": "« c’est maintenant le moment et le jour de votre salut »"
+   },
+   {
+    "say": "La vie éternelle veut seulement dire vivre longtemps.",
+    "truth": "Le Sauveur a offert une vie pleine, et pas seulement longue.",
+    "ref": "Jean 10:10",
+    "verse": "« moi, je suis venu afin que les brebis aient la vie, et qu’elles soient dans l’abondance. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La vie éternelle n’est pas une attente sans fin. C’est grandir, servir et aimer avec Dieu grâce à Jésus-Christ."
+  }
+ }
+}

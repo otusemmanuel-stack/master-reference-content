@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Only rich people are proud.",
+    "truth": "In the parable, the proud man was in the temple praying.",
+    "ref": "Luke 18:11",
+    "verse": "“The Pharisee stood and prayed thus with himself, God, I thank thee, that I am not as other men are, extortioners, unjust, adulterers, or even as this publican.”"
+   },
+   {
+    "say": "Being humble means being weak.",
+    "truth": "Moses faced a king and led a nation.",
+    "ref": "Numbers 12:3",
+    "verse": "“(Now the man Moses was very meek, above all the men which were upon the face of the earth.)”"
+   },
+   {
+    "say": "Taking advice makes me look small.",
+    "truth": "Solomon thought the opposite.",
+    "ref": "Proverbs 12:15",
+    "verse": "“The way of a fool is right in his own eyes: but he that hearkeneth unto counsel is wise.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Pride asks who is better. Humility asks who needs help. Jesus Christ was the greatest of all, and He knelt to serve."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Seuls les riches sont orgueilleux.",
+    "truth": "Dans la parabole, l’homme orgueilleux priait dans le temple.",
+    "ref": "Luc 18:11",
+    "verse": "« Le pharisien, debout, priait ainsi en lui-même : O Dieu, je te rends grâces de ce que je ne suis pas comme le reste des hommes, qui sont ravisseurs, injustes, adultères, ou même comme ce publicain »"
+   },
+   {
+    "say": "Être humble, c’est être faible.",
+    "truth": "Moïse a affronté un roi et conduit une nation.",
+    "ref": "Nombres 12:3",
+    "verse": "« Or, Moïse était un homme fort patient, plus qu’aucun homme sur la face de la terre. »"
+   },
+   {
+    "say": "Accepter un conseil me rabaisse.",
+    "truth": "Salomon pensait le contraire.",
+    "ref": "Proverbes 12:15",
+    "verse": "« La voie de l’insensé est droite à ses yeux, Mais celui qui écoute les conseils est sage. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’orgueil demande qui est meilleur. L’humilité demande qui a besoin d’aide. Jésus-Christ était le plus grand de tous, et il s’est agenouillé pour servir."
+  }
+ }
+}

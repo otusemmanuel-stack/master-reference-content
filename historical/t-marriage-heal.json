@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "What we lost can never come back.",
+    "truth": "The Lord made this promise to a people who had lost almost everything.",
+    "ref": "Joel 2:25",
+    "verse": "“I will restore to you the years that the locust hath eaten”"
+   },
+   {
+    "say": "Forgiving means staying where I am being hurt.",
+    "truth": "Forgiveness is right, and so is safety. Solomon called it wise.",
+    "ref": "Proverbs 22:3",
+    "verse": "“A prudent man foreseeth the evil, and hideth himself: but the simple pass on, and are punished.”"
+   },
+   {
+    "say": "One kind word will not change anything.",
+    "truth": "It can turn a whole evening.",
+    "ref": "Proverbs 15:1",
+    "verse": "“A soft answer turneth away wrath: but grievous words stir up anger.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Healing takes two honest hearts and time. Jesus Christ can restore what seemed lost, and He never asks anyone to live in danger."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce que nous avons perdu ne reviendra jamais.",
+    "truth": "Le Seigneur a fait cette promesse à un peuple qui avait presque tout perdu.",
+    "ref": "Joël 2:25",
+    "verse": "« Je vous remplacerai les années Qu’ont dévorées la sauterelle »"
+   },
+   {
+    "say": "Pardonner veut dire rester là où l’on me fait du mal.",
+    "truth": "Le pardon est juste, et la sécurité aussi. Salomon appelait cela de la sagesse.",
+    "ref": "Proverbes 22:3",
+    "verse": "« L’homme prudent voit le mal et se cache, Mais les simples avancent et sont punis. »"
+   },
+   {
+    "say": "Une parole douce ne changera rien.",
+    "truth": "Elle peut changer toute une soirée.",
+    "ref": "Proverbes 15:1",
+    "verse": "« Une réponse douce calme la fureur, Mais une parole dure excite la colère. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La guérison demande deux cœurs honnêtes et du temps. Jésus-Christ peut restaurer ce qui semblait perdu, et il ne demande à personne de vivre en danger."
+  }
+ }
+}

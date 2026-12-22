@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I must keep quiet to protect my family or the Church.",
+    "truth": "Evil grows in the dark. Telling the police and people you trust is right.",
+    "ref": "Ephesians 5:11",
+    "verse": "“And have no fellowship with the unfruitful works of darkness, but rather reprove them.”"
+   },
+   {
+    "say": "If I had faith, I would not need a doctor or counsellor.",
+    "truth": "The Savior spoke of doctors as good and needed.",
+    "ref": "Matthew 9:12",
+    "verse": "“But when Jesus heard that, he said unto them, They that be whole need not a physician, but they that are sick.”"
+   },
+   {
+    "say": "God did not see what happened to me.",
+    "truth": "He told Moses that He sees and hears.",
+    "ref": "Exodus 3:7",
+    "verse": "“And the LORD said, I have surely seen the affliction of my people which are in Egypt, and have heard their cry by reason of their taskmasters; for I know their sorrows”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "What was done to you is not your sin. You deserve safety, the help of the law and good care, and Jesus Christ will never turn from you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je dois me taire pour protéger ma famille ou l’Église.",
+    "truth": "Le mal grandit dans l’ombre. En parler à la police et à des personnes de confiance est juste.",
+    "ref": "Éphésiens 5:11",
+    "verse": "« et ne prenez point part aux œuvres infructueuses des ténèbres, mais plutôt condamnez-les. »"
+   },
+   {
+    "say": "Si j’avais la foi, je n’aurais pas besoin d’un médecin ou d’un thérapeute.",
+    "truth": "Le Sauveur a parlé des médecins comme utiles et nécessaires.",
+    "ref": "Matthieu 9:12",
+    "verse": "« Ce que Jésus ayant entendu, il dit : Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. »"
+   },
+   {
+    "say": "Dieu n’a pas vu ce qui m’est arrivé.",
+    "truth": "Il a dit à Moïse qu’il voit et qu’il entend.",
+    "ref": "Exode 3:7",
+    "verse": "« L’Éternel dit : J’ai vu la souffrance de mon peuple qui est en Égypte, et j’ai entendu les cris que lui font pousser ses oppresseurs, car je connais ses douleurs. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce qu’on vous a fait n’est pas votre péché. Vous méritez la sécurité, l’aide de la loi et de bons soins, et Jésus-Christ ne se détournera jamais de vous."
+  }
+ }
+}

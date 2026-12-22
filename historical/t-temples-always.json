@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "After Jesus Christ, the disciples stopped going to the temple.",
+    "truth": "Peter and John still went.",
+    "ref": "Acts 3:1",
+    "verse": "“Now Peter and John went up together into the temple at the hour of prayer, being the ninth hour.”"
+   },
+   {
+    "say": "Only Jerusalem ever had a temple of God.",
+    "truth": "Long before, Israel had a holy tent in the desert.",
+    "ref": "Exodus 40:34",
+    "verse": "“Then a cloud covered the tent of the congregation, and the glory of the LORD filled the tabernacle.”"
+   },
+   {
+    "say": "God needs a house to live in.",
+    "truth": "Solomon knew better, even as he built one. We are the ones who need it.",
+    "ref": "1 Kings 8:27",
+    "verse": "“But will God indeed dwell on the earth? behold, the heaven and heaven of heavens cannot contain thee; how much less this house that I have builded?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "From Moses until now, God has asked His people to build a place to meet Him. Every temple points to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Après Jésus-Christ, les disciples ont cessé d’aller au temple.",
+    "truth": "Pierre et Jean y allaient encore.",
+    "ref": "Actes 3:1",
+    "verse": "« Pierre et Jean montaient ensemble au temple, à l’heure de la prière : c’était la neuvième heure. »"
+   },
+   {
+    "say": "Seule Jérusalem a eu un temple de Dieu.",
+    "truth": "Bien avant, Israël avait une tente sainte dans le désert.",
+    "ref": "Exode 40:34",
+    "verse": "« Alors la nuée couvrit la tente d’assignation, et la gloire de l’Éternel remplit le tabernacle. »"
+   },
+   {
+    "say": "Dieu a besoin d’une maison pour y habiter.",
+    "truth": "Salomon le savait bien, même en la bâtissant. C’est nous qui en avons besoin.",
+    "ref": "1 Rois 8:27",
+    "verse": "« Mais quoi ! Dieu habiterait-il véritablement sur la terre ? Voici, les cieux et les cieux des cieux ne peuvent te contenir : combien moins cette maison que je t’ai bâtie ! »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Depuis Moïse jusqu’à maintenant, Dieu a demandé à son peuple de bâtir un lieu pour le rencontrer. Chaque temple montre Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If no one can find Eden, it was never real.",
+    "truth": "Luke traced the Savior’s family line back to a real man.",
+    "ref": "Luke 3:38",
+    "verse": "“Which was the son of Enos, which was the son of Seth, which was the son of Adam, which was the son of God.”"
+   },
+   {
+    "say": "God turned His back on Adam and Eve.",
+    "truth": "Before they left, He took care of them.",
+    "ref": "Genesis 3:21",
+    "verse": "“Unto Adam also and to his wife did the LORD God make coats of skins, and clothed them.”"
+   },
+   {
+    "say": "That kind of beauty is lost forever.",
+    "truth": "Isaiah saw it return.",
+    "ref": "Isaiah 51:3",
+    "verse": "“For the LORD shall comfort Zion: he will comfort all her waste places; and he will make her wilderness like Eden, and her desert like the garden of the LORD; joy and gladness shall be found therein, thanksgiving, and the voice of melody.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "What matters most about Eden is what happened there, and that God promised a Savior, Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si personne ne trouve Éden, il n’a jamais existé.",
+    "truth": "Luc a fait remonter la famille du Sauveur jusqu’à un homme réel.",
+    "ref": "Luc 3:38",
+    "verse": "« fils d’Énos, fils de Seth, fils d’Adam, fils de Dieu. »"
+   },
+   {
+    "say": "Dieu a tourné le dos à Adam et Ève.",
+    "truth": "Avant leur départ, il a pris soin d’eux.",
+    "ref": "Genèse 3:21",
+    "verse": "« L’Éternel Dieu fit à Adam et à sa femme des habits de peau, et il les en revêtit. »"
+   },
+   {
+    "say": "Cette beauté est perdue pour toujours.",
+    "truth": "Ésaïe l’a vue revenir.",
+    "ref": "Ésaïe 51:3",
+    "verse": "« Ainsi l’Éternel a pitié de Sion, Il a pitié de toutes ses ruines ; Il rendra son désert semblable à un Éden, Et sa terre aride à un jardin de l’Éternel. La joie et l’allégresse se trouveront au milieu d’elle, Les actions de grâces et le chant des cantiques. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce qui compte le plus au sujet d’Éden, c’est ce qui s’y est passé, et que Dieu a promis un Sauveur, Jésus-Christ."
+  }
+ }
+}

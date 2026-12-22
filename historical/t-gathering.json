@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is only about moving to a land.",
+    "truth": "First, people are gathered to the Savior.",
+    "ref": "1 Nephi 15:14",
+    "verse": "“they shall come to the knowledge of their Redeemer”"
+   },
+   {
+    "say": "Lost tribes means that God lost them.",
+    "truth": "They are lost to us, not to Him.",
+    "ref": "Isaiah 49:15",
+    "verse": "“Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.”"
+   },
+   {
+    "say": "I have no part in it.",
+    "truth": "The Lord called ordinary members to help.",
+    "ref": "Doctrine and Covenants 29:7",
+    "verse": "“And ye are called to bring to pass the gathering of mine elect; for mine elect hear my voice and harden not their hearts”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The gathering is happening now, one person at a time. Each one who comes to Jesus Christ has been found."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il s’agit seulement d’aller dans un pays.",
+    "truth": "D’abord, les gens sont rassemblés auprès du Sauveur.",
+    "ref": "1 Néphi 15:14",
+    "verse": "« ils parviendront à la connaissance de leur Rédempteur »"
+   },
+   {
+    "say": "Tribus perdues veut dire que Dieu les a perdues.",
+    "truth": "Elles sont perdues pour nous, mais pas pour lui.",
+    "ref": "Ésaïe 49:15",
+    "verse": "« Une femme oublie-t-elle l’enfant qu’elle allaite ? N’a-t-elle pas pitié du fruit de ses entrailles ? Quand elle l’oublierait, Moi je ne t’oublierai point. »"
+   },
+   {
+    "say": "Je n’y ai aucune part.",
+    "truth": "Le Seigneur a appelé des membres ordinaires à y participer.",
+    "ref": "Doctrine et Alliances 29:7",
+    "verse": "« Et vous êtes appelés à réaliser le rassemblement de mes élus, car mes élus entendent ma voix et ne s’endurcissent pas le cœur. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le rassemblement a lieu maintenant, une personne à la fois. Chaque personne qui vient à Jésus-Christ a été retrouvée."
+  }
+ }
+}

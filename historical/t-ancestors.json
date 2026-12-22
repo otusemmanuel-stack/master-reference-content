@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I am under a curse because of my family.",
+    "truth": "Paul told the Saints who took the curse away.",
+    "ref": "Galatians 3:13",
+    "verse": "“Christ hath redeemed us from the curse of the law”"
+   },
+   {
+    "say": "I will always repeat what my parents did.",
+    "truth": "Habits can be strong. A new life in Christ is stronger.",
+    "ref": "2 Corinthians 5:17",
+    "verse": "“Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.”"
+   },
+   {
+    "say": "God enjoys punishing people.",
+    "truth": "Even after Jerusalem fell, this was written about Him.",
+    "ref": "Lamentations 3:33",
+    "verse": "“For he doth not afflict willingly nor grieve the children of men.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No family curse is stronger than Jesus Christ. In Him anyone can begin again."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je suis maudit à cause de ma famille.",
+    "truth": "Paul a dit aux saints qui a enlevé la malédiction.",
+    "ref": "Galates 3:13",
+    "verse": "« Christ nous a rachetés de la malédiction de la loi »"
+   },
+   {
+    "say": "Je répéterai toujours ce que mes parents ont fait.",
+    "truth": "Les habitudes peuvent être fortes. Une vie nouvelle dans le Christ est plus forte.",
+    "ref": "2 Corinthiens 5:17",
+    "verse": "« Si quelqu’un est en Christ, il est une nouvelle créature. Les choses anciennes sont passées ; voici, toutes choses sont devenues nouvelles. »"
+   },
+   {
+    "say": "Dieu prend plaisir à punir.",
+    "truth": "Même après la chute de Jérusalem, ceci a été écrit à son sujet.",
+    "ref": "Lamentations 3:33",
+    "verse": "« Car ce n’est pas volontiers qu’il humilie Et qu’il afflige les enfants des hommes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucune malédiction familiale n’est plus forte que Jésus-Christ. En lui, chacun peut recommencer."
+  }
+ }
+}

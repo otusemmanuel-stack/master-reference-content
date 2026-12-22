@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It was only a dream or a story.",
+    "truth": "John was on the mountain, and he wrote of what he saw.",
+    "ref": "John 1:14",
+    "verse": "“And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth.”"
+   },
+   {
+    "say": "Moses and Jesus Christ are equal.",
+    "truth": "The builder is greater than the house.",
+    "ref": "Hebrews 3:3",
+    "verse": "“For this man was counted worthy of more glory than Moses, inasmuch as he who hath builded the house hath more honour than the house.”"
+   },
+   {
+    "say": "The law of Moses could save people.",
+    "truth": "John said what each one brought.",
+    "ref": "John 1:17",
+    "verse": "“For the law was given by Moses, but grace and truth came by Jesus Christ.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Moses and Elijah served the Savior. The best thing we can do is look to Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce n’était qu’un rêve ou une histoire.",
+    "truth": "Jean était sur la montagne, et il a écrit ce qu’il a vu.",
+    "ref": "Jean 1:14",
+    "verse": "« Et la parole a été faite chair, et elle a habité parmi nous, pleine de grâce et de vérité ; et nous avons contemplé sa gloire, une gloire comme la gloire du Fils unique venu du Père. »"
+   },
+   {
+    "say": "Moïse et Jésus-Christ sont égaux.",
+    "truth": "Celui qui bâtit est plus grand que la maison.",
+    "ref": "Hébreux 3:3",
+    "verse": "« Car il a été jugé digne d’une gloire d’autant supérieure à celle de Moïse que celui qui a construit une maison a plus d’honneur que la maison même. »"
+   },
+   {
+    "say": "La loi de Moïse pouvait sauver les gens.",
+    "truth": "Jean a dit ce que chacun a apporté.",
+    "ref": "Jean 1:17",
+    "verse": "« car la loi a été donnée par Moïse, la grâce et la vérité sont venues par Jésus-Christ. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Moïse et Élie ont servi le Sauveur. Le mieux que nous puissions faire est de regarder vers lui."
+  }
+ }
+}

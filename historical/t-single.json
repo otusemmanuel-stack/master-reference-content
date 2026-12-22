@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A single person matters less to God.",
+    "truth": "Paul was not travelling with a wife, and he did a great work. He knew what counts.",
+    "ref": "1 Corinthians 7:7",
+    "verse": "“For I would that all men were even as I myself. But every man hath his proper gift of God, one after this manner, and another after that.”"
+   },
+   {
+    "say": "I should marry anyone, just to be married.",
+    "truth": "A good companion is worth waiting and praying for.",
+    "ref": "Proverbs 19:14",
+    "verse": "“House and riches are the inheritance of fathers: and a prudent wife is from the LORD.”"
+   },
+   {
+    "say": "God has forgotten what I long for.",
+    "truth": "He knows, and He is good.",
+    "ref": "Psalm 37:4",
+    "verse": "“Delight thyself also in the LORD: and he shall give thee the desires of thine heart.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Your worth does not depend on being married. Jesus Christ will keep every promise to those who are faithful."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une personne seule compte moins pour Dieu.",
+    "truth": "Paul voyageait sans épouse, et il a fait une grande œuvre. Il savait ce qui compte.",
+    "ref": "1 Corinthiens 7:7",
+    "verse": "« Je voudrais que tous les hommes fussent comme moi ; mais chacun tient de Dieu un don particulier, l’un d’une manière, l’autre d’une autre. »"
+   },
+   {
+    "say": "Je devrais épouser n’importe qui, juste pour être marié.",
+    "truth": "Un bon conjoint mérite qu’on attende et qu’on prie.",
+    "ref": "Proverbes 19:14",
+    "verse": "« On peut hériter de ses pères une maison et des richesses, Mais une femme intelligente est un don de l’Éternel. »"
+   },
+   {
+    "say": "Dieu a oublié ce que je désire.",
+    "truth": "Il le sait, et il est bon.",
+    "ref": "Psaumes 37:4",
+    "verse": "« Fais de l’Éternel tes délices, Et il te donnera ce que ton cœur désire. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Votre valeur ne dépend pas du mariage. Jésus-Christ tiendra chaque promesse faite à ceux qui sont fidèles."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Every dream is a message from God.",
+    "truth": "Most dreams come from a busy day.",
+    "ref": "Ecclesiastes 5:3",
+    "verse": "“For a dream cometh through the multitude of business; and a fool’s voice is known by multitude of words.”"
+   },
+   {
+    "say": "I must pay someone to explain my dream.",
+    "truth": "Joseph told two prisoners where the meaning comes from.",
+    "ref": "Genesis 40:8",
+    "verse": "“Do not interpretations belong to God?”"
+   },
+   {
+    "say": "God gave me a revelation for the whole Church.",
+    "truth": "The Lord keeps order in this.",
+    "ref": "Doctrine and Covenants 28:2",
+    "verse": "“no one shall be appointed to receive commandments and revelations in this church excepting my servant Joseph Smith, Jun., for he receiveth them even as Moses”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God can speak in many ways. The safest question is always the same: does this lead me to Jesus Christ?"
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Chaque rêve est un message de Dieu.",
+    "truth": "La plupart des rêves viennent d’une journée chargée.",
+    "ref": "Ecclésiaste 5:3",
+    "verse": "« Car, si les songes naissent de la multitude des occupations, la voix de l’insensé se fait entendre dans la multitude des paroles. »"
+   },
+   {
+    "say": "Je dois payer quelqu’un pour expliquer mon rêve.",
+    "truth": "Joseph a dit à deux prisonniers d’où vient le sens.",
+    "ref": "Genèse 40:8",
+    "verse": "« Ils lui répondirent : Nous avons eu un songe, et il n’y a personne pour l’expliquer. Joseph leur dit : N’est-ce pas à Dieu qu’appartiennent les explications ? Racontez-moi donc votre songe. »"
+   },
+   {
+    "say": "Dieu m’a donné une révélation pour toute l’Église.",
+    "truth": "Le Seigneur y maintient l’ordre.",
+    "ref": "Doctrine et Alliances 28:2",
+    "verse": "« nul ne sera désigné pour recevoir des commandements et des révélations dans cette Église, si ce n’est mon serviteur Joseph Smith, fils, car il les reçoit tout comme Moïse »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu peut parler de bien des façons. La question la plus sûre est toujours la même : est-ce que cela me conduit à Jésus-Christ ?"
+  }
+ }
+}

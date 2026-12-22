@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A thought that comes to me is already a sin.",
+    "truth": "What matters is what we do next. Joseph left the room at once.",
+    "ref": "Genesis 39:12",
+    "verse": "“he left his garment in her hand, and fled, and got him out.”"
+   },
+   {
+    "say": "I must beat this alone and tell no one.",
+    "truth": "Hiding makes it stronger. Solomon knew the value of a friend.",
+    "ref": "Ecclesiastes 4:10",
+    "verse": "“For if they fall, the one will lift up his fellow: but woe to him that is alone when he falleth; for he hath not another to help him up.”"
+   },
+   {
+    "say": "An empty mind is enough.",
+    "truth": "Paul said to fill it with something better.",
+    "ref": "Philippians 4:8",
+    "verse": "“Finally, brethren, whatsoever things are true, whatsoever things are honest, whatsoever things are just, whatsoever things are pure, whatsoever things are lovely, whatsoever things are of good report; if there be any virtue, and if there be any praise, think on these things.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A fight you are still fighting is not lost. Bring it into the light, ask for help, and let Jesus Christ give you strength."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une pensée qui me vient est déjà un péché.",
+    "truth": "Ce qui compte, c’est ce que nous faisons ensuite. Joseph est sorti aussitôt.",
+    "ref": "Genèse 39:12",
+    "verse": "« Il lui laissa son vêtement dans la main, et s’enfuit au dehors. »"
+   },
+   {
+    "say": "Je dois vaincre cela seul, sans en parler.",
+    "truth": "Le secret le renforce. Salomon connaissait la valeur d’un ami.",
+    "ref": "Ecclésiaste 4:10",
+    "verse": "« Car, s’ils tombent, l’un relève son compagnon ; mais malheur à celui qui est seul et qui tombe, sans avoir un second pour le relever ! »"
+   },
+   {
+    "say": "Il suffit de vider son esprit.",
+    "truth": "Paul a dit de le remplir de quelque chose de meilleur.",
+    "ref": "Philippiens 4:8",
+    "verse": "« Au reste, frères, que tout ce qui est vrai, tout ce qui est honorable, tout ce qui est juste, tout ce qui est pur, tout ce qui est aimable, tout ce qui mérite l’approbation, ce qui est vertueux et digne de louange, soit l’objet de vos pensées. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un combat que vous menez encore n’est pas perdu. Mettez-le en lumière, demandez de l’aide, et laissez Jésus-Christ vous donner de la force."
+  }
+ }
+}

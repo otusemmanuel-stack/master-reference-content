@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A leader with a job outside church is not a real minister.",
+    "truth": "The Savior Himself had worked with His hands.",
+    "ref": "Mark 6:3",
+    "verse": "“Is not this the carpenter, the son of Mary”"
+   },
+   {
+    "say": "Their time is wasted.",
+    "truth": "Paul promised otherwise.",
+    "ref": "1 Corinthians 15:58",
+    "verse": "“Therefore, my beloved brethren, be ye stedfast, unmoveable, always abounding in the work of the Lord, forasmuch as ye know that your labour is not in vain in the Lord.”"
+   },
+   {
+    "say": "They serve to gain power over people.",
+    "truth": "Peter told leaders how to serve.",
+    "ref": "1 Peter 5:3",
+    "verse": "“Neither as being lords over God’s heritage, but being ensamples to the flock.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Leaders give their time because Jesus Christ gave His life. Their reward is to see people helped."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un dirigeant qui a un autre métier n’est pas un vrai ministre.",
+    "truth": "Le Sauveur lui-même avait travaillé de ses mains.",
+    "ref": "Marc 6:3",
+    "verse": "« N’est-ce pas le charpentier, le fils de Marie »"
+   },
+   {
+    "say": "Leur temps est perdu.",
+    "truth": "Paul a promis le contraire.",
+    "ref": "1 Corinthiens 15:58",
+    "verse": "« Ainsi, mes frères bien-aimés, soyez fermes, inébranlables, travaillant de mieux en mieux à l’œuvre du Seigneur, sachant que votre travail ne sera pas vain dans le Seigneur. »"
+   },
+   {
+    "say": "Ils servent pour avoir du pouvoir sur les gens.",
+    "truth": "Pierre a dit aux dirigeants comment servir.",
+    "ref": "1 Pierre 5:3",
+    "verse": "« non comme dominant sur ceux qui vous sont échus en partage, mais en étant les modèles du troupeau. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les dirigeants donnent leur temps parce que Jésus-Christ a donné sa vie. Leur récompense est de voir des gens aidés."
+  }
+ }
+}

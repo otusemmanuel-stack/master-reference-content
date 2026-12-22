@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If any word changes, it was never true.",
+    "truth": "The Lord adjusts instructions to help His children.",
+    "ref": "Doctrine and Covenants 56:4",
+    "verse": "“Wherefore I, the Lord, command and revoke, as it seemeth me good”"
+   },
+   {
+    "say": "God has never changed a practice.",
+    "truth": "The law of Moses itself gave way to something higher.",
+    "ref": "Hebrews 7:12",
+    "verse": "“For the priesthood being changed, there is made of necessity a change also of the law.”"
+   },
+   {
+    "say": "Then God’s promises may change too.",
+    "truth": "He said that they will not.",
+    "ref": "Psalm 89:34",
+    "verse": "“My covenant will I not break, nor alter the thing that is gone out of my lips.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Words may be adjusted by those who hold the keys. The covenant, the authority and the Savior stay the same."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si un mot change, ce n’était pas vrai.",
+    "truth": "Le Seigneur adapte ses instructions pour aider ses enfants.",
+    "ref": "Doctrine et Alliances 56:4",
+    "verse": "« C’est pourquoi, moi, le Seigneur, je commande et je révoque, comme bon me semble »"
+   },
+   {
+    "say": "Dieu n’a jamais changé une pratique.",
+    "truth": "La loi de Moïse elle-même a fait place à quelque chose de plus élevé.",
+    "ref": "Hébreux 7:12",
+    "verse": "« Car, le sacerdoce étant changé, nécessairement aussi il y a un changement de loi. »"
+   },
+   {
+    "say": "Alors les promesses de Dieu peuvent changer aussi.",
+    "truth": "Il a dit que non.",
+    "ref": "Psaumes 89:34",
+    "verse": "« Je ne violerai point mon alliance Et je ne changerai pas ce qui est sorti de mes lèvres. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Des mots peuvent être ajustés par ceux qui détiennent les clés. L’alliance, l’autorité et le Sauveur restent les mêmes."
+  }
+ }
+}

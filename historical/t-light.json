@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Conscience is only what our parents taught us.",
+    "truth": "Paul saw it in people who had never been given the law.",
+    "ref": "Romans 2:15",
+    "verse": "“Which shew the work of the law written in their hearts, their conscience also bearing witness, and their thoughts the mean while accusing or else excusing one another;)”"
+   },
+   {
+    "say": "If I ignore it, it is gone forever.",
+    "truth": "It can grow dim, but the Savior is gentle with a weak flame.",
+    "ref": "Isaiah 42:3",
+    "verse": "“and the smoking flax shall he not quench”"
+   },
+   {
+    "say": "God only guides people who belong to a church.",
+    "truth": "Peter learned that God looks for honest hearts everywhere.",
+    "ref": "Acts 10:35",
+    "verse": "“But in every nation he that feareth him, and worketh righteousness, is accepted with him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You already have light from Jesus Christ. Follow the little you see, and He will give you more."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La conscience n’est que ce que nos parents nous ont appris.",
+    "truth": "Paul l’a vue chez des gens qui n’avaient jamais reçu la loi.",
+    "ref": "Romains 2:15",
+    "verse": "« ils montrent que l’œuvre de la loi est écrite dans leurs cœurs, leur conscience en rendant témoignage, et leurs pensées s’accusant ou se défendant tour à tour. »"
+   },
+   {
+    "say": "Si je l’ignore, elle disparaît pour toujours.",
+    "truth": "Elle peut faiblir, mais le Sauveur est doux envers une flamme fragile.",
+    "ref": "Ésaïe 42:3",
+    "verse": "« il n’éteindra point la mèche qui brûle encore »"
+   },
+   {
+    "say": "Dieu ne guide que ceux qui font partie d’une église.",
+    "truth": "Pierre a appris que Dieu cherche partout les cœurs honnêtes.",
+    "ref": "Actes 10:35",
+    "verse": "« mais qu’en toute nation celui qui le craint et qui pratique la justice lui est agréable. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous avez déjà de la lumière de Jésus-Christ. Suivez le peu que vous voyez, et il vous en donnera davantage."
+  }
+ }
+}

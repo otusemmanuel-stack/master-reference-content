@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God’s word cannot be added to, even by God.",
+    "truth": "A king burned Jeremiah’s book. God gave it again, and gave more.",
+    "ref": "Jeremiah 36:32",
+    "verse": "“there were added besides unto them many like words.”"
+   },
+   {
+    "say": "New revelation can be anything at all.",
+    "truth": "Isaiah gave a test.",
+    "ref": "Isaiah 8:20",
+    "verse": "“To the law and to the testimony: if they speak not according to this word, it is because there is no light in them.”"
+   },
+   {
+    "say": "The first Church had no new revelation to learn.",
+    "truth": "A vision taught Peter that the gospel was for all nations. The others were surprised, then glad.",
+    "ref": "Acts 11:18",
+    "verse": "“When they heard these things, they held their peace, and glorified God, saying, Then hath God also to the Gentiles granted repentance unto life.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is alive, so He speaks. What He says today will always agree with what He said through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "On ne peut rien ajouter à la parole de Dieu, pas même Dieu.",
+    "truth": "Un roi a brûlé le livre de Jérémie. Dieu l’a donné de nouveau, et davantage.",
+    "ref": "Jérémie 36:32",
+    "verse": "« Beaucoup d’autres paroles semblables y furent encore ajoutées. »"
+   },
+   {
+    "say": "Une nouvelle révélation peut dire n’importe quoi.",
+    "truth": "Ésaïe a donné un moyen de vérifier.",
+    "ref": "Ésaïe 8:20",
+    "verse": "« A la loi et au témoignage ! Si l’on ne parle pas ainsi, Il n’y aura point d’aurore pour le peuple. »"
+   },
+   {
+    "say": "La première Église n’avait aucune révélation nouvelle à apprendre.",
+    "truth": "Une vision a appris à Pierre que l’Évangile était pour toutes les nations. Les autres ont été surpris, puis heureux.",
+    "ref": "Actes 11:18",
+    "verse": "« Après avoir entendu cela, ils se calmèrent, et ils glorifièrent Dieu, en disant : Dieu a donc accordé la repentance aussi aux païens, afin qu’ils aient la vie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est vivant, donc il parle. Ce qu’il dit aujourd’hui s’accordera toujours avec ce qu’il a dit par Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Once the ordinance is done, nothing more is needed.",
+    "truth": "The Lord asks us to stay faithful to the end.",
+    "ref": "Revelation 2:10",
+    "verse": "“be thou faithful unto death, and I will give thee a crown of life”"
+   },
+   {
+    "say": "I can look worthy and still receive the promise.",
+    "truth": "People can be fooled. God cannot.",
+    "ref": "Galatians 6:7",
+    "verse": "“Be not deceived; God is not mocked: for whatsoever a man soweth, that shall he also reap.”"
+   },
+   {
+    "say": "God may forget His side.",
+    "truth": "Paul told the Saints to hold on, for a good reason.",
+    "ref": "Hebrews 10:23",
+    "verse": "“Let us hold fast the profession of our faith without wavering; (for he is faithful that promised;)”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God puts His name to His promises. If we stay true, Jesus Christ will bring every one of them to pass."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une fois l’ordonnance faite, il n’y a plus rien à faire.",
+    "truth": "Le Seigneur nous demande de rester fidèles jusqu’à la fin.",
+    "ref": "Apocalypse 2:10",
+    "verse": "« Sois fidèle jusqu’à la mort, et je te donnerai la couronne de vie »"
+   },
+   {
+    "say": "Je peux avoir l’air digne et recevoir quand même la promesse.",
+    "truth": "On peut tromper les gens. On ne trompe pas Dieu.",
+    "ref": "Galates 6:7",
+    "verse": "« Ne vous y trompez pas : on ne se moque pas de Dieu. Ce qu’un homme aura semé, il le moissonnera aussi. »"
+   },
+   {
+    "say": "Dieu pourrait oublier sa part.",
+    "truth": "Paul a dit aux saints de tenir ferme, pour une bonne raison.",
+    "ref": "Hébreux 10:23",
+    "verse": "« Retenons fermement la profession de notre espérance, car celui qui a fait la promesse est fidèle. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu engage son nom dans ses promesses. Si nous restons fidèles, Jésus-Christ les accomplira toutes."
+  }
+ }
+}

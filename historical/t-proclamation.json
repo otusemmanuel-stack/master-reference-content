@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A father may rule by fear.",
+    "truth": "Paul told fathers to be gentle.",
+    "ref": "Ephesians 6:4",
+    "verse": "“And, ye fathers, provoke not your children to wrath: but bring them up in the nurture and admonition of the Lord.”"
+   },
+   {
+    "say": "In a good family no one makes mistakes.",
+    "truth": "A good family is one that forgives.",
+    "ref": "Colossians 3:13",
+    "verse": "“Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.”"
+   },
+   {
+    "say": "I live alone, so this is not for me.",
+    "truth": "God cares about those who are alone.",
+    "ref": "Psalm 68:6",
+    "verse": "“God setteth the solitary in families: he bringeth out those which are bound with chains: but the rebellious dwell in a dry land.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No family is perfect. Homes grow stronger when each person tries to live like Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un père peut régner par la peur.",
+    "truth": "Paul a dit aux pères d’être doux.",
+    "ref": "Éphésiens 6:4",
+    "verse": "« Et vous, pères, n’irritez pas vos enfants, mais élevez-les en les corrigeant et en les instruisant selon le Seigneur. »"
+   },
+   {
+    "say": "Dans une bonne famille, personne ne fait d’erreurs.",
+    "truth": "Une bonne famille est une famille qui pardonne.",
+    "ref": "Colossiens 3:13",
+    "verse": "« Supportez-vous les uns les autres, et, si l’un a sujet de se plaindre de l’autre, pardonnez-vous réciproquement. De même que Christ vous a pardonné, pardonnez-vous aussi. »"
+   },
+   {
+    "say": "Je vis seul, donc cela ne me concerne pas.",
+    "truth": "Dieu se soucie de ceux qui sont seuls.",
+    "ref": "Psaumes 68:6",
+    "verse": "« Dieu donne une famille à ceux qui étaient abandonnés, Il délivre les captifs et les rend heureux ; Les rebelles seuls habitent des lieux arides. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucune famille n’est parfaite. Les foyers deviennent plus forts quand chacun essaie de vivre comme Jésus-Christ."
+  }
+ }
+}

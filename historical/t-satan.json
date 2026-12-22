@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The devil made me do it.",
+    "truth": "He tempts. We still choose.",
+    "ref": "James 1:14",
+    "verse": "“But every man is tempted, when he is drawn away of his own lust, and enticed.”"
+   },
+   {
+    "say": "Good people do not need to be careful.",
+    "truth": "Paul warned those who felt safe.",
+    "ref": "1 Corinthians 10:12",
+    "verse": "“Wherefore let him that thinketh he standeth take heed lest he fall.”"
+   },
+   {
+    "say": "He is too strong for me.",
+    "truth": "John told the Saints who is stronger.",
+    "ref": "1 John 4:4",
+    "verse": "“Ye are of God, little children, and have overcome them: because greater is he that is in you, than he that is in the world.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Satan is real, but he is not in charge. Stay close to Jesus Christ, stay awake, and he cannot hold you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est le diable qui m’a fait agir.",
+    "truth": "Il tente. C’est nous qui choisissons.",
+    "ref": "Jacques 1:14",
+    "verse": "« Mais chacun est tenté quand il est attiré et amorcé par sa propre convoitise. »"
+   },
+   {
+    "say": "Les gens bons n’ont pas besoin de faire attention.",
+    "truth": "Paul a averti ceux qui se croyaient à l’abri.",
+    "ref": "1 Corinthiens 10:12",
+    "verse": "« Ainsi donc, que celui qui croit être debout prenne garde de tomber ! »"
+   },
+   {
+    "say": "Il est trop fort pour moi.",
+    "truth": "Jean a dit aux saints qui est le plus fort.",
+    "ref": "1 Jean 4:4",
+    "verse": "« Vous, petits enfants, vous êtes de Dieu, et vous les avez vaincus, parce que celui qui est en vous est plus grand que celui qui est dans le monde. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Satan est réel, mais il ne commande pas. Restez près de Jésus-Christ, restez éveillé, et il ne pourra pas vous retenir."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "“Son of God” is only a title of honour.",
+    "truth": "Those who wanted to kill Him understood exactly what He was saying.",
+    "ref": "John 5:18",
+    "verse": "“but said also that God was his Father, making himself equal with God”"
+   },
+   {
+    "say": "Such a birth is not possible.",
+    "truth": "The Lord asked Sarah a question when she laughed at His promise.",
+    "ref": "Genesis 18:14",
+    "verse": "“Is any thing too hard for the LORD?”"
+   },
+   {
+    "say": "He became the Son when He was baptized.",
+    "truth": "At twelve years old He already knew who His Father was.",
+    "ref": "Luke 2:49",
+    "verse": "“And he said unto them, How is it that ye sought me? wist ye not that I must be about my Father’s business?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ is God’s own Son. Because of who He is, He can do for us what no one else could."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "« Fils de Dieu » n’est qu’un titre d’honneur.",
+    "truth": "Ceux qui voulaient le tuer comprenaient très bien ce qu’il disait.",
+    "ref": "Jean 5:18",
+    "verse": "« mais parce qu’il appelait Dieu son propre Père, se faisant lui-même égal à Dieu »"
+   },
+   {
+    "say": "Une telle naissance n’est pas possible.",
+    "truth": "Le Seigneur a posé une question à Sara quand elle a ri de sa promesse.",
+    "ref": "Genèse 18:14",
+    "verse": "« Y a-t-il rien qui soit étonnant de la part de l’Éternel ? Au temps fixé je reviendrai vers toi, à cette même époque ; et Sara aura un fils. »"
+   },
+   {
+    "say": "Il est devenu le Fils quand il a été baptisé.",
+    "truth": "À douze ans, il savait déjà qui était son Père.",
+    "ref": "Luc 2:49",
+    "verse": "« Il leur dit : Pourquoi me cherchiez-vous ? Ne saviez-vous pas qu’il faut que je m’occupe des affaires de mon Père ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ est le propre Fils de Dieu. À cause de ce qu’il est, il peut faire pour nous ce que personne d’autre ne pouvait faire."
+  }
+ }
+}

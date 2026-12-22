@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God meant marriage to end at death.",
+    "truth": "God brought the first couple together before there was any death.",
+    "ref": "Genesis 2:22",
+    "verse": "“And the rib, which the LORD God had taken from man, made he a woman, and brought her unto the man.”"
+   },
+   {
+    "say": "Each person is saved alone.",
+    "truth": "When Abraham died, he was not going to be alone.",
+    "ref": "Genesis 25:8",
+    "verse": "“Then Abraham gave up the ghost, and died in a good old age, an old man, and full of years; and was gathered to his people.”"
+   },
+   {
+    "say": "A temple sealing holds, however we treat each other.",
+    "truth": "It is a promise that must be lived.",
+    "ref": "Doctrine and Covenants 82:10",
+    "verse": "“I, the Lord, am bound when ye do what I say; but when ye do not what I say, ye have no promise.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God did not invent love for a few short years. Through Jesus Christ it can last forever."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu voulait que le mariage finisse à la mort.",
+    "truth": "Dieu a uni le premier couple avant qu’il y ait la mort.",
+    "ref": "Genèse 2:22",
+    "verse": "« L’Éternel Dieu forma une femme de la côte qu’il avait prise de l’homme, et il l’amena vers l’homme. »"
+   },
+   {
+    "say": "Chacun est sauvé seul.",
+    "truth": "Quand Abraham est mort, il n’allait pas être seul.",
+    "ref": "Genèse 25:8",
+    "verse": "« Abraham expira et mourut, après une heureuse vieillesse, âgé et rassasié de jours, et il fut recueilli auprès de son peuple. »"
+   },
+   {
+    "say": "Un scellement au temple tient, quelle que soit notre façon de nous traiter.",
+    "truth": "C’est une promesse qu’il faut vivre.",
+    "ref": "Doctrine et Alliances 82:10",
+    "verse": "« Moi, le Seigneur, je suis lié lorsque vous faites ce que je dis ; mais lorsque vous ne faites pas ce que je dis, vous n’avez pas de promesse. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’a pas créé l’amour pour quelques courtes années. Par Jésus-Christ, il peut durer toujours."
+  }
+ }
+}

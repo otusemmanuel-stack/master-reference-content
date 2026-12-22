@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "This makes Jesus Christ less than He is.",
+    "truth": "The angels worship Him.",
+    "ref": "Hebrews 1:6",
+    "verse": "“And again, when he bringeth in the firstbegotten into the world, he saith, And let all the angels of God worship him.”"
+   },
+   {
+    "say": "God made Satan evil.",
+    "truth": "He was once a spirit of light. He fell by his own choice.",
+    "ref": "Isaiah 14:12",
+    "verse": "“How art thou fallen from heaven, O Lucifer, son of the morning! how art thou cut down to the ground, which didst weaken the nations!”"
+   },
+   {
+    "say": "Satan has some claim over me.",
+    "truth": "He has only what we give him.",
+    "ref": "James 4:7",
+    "verse": "“Submit yourselves therefore to God. Resist the devil, and he will flee from you.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No one stands beside Jesus Christ as His equal. He made all things, He saves us, and Satan will lose."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Cela rabaisse Jésus-Christ.",
+    "truth": "Les anges l’adorent.",
+    "ref": "Hébreux 1:6",
+    "verse": "« Et lorsqu’il introduit de nouveau dans le monde le premier-né, il dit : Que tous les anges de Dieu l’adorent ! »"
+   },
+   {
+    "say": "Dieu a créé Satan mauvais.",
+    "truth": "Il était autrefois un esprit de lumière. Il est tombé par son propre choix.",
+    "ref": "Ésaïe 14:12",
+    "verse": "« Te voilà tombé du ciel, Astre brillant, fils de l’aurore ! Tu es abattu à terre, Toi, le vainqueur des nations ! »"
+   },
+   {
+    "say": "Satan a un droit sur moi.",
+    "truth": "Il n’a que ce que nous lui donnons.",
+    "ref": "Jacques 4:7",
+    "verse": "« Soumettez-vous donc à Dieu ; résistez au diable, et il fuira loin de vous. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Personne n’est l’égal de Jésus-Christ. Il a créé toutes choses, il nous sauve, et Satan perdra."
+  }
+ }
+}

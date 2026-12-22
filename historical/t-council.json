@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Satan is as powerful as God.",
+    "truth": "Jesus Christ will win over every enemy.",
+    "ref": "1 Corinthians 15:25",
+    "verse": "“For he must reign, till he hath put all enemies under his feet.”"
+   },
+   {
+    "say": "That war ended long ago.",
+    "truth": "It moved to earth, and it is fought in our choices.",
+    "ref": "Doctrine and Covenants 76:29",
+    "verse": "“Wherefore, he maketh war with the saints of God, and encompasseth them round about.”"
+   },
+   {
+    "say": "God should have made everyone do right.",
+    "truth": "Love that is forced is not love. Elijah let Israel choose.",
+    "ref": "1 Kings 18:21",
+    "verse": "“How long halt ye between two opinions? if the LORD be God, follow him”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The same choice is still before us each day. When we choose Jesus Christ, we stand on the side that has already won."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Satan est aussi puissant que Dieu.",
+    "truth": "Jésus-Christ vaincra tous les ennemis.",
+    "ref": "1 Corinthiens 15:25",
+    "verse": "« Car il faut qu’il règne jusqu’à ce qu’il ait mis tous les ennemis sous ses pieds. »"
+   },
+   {
+    "say": "Cette guerre est finie depuis longtemps.",
+    "truth": "Elle s’est déplacée sur la terre, et elle se livre dans nos choix.",
+    "ref": "Doctrine et Alliances 76:29",
+    "verse": "« c’est pourquoi, il fait la guerre aux saints de Dieu et les environne de toutes parts. »"
+   },
+   {
+    "say": "Dieu aurait dû obliger tout le monde à faire le bien.",
+    "truth": "Un amour forcé n’est pas de l’amour. Élie a laissé Israël choisir.",
+    "ref": "1 Rois 18:21",
+    "verse": "« Jusqu’à quand clocherez-vous des deux côtés ? Si l’Éternel est Dieu, allez après lui »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le même choix est encore devant nous chaque jour. En choisissant Jésus-Christ, nous sommes du côté qui a déjà gagné."
+  }
+ }
+}

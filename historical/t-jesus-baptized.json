@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He must have had some sin.",
+    "truth": "He knows our struggles, and He never gave in.",
+    "ref": "Hebrews 4:15",
+    "verse": "“For we have not an high priest which cannot be touched with the feeling of our infirmities; but was in all points tempted like as we are, yet without sin.”"
+   },
+   {
+    "say": "John was greater, because he baptized Him.",
+    "truth": "John did not think so.",
+    "ref": "John 3:30",
+    "verse": "“He must increase, but I must decrease.”"
+   },
+   {
+    "say": "It was only for show.",
+    "truth": "Peter said why He went before us.",
+    "ref": "1 Peter 2:21",
+    "verse": "“For even hereunto were ye called: because Christ also suffered for us, leaving us an example, that ye should follow his steps”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ asks nothing of us that He did not do Himself."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il devait avoir quelque péché.",
+    "truth": "Il connaît nos combats, et il n’a jamais cédé.",
+    "ref": "Hébreux 4:15",
+    "verse": "« Car nous n’avons pas un souverain sacrificateur qui ne puisse compatir à nos faiblesses ; au contraire, il a été tenté comme nous en toutes choses, sans commettre de péché. »"
+   },
+   {
+    "say": "Jean était plus grand, puisqu’il l’a baptisé.",
+    "truth": "Jean ne le pensait pas.",
+    "ref": "Jean 3:30",
+    "verse": "« Il faut qu’il croisse, et que je diminue. »"
+   },
+   {
+    "say": "C’était seulement pour la forme.",
+    "truth": "Pierre a dit pourquoi il nous a précédés.",
+    "ref": "1 Pierre 2:21",
+    "verse": "« Et c’est à cela que vous avez été appelés, parce que Christ aussi a souffert pour vous, vous laissant un exemple, afin que vous suiviez ses traces »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ ne nous demande rien qu’il n’ait fait lui-même."
+  }
+ }
+}

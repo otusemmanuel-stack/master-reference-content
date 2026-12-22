@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If duties change, someone made a mistake.",
+    "truth": "Moses had to share his work when the people became many.",
+    "ref": "Exodus 18:18",
+    "verse": "“Thou wilt surely wear away, both thou, and this people that is with thee: for this thing is too heavy for thee; thou art not able to perform it thyself alone.”"
+   },
+   {
+    "say": "Money and food are not spiritual work.",
+    "truth": "To the Lord, it is all one work.",
+    "ref": "Doctrine and Covenants 29:34",
+    "verse": "“all things unto me are spiritual, and not at any time have I given unto you a law which was temporal”"
+   },
+   {
+    "say": "Church money needs no careful watching.",
+    "truth": "Paul wanted it handled so that everyone could trust it.",
+    "ref": "2 Corinthians 8:21",
+    "verse": "“Providing for honest things, not only in the sight of the Lord, but also in the sight of men.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Duties may be arranged in new ways as the Church grows. The purpose stays: to care for people as Jesus Christ did."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si les tâches changent, quelqu’un s’est trompé.",
+    "truth": "Moïse a dû partager son travail quand le peuple est devenu nombreux.",
+    "ref": "Exode 18:18",
+    "verse": "« Tu t’épuiseras toi-même, et tu épuiseras ce peuple qui est avec toi ; car la chose est au-dessus de tes forces, tu ne pourras pas y suffire seul. »"
+   },
+   {
+    "say": "L’argent et la nourriture ne sont pas une œuvre spirituelle.",
+    "truth": "Pour le Seigneur, tout cela est une seule œuvre.",
+    "ref": "Doctrine et Alliances 29:34",
+    "verse": "« toutes les choses sont spirituelles, et je ne vous ai jamais donné, en aucun temps, de loi qui fût temporelle »"
+   },
+   {
+    "say": "L’argent de l’Église n’a pas besoin d’être surveillé.",
+    "truth": "Paul voulait qu’il soit géré de façon que tous aient confiance.",
+    "ref": "2 Corinthiens 8:21",
+    "verse": "« car nous recherchons ce qui est bien, non seulement devant le Seigneur, mais aussi devant les hommes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les tâches peuvent être organisées autrement quand l’Église grandit. Le but reste le même : prendre soin des gens comme Jésus-Christ."
+  }
+ }
+}

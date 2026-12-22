@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God stops loving those who receive less.",
+    "truth": "His kindness reaches everything He made.",
+    "ref": "Psalm 145:9",
+    "verse": "“The LORD is good to all: and his tender mercies are over all his works.”"
+   },
+   {
+    "say": "A lower place is good enough for me.",
+    "truth": "Paul did not want to stop halfway.",
+    "ref": "Philippians 3:14",
+    "verse": "“I press toward the mark for the prize of the high calling of God in Christ Jesus.”"
+   },
+   {
+    "say": "I can tell where someone will end up.",
+    "truth": "That is not ours to say.",
+    "ref": "Romans 14:4",
+    "verse": "“Who art thou that judgest another man’s servant? to his own master he standeth or falleth. Yea, he shall be holden up: for God is able to make him stand.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God wants to give us more than we can imagine. Aim for all of it, and trust Jesus Christ to bring you there."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu n’aime plus ceux qui reçoivent moins.",
+    "truth": "Sa bonté s’étend à tout ce qu’il a fait.",
+    "ref": "Psaumes 145:9",
+    "verse": "« L’Éternel est bon envers tous, Et ses compassions s’étendent sur toutes ses œuvres. »"
+   },
+   {
+    "say": "Une place plus basse me suffit.",
+    "truth": "Paul ne voulait pas s’arrêter à mi-chemin.",
+    "ref": "Philippiens 3:14",
+    "verse": "« je cours vers le but, pour remporter le prix de la vocation céleste de Dieu en Jésus-Christ. »"
+   },
+   {
+    "say": "Je peux dire où quelqu’un finira.",
+    "truth": "Ce n’est pas à nous de le dire.",
+    "ref": "Romains 14:4",
+    "verse": "« Qui es-tu, toi qui juges un serviteur d’autrui ? S’il se tient debout, ou s’il tombe, cela regarde son maître. Mais il se tiendra debout, car le Seigneur a le pouvoir de l’affermir. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu veut nous donner plus que nous ne pouvons l’imaginer. Visez tout, et faites confiance à Jésus-Christ pour vous y conduire."
+  }
+ }
+}

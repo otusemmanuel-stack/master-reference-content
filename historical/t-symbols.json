@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If others also use a symbol, it cannot be holy.",
+    "truth": "Everyone sees rainbows. God still gave one a holy meaning.",
+    "ref": "Genesis 9:13",
+    "verse": "“I do set my bow in the cloud, and it shall be for a token of a covenant between me and the earth.”"
+   },
+   {
+    "say": "God teaches only with words.",
+    "truth": "He told Israel to set up stones so that children would ask.",
+    "ref": "Joshua 4:6",
+    "verse": "“That this may be a sign among you, that when your children ask their fathers in time to come, saying, What mean ye by these stones?”"
+   },
+   {
+    "say": "A carved eye must mean something dark.",
+    "truth": "Long before, Solomon used that picture for God.",
+    "ref": "Proverbs 15:3",
+    "verse": "“The eyes of the LORD are in every place, beholding the evil and the good.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Symbols are signposts. The best ones point to Jesus Christ. In the temple they are sacred, and we treat them with quiet respect."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si d’autres utilisent aussi un symbole, il ne peut pas être saint.",
+    "truth": "Tout le monde voit des arcs-en-ciel. Dieu a pourtant donné à l’arc un sens sacré.",
+    "ref": "Genèse 9:13",
+    "verse": "« j’ai placé mon arc dans la nue, et il servira de signe d’alliance entre moi et la terre. »"
+   },
+   {
+    "say": "Dieu n’enseigne qu’avec des mots.",
+    "truth": "Il a dit à Israël de dresser des pierres pour que les enfants posent des questions.",
+    "ref": "Josué 4:6",
+    "verse": "« afin que cela soit un signe au milieu de vous. Lorsque vos enfants demanderont un jour : Que signifient pour vous ces pierres ? »"
+   },
+   {
+    "say": "Un œil sculpté doit cacher quelque chose de sombre.",
+    "truth": "Bien avant, Salomon a employé cette image pour Dieu.",
+    "ref": "Proverbes 15:3",
+    "verse": "« Les yeux de l’Éternel sont en tout lieu, Observant les méchants et les bons. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les symboles sont des panneaux. Les meilleurs montrent Jésus-Christ. Au temple, ils sont sacrés, et nous les traitons avec respect et discrétion."
+  }
+ }
+}

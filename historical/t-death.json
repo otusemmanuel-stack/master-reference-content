@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Someone died because of a sin.",
+    "truth": "People said this when a tower fell and killed eighteen men. The Savior said no.",
+    "ref": "Luke 13:4",
+    "verse": "“Or those eighteen, upon whom the tower in Siloam fell, and slew them, think ye that they were sinners above all men that dwelt in Jerusalem?”"
+   },
+   {
+    "say": "God does not notice when we die.",
+    "truth": "He notices every one.",
+    "ref": "Psalm 116:15",
+    "verse": "“Precious in the sight of the LORD is the death of his saints.”"
+   },
+   {
+    "say": "We walk through death alone.",
+    "truth": "David was sure of the opposite.",
+    "ref": "Psalm 23:4",
+    "verse": "“Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Death is not God’s anger. It is a door, and Jesus Christ stands on both sides of it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Quelqu’un est mort à cause d’un péché.",
+    "truth": "Des gens l’ont dit quand une tour est tombée et a tué dix-huit personnes. Le Sauveur a dit non.",
+    "ref": "Luc 13:4",
+    "verse": "« Ou bien, ces dix-huit personnes sur qui est tombée la tour de Siloé et qu’elle a tuées, croyez-vous qu’elles fussent plus coupables que tous les autres habitants de Jérusalem ? »"
+   },
+   {
+    "say": "Dieu ne remarque pas quand nous mourons.",
+    "truth": "Il remarque chaque personne.",
+    "ref": "Psaumes 116:15",
+    "verse": "« Elle a du prix aux yeux de l’Éternel, La mort de ceux qui l’aiment. »"
+   },
+   {
+    "say": "Nous traversons la mort seuls.",
+    "truth": "David était sûr du contraire.",
+    "ref": "Psaumes 23:4",
+    "verse": "« Quand je marche dans la vallée de l’ombre de la mort, Je ne crains aucun mal, car tu es avec moi : Ta houlette et ton bâton me rassurent. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La mort n’est pas la colère de Dieu. C’est une porte, et Jésus-Christ se tient des deux côtés."
+  }
+ }
+}

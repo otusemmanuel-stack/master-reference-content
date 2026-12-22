@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A higher office makes a man more important.",
+    "truth": "The Savior turned that idea around.",
+    "ref": "Matthew 23:11",
+    "verse": "“But he that is greatest among you shall be your servant.”"
+   },
+   {
+    "say": "The power belongs to the man.",
+    "truth": "Paul compared us to a clay jar with treasure inside.",
+    "ref": "2 Corinthians 4:7",
+    "verse": "“But we have this treasure in earthen vessels, that the excellency of the power may be of God, and not of us.”"
+   },
+   {
+    "say": "A man may take it if he feels ready.",
+    "truth": "The Lord told the Twelve who had done the choosing.",
+    "ref": "John 15:16",
+    "verse": "“Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Priesthood is God’s power, lent to bless other people. It works best in hands that serve as Jesus Christ served."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un office plus élevé rend un homme plus important.",
+    "truth": "Le Sauveur a renversé cette idée.",
+    "ref": "Matthieu 23:11",
+    "verse": "« Le plus grand parmi vous sera votre serviteur. »"
+   },
+   {
+    "say": "Le pouvoir appartient à l’homme.",
+    "truth": "Paul nous a comparés à un vase de terre qui contient un trésor.",
+    "ref": "2 Corinthiens 4:7",
+    "verse": "« Nous portons ce trésor dans des vases de terre, afin que cette grande puissance soit attribuée à Dieu, et non pas à nous. »"
+   },
+   {
+    "say": "Un homme peut la prendre s’il se sent prêt.",
+    "truth": "Le Seigneur a dit aux Douze qui avait choisi.",
+    "ref": "Jean 15:16",
+    "verse": "« Ce n’est pas vous qui m’avez choisi ; mais moi, je vous ai choisis, et je vous ai établis, afin que vous alliez, et que vous portiez du fruit »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La prêtrise est le pouvoir de Dieu, prêté pour bénir les autres. Elle agit le mieux dans des mains qui servent comme Jésus-Christ a servi."
+  }
+ }
+}

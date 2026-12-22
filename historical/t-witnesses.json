@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Witnesses are only for a court.",
+    "truth": "Peter used the word to tell a crowd what he had seen.",
+    "ref": "Acts 2:32",
+    "verse": "“This Jesus hath God raised up, whereof we all are witnesses.”"
+   },
+   {
+    "say": "We stand alone when we believe.",
+    "truth": "Many have believed before us, and they surround us.",
+    "ref": "Hebrews 12:1",
+    "verse": "“Wherefore seeing we also are compassed about with so great a cloud of witnesses, let us lay aside every weight, and the sin which doth so easily beset us, and let us run with patience the race that is set before us”"
+   },
+   {
+    "say": "My own witness is worth little.",
+    "truth": "The Lord wants every voice.",
+    "ref": "Isaiah 43:10",
+    "verse": "“Ye are my witnesses, saith the LORD, and my servant whom I have chosen”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God never leaves His truth without witnesses. You can become one, by coming to know Jesus Christ yourself."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les témoins ne servent qu’au tribunal.",
+    "truth": "Pierre a employé ce mot pour dire à une foule ce qu’il avait vu.",
+    "ref": "Actes 2:32",
+    "verse": "« C’est ce Jésus que Dieu a ressuscité ; nous en sommes tous témoins. »"
+   },
+   {
+    "say": "Nous sommes seuls quand nous croyons.",
+    "truth": "Beaucoup ont cru avant nous, et ils nous entourent.",
+    "ref": "Hébreux 12:1",
+    "verse": "« Nous donc aussi, puisque nous sommes environnés d’une si grande nuée de témoins, rejetons tout fardeau, et le péché qui nous enveloppe si facilement, et courons avec persévérance dans la carrière qui nous est ouverte »"
+   },
+   {
+    "say": "Mon propre témoignage vaut peu.",
+    "truth": "Le Seigneur veut chaque voix.",
+    "ref": "Ésaïe 43:10",
+    "verse": "« Vous êtes mes témoins, dit l’Éternel, Vous, et mon serviteur que j’ai choisi »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne laisse jamais sa vérité sans témoins. Vous pouvez en devenir un, en apprenant à connaître Jésus-Christ vous-même."
+  }
+ }
+}

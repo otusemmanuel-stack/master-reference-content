@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Eve ruined everything.",
+    "truth": "Adam gave her a name of honour.",
+    "ref": "Genesis 3:20",
+    "verse": "“And Adam called his wife’s name Eve; because she was the mother of all living.”"
+   },
+   {
+    "say": "I am guilty because of Adam.",
+    "truth": "Every person begins life clean.",
+    "ref": "Doctrine and Covenants 93:38",
+    "verse": "“Every spirit of man was innocent in the beginning; and God having redeemed man from the fall, men became again, in their infant state, innocent before God.”"
+   },
+   {
+    "say": "Their sin was being together as husband and wife.",
+    "truth": "God had already joined them as husband and wife.",
+    "ref": "Genesis 2:24",
+    "verse": "“Therefore shall a man leave his father and his mother, and shall cleave unto his wife: and they shall be one flesh.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Fall opened the door to life, and Jesus Christ opened the door home."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ève a tout gâché.",
+    "truth": "Adam lui a donné un nom d’honneur.",
+    "ref": "Genèse 3:20",
+    "verse": "« Adam donna à sa femme le nom d’Eve : car elle a été la mère de tous les vivants. »"
+   },
+   {
+    "say": "Je suis coupable à cause d’Adam.",
+    "truth": "Chacun commence sa vie pur.",
+    "ref": "Doctrine et Alliances 93:38",
+    "verse": "« L’esprit de tout homme était innocent au commencement ; et Dieu ayant racheté l’homme de la chute, les hommes redevinrent, dans leur prime enfance, innocents devant Dieu. »"
+   },
+   {
+    "say": "Leur péché était de s’unir comme mari et femme.",
+    "truth": "Dieu les avait déjà unis comme mari et femme.",
+    "ref": "Genèse 2:24",
+    "verse": "« C’est pourquoi l’homme quittera son père et sa mère, et s’attachera à sa femme, et ils deviendront une seule chair. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La Chute a ouvert la porte de la vie, et Jésus-Christ a ouvert la porte du retour."
+  }
+ }
+}

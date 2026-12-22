@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If it is not written, someone is hiding it.",
+    "truth": "John said why he chose the things he wrote.",
+    "ref": "John 20:31",
+    "verse": "“But these are written, that ye might believe that Jesus is the Christ, the Son of God; and that believing ye might have life through his name.”"
+   },
+   {
+    "say": "Marriage would make a person less holy.",
+    "truth": "God called it good from the start.",
+    "ref": "Proverbs 18:22",
+    "verse": "“Whoso findeth a wife findeth a good thing, and obtaineth favour of the LORD.”"
+   },
+   {
+    "say": "He did not care about family life.",
+    "truth": "He defended this commandment.",
+    "ref": "Matthew 15:4",
+    "verse": "“Honour thy father and mother”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We do not need every detail of His life to trust Him. What we have is enough to know Jesus Christ and follow Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si ce n’est pas écrit, quelqu’un le cache.",
+    "truth": "Jean a dit pourquoi il a choisi ce qu’il a écrit.",
+    "ref": "Jean 20:31",
+    "verse": "« Mais ces choses ont été écrites afin que vous croyiez que Jésus est le Christ, le Fils de Dieu, et qu’en croyant vous ayez la vie en son nom. »"
+   },
+   {
+    "say": "Le mariage rendrait une personne moins sainte.",
+    "truth": "Dieu l’a trouvé bon dès le début.",
+    "ref": "Proverbes 18:22",
+    "verse": "« Celui qui trouve une femme trouve le bonheur ; C’est une grâce qu’il obtient de l’Éternel. »"
+   },
+   {
+    "say": "Il ne se souciait pas de la vie de famille.",
+    "truth": "Il a défendu ce commandement.",
+    "ref": "Matthieu 15:4",
+    "verse": "« Honore ton père et ta mère »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous n’avons pas besoin de chaque détail de sa vie pour lui faire confiance. Ce que nous avons suffit pour connaître Jésus-Christ et le suivre."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Baptism is only joining a group.",
+    "truth": "We take on something much closer than a membership.",
+    "ref": "Galatians 3:27",
+    "verse": "“For as many of you as have been baptized into Christ have put on Christ.”"
+   },
+   {
+    "say": "God is waiting for me to break my promise.",
+    "truth": "He is on our side, and He is faithful.",
+    "ref": "Deuteronomy 7:9",
+    "verse": "“Know therefore that the LORD thy God, he is God, the faithful God, which keepeth covenant and mercy with them that love him and keep his commandments to a thousand generations”"
+   },
+   {
+    "say": "The promise is a private matter.",
+    "truth": "Those who love Him do not hide Him.",
+    "ref": "Matthew 5:16",
+    "verse": "“Let your light so shine before men, that they may see your good works, and glorify your Father which is in heaven.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You made a promise, and so did God. His side has never failed, because it rests on Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le baptême, c’est seulement rejoindre un groupe.",
+    "truth": "Nous recevons quelque chose de bien plus intime qu’une adhésion.",
+    "ref": "Galates 3:27",
+    "verse": "« vous tous, qui avez été baptisés en Christ, vous avez revêtu Christ. »"
+   },
+   {
+    "say": "Dieu attend que je manque à ma promesse.",
+    "truth": "Il est de notre côté, et il est fidèle.",
+    "ref": "Deutéronome 7:9",
+    "verse": "« Sache donc que c’est l’Éternel, ton Dieu, qui est Dieu. Ce Dieu fidèle garde son alliance et sa miséricorde jusqu’à la millième génération envers ceux qui l’aiment et qui observent ses commandements. »"
+   },
+   {
+    "say": "Cette promesse est une affaire privée.",
+    "truth": "Ceux qui l’aiment ne le cachent pas.",
+    "ref": "Matthieu 5:16",
+    "verse": "« Que votre lumière luise ainsi devant les hommes, afin qu’ils voient vos bonnes œuvres, et qu’ils glorifient votre Père qui est dans les cieux. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous avez fait une promesse, et Dieu aussi. La sienne n’a jamais failli, car elle repose sur Jésus-Christ."
+  }
+ }
+}

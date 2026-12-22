@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Zion is only a city on a map.",
+    "truth": "The Lord said who Zion is.",
+    "ref": "Doctrine and Covenants 97:21",
+    "verse": "“Therefore, verily, thus saith the Lord, let Zion rejoice, for this is Zion, the pure in heart; therefore, let Zion rejoice, while all the wicked shall mourn.”"
+   },
+   {
+    "say": "God loves one country more than others.",
+    "truth": "Every nation is invited to His mountain.",
+    "ref": "Micah 4:2",
+    "verse": "“Come, and let us go up to the mountain of the LORD, and to the house of the God of Jacob; and he will teach us of his ways, and we will walk in his paths”"
+   },
+   {
+    "say": "Old Jerusalem no longer matters to God.",
+    "truth": "Zechariah heard His promise about it.",
+    "ref": "Zechariah 8:3",
+    "verse": "“I am returned unto Zion, and will dwell in the midst of Jerusalem: and Jerusalem shall be called a city of truth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Zion begins in the heart and in the home. Jesus Christ is building it wherever His people love one another."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Sion n’est qu’une ville sur une carte.",
+    "truth": "Le Seigneur a dit qui est Sion.",
+    "ref": "Doctrine et Alliances 97:21",
+    "verse": "« C’est pourquoi, en vérité, ainsi dit le Seigneur : Que Sion se réjouisse, car c’est là Sion : ceux qui ont le cœur pur ; c’est pourquoi, que Sion se réjouisse tandis que tous les méchants se lamenteront. »"
+   },
+   {
+    "say": "Dieu aime un pays plus que les autres.",
+    "truth": "Chaque nation est invitée sur sa montagne.",
+    "ref": "Michée 4:2",
+    "verse": "« Venez, et montons à la montagne de l’Éternel, A la maison du Dieu de Jacob, Afin qu’il nous enseigne ses voies, Et que nous marchions dans ses sentiers »"
+   },
+   {
+    "say": "L’ancienne Jérusalem ne compte plus pour Dieu.",
+    "truth": "Zacharie a entendu sa promesse à son sujet.",
+    "ref": "Zacharie 8:3",
+    "verse": "« Je retourne à Sion, et je veux habiter au milieu de Jérusalem. Jérusalem sera appelée ville fidèle »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Sion commence dans le cœur et au foyer. Jésus-Christ la bâtit partout où son peuple s’aime."
+  }
+ }
+}

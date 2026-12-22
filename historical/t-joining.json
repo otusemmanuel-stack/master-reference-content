@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I must become good first, and then come.",
+    "truth": "The Savior said whom He came for.",
+    "ref": "Luke 5:32",
+    "verse": "“I came not to call the righteous, but sinners to repentance.”"
+   },
+   {
+    "say": "I can follow Christ alone, without a church.",
+    "truth": "We need each other to stay strong.",
+    "ref": "Hebrews 10:25",
+    "verse": "“Not forsaking the assembling of ourselves together, as the manner of some is; but exhorting one another”"
+   },
+   {
+    "say": "If I fall after baptism, it is over.",
+    "truth": "Micah had an answer for that thought.",
+    "ref": "Micah 7:8",
+    "verse": "“Rejoice not against me, O mine enemy: when I fall, I shall arise; when I sit in darkness, the LORD shall be a light unto me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No one arrives finished. Jesus Christ calls us as we are and walks with us from there."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je dois d’abord devenir bon, et ensuite venir.",
+    "truth": "Le Sauveur a dit pour qui il est venu.",
+    "ref": "Luc 5:32",
+    "verse": "« Je ne suis pas venu appeler à la repentance des justes, mais des pécheurs. »"
+   },
+   {
+    "say": "Je peux suivre le Christ seul, sans église.",
+    "truth": "Nous avons besoin les uns des autres pour rester forts.",
+    "ref": "Hébreux 10:25",
+    "verse": "« N’abandonnons pas notre assemblée, comme c’est la coutume de quelques-uns ; mais exhortons-nous réciproquement »"
+   },
+   {
+    "say": "Si je tombe après le baptême, tout est fini.",
+    "truth": "Michée avait une réponse à cette pensée.",
+    "ref": "Michée 7:8",
+    "verse": "« Ne te réjouis pas à mon sujet, mon ennemie ! Car si je suis tombée, je me relèverai ; Si je suis assise dans les ténèbres, L’Éternel sera ma lumière. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Personne n’arrive déjà parfait. Jésus-Christ nous appelle tels que nous sommes et marche avec nous à partir de là."
+  }
+ }
+}

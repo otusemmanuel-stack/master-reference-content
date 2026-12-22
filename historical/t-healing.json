@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I am not healed, I had no faith.",
+    "truth": "Paul had great faith, and God answered his prayer in another way.",
+    "ref": "2 Corinthians 12:9",
+    "verse": "“My grace is sufficient for thee: for my strength is made perfect in weakness”"
+   },
+   {
+    "say": "People with faith do not go to doctors.",
+    "truth": "God works through both. One of Paul’s closest friends was a doctor.",
+    "ref": "Colossians 4:14",
+    "verse": "“Luke, the beloved physician, and Demas, greet you.”"
+   },
+   {
+    "say": "The power is in the man or in the oil.",
+    "truth": "Peter corrected people who looked at him that way.",
+    "ref": "Acts 3:12",
+    "verse": "“why look ye so earnestly on us, as though by our own power or holiness we had made this man to walk”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The power belongs to Jesus Christ. Whether healing comes now or in the Resurrection, no one who trusts Him is forgotten."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si je ne suis pas guéri, c’est que je n’avais pas la foi.",
+    "truth": "Paul avait une grande foi, et Dieu a répondu à sa prière autrement.",
+    "ref": "2 Corinthiens 12:9",
+    "verse": "« Ma grâce te suffit, car ma puissance s’accomplit dans la faiblesse »"
+   },
+   {
+    "say": "Ceux qui ont la foi ne vont pas chez le médecin.",
+    "truth": "Dieu agit par les deux. L’un des plus proches amis de Paul était médecin.",
+    "ref": "Colossiens 4:14",
+    "verse": "« Luc, le médecin bien-aimé, vous salue, ainsi que Démas. »"
+   },
+   {
+    "say": "Le pouvoir est dans l’homme ou dans l’huile.",
+    "truth": "Pierre a repris ceux qui le regardaient ainsi.",
+    "ref": "Actes 3:12",
+    "verse": "« Pourquoi avez-vous les regards fixés sur nous, comme si c’était par notre propre puissance ou par notre piété que nous eussions fait marcher cet homme »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le pouvoir appartient à Jésus-Christ. Que la guérison vienne maintenant ou à la résurrection, aucun de ceux qui se confient en lui n’est oublié."
+  }
+ }
+}

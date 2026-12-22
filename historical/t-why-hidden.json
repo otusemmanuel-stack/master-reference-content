@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If God wanted us to know, He would say it all at once.",
+    "truth": "Even the Apostles were not ready for everything.",
+    "ref": "John 16:12",
+    "verse": "“I have yet many things to say unto you, but ye cannot bear them now.”"
+   },
+   {
+    "say": "God tells some people and leaves others out.",
+    "truth": "The promise is for everyone who asks.",
+    "ref": "Matthew 7:8",
+    "verse": "“For every one that asketh receiveth; and he that seeketh findeth; and to him that knocketh it shall be opened.”"
+   },
+   {
+    "say": "What cannot be proved cannot be true.",
+    "truth": "We trust many good things before we can prove them. That is how faith works.",
+    "ref": "2 Corinthians 5:7",
+    "verse": "“(For we walk by faith, not by sight:)”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is not hiding from us. He gives light as we use it, and He gave us His greatest light in Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si Dieu voulait que nous sachions, il dirait tout d’un coup.",
+    "truth": "Même les apôtres n’étaient pas prêts à tout entendre.",
+    "ref": "Jean 16:12",
+    "verse": "« J’ai encore beaucoup de choses à vous dire, mais vous ne pouvez pas les porter maintenant. »"
+   },
+   {
+    "say": "Dieu parle à certains et laisse les autres de côté.",
+    "truth": "La promesse est pour tous ceux qui demandent.",
+    "ref": "Matthieu 7:8",
+    "verse": "« Car quiconque demande reçoit, celui qui cherche trouve, et l’on ouvre à celui qui frappe. »"
+   },
+   {
+    "say": "Ce qu’on ne peut pas prouver ne peut pas être vrai.",
+    "truth": "Nous faisons confiance à beaucoup de bonnes choses avant de pouvoir les prouver. C’est ainsi que la foi agit.",
+    "ref": "2 Corinthiens 5:7",
+    "verse": "« car nous marchons par la foi et non par la vue »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne se cache pas de nous. Il donne de la lumière à mesure que nous l’utilisons, et il nous a donné sa plus grande lumière en Jésus-Christ."
+  }
+ }
+}

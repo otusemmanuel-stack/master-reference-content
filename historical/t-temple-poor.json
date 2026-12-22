@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "We must choose between the temple and the poor.",
+    "truth": "The Savior told leaders who forgot people to do both.",
+    "ref": "Luke 11:42",
+    "verse": "“these ought ye to have done, and not to leave the other undone”"
+   },
+   {
+    "say": "A temple gives nothing to a poor person.",
+    "truth": "It gives what money cannot buy. The psalmist felt it.",
+    "ref": "Psalm 84:10",
+    "verse": "“For a day in thy courts is better than a thousand. I had rather be a doorkeeper in the house of my God, than to dwell in the tents of wickedness.”"
+   },
+   {
+    "say": "Giving for a temple only makes people unhappy.",
+    "truth": "When Israel gave for the temple, they felt the opposite.",
+    "ref": "1 Chronicles 29:9",
+    "verse": "“Then the people rejoiced, for that they offered willingly, because with perfect heart they offered willingly to the LORD: and David the king also rejoiced with great joy.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Loving God and helping the poor belong together. Jesus Christ asks for both."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il faut choisir entre le temple et les pauvres.",
+    "truth": "Le Sauveur a dit de faire les deux à des chefs qui oubliaient les gens.",
+    "ref": "Luc 11:42",
+    "verse": "« c’est là ce qu’il fallait pratiquer, sans omettre les autres choses »"
+   },
+   {
+    "say": "Un temple n’apporte rien à une personne pauvre.",
+    "truth": "Il donne ce que l’argent ne peut acheter. Le psalmiste l’a ressenti.",
+    "ref": "Psaumes 84:10",
+    "verse": "« Mieux vaut un jour dans tes parvis que mille ailleurs ; Je préfère me tenir sur le seuil de la maison de mon Dieu, Plutôt que d’habiter sous les tentes de la méchanceté. »"
+   },
+   {
+    "say": "Donner pour un temple ne fait que rendre les gens malheureux.",
+    "truth": "Quand Israël a donné pour le temple, il a ressenti le contraire.",
+    "ref": "1 Chroniques 29:9",
+    "verse": "« Le peuple se réjouit de leurs offrandes volontaires, car c’était avec un cœur bien disposé qu’ils les faisaient à l’Éternel ; et le roi David en eut aussi une grande joie. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aimer Dieu et aider les pauvres vont ensemble. Jésus-Christ demande les deux."
+  }
+ }
+}

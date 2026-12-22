@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God giving a new name is a strange, modern idea.",
+    "truth": "The Savior did it the day He met Peter.",
+    "ref": "John 1:42",
+    "verse": "“And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone.”"
+   },
+   {
+    "say": "God does not know me by name.",
+    "truth": "He told Moses that He knew his.",
+    "ref": "Exodus 33:17",
+    "verse": "“And the LORD said unto Moses, I will do this thing also that thou hast spoken: for thou hast found grace in my sight, and I know thee by name.”"
+   },
+   {
+    "say": "Such a promise is only for prophets.",
+    "truth": "John told ordinary Saints what God calls them.",
+    "ref": "1 John 3:1",
+    "verse": "“Behold, what manner of love the Father hath bestowed upon us, that we should be called the sons of God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God knows your name, and He has a new life to give you through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un nouveau nom donné par Dieu est une idée étrange et moderne.",
+    "truth": "Le Sauveur l’a fait le jour où il a rencontré Pierre.",
+    "ref": "Jean 1:42",
+    "verse": "« Et il le conduisit vers Jésus. Jésus, l’ayant regardé, dit : Tu es Simon, fils de Jonas ; tu seras appelé Céphas (ce qui signifie Pierre). »"
+   },
+   {
+    "say": "Dieu ne me connaît pas par mon nom.",
+    "truth": "Il a dit à Moïse qu’il connaissait le sien.",
+    "ref": "Exode 33:17",
+    "verse": "« L’Éternel dit à Moïse : Je ferai ce que tu me demandes, car tu as trouvé grâce à mes yeux, et je te connais par ton nom. »"
+   },
+   {
+    "say": "Une telle promesse n’est que pour les prophètes.",
+    "truth": "Jean a dit à de simples saints comment Dieu les appelle.",
+    "ref": "1 Jean 3:1",
+    "verse": "« Voyez quel amour le Père nous a témoigné, pour que nous soyons appelés enfants de Dieu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu connaît votre nom, et il a une vie nouvelle à vous donner par Jésus-Christ."
+  }
+ }
+}

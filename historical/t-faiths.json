@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Different faith will never matter if we are in love.",
+    "truth": "It touches children, Sundays and prayer. Amos asked a wise question.",
+    "ref": "Amos 3:3",
+    "verse": "“Can two walk together, except they be agreed?”"
+   },
+   {
+    "say": "If my husband or wife does not believe, I should keep arguing.",
+    "truth": "Paul gave hope to husbands and wives in this situation.",
+    "ref": "1 Corinthians 7:16",
+    "verse": "“For what knowest thou, O wife, whether thou shalt save thy husband? or how knowest thou, O man, whether thou shalt save thy wife?”"
+   },
+   {
+    "say": "Someone from another people can never truly belong.",
+    "truth": "Ruth was from Moab. She chose God and became an ancestor of Jesus Christ.",
+    "ref": "Ruth 1:16",
+    "verse": "“whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Marry someone who will help you follow Jesus Christ. And if your home has two faiths, fill it with love and patience."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une foi différente ne comptera jamais si nous nous aimons.",
+    "truth": "Cela touche les enfants, le dimanche et la prière. Amos a posé une question sage.",
+    "ref": "Amos 3:3",
+    "verse": "« Deux hommes marchent-ils ensemble, Sans en être convenus ? »"
+   },
+   {
+    "say": "Si mon conjoint ne croit pas, je dois continuer à discuter.",
+    "truth": "Paul a donné de l’espoir aux maris et aux femmes dans cette situation.",
+    "ref": "1 Corinthiens 7:16",
+    "verse": "« Car que sais-tu, femme, si tu sauveras ton mari ? Ou que sais-tu, mari, si tu sauveras ta femme ? »"
+   },
+   {
+    "say": "Une personne d’un autre peuple ne sera jamais vraiment des nôtres.",
+    "truth": "Ruth venait de Moab. Elle a choisi Dieu et est devenue une ancêtre de Jésus-Christ.",
+    "ref": "Ruth 1:16",
+    "verse": "« Où tu iras j’irai, où tu demeureras je demeurerai ; ton peuple sera mon peuple, et ton Dieu sera mon Dieu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Épousez quelqu’un qui vous aidera à suivre Jésus-Christ. Et si votre foyer a deux confessions, remplissez-le d’amour et de patience."
+  }
+ }
+}

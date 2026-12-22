@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Two separate Beings would sometimes disagree.",
+    "truth": "The Savior never once went against His Father.",
+    "ref": "John 8:29",
+    "verse": "“And he that sent me is with me: the Father hath not left me alone; for I do always those things that please him.”"
+   },
+   {
+    "say": "To be called one, they must be the same person.",
+    "truth": "Luke used the same kind of words for a large group of believers.",
+    "ref": "Acts 4:32",
+    "verse": "“the multitude of them that believed were of one heart and of one soul”"
+   },
+   {
+    "say": "Then Jesus Christ deserves less honour.",
+    "truth": "Paul told how the Father Himself honours the Son.",
+    "ref": "Philippians 2:9",
+    "verse": "“Wherefore God also hath highly exalted him, and given him a name which is above every name”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Father and the Son want the same thing: to bring you home. When you follow Jesus Christ, you please His Father too."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Deux êtres distincts seraient parfois en désaccord.",
+    "truth": "Le Sauveur n’est jamais allé contre son Père.",
+    "ref": "Jean 8:29",
+    "verse": "« Celui qui m’a envoyé est avec moi ; il ne m’a pas laissé seul, parce que je fais toujours ce qui lui est agréable. »"
+   },
+   {
+    "say": "Pour être appelés un, ils doivent être la même personne.",
+    "truth": "Luc a employé le même genre de mots pour un grand groupe de croyants.",
+    "ref": "Actes 4:32",
+    "verse": "« La multitude de ceux qui avaient cru n’était qu’un cœur et qu’une âme »"
+   },
+   {
+    "say": "Alors Jésus-Christ mérite moins d’honneur.",
+    "truth": "Paul a dit comment le Père lui-même honore le Fils.",
+    "ref": "Philippiens 2:9",
+    "verse": "« C’est pourquoi aussi Dieu l’a souverainement élevé, et lui a donné le nom qui est au-dessus de tout nom »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le Père et le Fils veulent la même chose : vous ramener à la maison. En suivant Jésus-Christ, vous plaisez aussi à son Père."
+  }
+ }
+}

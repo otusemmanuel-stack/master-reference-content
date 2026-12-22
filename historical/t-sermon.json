@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is beautiful, but no one can really live it.",
+    "truth": "Jesus Christ said that happiness comes from doing it, and He helps us.",
+    "ref": "John 13:17",
+    "verse": "“If ye know these things, happy are ye if ye do them.”"
+   },
+   {
+    "say": "God only looks at what I do on the outside.",
+    "truth": "The sermon goes to the heart. So did Solomon.",
+    "ref": "Proverbs 4:23",
+    "verse": "“Keep thy heart with all diligence; for out of it are the issues of life.”"
+   },
+   {
+    "say": "“Blessed” means that life will be easy.",
+    "truth": "He promised peace, not an easy road.",
+    "ref": "John 16:33",
+    "verse": "“These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "These teachings are not a list to frighten us. They show us how Jesus Christ lived, and He helps us live that way too."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est beau, mais personne ne peut vraiment le vivre.",
+    "truth": "Jésus-Christ a dit que le bonheur vient quand on le met en pratique, et il nous aide.",
+    "ref": "Jean 13:17",
+    "verse": "« Si vous savez ces choses, vous êtes heureux, pourvu que vous les pratiquiez. »"
+   },
+   {
+    "say": "Dieu ne regarde que ce que je fais à l’extérieur.",
+    "truth": "Le sermon va jusqu’au cœur. Salomon aussi.",
+    "ref": "Proverbes 4:23",
+    "verse": "« Garde ton cœur plus que toute autre chose, Car de lui viennent les sources de la vie. »"
+   },
+   {
+    "say": "« Heureux » veut dire que la vie sera facile.",
+    "truth": "Il a promis la paix, et non une route facile.",
+    "ref": "Jean 16:33",
+    "verse": "« Je vous ai dit ces choses, afin que vous ayez la paix en moi. Vous aurez des tribulations dans le monde ; mais prenez courage, j’ai vaincu le monde. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ces enseignements ne sont pas une liste pour nous effrayer. Ils montrent comment Jésus-Christ a vécu, et il nous aide à vivre ainsi."
+  }
+ }
+}
