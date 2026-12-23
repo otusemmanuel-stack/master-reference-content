@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The grave has the last word.",
+    "truth": "Paul had stood at many burials. He spoke to death the way you speak to a bully who has been beaten. It still hurts to say goodbye. But death must now give back everyone it takes.",
+    "ref": "1 Corinthians 15:55",
+    "verse": "“O death, where is thy sting? O grave, where is thy victory?”"
+   },
+   {
+    "say": "Spiritual death happens only to very bad people.",
+    "truth": "It is not a word for the worst of us. It describes a distance. Every sin, even a small one, takes a step away from God. Isaiah was speaking to people who went to the temple and fasted.",
+    "ref": "Isaiah 59:2",
+    "verse": "“your iniquities have separated between you and your God”"
+   },
+   {
+    "say": "Adam lost everything for us.",
+    "truth": "On the day Adam first understood the plan, the Holy Ghost came to him and put the fall and the rescue into one sentence. One part of it is for you to answer. God said “as many as will”.",
+    "ref": "Moses 5:9",
+    "verse": "“as thou hast fallen thou mayest be redeemed, and all mankind, even as many as will”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Adam’s fall reached everyone, and so does the hand of Jesus Christ. He opened the grave for all, and He opens the Father’s door to all who will come."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La tombe a le dernier mot.",
+    "truth": "Paul avait assisté à bien des enterrements. Il parlait à la mort comme on parle à une brute qui a été battue. Dire au revoir fait encore mal. Mais la mort doit maintenant rendre tous ceux qu’elle prend.",
+    "ref": "1 Corinthiens 15:55",
+    "verse": "« O mort, où est ta victoire ? O mort, où est ton aiguillon ? »"
+   },
+   {
+    "say": "La mort spirituelle n’arrive qu’aux gens très mauvais.",
+    "truth": "Ce n’est pas un mot réservé aux pires d’entre nous. Il décrit une distance. Chaque péché, même petit, nous éloigne de Dieu d’un pas. Ésaïe parlait à des gens qui allaient au temple et qui jeûnaient.",
+    "ref": "Ésaïe 59:2",
+    "verse": "« ce sont vos crimes qui mettent une séparation Entre vous et votre Dieu »"
+   },
+   {
+    "say": "Adam nous a tout fait perdre.",
+    "truth": "Le jour où Adam a compris le plan pour la première fois, le Saint-Esprit est venu à lui et a mis la chute et le rachat dans une seule phrase. Un mot de cette phrase attend votre réponse. Dieu a dit « tous ceux qui le veulent ».",
+    "ref": "Moïse 5:9",
+    "verse": "« de même que tu es tombé, tu puisses être racheté, ainsi que toute l’humanité, tous ceux qui le veulent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La chute d’Adam a touché tout le monde, et la main de Jésus-Christ aussi. Il a ouvert la tombe pour tous, et il ouvre la porte du Père à tous ceux qui veulent venir."
+  }
+ }
+}

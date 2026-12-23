@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "“Eternal” only tells me how long it is.",
+    "truth": "The Lord told Martin Harris something surprising. “Endless” is one of God’s own names. Eternal life, then, is God’s life: the kind He has. It speaks of how we will live, more than of how long.",
+    "ref": "Doctrine and Covenants 19:10",
+    "verse": "“Endless is my name”"
+   },
+   {
+    "say": "Eternal life begins after I die.",
+    "truth": "John wrote to people who still had to cook, work and pay their debts. He did not tell them to wait. He used the word “hath”. It is already in the house of those who have the Son.",
+    "ref": "1 John 5:12",
+    "verse": "“He that hath the Son hath life”"
+   },
+   {
+    "say": "I will never know if I am on the way.",
+    "truth": "You can know. Nephi says that when a person has repented, been baptized and received the Holy Ghost, he is on the path. He is not at the end, but his feet are on it.",
+    "ref": "2 Nephi 31:18",
+    "verse": "“then are ye in this strait and narrow path which leads to eternal life”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "To live for ever is a gift to all. To live as God lives is what He wants for you, and you begin the day you begin to know Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "« Éternel » dit seulement combien de temps cela dure.",
+    "truth": "Le Seigneur a dit à Martin Harris une chose surprenante. « Infini » est l’un des noms de Dieu. La vie éternelle est donc la vie de Dieu : celle qu’il a, lui. Ce mot parle de la manière dont nous vivrons, plus que de la durée.",
+    "ref": "Doctrine et Alliances 19:10",
+    "verse": "« Infini est mon nom »"
+   },
+   {
+    "say": "La vie éternelle commence après ma mort.",
+    "truth": "Jean écrivait à des gens qui devaient encore cuisiner, travailler et payer leurs dettes. Il ne leur a pas dit d’attendre. Il a écrit « a », au présent. Elle est déjà dans la maison de ceux qui ont le Fils.",
+    "ref": "1 Jean 5:12",
+    "verse": "« Celui qui a le Fils a la vie »"
+   },
+   {
+    "say": "Je ne saurai jamais si je suis sur le bon chemin.",
+    "truth": "Vous pouvez le savoir. Néphi dit que lorsqu’une personne s’est repentie, a été baptisée et a reçu le Saint-Esprit, elle est sur le sentier. Elle n’est pas arrivée, mais ses pieds y sont.",
+    "ref": "2 Néphi 31:18",
+    "verse": "« vous êtes sur ce sentier étroit et resserré qui conduit à la vie éternelle »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vivre à jamais est un don fait à tous. Vivre comme Dieu vit, c’est ce qu’il veut pour vous, et vous commencez le jour où vous commencez à connaître Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He will come to one spot, and the rest of the world will miss it.",
+    "truth": "The Lord described it, and the picture is as wide as the earth. Jerusalem is there, and Zion is there. So are the sea and the islands. No fisherman on a lonely shore will be forgotten.",
+    "ref": "Doctrine and Covenants 133:20",
+    "verse": "“he shall stand upon the mount of Olivet, and upon the mighty ocean, even the great deep, and upon the islands of the sea, and upon the land of Zion.”"
+   },
+   {
+    "say": "I should move to Missouri to be safe.",
+    "truth": "Church leaders ask the Saints to build up the Church where they live. A holy place can be in Lagos or Manila. It is a home where people pray, a chapel, a temple, or a heart that keeps its promises.",
+    "ref": "Doctrine and Covenants 45:32",
+    "verse": "“my disciples shall stand in holy places, and shall not be moved”"
+   },
+   {
+    "say": "A city in America must mean that God prefers Americans.",
+    "truth": "A city has to be somewhere. The people who will live in the holy city come from everywhere. John heard them singing, and he heard what they were singing about.",
+    "ref": "Revelation 5:9",
+    "verse": "“hast redeemed us to God by thy blood out of every kindred, and tongue, and people, and nation”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "One Lord will come for all His people. The question is less about where He will stand than about whether we are standing with Jesus Christ now."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il viendra à un seul endroit, et le reste du monde le manquera.",
+    "truth": "Le Seigneur l’a décrit, et le tableau est aussi vaste que la terre. Jérusalem y est, et Sion y est. La mer et les îles aussi. Aucun pêcheur sur une plage perdue ne sera oublié.",
+    "ref": "Doctrine et Alliances 133:20",
+    "verse": "« il se tiendra sur le mont des Oliviers, et sur le vaste océan, oui, le grand abîme, et sur les îles de la mer, et sur le pays de Sion. »"
+   },
+   {
+    "say": "Je devrais aller vivre au Missouri pour être en sécurité.",
+    "truth": "Les dirigeants de l’Église demandent aux saints d’édifier l’Église là où ils vivent. Un lieu saint peut se trouver à Lagos ou à Manille. C’est un foyer où l’on prie, une chapelle, un temple, ou un cœur qui tient ses promesses.",
+    "ref": "Doctrine et Alliances 45:32",
+    "verse": "« mes disciples se tiendront en des lieux saints et ne seront pas ébranlés »"
+   },
+   {
+    "say": "Une ville en Amérique doit vouloir dire que Dieu préfère les Américains.",
+    "truth": "Une ville doit bien se trouver quelque part. Ceux qui vivront dans la ville sainte viennent de partout. Jean les a entendus chanter, et il a entendu ce qu’ils chantaient.",
+    "ref": "Apocalypse 5:9",
+    "verse": "« tu as racheté pour Dieu par ton sang des hommes de toute tribu, de toute langue, de tout peuple, et de toute nation »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un seul Seigneur viendra pour tout son peuple. La question est moins de savoir où il se tiendra que de savoir si nous nous tenons avec Jésus-Christ maintenant."
+  }
+ }
+}

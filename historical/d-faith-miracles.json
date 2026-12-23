@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "No miracle came, so my faith was too small.",
+    "truth": "Paul had healed many people and even raised a young man from the dead. Then his own friend fell ill on a journey, and Paul had to leave him behind. No one had failed. Healing is in God’s hands and in God’s time.",
+    "ref": "2 Timothy 4:20",
+    "verse": "“Trophimus have I left at Miletum sick.”"
+   },
+   {
+    "say": "Great faith is loud and sure of itself.",
+    "truth": "A sick woman came up behind the Savior in a crowd. She did not want anyone to see her. She had a trembling hand and one thought in her head, and it was enough.",
+    "ref": "Mark 5:28",
+    "verse": "“If I may touch but his clothes, I shall be whole.”"
+   },
+   {
+    "say": "If I saw one angel, I would never doubt again.",
+    "truth": "Laman and Lemuel saw one. He stood in front of them and spoke to them. Notice how long it lasted. A sign can surprise us, but only a soft heart can keep what it learns.",
+    "ref": "1 Nephi 3:31",
+    "verse": "“after the angel had departed, Laman and Lemuel again began to murmur”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Faith is trust in a Person, and not in a result. When the answer is yes and when it is not yet, Jesus Christ is still the one holding you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Aucun miracle n’est venu, donc ma foi était trop petite.",
+    "truth": "Paul avait guéri beaucoup de gens et même ramené un jeune homme à la vie. Puis son propre ami est tombé malade en voyage, et Paul a dû le laisser. Personne n’avait échoué. La guérison est entre les mains de Dieu et vient en son temps.",
+    "ref": "2 Timothée 4:20",
+    "verse": "« j’ai laissé Trophime malade à Milet. »"
+   },
+   {
+    "say": "Une grande foi est bruyante et sûre d’elle.",
+    "truth": "Une femme malade s’est approchée du Sauveur par-derrière, dans une foule. Elle ne voulait pas qu’on la voie. Elle avait une main tremblante et une seule pensée en tête, et cela a suffi.",
+    "ref": "Marc 5:28",
+    "verse": "« Si je puis seulement toucher ses vêtements, je serai guérie. »"
+   },
+   {
+    "say": "Si je voyais un seul ange, je ne douterais plus jamais.",
+    "truth": "Laman et Lémuel en ont vu un. Il s’est tenu devant eux et leur a parlé. Remarquez combien de temps cela a duré. Un signe peut nous surprendre, mais seul un cœur tendre peut garder ce qu’il apprend.",
+    "ref": "1 Néphi 3:31",
+    "verse": "« lorsque l’ange fut parti, Laman et Lémuel recommencèrent à murmurer »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La foi est une confiance en une personne, et non en un résultat. Que la réponse soit « oui » ou « pas encore », c’est toujours Jésus-Christ qui vous tient."
+  }
+ }
+}

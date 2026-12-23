@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He has no body, so He must be less than God.",
+    "truth": "He is a member of the Godhead. Nothing is hidden from Him, not even the deep things of God. That is why, when He teaches you something, you can be sure of it.",
+    "ref": "1 Corinthians 2:10",
+    "verse": "“the Spirit searcheth all things, yea, the deep things of God.”"
+   },
+   {
+    "say": "He can help only one person at a time.",
+    "truth": "On the day of Pentecost about a hundred and twenty people were in one house. The Spirit did not have to go from chair to chair. His influence can be with every one of God’s children who seeks Him, at the same moment.",
+    "ref": "Acts 2:4",
+    "verse": "“they were all filled with the Holy Ghost”"
+   },
+   {
+    "say": "He looks like a dove.",
+    "truth": "He is a person of spirit, in the form of a man. Joseph Smith taught that the dove was a sign, given so that John would know that the Spirit was there. A sign points to someone. It is not that someone.",
+    "ref": "John 1:32",
+    "verse": "“I saw the Spirit descending from heaven like a dove, and it abode upon him.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Holy Ghost can be as near to you as your own thoughts. He uses that nearness for one purpose: to make Jesus Christ real to you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il n’a pas de corps, donc il doit être inférieur à Dieu.",
+    "truth": "Il est membre de la Divinité. Rien ne lui est caché, pas même les choses profondes de Dieu. C’est pourquoi, quand il vous enseigne quelque chose, vous pouvez en être sûr.",
+    "ref": "1 Corinthiens 2:10",
+    "verse": "« l’Esprit sonde tout, même les profondeurs de Dieu. »"
+   },
+   {
+    "say": "Il ne peut aider qu’une personne à la fois.",
+    "truth": "Le jour de la Pentecôte, environ cent vingt personnes étaient dans une même maison. L’Esprit n’a pas eu à passer d’une chaise à l’autre. Son influence peut être avec tous les enfants de Dieu qui le cherchent, au même moment.",
+    "ref": "Actes 2:4",
+    "verse": "« ils furent tous remplis du Saint-Esprit »"
+   },
+   {
+    "say": "Il ressemble à une colombe.",
+    "truth": "C’est une personne d’esprit, qui a la forme d’un homme. Joseph Smith a enseigné que la colombe était un signe, donné pour que Jean sache que l’Esprit était là. Un signe montre quelqu’un. Il n’est pas ce quelqu’un.",
+    "ref": "Jean 1:32",
+    "verse": "« J’ai vu l’Esprit descendre du ciel comme une colombe et s’arrêter sur lui. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le Saint-Esprit peut être aussi proche de vous que vos propres pensées. Cette proximité a un seul but : rendre Jésus-Christ réel pour vous."
+  }
+ }
+}

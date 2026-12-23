@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I once said terrible things about God, so I am lost.",
+    "truth": "Paul had done more than speak. He had hunted believers and tried to make them curse the Savior’s name. He told Timothy about it himself, and he gave the reason he was forgiven: he had not known what he was doing.",
+    "ref": "1 Timothy 1:13",
+    "verse": "“Who was before a blasphemer, and a persecutor, and injurious: but I obtained mercy, because I did it ignorantly in unbelief”"
+   },
+   {
+    "say": "I am so worried about this sin that I must have done it.",
+    "truth": "It is the other way round. Those who have truly done it do not want to come back. They do not lie awake sorry before God. A heart that trembles is the very kind that He says He is looking for.",
+    "ref": "Isaiah 66:2",
+    "verse": "“to this man will I look, even to him that is poor and of a contrite spirit, and trembleth at my word”"
+   },
+   {
+    "say": "God forgives the big ones, but He holds us at a distance afterwards.",
+    "truth": "Lehi was an old man, near death, when he told his sons what being redeemed felt like. He did not speak of a pardon on paper. He spoke of being held.",
+    "ref": "2 Nephi 1:15",
+    "verse": "“the Lord hath redeemed my soul from hell; I have beheld his glory, and I am encircled about eternally in the arms of his love”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "If you are afraid that you have lost God, that fear is the sound of Him calling you. Jesus Christ has not closed the door."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "J’ai dit un jour des choses terribles sur Dieu, donc je suis perdu.",
+    "truth": "Paul avait fait plus que parler. Il avait pourchassé les croyants et essayé de leur faire maudire le nom du Sauveur. Il l’a raconté lui-même à Timothée, et il a donné la raison de son pardon : il ne savait pas ce qu’il faisait.",
+    "ref": "1 Timothée 1:13",
+    "verse": "« moi qui étais auparavant un blasphémateur, un persécuteur, un homme violent. Mais j’ai obtenu miséricorde, parce que j’agissais par ignorance, dans l’incrédulité »"
+   },
+   {
+    "say": "Ce péché m’inquiète tellement que je dois l’avoir commis.",
+    "truth": "C’est le contraire. Ceux qui l’ont vraiment commis ne veulent pas revenir. Ils ne restent pas éveillés, tristes devant Dieu. Un cœur qui tremble est justement celui que Dieu dit chercher.",
+    "ref": "Ésaïe 66:2",
+    "verse": "« Voici sur qui je porterai mes regards : Sur celui qui souffre et qui a l’esprit abattu, Sur celui qui craint ma parole »"
+   },
+   {
+    "say": "Dieu pardonne les grandes fautes, mais il nous garde ensuite à distance.",
+    "truth": "Léhi était vieux et proche de la mort quand il a dit à ses fils ce que l’on ressent quand on est racheté. Il n’a pas parlé d’un pardon écrit sur un papier. Il a parlé d’être serré dans des bras.",
+    "ref": "2 Néphi 1:15",
+    "verse": "« le Seigneur a racheté mon âme de l’enfer ; j’ai vu sa gloire, et je suis enserré éternellement dans les bras de son amour »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Si vous avez peur d’avoir perdu Dieu, cette peur est le bruit de son appel. Jésus-Christ n’a pas fermé la porte."
+  }
+ }
+}

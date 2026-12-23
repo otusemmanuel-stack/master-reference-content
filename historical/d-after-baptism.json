@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I did the right thing, life should now be easy.",
+    "truth": "Look at what came right after the Savior’s own baptism. The heavens had opened, and the Father had spoken. The next step was a desert. Trouble after baptism does not mean that you chose wrong.",
+    "ref": "Matthew 4:1",
+    "verse": "“Then was Jesus led up of the Spirit into the wilderness to be tempted of the devil.”"
+   },
+   {
+    "say": "My old wishes came back, so I was never converted.",
+    "truth": "Israel had walked through the sea on dry ground. A few weeks later they were hungry, and Egypt began to look good to them. They forgot the whips and remembered the food. God did not send them back. He sent bread.",
+    "ref": "Exodus 16:3",
+    "verse": "“when we sat by the flesh pots, and when we did eat bread to the full”"
+   },
+   {
+    "say": "I am new, so I have nothing to give yet.",
+    "truth": "Andrew had known the Savior for one afternoon. He could not have answered many questions. He did the one thing he could do, and the brother he brought became the chief Apostle.",
+    "ref": "John 1:41",
+    "verse": "“He first findeth his own brother Simon, and saith unto him, We have found the Messias”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You will have hard days and slow days. Keep walking. Jesus Christ did not call you to a perfect start. He called you to come along with Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si j’ai fait ce qui est juste, la vie devrait maintenant être facile.",
+    "truth": "Regardez ce qui est venu juste après le baptême du Sauveur. Les cieux s’étaient ouverts, et le Père avait parlé. L’étape suivante fut un désert. Avoir des ennuis après le baptême ne veut pas dire que vous avez mal choisi.",
+    "ref": "Matthieu 4:1",
+    "verse": "« Alors Jésus fut emmené par l’Esprit dans le désert, pour être tenté par le diable. »"
+   },
+   {
+    "say": "Mes anciennes envies sont revenues, donc je n’ai jamais été converti.",
+    "truth": "Israël avait traversé la mer à pied sec. Quelques semaines plus tard, il avait faim, et l’Égypte commençait à lui paraître belle. Il oubliait les fouets et se souvenait de la nourriture. Dieu ne l’a pas renvoyé. Il a envoyé du pain.",
+    "ref": "Exode 16:3",
+    "verse": "« quand nous étions assis près des pots de viande, quand nous mangions du pain à satiété »"
+   },
+   {
+    "say": "Je suis nouveau, donc je n’ai encore rien à donner.",
+    "truth": "André connaissait le Sauveur depuis un seul après-midi. Il n’aurait pas pu répondre à beaucoup de questions. Il a fait la seule chose qu’il pouvait faire, et le frère qu’il a amené est devenu le premier des apôtres.",
+    "ref": "Jean 1:41",
+    "verse": "« Ce fut lui qui rencontra le premier son frère Simon, et il lui dit : Nous avons trouvé le Messie »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous aurez des jours difficiles et des jours lents. Continuez à marcher. Jésus-Christ ne vous a pas appelé à un départ parfait. Il vous a appelé à marcher avec lui."
+  }
+ }
+}

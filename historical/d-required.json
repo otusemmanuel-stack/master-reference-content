@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God sees my heart, so the ceremony does not matter.",
+    "truth": "Some very religious men in the Savior’s day thought so. They watched John baptizing and stayed on the bank. Luke does not say that they broke a small rule. He says what they were really refusing.",
+    "ref": "Luke 7:30",
+    "verse": "“But the Pharisees and lawyers rejected the counsel of God against themselves, being not baptized of him.”"
+   },
+   {
+    "say": "To be baptized again is to insult my first church and my parents.",
+    "truth": "Bring with you all the good they gave you: the prayers, the love of the Bible, the honest life. None of it was wasted. It led you here. Paul too had much to be proud of, and he said what he had found that was greater.",
+    "ref": "Philippians 3:8",
+    "verse": "“the excellency of the knowledge of Christ Jesus my Lord”"
+   },
+   {
+    "say": "A loving God would have no door at all.",
+    "truth": "A house without a door is only a wall or only a field. A door tells you that there is an inside, and that you may come in. The Savior did not say that He guards the door. He said that He is the door.",
+    "ref": "John 10:9",
+    "verse": "“I am the door: by me if any man enter in, he shall be saved”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Baptism is how a heart says yes out loud. Jesus Christ set the door there Himself, and He is glad each time someone walks through it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu voit mon cœur, donc la cérémonie n’a pas d’importance.",
+    "truth": "Certains hommes très religieux du temps du Sauveur le pensaient. Ils regardaient Jean baptiser et restaient sur la rive. Luc ne dit pas qu’ils ont enfreint une petite règle. Il dit ce qu’ils refusaient vraiment.",
+    "ref": "Luc 7:30",
+    "verse": "« mais les pharisiens et les docteurs de la loi, en ne se faisant pas baptiser par lui, ont rendu nul à leur égard le dessein de Dieu. »"
+   },
+   {
+    "say": "Me faire baptiser de nouveau, c’est insulter ma première église et mes parents.",
+    "truth": "Apportez avec vous tout le bien qu’ils vous ont donné : les prières, l’amour de la Bible, la vie honnête. Rien n’a été perdu. Cela vous a conduit ici. Paul aussi avait de quoi être fier, et il a dit ce qu’il avait trouvé de plus grand.",
+    "ref": "Philippiens 3:8",
+    "verse": "« l’excellence de la connaissance de Jésus-Christ mon Seigneur »"
+   },
+   {
+    "say": "Un Dieu d’amour n’aurait pas de porte du tout.",
+    "truth": "Une maison sans porte n’est qu’un mur ou qu’un champ. Une porte vous dit qu’il y a un intérieur, et que vous pouvez entrer. Le Sauveur n’a pas dit qu’il garde la porte. Il a dit qu’il est la porte.",
+    "ref": "Jean 10:9",
+    "verse": "« Je suis la porte. Si quelqu’un entre par moi, il sera sauvé »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le baptême est la façon dont un cœur dit oui à haute voix. Jésus-Christ a placé lui-même cette porte, et il se réjouit chaque fois que quelqu’un la passe."
+  }
+ }
+}

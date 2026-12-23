@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A war needs swords and armies.",
+    "truth": "The question was whom to follow, and the weapons were words. Those who trusted the Father’s plan spoke up for it. John saw how they won: by the Savior’s blood, which had not yet been shed, and by their own testimony of it.",
+    "ref": "Revelation 12:11",
+    "verse": "“they overcame him by the blood of the Lamb, and by the word of their testimony”"
+   },
+   {
+    "say": "I will never know which side I was on.",
+    "truth": "You have a body, and that is your answer. Those who followed Satan were never given one. When the plan was made known, the children of God did more than agree. Job was told what it sounded like.",
+    "ref": "Job 38:7",
+    "verse": "“all the sons of God shouted for joy?”"
+   },
+   {
+    "say": "Satan lost, so he has stopped caring about us.",
+    "truth": "He could not win there, so he came here. If you feel pulled away on the very days you try to do right, it does not mean that you are weak. John tells us whom he goes after.",
+    "ref": "Revelation 12:17",
+    "verse": "“to make war with the remnant of her seed, which keep the commandments of God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You have already stood on the side of Jesus Christ once. The war goes on, and you win it the same way: by trusting Him and saying so."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une guerre demande des épées et des armées.",
+    "truth": "La question était de savoir qui suivre, et les armes étaient des paroles. Ceux qui avaient confiance au plan du Père ont parlé en sa faveur. Jean a vu comment ils ont gagné : par le sang du Sauveur, qui n’avait pas encore coulé, et par leur témoignage à son sujet.",
+    "ref": "Apocalypse 12:11",
+    "verse": "« Ils l’ont vaincu à cause du sang de l’agneau et à cause de la parole de leur témoignage »"
+   },
+   {
+    "say": "Je ne saurai jamais de quel côté j’étais.",
+    "truth": "Vous avez un corps, et c’est votre réponse. Ceux qui ont suivi Satan n’en ont jamais reçu. Quand le plan a été annoncé, les enfants de Dieu ont fait plus que l’accepter. Job a appris ce que l’on entendait ce jour-là.",
+    "ref": "Job 38:7",
+    "verse": "« tous les fils de Dieu poussaient des cris de joie ? »"
+   },
+   {
+    "say": "Satan a perdu, donc il ne s’intéresse plus à nous.",
+    "truth": "Il n’a pas pu gagner là-haut, alors il est venu ici. Si vous vous sentez attiré ailleurs les jours mêmes où vous essayez de bien faire, cela ne veut pas dire que vous êtes faible. Jean nous dit à qui il s’attaque.",
+    "ref": "Apocalypse 12:17",
+    "verse": "« faire la guerre aux restes de sa postérité, à ceux qui gardent les commandements de Dieu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous vous êtes déjà tenu une fois du côté de Jésus-Christ. La guerre continue, et vous la gagnez de la même façon : en lui faisant confiance et en le disant."
+  }
+ }
+}

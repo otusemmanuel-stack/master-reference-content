@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is only pictures. It hurts nobody.",
+    "truth": "It hurts the one who looks, and the wife or husband who is no longer enough. It also hurts the people in the pictures, who are someone’s children. A father in Proverbs asked his son one question about it.",
+    "ref": "Proverbs 6:27",
+    "verse": "“Can a man take fire in his bosom, and his clothes not be burned?”"
+   },
+   {
+    "say": "I have promised to stop so many times that God is tired of me.",
+    "truth": "You are counting the falls. God is counting how many times you got up. Healing often comes slowly, with some bad days in it. The Bible does not say that a just man never falls.",
+    "ref": "Proverbs 24:16",
+    "verse": "“a just man falleth seven times, and riseth up again”"
+   },
+   {
+    "say": "I will wait for the temptation, and then I will be strong.",
+    "truth": "By then it is late. Job decided long before the moment came. Make your promise in the morning: where the phone will sleep, whom you will call, what you will do instead.",
+    "ref": "Job 31:1",
+    "verse": "“I made a covenant with mine eyes”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "This chain is strong, and Jesus Christ is stronger. Tell someone you trust, get help, and get up again as many times as it takes."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce ne sont que des images. Cela ne fait de mal à personne.",
+    "truth": "Cela fait du mal à celui qui regarde, et à la femme ou au mari qui ne suffit plus. Cela fait aussi du mal aux personnes sur les images, qui sont les enfants de quelqu’un. Un père, dans les Proverbes, a posé une seule question à son fils.",
+    "ref": "Proverbes 6:27",
+    "verse": "« Quelqu’un mettra-t-il du feu dans son sein, Sans que ses vêtements s’enflamment ? »"
+   },
+   {
+    "say": "J’ai promis d’arrêter tant de fois que Dieu en a assez de moi.",
+    "truth": "Vous comptez les chutes. Dieu compte combien de fois vous vous êtes relevé. La guérison vient souvent lentement, avec de mauvais jours. La Bible ne dit pas que le juste ne tombe jamais.",
+    "ref": "Proverbes 24:16",
+    "verse": "« sept fois le juste tombe, et il se relève »"
+   },
+   {
+    "say": "J’attendrai la tentation, et alors je serai fort.",
+    "truth": "À ce moment-là, il est tard. Job avait décidé bien avant que le moment arrive. Faites votre promesse le matin : où dormira le téléphone, qui vous appellerez, ce que vous ferez à la place.",
+    "ref": "Job 31:1",
+    "verse": "« J’avais fait un pacte avec mes yeux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Cette chaîne est forte, et Jésus-Christ est plus fort. Parlez à quelqu’un de confiance, faites-vous aider, et relevez-vous autant de fois qu’il le faudra."
+  }
+ }
+}

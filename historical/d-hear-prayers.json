@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Millions are praying now, so mine will be lost.",
+    "truth": "Solomon thought about this when he gave the temple to God. He asked that each person’s prayer be heard for that person’s own trouble. He was sure that God could do it, and he said why.",
+    "ref": "1 Kings 8:39",
+    "verse": "“thou, even thou only, knowest the hearts of all the children of men”"
+   },
+   {
+    "say": "A prayer must be long and said on my knees.",
+    "truth": "Kneeling is good when we can. But Nehemiah once stood in front of a king who had just asked him a question. He had a second or two. He prayed inside himself, and then he answered the king.",
+    "ref": "Nehemiah 2:4",
+    "verse": "“I prayed to the God of heaven.”"
+   },
+   {
+    "say": "God starts to listen only when I have finished.",
+    "truth": "Daniel was still speaking when the angel came to him. The angel told him when the answer had been sent. It was on its way before Daniel reached the middle of his prayer.",
+    "ref": "Daniel 9:23",
+    "verse": "“At the beginning of thy supplications the commandment came forth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are not one voice in a crowd to Him. The Father knows the sound of yours, and He answers in the name of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Des millions de gens prient en ce moment, donc ma prière sera perdue.",
+    "truth": "Salomon y a pensé quand il a offert le temple à Dieu. Il a demandé que la prière de chacun soit entendue selon sa propre peine. Il était sûr que Dieu le pouvait, et il a dit pourquoi.",
+    "ref": "1 Rois 8:39",
+    "verse": "« seul tu connais le cœur de tous les enfants des hommes »"
+   },
+   {
+    "say": "Une prière doit être longue et dite à genoux.",
+    "truth": "Se mettre à genoux est bien quand on le peut. Mais Néhémie s’est un jour trouvé debout devant un roi qui venait de lui poser une question. Il avait une seconde ou deux. Il a prié en lui-même, puis il a répondu au roi.",
+    "ref": "Néhémie 2:4",
+    "verse": "« Je priai le Dieu des cieux »"
+   },
+   {
+    "say": "Dieu ne commence à agir que quand j’ai fini.",
+    "truth": "Daniel parlait encore quand l’ange est venu à lui. L’ange lui a dit quand la réponse était partie. Elle était en route avant que Daniel arrive au milieu de sa prière.",
+    "ref": "Daniel 9:23",
+    "verse": "« Lorsque tu as commencé à prier, la parole est sortie »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Pour lui, vous n’êtes pas une voix dans la foule. Le Père connaît la vôtre, et il répond au nom de Jésus-Christ."
+  }
+ }
+}

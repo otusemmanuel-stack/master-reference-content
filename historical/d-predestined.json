@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God made some people to be lost.",
+    "truth": "Some had asked Peter why the Lord was taking so long to come. His answer opens the heart of God. The waiting is mercy. He is leaving the door open for one more person, and then one more.",
+    "ref": "2 Peter 3:9",
+    "verse": "“not willing that any should perish, but that all should come to repentance.”"
+   },
+   {
+    "say": "My past has already decided how I will end.",
+    "truth": "King Manasseh filled Jerusalem with idols and with blood, and he ruled for many years. If anyone’s end was fixed, it was his. In a prison in Babylon he prayed, and God listened.",
+    "ref": "2 Chronicles 33:13",
+    "verse": "“he was intreated of him, and heard his supplication”"
+   },
+   {
+    "say": "If I was called before I was born, I cannot fail.",
+    "truth": "Paul had seen the risen Lord with his own eyes, and he still watched himself every day. A calling is a trust. It grows stronger when we are careful with it, and it can be lost when we are not.",
+    "ref": "1 Corinthians 9:27",
+    "verse": "“lest that by any means, when I have preached to others, I myself should be a castaway”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God’s plan has a place for you at the end, and the door is Jesus Christ. No one was made to be shut out."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu a créé certaines personnes pour qu’elles soient perdues.",
+    "truth": "Certains demandaient à Pierre pourquoi le Seigneur tardait tant à venir. Sa réponse ouvre le cœur de Dieu. Cette attente est de la miséricorde. Il laisse la porte ouverte pour une personne de plus, puis encore une.",
+    "ref": "2 Pierre 3:9",
+    "verse": "« ne voulant pas qu’aucun périsse, mais voulant que tous arrivent à la repentance. »"
+   },
+   {
+    "say": "Mon passé a déjà décidé de ma fin.",
+    "truth": "Le roi Manassé a rempli Jérusalem d’idoles et de sang, et il a régné de longues années. Si la fin de quelqu’un était fixée, c’était bien la sienne. Dans une prison de Babylone, il a prié, et Dieu l’a écouté.",
+    "ref": "2 Chroniques 33:13",
+    "verse": "« l’Éternel, se laissant fléchir, exauça ses supplications »"
+   },
+   {
+    "say": "Si j’ai été appelé avant ma naissance, je ne peux pas échouer.",
+    "truth": "Paul avait vu de ses yeux le Seigneur ressuscité, et il veillait encore sur lui-même chaque jour. Un appel est une confiance qu’on nous fait. Il grandit quand nous en prenons soin, et on peut le perdre quand on ne le fait pas.",
+    "ref": "1 Corinthiens 9:27",
+    "verse": "« de peur d’être moi-même rejeté, après avoir prêché aux autres »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le plan de Dieu a une place pour vous à la fin, et la porte est Jésus-Christ. Personne n’a été créé pour rester dehors."
+  }
+ }
+}

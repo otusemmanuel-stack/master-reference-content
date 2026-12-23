@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Then the people of the Old Testament were on their own.",
+    "truth": "They were not. Joseph was a prisoner in a foreign land, far from any believer. When he explained the king’s dream, even a man who worshipped idols could see that someone was with him.",
+    "ref": "Genesis 41:38",
+    "verse": "“Can we find such a one as this is, a man in whom the Spirit of God is?”"
+   },
+   {
+    "say": "The disciples had the Savior beside them, so they lacked nothing.",
+    "truth": "Peter had walked on water and seen Him shine on the mountain. Then a servant girl asked him a question, and he was afraid. A few weeks later, filled with the Holy Ghost, the same man stood before thousands.",
+    "ref": "Luke 22:57",
+    "verse": "“Woman, I know him not.”"
+   },
+   {
+    "say": "A gift that comes late is a gift God forgot.",
+    "truth": "It was promised long before. The risen Lord told the Apostles not to begin without it. They had seen the empty tomb, and still He asked them to wait. God’s “not yet” is part of the gift.",
+    "ref": "Acts 1:4",
+    "verse": "“wait for the promise of the Father”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God sent His Spirit to help the prophets, and He sent the full gift in its own time. Now it is offered to everyone who follows Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Alors les gens de l’Ancien Testament étaient seuls.",
+    "truth": "Pas du tout. Joseph était prisonnier dans un pays étranger, loin de tout croyant. Quand il a expliqué le songe du roi, même un homme qui adorait des idoles a vu que quelqu’un était avec lui.",
+    "ref": "Genèse 41:38",
+    "verse": "« Trouverions-nous un homme comme celui-ci, ayant en lui l’esprit de Dieu ? »"
+   },
+   {
+    "say": "Les disciples avaient le Sauveur près d’eux, donc il ne leur manquait rien.",
+    "truth": "Pierre avait marché sur l’eau et l’avait vu resplendir sur la montagne. Puis une servante lui a posé une question, et il a eu peur. Quelques semaines plus tard, rempli du Saint-Esprit, le même homme s’est tenu devant des milliers de gens.",
+    "ref": "Luc 22:57",
+    "verse": "« Femme, je ne le connais pas. »"
+   },
+   {
+    "say": "Un don qui arrive tard est un don que Dieu avait oublié.",
+    "truth": "Il était promis depuis longtemps. Le Seigneur ressuscité a dit aux apôtres de ne pas commencer sans lui. Ils avaient vu le tombeau vide, et il leur a quand même demandé d’attendre. Le « pas encore » de Dieu fait partie du don.",
+    "ref": "Actes 1:4",
+    "verse": "« attendre ce que le Père avait promis »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a envoyé son Esprit aider les prophètes, et il a envoyé le don complet en son temps. Il est maintenant offert à tous ceux qui suivent Jésus-Christ."
+  }
+ }
+}

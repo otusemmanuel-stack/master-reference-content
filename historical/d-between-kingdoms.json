@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It will all be the same in the end, so today is not important.",
+    "truth": "This life was given to us to get ready. What you learn and what you become here will not be left behind in the grave. The habit you build this year goes with you.",
+    "ref": "Doctrine and Covenants 130:18",
+    "verse": "“Whatever principle of intelligence we attain unto in this life, it will rise with us in the resurrection.”"
+   },
+   {
+    "say": "If most people do not reach the highest place, God has failed.",
+    "truth": "Read how wide His mercy is. In the vision, almost everyone is brought out of darkness into a kingdom of glory. The Savior loses very few, and only those who fully know Him and choose to fight Him.",
+    "ref": "Doctrine and Covenants 76:43",
+    "verse": "“saves all the works of his hands”"
+   },
+   {
+    "say": "To comfort people, I may promise more than God has said.",
+    "truth": "Kind words that are not true do not comfort for long. Alma was a prophet, and there were things he did not know. He told his son so, and he stopped there. We can do the same.",
+    "ref": "Alma 37:11",
+    "verse": "“these mysteries are not yet fully made known unto me; therefore I shall forbear.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Where God has spoken, we can be sure. Where He is silent, we can trust. He has told us enough to choose Jesus Christ today."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Tout finira par être pareil, donc aujourd’hui n’a pas d’importance.",
+    "truth": "Cette vie nous a été donnée pour nous préparer. Ce que vous apprenez et ce que vous devenez ici ne restera pas dans la tombe. L’habitude que vous prenez cette année vous suivra.",
+    "ref": "Doctrine et Alliances 130:18",
+    "verse": "« Quel que soit le degré d’intelligence que nous atteignions dans cette vie, il se lèvera avec nous dans la résurrection. »"
+   },
+   {
+    "say": "Si la plupart des gens n’atteignent pas la plus haute place, Dieu a échoué.",
+    "truth": "Voyez comme sa miséricorde est grande. Dans la vision, presque tous sont tirés des ténèbres et amenés dans un royaume de gloire. Le Sauveur n’en perd que très peu, seulement ceux qui le connaissent pleinement et choisissent de le combattre.",
+    "ref": "Doctrine et Alliances 76:43",
+    "verse": "« sauve toutes les œuvres de ses mains »"
+   },
+   {
+    "say": "Pour consoler les gens, je peux promettre plus que ce que Dieu a dit.",
+    "truth": "De bonnes paroles qui ne sont pas vraies ne consolent pas longtemps. Alma était prophète, et il y avait des choses qu’il ne savait pas. Il l’a dit à son fils, et il s’est arrêté là. Nous pouvons faire de même.",
+    "ref": "Alma 37:11",
+    "verse": "« ces mystères ne me sont pas encore pleinement révélés ; c’est pourquoi je m’abstiendrai. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Là où Dieu a parlé, nous pouvons être sûrs. Là où il se tait, nous pouvons lui faire confiance. Il nous en a dit assez pour choisir Jésus-Christ aujourd’hui."
+  }
+ }
+}

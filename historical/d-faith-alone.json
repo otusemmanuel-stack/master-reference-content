@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I obey, God owes me heaven.",
+    "truth": "No one will ever send God a bill. After our best day we are still people who were made by Him, fed by Him and forgiven by Him. The Savior gave us the right words for the end of such a day.",
+    "ref": "Luke 17:10",
+    "verse": "“We are unprofitable servants: we have done that which was our duty to do.”"
+   },
+   {
+    "say": "Faith is a feeling inside, so no one can see it.",
+    "truth": "Four men carried their friend across town. The house was full, so they climbed up and opened the roof. They never said a word about what they believed. Mark tells us what the Savior saw when He looked up.",
+    "ref": "Mark 2:5",
+    "verse": "“When Jesus saw their faith, he said unto the sick of the palsy, Son, thy sins be forgiven thee”"
+   },
+   {
+    "say": "Obedience is for people who are afraid of God.",
+    "truth": "A child may obey from fear, but a friend listens because he loves. When we love someone, his wishes are not chains. John had been close to the Savior for years, and this is what he found.",
+    "ref": "1 John 5:3",
+    "verse": "“For this is the love of God, that we keep his commandments: and his commandments are not grievous.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We do not climb to God on our own good deeds. We take the hand of Jesus Christ, and a person who holds that hand begins to walk where He walks."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si j’obéis, Dieu me doit le ciel.",
+    "truth": "Personne n’enverra jamais de facture à Dieu. Après notre meilleure journée, nous sommes encore des gens qu’il a créés, nourris et pardonnés. Le Sauveur nous a donné les mots justes pour la fin d’une telle journée.",
+    "ref": "Luc 17:10",
+    "verse": "« Nous sommes des serviteurs inutiles, nous avons fait ce que nous devions faire. »"
+   },
+   {
+    "say": "La foi est un sentiment intérieur, donc personne ne peut la voir.",
+    "truth": "Quatre hommes ont porté leur ami à travers la ville. La maison était pleine, alors ils sont montés et ont ouvert le toit. Ils n’ont pas dit un mot de ce qu’ils croyaient. Marc nous dit ce que le Sauveur a vu en levant les yeux.",
+    "ref": "Marc 2:5",
+    "verse": "« voyant leur foi, dit au paralytique : Mon enfant, tes péchés sont pardonnés »"
+   },
+   {
+    "say": "L’obéissance est pour ceux qui ont peur de Dieu.",
+    "truth": "Un enfant obéit peut-être par peur, mais un ami écoute parce qu’il aime. Quand nous aimons quelqu’un, ses désirs ne sont pas des chaînes. Jean avait été proche du Sauveur pendant des années, et voici ce qu’il a découvert.",
+    "ref": "1 Jean 5:3",
+    "verse": "« Car l’amour de Dieu consiste à garder ses commandements. Et ses commandements ne sont pas pénibles »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous ne montons pas vers Dieu sur nos bonnes actions. Nous prenons la main de Jésus-Christ, et celui qui tient cette main commence à marcher où il marche."
+  }
+ }
+}

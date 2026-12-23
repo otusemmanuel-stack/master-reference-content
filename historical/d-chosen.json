@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God chooses the strong and the important.",
+    "truth": "He chose Israel, and then He told them not to be proud of it. They were not large and they were not powerful. He loved them, and He had made a promise to their fathers. That was the whole reason.",
+    "ref": "Deuteronomy 7:7",
+    "verse": "“The LORD did not set his love upon you, nor choose you, because ye were more in number than any people”"
+   },
+   {
+    "say": "A real calling must be something great.",
+    "truth": "A little girl was taken from her home in Israel and made a slave. We do not know her name. She spoke one sentence to her mistress, and because of it a general was healed and learned who God is.",
+    "ref": "2 Kings 5:3",
+    "verse": "“Would God my lord were with the prophet that is in Samaria! for he would recover him of his leprosy”"
+   },
+   {
+    "say": "I have no special calling, so God did not notice me.",
+    "truth": "Before He speaks of any work, God speaks of belonging. He says this to Israel when they are afraid, and He says it to each person in the same way. First you are His. The work comes after.",
+    "ref": "Isaiah 43:1",
+    "verse": "“I have called thee by thy name; thou art mine.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God knew you, and He gave you something to do that will bless somebody else. To be chosen by Him is to be sent to serve with Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu choisit les forts et les importants.",
+    "truth": "Il a choisi Israël, puis il lui a dit de ne pas s’en vanter. Ce peuple n’était ni grand ni puissant. Dieu l’aimait, et il avait fait une promesse à ses pères. C’était la seule raison.",
+    "ref": "Deutéronome 7:7",
+    "verse": "« Ce n’est point parce que vous surpassez en nombre tous les peuples »"
+   },
+   {
+    "say": "Un véritable appel doit être quelque chose de grand.",
+    "truth": "Une petite fille a été enlevée de chez elle, en Israël, et réduite en esclavage. Nous ne connaissons pas son nom. Elle a dit une seule phrase à sa maîtresse, et grâce à elle un général a été guéri et a appris qui est Dieu.",
+    "ref": "2 Rois 5:3",
+    "verse": "« si mon seigneur était auprès du prophète qui est à Samarie, le prophète le guérirait de sa lèpre »"
+   },
+   {
+    "say": "Je n’ai pas d’appel particulier, donc Dieu ne m’a pas remarqué.",
+    "truth": "Avant de parler d’une œuvre, Dieu parle d’appartenance. Il le dit à Israël quand il a peur, et il le dit de la même façon à chacun. D’abord, vous êtes à lui. L’œuvre vient ensuite.",
+    "ref": "Ésaïe 43:1",
+    "verse": "« Je t’appelle par ton nom : tu es à moi ! »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu vous connaissait, et il vous a confié une chose qui bénira quelqu’un d’autre. Être choisi par lui, c’est être envoyé servir avec Jésus-Christ."
+  }
+ }
+}

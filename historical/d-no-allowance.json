@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Then God is hard and cold.",
+    "truth": "A good doctor hates the disease because he loves the patient. He will not say that a little cancer is fine. When people complained about the company the Savior kept, He told them that He was there as a doctor.",
+    "ref": "Luke 5:31",
+    "verse": "“They that are whole need not a physician; but they that are sick.”"
+   },
+   {
+    "say": "A small sin that no one knows about is not worth mentioning.",
+    "truth": "Every baker knows how little yeast it takes. A small lie needs a second one to protect it. God does not point to small sins to make us feel bad. He wants us to be free of them while they are still small.",
+    "ref": "Galatians 5:9",
+    "verse": "“A little leaven leaveneth the whole lump.”"
+   },
+   {
+    "say": "I should clean up my life first, and then come to Him.",
+    "truth": "A woman with a bad name walked into a dinner where she had not been invited. She did not wait until she was respectable. She came close to the only One who could make her clean, and He did not move His feet away.",
+    "ref": "Luke 7:38",
+    "verse": "“stood at his feet behind him weeping, and began to wash his feet with tears”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God cannot make peace with what destroys His children. So He did not lower the law. He sent Jesus Christ to lift us up to it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Alors Dieu est dur et froid.",
+    "truth": "Un bon médecin déteste la maladie parce qu’il aime le malade. Il ne dira pas qu’un peu de cancer n’est pas grave. Quand on s’est plaint des gens que le Sauveur fréquentait, il a répondu qu’il était là comme un médecin.",
+    "ref": "Luc 5:31",
+    "verse": "« Ce ne sont pas ceux qui se portent bien qui ont besoin de médecin, mais les malades. »"
+   },
+   {
+    "say": "Un petit péché que personne ne connaît ne vaut pas la peine d’en parler.",
+    "truth": "Tout boulanger sait qu’il faut très peu de levure. Un petit mensonge en demande un deuxième pour le protéger. Dieu ne montre pas les petits péchés pour nous accabler. Il veut nous en libérer pendant qu’ils sont encore petits.",
+    "ref": "Galates 5:9",
+    "verse": "« Un peu de levain fait lever toute la pâte. »"
+   },
+   {
+    "say": "Je devrais d’abord mettre ma vie en ordre, et venir à lui ensuite.",
+    "truth": "Une femme de mauvaise réputation est entrée dans un repas où elle n’était pas invitée. Elle n’a pas attendu d’être respectable. Elle s’est approchée du seul qui pouvait la rendre pure, et il n’a pas retiré ses pieds.",
+    "ref": "Luc 7:38",
+    "verse": "« se tint derrière, aux pieds de Jésus. Elle pleurait ; et bientôt elle lui mouilla les pieds de ses larmes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne peut pas faire la paix avec ce qui détruit ses enfants. Il n’a donc pas abaissé la loi. Il a envoyé Jésus-Christ pour nous élever jusqu’à elle."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God is disappointed each time I fall.",
+    "truth": "Watch a father teaching a baby to walk. The baby falls, and the father laughs with joy at the three steps. God used that very picture for Himself, and He was speaking of a people who had fallen often.",
+    "ref": "Hosea 11:3",
+    "verse": "“I taught Ephraim also to go, taking them by their arms”"
+   },
+   {
+    "say": "It is my job to make myself perfect.",
+    "truth": "David was a king and a soldier, and he knew what he could not do. He did not say “I will finish myself”. He handed the work over, and he asked God not to stop halfway.",
+    "ref": "Psalm 138:8",
+    "verse": "“The LORD will perfect that which concerneth me: thy mercy, O LORD, endureth for ever: forsake not the works of thine own hands.”"
+   },
+   {
+    "say": "To be perfect is to keep a long list without a mistake.",
+    "truth": "Look at what the Savior was teaching when He said it. He was speaking of loving our enemies. Luke wrote down the same sermon, and he used a different word in the same place. It tells us what the Father’s perfection looks like.",
+    "ref": "Luke 6:36",
+    "verse": "“Be ye therefore merciful, as your Father also is merciful.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is not asking you to be finished by tonight. He is asking you to stay near Jesus Christ, who finishes what He begins."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu est déçu chaque fois que je tombe.",
+    "truth": "Regardez un père apprendre à marcher à son bébé. Le bébé tombe, et le père rit de joie à cause des trois pas. Dieu s’est servi de cette image pour lui-même, et il parlait d’un peuple qui était souvent tombé.",
+    "ref": "Osée 11:3",
+    "verse": "« C’est moi qui guidai les pas d’Éphraïm, Le soutenant par ses bras »"
+   },
+   {
+    "say": "C’est à moi de me rendre parfait.",
+    "truth": "David était roi et soldat, et il savait ce qu’il ne pouvait pas faire. Il n’a pas dit « Je m’achèverai moi-même ». Il a confié l’ouvrage à Dieu, et il lui a demandé de ne pas s’arrêter à mi-chemin.",
+    "ref": "Psaumes 138:8",
+    "verse": "« L’Éternel agira en ma faveur. Éternel, ta bonté dure toujours, N’abandonne pas les œuvres de tes mains ! »"
+   },
+   {
+    "say": "Être parfait, c’est suivre une longue liste sans une erreur.",
+    "truth": "Regardez ce que le Sauveur enseignait quand il l’a dit. Il parlait d’aimer nos ennemis. Luc a écrit le même sermon, et au même endroit il a mis un autre mot. Il nous dit à quoi ressemble la perfection du Père.",
+    "ref": "Luc 6:36",
+    "verse": "« Soyez donc miséricordieux, comme votre Père est miséricordieux. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne vous demande pas d’être achevé d’ici ce soir. Il vous demande de rester près de Jésus-Christ, qui achève ce qu’il commence."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "What I felt at my baptism has gone, so it was not real.",
+    "truth": "Alma asked a whole city about this. He did not doubt what they had felt years before. He wanted to know about today. A fire that has burned low has not failed. It needs wood.",
+    "ref": "Alma 5:26",
+    "verse": "“if ye have felt to sing the song of redeeming love, I would ask, can ye feel so now?”"
+   },
+   {
+    "say": "If I still remember my sin, I have not been forgiven.",
+    "truth": "Alma told his son the whole story of his sins twenty years later, so he had not forgotten them. Something else had gone. Read his words closely, and see what he could no longer remember.",
+    "ref": "Alma 36:19",
+    "verse": "“I could remember my pains no more; yea, I was harrowed up by the memory of my sins no more.”"
+   },
+   {
+    "say": "Forgiveness only cleans the past.",
+    "truth": "The Holy Ghost does more than wipe the page. He changes the hand that writes. King Benjamin’s people were forgiven, and then they noticed that they wanted different things.",
+    "ref": "Mosiah 5:2",
+    "verse": "“has wrought a mighty change in us, or in our hearts, that we have no more disposition to do evil”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Baptism washed you once, and the Spirit keeps you clean. Each time you turn back, Jesus Christ meets you there."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce que j’ai ressenti à mon baptême est parti, donc ce n’était pas réel.",
+    "truth": "Alma a posé la question à toute une ville. Il ne doutait pas de ce qu’ils avaient ressenti des années plus tôt. Il voulait savoir ce qu’il en était aujourd’hui. Un feu qui a baissé n’a pas échoué. Il a besoin de bois.",
+    "ref": "Alma 5:26",
+    "verse": "« si vous avez ressenti le désir de chanter le cantique de l’amour rédempteur, je vous le demande : pouvez-vous le ressentir maintenant ? »"
+   },
+   {
+    "say": "Si je me souviens encore de mon péché, je n’ai pas été pardonné.",
+    "truth": "Alma a raconté à son fils toute l’histoire de ses péchés vingt ans plus tard ; il ne les avait donc pas oubliés. C’est autre chose qui avait disparu. Lisez bien ses paroles, et voyez ce dont il ne pouvait plus se souvenir.",
+    "ref": "Alma 36:19",
+    "verse": "« je ne pus plus me souvenir de mes souffrances ; oui, je n’étais plus déchiré par le souvenir de mes péchés. »"
+   },
+   {
+    "say": "Le pardon ne fait que nettoyer le passé.",
+    "truth": "Le Saint-Esprit fait plus qu’effacer la page. Il change la main qui écrit. Le peuple du roi Benjamin a été pardonné, puis il a remarqué qu’il désirait d’autres choses.",
+    "ref": "Mosiah 5:2",
+    "verse": "« a produit un grand changement en nous, ou dans notre cœur, de sorte que nous n’avons plus de disposition à faire le mal »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le baptême vous a lavé une fois, et l’Esprit vous garde pur. Chaque fois que vous revenez, Jésus-Christ vous attend là."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "My baby is gone, and I will never see him grow up.",
+    "truth": "Joseph Smith taught that a child is raised from the grave as a child. President Joseph F. Smith said that faithful parents will have the joy of caring for that child until he is fully grown. The Lord spoke of children growing up in that day.",
+    "ref": "Doctrine and Covenants 45:58",
+    "verse": "“their children shall grow up without sin unto salvation.”"
+   },
+   {
+    "say": "God took my child to punish me.",
+    "truth": "He did not. This world has sickness and accidents in it, and they come to good homes too. When you think of your child now, do not think of anger. Isaiah shows you whose arms these are.",
+    "ref": "Isaiah 40:11",
+    "verse": "“he shall gather the lambs with his arm, and carry them in his bosom”"
+   },
+   {
+    "say": "If I had enough faith, I would not cry.",
+    "truth": "The Lord did not only allow tears. He spoke of them in the same revelation as His law, and He joined them to love. We cry because someone mattered. Faith does not dry our eyes at once. It tells us that this is not the end.",
+    "ref": "Doctrine and Covenants 42:45",
+    "verse": "“thou shalt weep for the loss of them that die”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Your child is safe, and your child is still yours to hope for. Jesus Christ has already paid for that reunion."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Mon bébé est parti, et je ne le verrai jamais grandir.",
+    "truth": "Joseph Smith a enseigné qu’un enfant ressuscite enfant. Le président Joseph F. Smith a dit que les parents fidèles auront la joie de s’occuper de cet enfant jusqu’à ce qu’il soit adulte. Le Seigneur a parlé d’enfants qui grandiront en ce jour-là.",
+    "ref": "Doctrine et Alliances 45:58",
+    "verse": "« leurs enfants grandiront sans péché pour le salut. »"
+   },
+   {
+    "say": "Dieu a pris mon enfant pour me punir.",
+    "truth": "Non. Il y a dans ce monde des maladies et des accidents, et ils arrivent aussi dans de bons foyers. Quand vous pensez à votre enfant maintenant, ne pensez pas à la colère. Ésaïe vous montre dans quels bras il est.",
+    "ref": "Ésaïe 40:11",
+    "verse": "« Il prendra les agneaux dans ses bras, Et les portera dans son sein »"
+   },
+   {
+    "say": "Si j’avais assez de foi, je ne pleurerais pas.",
+    "truth": "Le Seigneur n’a pas seulement permis les larmes. Il en a parlé dans la même révélation que sa loi, et il les a unies à l’amour. Nous pleurons parce que quelqu’un comptait. La foi ne sèche pas nos yeux tout de suite. Elle nous dit que ce n’est pas la fin.",
+    "ref": "Doctrine et Alliances 42:45",
+    "verse": "« vous pleurerez la perte de ceux qui meurent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Votre enfant est en sécurité, et vous pouvez toujours espérer le revoir. Jésus-Christ a déjà payé pour ces retrouvailles."
+  }
+ }
+}

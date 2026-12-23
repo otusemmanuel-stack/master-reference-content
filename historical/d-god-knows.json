@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God asks questions in scripture, so there are things He does not know.",
+    "truth": "A mother asks a child, “What happened to the vase?” when she can see the pieces. She is giving the child a chance to come and speak. God’s first question in the Bible is like that. He already knew where Adam was.",
+    "ref": "Genesis 3:9",
+    "verse": "“Where art thou?”"
+   },
+   {
+    "say": "If He knows everything, there is no use in praying.",
+    "truth": "The Savior said both things together: the Father already knows, and we should pray. We do not pray to give Him news. We pray to open the door, so that what He wants to give can come in.",
+    "ref": "Matthew 6:8",
+    "verse": "“your Father knoweth what things ye have need of, before ye ask him.”"
+   },
+   {
+    "say": "Tomorrow He may discover that He was wrong.",
+    "truth": "Our whole trust rests on this. If God could be surprised, no promise would be safe. Moses had led a people through forty years of surprises, and this is what he sang about God.",
+    "ref": "Psalm 90:2",
+    "verse": "“even from everlasting to everlasting, thou art God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is not learning about you. He has always known you, and He sent Jesus Christ knowing everything you would ever need."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu pose des questions dans les Écritures, donc il y a des choses qu’il ne sait pas.",
+    "truth": "Une mère demande à son enfant « Qu’est-il arrivé au vase ? » alors qu’elle voit les morceaux. Elle lui donne une chance de venir parler. La première question de Dieu dans la Bible est ainsi. Il savait déjà où était Adam.",
+    "ref": "Genèse 3:9",
+    "verse": "« Où es-tu ? »"
+   },
+   {
+    "say": "S’il sait tout, il ne sert à rien de prier.",
+    "truth": "Le Sauveur a dit les deux choses ensemble : le Père sait déjà, et nous devons prier. Nous ne prions pas pour lui apprendre des nouvelles. Nous prions pour ouvrir la porte, afin que ce qu’il veut donner puisse entrer.",
+    "ref": "Matthieu 6:8",
+    "verse": "« votre Père sait de quoi vous avez besoin, avant que vous le lui demandiez. »"
+   },
+   {
+    "say": "Demain, il découvrira peut-être qu’il s’est trompé.",
+    "truth": "Toute notre confiance repose là-dessus. Si Dieu pouvait être surpris, aucune promesse ne serait sûre. Moïse avait conduit un peuple à travers quarante ans de surprises, et voici ce qu’il a chanté au sujet de Dieu.",
+    "ref": "Psaumes 90:2",
+    "verse": "« D’éternité en éternité tu es Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’est pas en train de vous découvrir. Il vous a toujours connu, et il a envoyé Jésus-Christ en sachant tout ce dont vous auriez besoin."
+  }
+ }
+}

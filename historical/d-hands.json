@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If the Lord speaks to me Himself, I do not need any man’s hands.",
+    "truth": "Saul of Tarsus saw the Lord in a light brighter than the sun and heard His voice. Even so, he was sent into the city to wait for a quiet disciple named Ananias. God honours His own order.",
+    "ref": "Acts 9:17",
+    "verse": "“putting his hands on him said, Brother Saul, the Lord, even Jesus, that appeared unto thee in the way as thou camest, hath sent me”"
+   },
+   {
+    "say": "It does not matter where a man received the priesthood.",
+    "truth": "When the Jews came home from Babylon, some men said that they were priests, but they could not show their line. They may have been good men. They were asked to step aside until it could be made sure. God’s house keeps careful records.",
+    "ref": "Ezra 2:62",
+    "verse": "“These sought their register among those that were reckoned by genealogy, but they were not found”"
+   },
+   {
+    "say": "Any good man should be ordained right away.",
+    "truth": "Paul told young Timothy to take his time. A man is interviewed, he is taught, and the members are asked if they support him. The priesthood is given to serve God’s children, and they deserve that care.",
+    "ref": "1 Timothy 5:22",
+    "verse": "“Lay hands suddenly on no man”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "One hand after another, back through the years, the line leads to the hands of Jesus Christ. That is why it can bless you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si le Seigneur me parle lui-même, je n’ai besoin des mains de personne.",
+    "truth": "Saul de Tarse a vu le Seigneur dans une lumière plus forte que le soleil et a entendu sa voix. Malgré cela, il a été envoyé dans la ville attendre un disciple discret nommé Ananias. Dieu respecte son propre ordre.",
+    "ref": "Actes 9:17",
+    "verse": "« il imposa les mains à Saul, en disant : Saul, mon frère, le Seigneur Jésus, qui t’est apparu sur le chemin par lequel tu venais, m’a envoyé »"
+   },
+   {
+    "say": "Peu importe où un homme a reçu la prêtrise.",
+    "truth": "Quand les Juifs sont revenus de Babylone, certains hommes se disaient sacrificateurs, mais ils ne pouvaient pas prouver leur lignée. C’étaient peut-être de braves gens. On leur a demandé de se retirer jusqu’à ce que ce soit certain. La maison de Dieu tient des registres exacts.",
+    "ref": "Esdras 2:62",
+    "verse": "« Ils cherchèrent leurs titres généalogiques, mais ils ne les trouvèrent point »"
+   },
+   {
+    "say": "Tout homme de bien devrait être ordonné tout de suite.",
+    "truth": "Paul a dit au jeune Timothée de prendre son temps. On s’entretient avec l’homme, on l’instruit, et on demande aux membres s’ils le soutiennent. La prêtrise est donnée pour servir les enfants de Dieu, et ils méritent ce soin.",
+    "ref": "1 Timothée 5:22",
+    "verse": "« N’impose les mains à personne avec précipitation »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une main après l’autre, en remontant les années, la chaîne mène aux mains de Jésus-Christ. C’est pourquoi elle peut vous bénir."
+  }
+ }
+}

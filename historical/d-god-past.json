@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Then God must still have weaknesses like ours.",
+    "truth": "He has none. Whatever has not been told us about the past, scripture is clear about who He is now. Israel was tired and far from home when Isaiah reminded them that God never is.",
+    "ref": "Isaiah 40:28",
+    "verse": "“fainteth not, neither is weary? there is no searching of his understanding”"
+   },
+   {
+    "say": "I should fill in what God has not told us.",
+    "truth": "Many mistakes about God began with a guess that someone repeated as a fact. Job had lost everything, and he still would not pretend to know more than he did. We have seen only the edge.",
+    "ref": "Job 26:14",
+    "verse": "“how little a portion is heard of him”"
+   },
+   {
+    "say": "It makes God less worthy of worship.",
+    "truth": "He is the Father of our spirits, and He has all power and all goodness. We bow before Him because of what He is. The Lord gave the first Saints these words to describe Him.",
+    "ref": "Doctrine and Covenants 20:17",
+    "verse": "“there is a God in heaven, who is infinite and eternal, from everlasting to everlasting the same unchangeable God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We know the Father by knowing His Son. Trust what Jesus Christ has shown us, and leave the rest in peace with God."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Alors Dieu doit encore avoir des faiblesses comme les nôtres.",
+    "truth": "Il n’en a aucune. Quoi qu’il ne nous ait pas dit du passé, les Écritures sont claires sur ce qu’il est maintenant. Israël était fatigué et loin de chez lui quand Ésaïe lui a rappelé que Dieu ne l’est jamais.",
+    "ref": "Ésaïe 40:28",
+    "verse": "« Il ne se fatigue point, il ne se lasse point ; On ne peut sonder son intelligence »"
+   },
+   {
+    "say": "Je devrais compléter ce que Dieu ne nous a pas dit.",
+    "truth": "Beaucoup d’erreurs sur Dieu ont commencé par une supposition que quelqu’un a répétée comme un fait. Job avait tout perdu, et il refusait pourtant de faire semblant d’en savoir plus. Nous n’avons vu que le bord.",
+    "ref": "Job 26:14",
+    "verse": "« C’est le bruit léger qui nous en parvient »"
+   },
+   {
+    "say": "Cela rend Dieu moins digne d’être adoré.",
+    "truth": "Il est le Père de notre esprit, et il a tout pouvoir et toute bonté. Nous nous inclinons devant lui à cause de ce qu’il est. Le Seigneur a donné ces mots aux premiers saints pour le décrire.",
+    "ref": "Doctrine et Alliances 20:17",
+    "verse": "« il y a un Dieu au ciel, qui est infini et éternel, le même Dieu immuable d’éternité en éternité »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous connaissons le Père en connaissant son Fils. Faites confiance à ce que Jésus-Christ nous a montré, et laissez le reste en paix avec Dieu."
+  }
+ }
+}

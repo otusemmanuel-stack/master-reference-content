@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They are all together somewhere, hidden from the world.",
+    "truth": "We do not know every place they went. Amos did say that they would be shaken out among the nations, as a farmer shakes grain in a sieve. Many people alive today carry that family line and have never been told.",
+    "ref": "Amos 9:9",
+    "verse": "“I will sift the house of Israel among all nations, like as corn is sifted in a sieve, yet shall not the least grain fall upon the earth”"
+   },
+   {
+    "say": "They will come back as one great crowd on one day.",
+    "truth": "God may still do great things that we have not seen. But look at how He describes much of the work. It happens in a kitchen, in a small chapel, in one heart that says yes.",
+    "ref": "Isaiah 27:12",
+    "verse": "“ye shall be gathered one by one, O ye children of Israel.”"
+   },
+   {
+    "say": "This is God’s work, so there is nothing for me to do.",
+    "truth": "He told Jeremiah how He would find them: He would send people. A fisherman throws his net where the fish are. A hunter goes up the hills and looks behind the rocks. Some of those He sends are you and your friends.",
+    "ref": "Jeremiah 16:16",
+    "verse": "“I will send for many fishers, saith the LORD, and they shall fish them; and after will I send for many hunters, and they shall hunt them from every mountain, and from every hill, and out of the holes of the rocks”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every person who comes to Jesus Christ is part of the gathering. The families we call lost are being found, and He knows each one by name."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils sont tous ensemble quelque part, cachés du monde.",
+    "truth": "Nous ne savons pas tous les endroits où ils sont allés. Amos a dit qu’ils seraient secoués parmi les nations, comme un cultivateur secoue le grain dans un crible. Beaucoup de gens portent aujourd’hui cette lignée et ne l’ont jamais su.",
+    "ref": "Amos 9:9",
+    "verse": "« je secouerai la maison d’Israël parmi toutes les nations, Comme on secoue avec le crible, Sans qu’il tombe à terre un seul grain »"
+   },
+   {
+    "say": "Ils reviendront en une seule grande foule, en un seul jour.",
+    "truth": "Dieu fera peut-être encore de grandes choses que nous n’avons pas vues. Mais regardez comment il décrit une grande partie de l’œuvre. Elle se fait dans une cuisine, dans une petite chapelle, dans un cœur qui dit oui.",
+    "ref": "Ésaïe 27:12",
+    "verse": "« vous serez ramassés un à un, enfants d’Israël ! »"
+   },
+   {
+    "say": "C’est l’œuvre de Dieu, donc je n’ai rien à y faire.",
+    "truth": "Il a dit à Jérémie comment il les trouverait : il enverrait des gens. Le pêcheur jette son filet là où sont les poissons. Le chasseur monte sur les collines et regarde derrière les rochers. Parmi ceux qu’il envoie, il y a vous et vos amis.",
+    "ref": "Jérémie 16:16",
+    "verse": "« j’envoie une multitude de pêcheurs, dit l’Éternel, et ils les pêcheront ; Et après cela j’enverrai une multitude de chasseurs, et ils les chasseront De toutes les montagnes et de toutes les collines, Et des fentes des rochers »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Toute personne qui vient à Jésus-Christ fait partie du rassemblement. Les familles que nous disons perdues sont retrouvées, et il connaît chacune par son nom."
+  }
+ }
+}

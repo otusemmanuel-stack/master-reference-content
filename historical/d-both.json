@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Confirmation is only a prayer of welcome.",
+    "truth": "Something happens to a person when the Spirit is given. The prophet Samuel poured oil on a shy young man named Saul and told him what the Spirit would do to him. God was offering him more than a new title.",
+    "ref": "1 Samuel 10:6",
+    "verse": "“the Spirit of the LORD will come upon thee, and thou shalt prophesy with them, and shalt be turned into another man”"
+   },
+   {
+    "say": "Once I am baptized, the work is done.",
+    "truth": "Ezekiel saw a valley of dry bones. They came together, and skin covered them. They looked like people, but they lay still. Something was missing. A baptized life without the Spirit can look like that.",
+    "ref": "Ezekiel 37:8",
+    "verse": "“the sinews and the flesh came up upon them, and the skin covered them above: but there was no breath in them.”"
+   },
+   {
+    "say": "If I am strong enough, I can manage with baptism alone.",
+    "truth": "No one was ever stronger than the Savior. When He came up from the river, the Spirit came upon Him, and only then did He go out to face Satan. If He went with the Spirit, we should not try to go without.",
+    "ref": "Luke 4:1",
+    "verse": "“being full of the Holy Ghost returned from Jordan, and was led by the Spirit into the wilderness”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Water shows what we leave behind. The Spirit gives us strength for what comes next. In both, we are taking the name of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La confirmation n’est qu’une prière de bienvenue.",
+    "truth": "Il arrive quelque chose à une personne quand l’Esprit est donné. Le prophète Samuel a versé de l’huile sur un jeune homme timide nommé Saül et lui a dit ce que l’Esprit ferait de lui. Dieu lui offrait plus qu’un nouveau titre.",
+    "ref": "1 Samuel 10:6",
+    "verse": "« L’esprit de l’Éternel te saisira, tu prophétiseras avec eux, et tu seras changé en un autre homme »"
+   },
+   {
+    "say": "Une fois baptisé, tout est fait.",
+    "truth": "Ézéchiel a vu une vallée d’ossements desséchés. Ils se sont rapprochés, et la peau les a couverts. On aurait dit des personnes, mais elles restaient étendues. Il manquait quelque chose. Une vie baptisée sans l’Esprit peut ressembler à cela.",
+    "ref": "Ézéchiel 37:8",
+    "verse": "« il leur vint des nerfs, la chair crût, et la peau les couvrit par-dessus ; mais il n’y avait point en eux d’esprit. »"
+   },
+   {
+    "say": "Si je suis assez fort, le baptême seul me suffit.",
+    "truth": "Personne n’a jamais été plus fort que le Sauveur. Quand il est sorti du fleuve, l’Esprit est descendu sur lui, et c’est seulement ensuite qu’il est allé affronter Satan. S’il y est allé avec l’Esprit, n’essayons pas d’y aller sans lui.",
+    "ref": "Luc 4:1",
+    "verse": "« rempli du Saint-Esprit, revint du Jourdain, et il fut conduit par l’Esprit dans le désert »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’eau montre ce que nous laissons derrière nous. L’Esprit nous donne la force pour la suite. Dans les deux, nous prenons le nom de Jésus-Christ."
+  }
+ }
+}

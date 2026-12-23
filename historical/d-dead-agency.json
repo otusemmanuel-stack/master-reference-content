@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "No one can do something holy for someone else.",
+    "truth": "Paul wrote to a man called Philemon about a runaway servant who could not pay what he owed. Paul offered to pay it himself. Philemon’s servant could accept that or not. In the temple we do the same kind of thing.",
+    "ref": "Philemon 1:18",
+    "verse": "“If he hath wronged thee, or oweth thee ought, put that on mine account”"
+   },
+   {
+    "say": "After death it is too late to choose anything.",
+    "truth": "We take our minds and our wills with us. Those who are taught there listen, think and answer, just as people do here. What Jacob said to the living is true of them as well.",
+    "ref": "2 Nephi 10:23",
+    "verse": "“ye are free to act for yourselves, to choose the way of everlasting death or the way of eternal life.”"
+   },
+   {
+    "say": "I may do this work for anyone, whatever the family thinks.",
+    "truth": "We begin with our own ancestors. When someone was born in the last hundred and ten years, the Church asks us to have permission from a close living relative. Love for the dead does not walk over the living.",
+    "ref": "Philippians 2:3",
+    "verse": "“in lowliness of mind let each esteem other better than themselves”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We hold out a gift, and the one we love decides. That is how Jesus Christ has always treated us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Personne ne peut faire quelque chose de saint pour quelqu’un d’autre.",
+    "truth": "Paul a écrit à un homme appelé Philémon au sujet d’un serviteur en fuite qui ne pouvait pas payer sa dette. Paul a offert de la payer lui-même. Le serviteur pouvait accepter ou non. Au temple, nous faisons une chose de ce genre.",
+    "ref": "Philémon 1:18",
+    "verse": "« Et s’il t’a fait quelque tort, ou s’il te doit quelque chose, mets-le sur mon compte. »"
+   },
+   {
+    "say": "Après la mort, il est trop tard pour choisir quoi que ce soit.",
+    "truth": "Nous emportons avec nous notre intelligence et notre volonté. Ceux qui sont enseignés là-bas écoutent, réfléchissent et répondent, comme on le fait ici. Ce que Jacob a dit aux vivants est vrai pour eux aussi.",
+    "ref": "2 Néphi 10:23",
+    "verse": "« vous êtes libres d’agir par vous-mêmes, de choisir le chemin de la mort éternelle ou le chemin de la vie éternelle. »"
+   },
+   {
+    "say": "Je peux faire cette œuvre pour n’importe qui, quoi qu’en pense la famille.",
+    "truth": "Nous commençons par nos propres ancêtres. Quand une personne est née dans les cent dix dernières années, l’Église nous demande d’avoir la permission d’un proche parent vivant. L’amour pour les morts ne piétine pas les vivants.",
+    "ref": "Philippiens 2:3",
+    "verse": "« que l’humilité vous fasse regarder les autres comme étant au-dessus de vous-mêmes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous tendons un cadeau, et celui que nous aimons décide. C’est ainsi que Jésus-Christ nous a toujours traités."
+  }
+ }
+}

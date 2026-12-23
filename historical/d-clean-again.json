@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God may forgive me, but I will always be second class.",
+    "truth": "Matthew begins the New Testament with a list of the Savior’s ancestors. He could have left some names out. He put Rahab in. She had been a prostitute in Jericho, and she became an ancestor of the Son of God.",
+    "ref": "Matthew 1:5",
+    "verse": "“Salmon begat Booz of Rachab”"
+   },
+   {
+    "say": "If I keep it hidden, it will go away in time.",
+    "truth": "A wound that is covered and never washed only gets worse. You do not have to tell everyone. You need to tell God, and you need to tell the one who can help you make it right. Solomon knew what happens on both roads.",
+    "ref": "Proverbs 28:13",
+    "verse": "“He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.”"
+   },
+   {
+    "say": "My body is spoiled now.",
+    "truth": "Paul wrote to people in a city that was known for this sin. He named what they had done, and then he used the past tense: “such were some of you”. After that comes a small word that changes everything.",
+    "ref": "1 Corinthians 6:11",
+    "verse": "“but ye are washed, but ye are sanctified”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are not what you did. Jesus Christ can make you as clean as if it had never been, and He will never throw it in your face."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu me pardonnera peut-être, mais je serai toujours de deuxième rang.",
+    "truth": "Matthieu commence le Nouveau Testament par une liste des ancêtres du Sauveur. Il aurait pu en laisser de côté. Il y a mis Rahab. Elle avait été prostituée à Jéricho, et elle est devenue une aïeule du Fils de Dieu.",
+    "ref": "Matthieu 1:5",
+    "verse": "« Salmon engendra Boaz de Rahab »"
+   },
+   {
+    "say": "Si je le cache, cela passera avec le temps.",
+    "truth": "Une blessure qu’on couvre sans la laver ne fait qu’empirer. Vous n’avez pas à le dire à tout le monde. Il faut le dire à Dieu, et à celui qui peut vous aider à tout remettre en ordre. Salomon savait ce qui arrive sur les deux chemins.",
+    "ref": "Proverbes 28:13",
+    "verse": "« Celui qui cache ses transgressions ne prospère point, Mais celui qui les avoue et les délaisse obtient miséricorde. »"
+   },
+   {
+    "say": "Mon corps est gâté maintenant.",
+    "truth": "Paul écrivait à des gens d’une ville connue pour ce péché. Il a nommé ce qu’ils avaient fait, puis il en a parlé au passé. Après cela vient un petit mot qui change tout.",
+    "ref": "1 Corinthiens 6:11",
+    "verse": "« vous avez été lavés, mais vous avez été sanctifiés »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous n’êtes pas ce que vous avez fait. Jésus-Christ peut vous rendre aussi pur que si cela n’avait jamais été, et il ne vous le reprochera jamais."
+  }
+ }
+}

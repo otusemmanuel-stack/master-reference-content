@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is a place where God takes revenge.",
+    "truth": "People there are held by what they did not know and by what they would not leave. Zechariah gave them a name that you would never give to someone who has been abandoned.",
+    "ref": "Zechariah 9:12",
+    "verse": "“Turn you to the strong hold, ye prisoners of hope”"
+   },
+   {
+    "say": "All who die go to the same place.",
+    "truth": "An angel told Alma that the spirits of the righteous are received somewhere very different. If your mother was faithful and died after a long illness, read this slowly and think of her.",
+    "ref": "Alma 40:12",
+    "verse": "“a state of rest, a state of peace, where they shall rest from all their troubles and from all care, and sorrow”"
+   },
+   {
+    "say": "Once a person is there, no one can reach him.",
+    "truth": "There was a great gulf, and it stood until the Savior died. On His first visit home as a teacher, He read from Isaiah what He had come to do. The people of Nazareth did not know how far He would go to do it.",
+    "ref": "Luke 4:18",
+    "verse": "“to preach deliverance to the captives”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God does not build prisons to keep people in. He sent His Son to open the door, and Jesus Christ is still opening it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est un lieu où Dieu se venge.",
+    "truth": "Ceux qui s’y trouvent sont retenus par ce qu’ils ne savaient pas et par ce qu’ils n’ont pas voulu quitter. Zacharie leur a donné un nom qu’on ne donnerait jamais à quelqu’un d’abandonné.",
+    "ref": "Zacharie 9:12",
+    "verse": "« Retournez à la forteresse, captifs pleins d’espérance »"
+   },
+   {
+    "say": "Tous ceux qui meurent vont au même endroit.",
+    "truth": "Un ange a dit à Alma que les esprits des justes sont reçus dans un endroit bien différent. Si votre mère était fidèle et est morte après une longue maladie, lisez ceci lentement et pensez à elle.",
+    "ref": "Alma 40:12",
+    "verse": "« un état de repos, un état de paix, où ils se reposeront de toutes leurs difficultés, et de tous les soucis, et de toute tristesse »"
+   },
+   {
+    "say": "Une fois qu’on y est, personne ne peut nous atteindre.",
+    "truth": "Il y avait un grand abîme, et il est resté jusqu’à la mort du Sauveur. La première fois qu’il est revenu chez lui pour enseigner, il a lu dans Ésaïe ce qu’il était venu faire. Les gens de Nazareth ne savaient pas jusqu’où il irait pour le faire.",
+    "ref": "Luc 4:18",
+    "verse": "« Pour proclamer aux captifs la délivrance »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne bâtit pas de prisons pour y garder les gens. Il a envoyé son Fils ouvrir la porte, et Jésus-Christ l’ouvre encore."
+  }
+ }
+}

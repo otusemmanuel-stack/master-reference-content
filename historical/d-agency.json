@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "To be free is to do whatever I want.",
+    "truth": "A man who does whatever he wants soon finds that his wants are telling him what to do. Paul had watched this happen. He told the Galatians what freedom is for.",
+    "ref": "Galatians 5:13",
+    "verse": "“use not liberty for an occasion to the flesh, but by love serve one another”"
+   },
+   {
+    "say": "If God loved the innocent, He would stop every evil hand.",
+    "truth": "Alma and Amulek were made to watch believers being burned. Amulek begged to use God’s power and stop it. Alma was held back by the Spirit, and he saw what the killers could not see. God lets evil men choose. He does not let them have the last word.",
+    "ref": "Alma 14:11",
+    "verse": "“the Lord receiveth them up unto himself, in glory”"
+   },
+   {
+    "say": "Respecting agency means that no one should be stopped or punished.",
+    "truth": "Agency never came with a promise that nothing would follow. A thief can choose to steal, and a judge can choose to send him to prison. Laws protect the agency of the people he would hurt.",
+    "ref": "Doctrine and Covenants 134:8",
+    "verse": "“the commission of crime should be punished according to the nature of the offense”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God would rather have children who choose Him than servants who cannot do otherwise. Jesus Christ paid for every wrong choice, so that we can choose again."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Être libre, c’est faire tout ce que je veux.",
+    "truth": "Un homme qui fait tout ce qu’il veut découvre vite que ce sont ses envies qui le commandent. Paul l’avait vu arriver. Il a dit aux Galates à quoi sert la liberté.",
+    "ref": "Galates 5:13",
+    "verse": "« ne faites pas de cette liberté un prétexte de vivre selon la chair ; mais rendez-vous, par la charité, serviteurs les uns des autres »"
+   },
+   {
+    "say": "Si Dieu aimait les innocents, il arrêterait toute main méchante.",
+    "truth": "Alma et Amulek ont été forcés de regarder des croyants brûler. Amulek a supplié qu’on se serve du pouvoir de Dieu pour arrêter cela. Alma était retenu par l’Esprit, et il a vu ce que les tueurs ne pouvaient pas voir. Dieu laisse les méchants choisir. Il ne leur laisse pas le dernier mot.",
+    "ref": "Alma 14:11",
+    "verse": "« le Seigneur les reçoit à lui en gloire »"
+   },
+   {
+    "say": "Respecter le libre arbitre veut dire que personne ne doit être arrêté ni puni.",
+    "truth": "Le libre arbitre n’a jamais promis qu’il n’y aurait pas de suites. Un voleur peut choisir de voler, et un juge peut choisir de l’envoyer en prison. Les lois protègent le libre arbitre de ceux qu’il blesserait.",
+    "ref": "Doctrine et Alliances 134:8",
+    "verse": "« la perpétration d’un crime doit être punie selon la nature du délit »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu préfère des enfants qui le choisissent à des serviteurs qui ne peuvent faire autrement. Jésus-Christ a payé pour chaque mauvais choix, afin que nous puissions choisir de nouveau."
+  }
+ }
+}

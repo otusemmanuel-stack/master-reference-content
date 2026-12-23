@@ -673,7 +673,7 @@
    ]
   },
   "Was there a literal war in heaven before this world began?": {
-   "id": "t-council",
+   "id": "d-war-heaven",
    "v": 1,
    "langs": [
     "en",
@@ -681,7 +681,7 @@
    ]
   },
   "Must moral agency be preserved at all costs, even allowing wickedness?": {
-   "id": "t-council",
+   "id": "d-agency",
    "v": 1,
    "langs": [
     "en",
@@ -697,7 +697,7 @@
    ]
   },
   "Did God choose us before we were born? Doesn't that destroy equality?": {
-   "id": "t-foreknow",
+   "id": "d-chosen",
    "v": 1,
    "langs": [
     "en",
@@ -713,7 +713,7 @@
    ]
   },
   "Will the Ten Tribes of Israel be gathered from the north? Where did they go?": {
-   "id": "t-gathering",
+   "id": "d-ten-tribes",
    "v": 1,
    "langs": [
     "en",
@@ -729,7 +729,7 @@
    ]
   },
   "What is the Fulness of Times?": {
-   "id": "t-dispensation",
+   "id": "d-fulness-times",
    "v": 1,
    "langs": [
     "en",
@@ -745,7 +745,7 @@
    ]
   },
   "Exaltation: Does Becoming Like God Mean Receiving a Planet?": {
-   "id": "t-divine-potential",
+   "id": "d-exaltation-planet",
    "v": 1,
    "langs": [
     "en",
@@ -777,7 +777,7 @@
    ]
   },
   "How Can God Hear Every Prayer If He Has a Body?": {
-   "id": "t-god-near",
+   "id": "d-hear-prayers",
    "v": 1,
    "langs": [
     "en",
@@ -801,7 +801,7 @@
    ]
   },
   "Did Heavenly Father Once Live as a Mortal? What Has Been Revealed?": {
-   "id": "t-god-trust",
+   "id": "d-god-past",
    "v": 1,
    "langs": [
     "en",
@@ -809,7 +809,7 @@
    ]
   },
   "Is God Still Progressing in Knowledge?": {
-   "id": "t-god-trust",
+   "id": "d-god-knows",
    "v": 1,
    "langs": [
     "en",
@@ -825,7 +825,7 @@
    ]
   },
   "Why Does the Holy Ghost Not Have a Body of Flesh and Bones?": {
-   "id": "t-holy-ghost",
+   "id": "d-spirit-person",
    "v": 1,
    "langs": [
     "en",
@@ -841,7 +841,7 @@
    ]
   },
   "Elohim and Jehovah: What Do These Names Mean?": {
-   "id": "t-jehovah",
+   "id": "d-elohim",
    "v": 1,
    "langs": [
     "en",
@@ -865,7 +865,7 @@
    ]
   },
   "Was Jesus Christ Really Born of a Virgin?": {
-   "id": "t-son-of-god",
+   "id": "d-virgin",
    "v": 1,
    "langs": [
     "en",
@@ -873,7 +873,7 @@
    ]
   },
   "Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?": {
-   "id": "t-son-of-god",
+   "id": "d-who-is-christ",
    "v": 1,
    "langs": [
     "en",
@@ -1025,7 +1025,7 @@
    ]
   },
   "Must Faith Come Before Miracles? What Happens When Faith Is Absent?": {
-   "id": "t-miracles",
+   "id": "d-faith-miracles",
    "v": 1,
    "langs": [
     "en",
@@ -1057,7 +1057,7 @@
    ]
   },
   "What Happens to Children Who Die Before Baptism?": {
-   "id": "t-children",
+   "id": "d-children-die",
    "v": 1,
    "langs": [
     "en",
@@ -1073,7 +1073,7 @@
    ]
   },
   "How Can Ordinances for the Dead Respect Their Agency?": {
-   "id": "t-dead",
+   "id": "d-dead-agency",
    "v": 1,
    "langs": [
     "en",
@@ -1089,7 +1089,7 @@
    ]
   },
   "Can Those Who Never Heard the Gospel Be Saved?": {
-   "id": "t-dead",
+   "id": "d-never-heard",
    "v": 1,
    "langs": [
     "en",
@@ -1097,7 +1097,7 @@
    ]
   },
   "Why Are Baptism and Confirmation Both Necessary?": {
-   "id": "t-gift",
+   "id": "d-both",
    "v": 1,
    "langs": [
     "en",
@@ -1113,7 +1113,7 @@
    ]
   },
   "How Is the Gift of the Holy Ghost Conferred?": {
-   "id": "t-gift",
+   "id": "d-gift-conferred",
    "v": 1,
    "langs": [
     "en",
@@ -1121,7 +1121,7 @@
    ]
   },
   "What Is the Holy Ghost's Role in Forgiveness After Baptism?": {
-   "id": "t-gift",
+   "id": "d-forgive-after",
    "v": 1,
    "langs": [
     "en",
@@ -1129,7 +1129,7 @@
    ]
   },
   "Was the Holy Ghost not available in full before Christ's resurrection?": {
-   "id": "t-gift",
+   "id": "d-spirit-before",
    "v": 1,
    "langs": [
     "en",
@@ -1153,7 +1153,7 @@
    ]
   },
   "Can the Holy Ghost Testify of Truth Before Baptism?": {
-   "id": "t-testimony",
+   "id": "d-first-witness",
    "v": 1,
    "langs": [
     "en",
@@ -1193,7 +1193,7 @@
    ]
   },
   "Why Is Baptism Required to Join the Church?": {
-   "id": "t-joining",
+   "id": "d-required",
    "v": 1,
    "langs": [
     "en",
@@ -1209,7 +1209,7 @@
    ]
   },
   "How Do We Continue Following Christ After Baptism?": {
-   "id": "t-joining",
+   "id": "d-after-baptism",
    "v": 1,
    "langs": [
     "en",
@@ -1257,7 +1257,7 @@
    ]
   },
   "What Is the Difference Between Immortality and Eternal Life?": {
-   "id": "t-progress",
+   "id": "d-eternal-life",
    "v": 1,
    "langs": [
     "en",
@@ -1273,7 +1273,7 @@
    ]
   },
   "Will Christ return to Independence, Missouri as well as Jerusalem?": {
-   "id": "t-zion",
+   "id": "d-two-cities",
    "v": 1,
    "langs": [
     "en",
@@ -1281,7 +1281,7 @@
    ]
   },
   "Will there be a literal millennium with Christ reigning on earth for a thousand years?": {
-   "id": "t-return",
+   "id": "d-reign",
    "v": 1,
    "langs": [
     "en",
@@ -1305,7 +1305,7 @@
    ]
   },
   "The Two Deaths of the Fall: Physical Death and Spiritual Death": {
-   "id": "t-fall",
+   "id": "d-two-deaths",
    "v": 1,
    "langs": [
     "en",
@@ -1329,7 +1329,7 @@
    ]
   },
   "Can God Forgive Sexual Sin and Make a Person Clean Again?": {
-   "id": "t-chastity",
+   "id": "d-clean-again",
    "v": 1,
    "langs": [
     "en",
@@ -1337,7 +1337,7 @@
    ]
   },
   "Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?": {
-   "id": "t-thoughts",
+   "id": "d-porn",
    "v": 1,
    "langs": [
     "en",
@@ -1361,7 +1361,7 @@
    ]
   },
   "Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness": {
-   "id": "t-sin",
+   "id": "d-unforgivable",
    "v": 1,
    "langs": [
     "en",
@@ -1369,7 +1369,7 @@
    ]
   },
   "Can God Look upon Sin with the Least Degree of Allowance?": {
-   "id": "t-sin",
+   "id": "d-no-allowance",
    "v": 1,
    "langs": [
     "en",
@@ -1377,7 +1377,7 @@
    ]
   },
   "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience": {
-   "id": "t-judged",
+   "id": "d-faith-alone",
    "v": 1,
    "langs": [
     "en",
@@ -1417,7 +1417,7 @@
    ]
   },
   "What Does It Mean to Be Perfect as God Is Perfect?": {
-   "id": "t-change",
+   "id": "d-perfect",
    "v": 1,
    "langs": [
     "en",
@@ -1713,7 +1713,7 @@
    ]
   },
   "Why Is the Priesthood Conferred by the Laying on of Hands?": {
-   "id": "t-priesthood",
+   "id": "d-hands",
    "v": 1,
    "langs": [
     "en",
@@ -1881,7 +1881,7 @@
    ]
   },
   "If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?": {
-   "id": "t-kingdoms",
+   "id": "d-left-church",
    "v": 1,
    "langs": [
     "en",
@@ -1889,7 +1889,7 @@
    ]
   },
   "Can someone eventually move from the Telestial Kingdom to the Celestial Kingdom over eternity?": {
-   "id": "t-kingdoms",
+   "id": "d-between-kingdoms",
    "v": 1,
    "langs": [
     "en",
@@ -1905,7 +1905,7 @@
    ]
   },
   "Is Spirit Prison a literal place or a state of mind?": {
-   "id": "t-spirits",
+   "id": "d-prisoners",
    "v": 1,
    "langs": [
     "en",
@@ -1921,7 +1921,7 @@
    ]
   },
   "Did Christ Suffer for Our Sins in Gethsemane Before the Cross?": {
-   "id": "t-infinite",
+   "id": "d-gethsemane",
    "v": 1,
    "langs": [
     "en",
@@ -2009,7 +2009,7 @@
    ]
   },
   "Predestination and Foreordination: Does God Decide Our Eternal Destiny?": {
-   "id": "t-foreknow",
+   "id": "d-predestined",
    "v": 1,
    "langs": [
     "en",
@@ -2089,7 +2089,7 @@
    ]
   },
   "What is eternal life, and how is it different from immortality?": {
-   "id": "t-progress",
+   "id": "d-eternal-life",
    "v": 1,
    "langs": [
     "en",
@@ -2113,7 +2113,7 @@
    ]
   },
   "The Unforgivable Sin: What Is Blasphemy Against the Holy Ghost?": {
-   "id": "t-sin",
+   "id": "d-unforgivable",
    "v": 1,
    "langs": [
     "en",
@@ -2546,7 +2546,7 @@
   },
   "Should mothers work outside the home?": {
    "id": "t-mothers",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"

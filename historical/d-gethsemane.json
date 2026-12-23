@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It was a quiet prayer before the real suffering began.",
+    "truth": "Gethsemane means “oil press”, a place where olives are crushed. He was pressed there under the weight of the sins and sorrows of us all. Isaiah saw Him alone at a press, with no one able to help.",
+    "ref": "Isaiah 63:3",
+    "verse": "“I have trodden the winepress alone; and of the people there was none with me”"
+   },
+   {
+    "say": "He was the Son of God, so He did not need anyone.",
+    "truth": "He asked for company. He took three friends further in with Him, and He told them how He felt. They fell asleep. A psalm had told of it long before. When you have asked for help and no one stayed awake, you are speaking to Someone who knows that night.",
+    "ref": "Psalm 69:20",
+    "verse": "“I looked for some to take pity, but there was none; and for comforters, but I found none.”"
+   },
+   {
+    "say": "If He paid in the garden, the cross was not needed.",
+    "truth": "The two belong to one offering. The pain of the garden came back on the cross, and there He gave His life of His own will. One writer in the New Testament looked into His heart and saw why He went on.",
+    "ref": "Hebrews 12:2",
+    "verse": "“for the joy that was set before him endured the cross, despising the shame”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "In the garden He took it up, and on the cross He carried it to the end. Every drop of it was for you, and Jesus Christ has never been sorry that He did it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’était une prière paisible avant que commence la vraie souffrance.",
+    "truth": "Gethsémané veut dire « pressoir à huile », un endroit où l’on écrase les olives. Il y a été pressé sous le poids des péchés et des peines de nous tous. Ésaïe l’a vu seul au pressoir, sans personne pour l’aider.",
+    "ref": "Ésaïe 63:3",
+    "verse": "« J’ai été seul à fouler au pressoir, Et nul homme d’entre les peuples n’était avec moi »"
+   },
+   {
+    "say": "Il était le Fils de Dieu, donc il n’avait besoin de personne.",
+    "truth": "Il a demandé de la compagnie. Il a emmené trois amis plus loin avec lui, et il leur a dit ce qu’il ressentait. Ils se sont endormis. Un psaume l’avait annoncé bien avant. Si vous avez demandé de l’aide et que personne n’est resté éveillé, vous parlez à quelqu’un qui connaît cette nuit-là.",
+    "ref": "Psaumes 69:20",
+    "verse": "« J’attends de la pitié, mais en vain, Des consolateurs, et je n’en trouve aucun. »"
+   },
+   {
+    "say": "S’il a payé dans le jardin, la croix n’était pas nécessaire.",
+    "truth": "Les deux ne font qu’une seule offrande. La douleur du jardin est revenue sur la croix, et là, il a donné sa vie de lui-même. Un auteur du Nouveau Testament a regardé dans son cœur et a vu pourquoi il a continué.",
+    "ref": "Hébreux 12:2",
+    "verse": "« en vue de la joie qui lui était réservée, a souffert la croix, méprisé l’ignominie »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dans le jardin, il l’a pris sur lui, et sur la croix, il l’a porté jusqu’au bout. Tout était pour vous, et Jésus-Christ n’a jamais regretté de l’avoir fait."
+  }
+ }
+}

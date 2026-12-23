@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I have already felt the Spirit, so I do not need baptism.",
+    "truth": "A guest who comes for an evening is not the same as someone who lives in the house. Before baptism the Spirit visits, to show the way. After it He can remain. The Savior used the word “abode”, which means a home.",
+    "ref": "John 14:23",
+    "verse": "“we will come unto him, and make our abode with him.”"
+   },
+   {
+    "say": "The Spirit comes only to people who are already good.",
+    "truth": "King Lamoni had killed his own servants for losing his sheep. Ammon taught him about God, and the king cried out for mercy. Light came into that dark mind before he had been baptized or had done one good thing to deserve it.",
+    "ref": "Alma 19:6",
+    "verse": "“the light which did light up his mind, which was the light of the glory of God”"
+   },
+   {
+    "say": "The feeling will still be there when I am ready.",
+    "truth": "Governor Felix listened to Paul and trembled. He knew that it was true. Then he sent Paul away until a better day, and we never read that the better day came. When the Spirit speaks, that is the day.",
+    "ref": "Acts 24:25",
+    "verse": "“when I have a convenient season, I will call for thee.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The first warm light is an invitation. Follow it into the water, and He who came to visit will come to stay with you, in the name of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "J’ai déjà ressenti l’Esprit, donc je n’ai pas besoin du baptême.",
+    "truth": "Un invité qui vient pour la soirée n’est pas comme quelqu’un qui habite la maison. Avant le baptême, l’Esprit rend visite pour montrer le chemin. Après, il peut rester. Le Sauveur a parlé de « demeure », c’est-à-dire d’une maison.",
+    "ref": "Jean 14:23",
+    "verse": "« nous viendrons à lui, et nous ferons notre demeure chez lui. »"
+   },
+   {
+    "say": "L’Esprit ne vient qu’aux gens déjà bons.",
+    "truth": "Le roi Lamoni avait tué ses propres serviteurs parce qu’ils avaient perdu ses troupeaux. Ammon lui a parlé de Dieu, et le roi a crié pour demander miséricorde. La lumière est entrée dans cet esprit sombre avant qu’il soit baptisé ou qu’il ait rien fait pour la mériter.",
+    "ref": "Alma 19:6",
+    "verse": "« la lumière qui éclairait son esprit, qui était la lumière de la gloire de Dieu »"
+   },
+   {
+    "say": "Ce sentiment sera encore là quand je serai prêt.",
+    "truth": "Le gouverneur Félix a écouté Paul et a été saisi de crainte. Il savait que c’était vrai. Puis il a renvoyé Paul à un meilleur moment, et nous ne lisons nulle part que ce moment soit venu. Quand l’Esprit parle, c’est le bon jour.",
+    "ref": "Actes 24:25",
+    "verse": "« quand j’en trouverai l’occasion, je te rappellerai. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La première lumière est une invitation. Suivez-la jusque dans l’eau, et celui qui est venu vous visiter viendra demeurer avec vous, au nom de Jésus-Christ."
+  }
+ }
+}

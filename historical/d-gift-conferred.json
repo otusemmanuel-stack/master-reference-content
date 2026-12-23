@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "After those words, nothing more is asked of me.",
+    "truth": "In the ordinance you are told to receive the Holy Ghost. “Receive” is something you do. When the Nephites were about to be given this gift, they did not sit and wait. They knelt and asked for it above everything else.",
+    "ref": "3 Nephi 19:9",
+    "verse": "“they did pray for that which they most desired; and they desired that the Holy Ghost should be given unto them.”"
+   },
+   {
+    "say": "Words are enough. Hands add nothing.",
+    "truth": "The Savior could heal from far away with one word. Yet when a man with leprosy knelt before Him, a man whom no one had touched for years, look at what He did first. God often sends His power through a hand.",
+    "ref": "Mark 1:41",
+    "verse": "“moved with compassion, put forth his hand, and touched him”"
+   },
+   {
+    "say": "I received it when I was eight, so it is something from my past.",
+    "truth": "A gift that was never opened is still a gift. The Spirit does not grow old. Paul was beaten, tired and ageing when he told the Saints what was happening inside him every morning.",
+    "ref": "2 Corinthians 4:16",
+    "verse": "“the inward man is renewed day by day.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Hands are laid on the head, and heaven opens a door in the heart. Jesus Christ sends the gift. We receive it by wanting it, day after day."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Après ces paroles, on ne me demande plus rien.",
+    "truth": "Dans l’ordonnance, on vous dit de recevoir le Saint-Esprit. Recevoir est une chose que vous faites. Quand les Néphites allaient recevoir ce don, ils ne sont pas restés assis à attendre. Ils se sont agenouillés et l’ont demandé plus que tout.",
+    "ref": "3 Néphi 19:9",
+    "verse": "« ils prièrent pour ce qu’ils désiraient le plus ; et ils désiraient que le Saint-Esprit leur fût donné. »"
+   },
+   {
+    "say": "Les paroles suffisent. Les mains n’ajoutent rien.",
+    "truth": "Le Sauveur pouvait guérir de loin avec un seul mot. Pourtant, quand un lépreux s’est agenouillé devant lui, un homme que personne n’avait touché depuis des années, regardez ce qu’il a fait en premier. Dieu envoie souvent son pouvoir par une main.",
+    "ref": "Marc 1:41",
+    "verse": "« ému de compassion, étendit la main, le toucha »"
+   },
+   {
+    "say": "Je l’ai reçu à huit ans, donc c’est une chose du passé.",
+    "truth": "Un cadeau jamais ouvert reste un cadeau. L’Esprit ne vieillit pas. Paul avait été battu, il était fatigué et il avançait en âge quand il a dit aux saints ce qui se passait en lui chaque matin.",
+    "ref": "2 Corinthiens 4:16",
+    "verse": "« notre homme intérieur se renouvelle de jour en jour. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Des mains sont posées sur la tête, et le ciel ouvre une porte dans le cœur. Jésus-Christ envoie le don. Nous le recevons en le désirant, jour après jour."
+  }
+ }
+}

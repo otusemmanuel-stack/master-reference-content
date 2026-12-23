@@ -1,6 +1,6 @@
 import sys
 exec(open('big.py').read()); exec(open('lib2.py').read())
-FRN.update({'2 John':'2 Jean','Song of Solomon':'Cantique des Cantiques','Numbers':'Nombres','Leviticus':'Lévitique','Exodus':'Exode','Joshua':'Josué','Enos':'Énos','Jeremiah':'Jérémie','Philemon':'Philémon','Philippians':'Philippiens','3 John':'3 Jean','Omni':'Omni','4 Nephi':'4 Néphi','Words of Mormon':'Paroles de Mormon','1 Chronicles':'1 Chroniques'})
+FRN.update({'Ezra':'Esdras','2 John':'2 Jean','Song of Solomon':'Cantique des Cantiques','Numbers':'Nombres','Leviticus':'Lévitique','Exodus':'Exode','Joshua':'Josué','Enos':'Énos','Jeremiah':'Jérémie','Philemon':'Philémon','Philippians':'Philippiens','3 John':'3 Jean','Omni':'Omni','4 Nephi':'4 Néphi','Words of Mormon':'Paroles de Mormon','1 Chronicles':'1 Chroniques'})
 def ty(t): 
     t=t.replace('\\u00a0','\u00a0'); t=re.sub(r'«\s*','«\u00a0',t); t=re.sub(r'\s*»','\u00a0»',t); return t
 def loadd(fn):

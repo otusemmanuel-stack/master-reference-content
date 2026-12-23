@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Exaltation is about having power over others.",
+    "truth": "Those who want that are walking away from it. The Savior turned the ladder upside down. The way up goes through washing feet, forgiving an enemy and sitting with the lonely.",
+    "ref": "Matthew 23:12",
+    "verse": "“he that shall humble himself shall be exalted.”"
+   },
+   {
+    "say": "If His children are glorified, God has less glory.",
+    "truth": "One candle lights another and loses nothing. The Savior prayed about this on the night before He died, and He was not guarding His glory. He was handing it on.",
+    "ref": "John 17:22",
+    "verse": "“the glory which thou gavest me I have given them”"
+   },
+   {
+    "say": "Worlds are prizes for good people.",
+    "truth": "God did not make this earth to own it. He made it as a parent makes a home ready, so that His children would have a place to live and grow. Love is why He creates.",
+    "ref": "Isaiah 45:18",
+    "verse": "“he created it not in vain, he formed it to be inhabited”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Exaltation is not about what we will own. It is about who we will be with and what we will have become through Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "L’exaltation, c’est avoir du pouvoir sur les autres.",
+    "truth": "Ceux qui veulent cela s’en éloignent. Le Sauveur a retourné l’échelle. Le chemin qui monte passe par laver des pieds, pardonner à un ennemi et s’asseoir près de ceux qui sont seuls.",
+    "ref": "Matthieu 23:12",
+    "verse": "« quiconque s’abaissera sera élevé. »"
+   },
+   {
+    "say": "Si ses enfants sont glorifiés, Dieu a moins de gloire.",
+    "truth": "Une bougie en allume une autre et ne perd rien. Le Sauveur en a parlé dans sa prière, la nuit avant sa mort, et il ne gardait pas sa gloire pour lui. Il la transmettait.",
+    "ref": "Jean 17:22",
+    "verse": "« Je leur ai donné la gloire que tu m’as donnée »"
+   },
+   {
+    "say": "Les mondes sont des prix pour les gens de bien.",
+    "truth": "Dieu n’a pas créé cette terre pour la posséder. Il l’a faite comme un parent prépare une maison, afin que ses enfants aient un endroit où vivre et grandir. S’il crée, c’est par amour.",
+    "ref": "Ésaïe 45:18",
+    "verse": "« Qui l’a créée pour qu’elle ne fût pas déserte, Qui l’a formée pour qu’elle fût habitée »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’exaltation ne concerne pas ce que nous posséderons. Elle concerne ceux avec qui nous serons et ce que nous serons devenus par Jésus-Christ."
+  }
+ }
+}

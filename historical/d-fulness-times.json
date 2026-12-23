@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "This is a new work with no link to the old prophets.",
+    "truth": "They saw it, and they longed for it. Daniel told a king about it more than five hundred years before the birth of the Savior. Every earlier kingdom had ended. This one, he said, would be different.",
+    "ref": "Daniel 2:44",
+    "verse": "“shall the God of heaven set up a kingdom, which shall never be destroyed”"
+   },
+   {
+    "say": "If the end is near, there is no use in planting and building.",
+    "truth": "In the story of the olive trees, the Lord of the vineyard says that this is the last time. Then He calls more workers. He goes down among them and works beside them. The last hour is the busiest, and it is the happiest.",
+    "ref": "Jacob 5:71",
+    "verse": "“if ye labor with your might with me ye shall have joy in the fruit”"
+   },
+   {
+    "say": "Everything has already been restored.",
+    "truth": "Joseph Smith was in a dark jail when the Lord told him that much more was coming. The Restoration began in a grove of trees. It is still going on, and you are living in it.",
+    "ref": "Doctrine and Covenants 121:26",
+    "verse": "“God shall give unto you knowledge by his Holy Spirit, yea, by the unspeakable gift of the Holy Ghost, that has not been revealed since the world was until now”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "All the rivers of the past are running into one sea. We were born in time to see it, and Jesus Christ is the one bringing it together."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est une œuvre nouvelle, sans lien avec les anciens prophètes.",
+    "truth": "Ils l’ont vue, et ils l’ont désirée. Daniel en a parlé à un roi plus de cinq cents ans avant la naissance du Sauveur. Tous les royaumes d’avant avaient pris fin. Celui-ci, a-t-il dit, serait différent.",
+    "ref": "Daniel 2:44",
+    "verse": "« le Dieu des cieux suscitera un royaume qui ne sera jamais détruit »"
+   },
+   {
+    "say": "Si la fin est proche, il ne sert à rien de planter et de bâtir.",
+    "truth": "Dans l’histoire des oliviers, le Seigneur de la vigne dit que c’est la dernière fois. Puis il appelle plus d’ouvriers. Il descend parmi eux et travaille à leurs côtés. La dernière heure est la plus remplie, et c’est la plus heureuse.",
+    "ref": "Jacob 5:71",
+    "verse": "« si vous travaillez de toutes vos forces avec moi, vous vous réjouirez du fruit »"
+   },
+   {
+    "say": "Tout a déjà été rétabli.",
+    "truth": "Joseph Smith était dans une prison sombre quand le Seigneur lui a dit que bien plus encore allait venir. Le Rétablissement a commencé dans un bosquet. Il continue, et vous vivez pendant qu’il s’accomplit.",
+    "ref": "Doctrine et Alliances 121:26",
+    "verse": "« Dieu vous donnera, par son Esprit-Saint, oui, par le don ineffable du Saint-Esprit, une connaissance qui n’a pas été révélée depuis le commencement du monde jusqu’à maintenant »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Tous les fleuves du passé se jettent dans une seule mer. Nous sommes nés à temps pour le voir, et c’est Jésus-Christ qui rassemble tout."
+  }
+ }
+}

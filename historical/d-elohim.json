@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "There are many names, so it does not matter to whom I pray.",
+    "truth": "The Savior made it simple on His last night with the Apostles. One is the Father we speak to. The other is the Son, whose name we use. A small child can remember that.",
+    "ref": "John 16:23",
+    "verse": "“Whatsoever ye shall ask the Father in my name, he will give it you.”"
+   },
+   {
+    "say": "Names like these make God seem far away.",
+    "truth": "When the Savior was in the deepest trouble of His life, He did not use a great title. He used the word that children said at home in His own language. Mark wrote it down just as He had said it.",
+    "ref": "Mark 14:36",
+    "verse": "“Abba, Father, all things are possible unto thee”"
+   },
+   {
+    "say": "Jesus Christ sometimes speaks as God the Father, so the two are one person.",
+    "truth": "A son who runs his father’s house may speak for his father, and what he says is as good as his father’s word. The Father gave the Son that right. He said plainly where His authority came from.",
+    "ref": "John 5:43",
+    "verse": "“I am come in my Father’s name”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God gave us names so that we could come to Him. The One we call Father is reached through the One we call Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il y a plusieurs noms, donc peu importe à qui je m’adresse.",
+    "truth": "Le Sauveur l’a rendu simple la dernière nuit avec ses apôtres. L’un est le Père à qui nous parlons. L’autre est le Fils, au nom de qui nous parlons. Un petit enfant peut s’en souvenir.",
+    "ref": "Jean 16:23",
+    "verse": "« ce que vous demanderez au Père, il vous le donnera en mon nom. »"
+   },
+   {
+    "say": "De tels noms font paraître Dieu lointain.",
+    "truth": "Quand le Sauveur était dans la plus grande peine de sa vie, il n’a pas employé un grand titre. Il a pris le mot que les enfants disaient à la maison, dans sa langue. Marc l’a écrit tel qu’il l’avait dit.",
+    "ref": "Marc 14:36",
+    "verse": "« Abba, Père, toutes choses te sont possibles »"
+   },
+   {
+    "say": "Jésus-Christ parle parfois comme Dieu le Père, donc les deux sont une seule personne.",
+    "truth": "Un fils qui dirige la maison de son père peut parler pour son père, et sa parole vaut celle de son père. Le Père a donné ce droit au Fils. Il a dit clairement d’où venait son autorité.",
+    "ref": "Jean 5:43",
+    "verse": "« Je suis venu au nom de mon Père »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu nous a donné des noms pour que nous puissions venir à lui. Celui que nous appelons Père, nous l’atteignons par celui que nous appelons Jésus-Christ."
+  }
+ }
+}

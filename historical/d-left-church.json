@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If someone leaves, we should have nothing to do with him.",
+    "truth": "He is still your brother, your daughter or your friend. Keep his place at the table. Paul told the Saints what to do when someone falls, and he told them how to do it.",
+    "ref": "Galatians 6:1",
+    "verse": "“restore such an one in the spirit of meekness”"
+   },
+   {
+    "say": "I have been away too long, and I would be ashamed to come back.",
+    "truth": "God had every reason to be angry with Israel. When He speaks to those who left, He does not begin with what they did. He begins with one word, and it is not “explain”.",
+    "ref": "Jeremiah 3:22",
+    "verse": "“Return, ye backsliding children, and I will heal your backslidings”"
+   },
+   {
+    "say": "A good life is all I need, so I can leave the covenants behind.",
+    "truth": "Goodness is never lost, and God will honour every bit of it. But the highest gifts come through promises made with Him. When many disciples walked away, the Savior asked the Twelve if they would go too. Peter answered with a question.",
+    "ref": "John 6:68",
+    "verse": "“Lord, to whom shall we go? thou hast the words of eternal life.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God has never stopped loving anyone who walked away. The road home is still there, and Jesus Christ is standing on it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si quelqu’un part, nous ne devrions plus le fréquenter.",
+    "truth": "C’est toujours votre frère, votre fille ou votre ami. Gardez-lui sa place à table. Paul a dit aux saints quoi faire quand quelqu’un tombe, et il leur a dit comment le faire.",
+    "ref": "Galates 6:1",
+    "verse": "« redressez-le avec un esprit de douceur »"
+   },
+   {
+    "say": "Je suis parti depuis trop longtemps, et j’aurais honte de revenir.",
+    "truth": "Dieu avait toutes les raisons d’être en colère contre Israël. Quand il parle à ceux qui sont partis, il ne commence pas par ce qu’ils ont fait. Il commence par un mot, et ce n’est pas « expliquez-vous ».",
+    "ref": "Jérémie 3:22",
+    "verse": "« Revenez, enfants rebelles, Je pardonnerai vos infidélités »"
+   },
+   {
+    "say": "Une bonne vie me suffit, donc je peux laisser les alliances derrière moi.",
+    "truth": "Le bien n’est jamais perdu, et Dieu en honorera chaque parcelle. Mais les plus grands dons viennent par des promesses faites avec lui. Quand beaucoup de disciples sont partis, le Sauveur a demandé aux Douze s’ils partiraient aussi. Pierre a répondu par une question.",
+    "ref": "Jean 6:68",
+    "verse": "« Seigneur, à qui irions-nous ? Tu as les paroles de la vie éternelle. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’a jamais cessé d’aimer ceux qui sont partis. Le chemin du retour est toujours là, et Jésus-Christ s’y tient."
+  }
+ }
+}

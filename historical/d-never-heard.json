@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Where there are no missionaries, God does nothing.",
+    "truth": "Wise men in a far country had no apostle and no temple. They had the sky and an honest wish to know. God used what they had, and it brought them all the way to the Child.",
+    "ref": "Matthew 2:2",
+    "verse": "“we have seen his star in the east, and are come to worship him.”"
+   },
+   {
+    "say": "Then it is kinder not to tell them.",
+    "truth": "Ask someone who found the gospel at fifty whether he would rather have found it at seventy. People are not waiting for a burden. They are waiting for an answer, and many are looking in the wrong places.",
+    "ref": "Doctrine and Covenants 123:12",
+    "verse": "“who are only kept from the truth because they know not where to find it”"
+   },
+   {
+    "say": "A good person does not need to hear about Christ.",
+    "truth": "Cornelius prayed, gave to the poor and was respected by everyone. Few people were better. An angel came to him, and he did not say “You are fine as you are”. He told him to send for Peter.",
+    "ref": "Acts 11:14",
+    "verse": "“Who shall tell thee words, whereby thou and all thy house shall be saved.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is a better Father than we are. He has been reaching for every one of His children, and in the end each of them will meet Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Là où il n’y a pas de missionnaires, Dieu ne fait rien.",
+    "truth": "Des mages d’un pays lointain n’avaient ni apôtre ni temple. Ils avaient le ciel et un désir honnête de savoir. Dieu s’est servi de ce qu’ils avaient, et cela les a conduits jusqu’à l’Enfant.",
+    "ref": "Matthieu 2:2",
+    "verse": "« nous avons vu son étoile en Orient, et nous sommes venus pour l’adorer. »"
+   },
+   {
+    "say": "Alors il est plus gentil de ne rien leur dire.",
+    "truth": "Demandez à quelqu’un qui a trouvé l’Évangile à cinquante ans s’il aurait préféré le trouver à soixante-dix. Les gens n’attendent pas un fardeau. Ils attendent une réponse, et beaucoup cherchent au mauvais endroit.",
+    "ref": "Doctrine et Alliances 123:12",
+    "verse": "« qui ne sont empêchés d’accéder à la vérité que parce qu’ils ne savent pas où la trouver »"
+   },
+   {
+    "say": "Une personne de bien n’a pas besoin d’entendre parler du Christ.",
+    "truth": "Corneille priait, donnait aux pauvres et était respecté de tous. Peu de gens étaient meilleurs. Un ange est venu à lui, et il n’a pas dit « Tu es très bien ainsi ». Il lui a dit de faire venir Pierre.",
+    "ref": "Actes 11:14",
+    "verse": "« qui te dira des choses par lesquelles tu seras sauvé, toi et toute ta maison. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est un meilleur Père que nous. Il tend la main à chacun de ses enfants, et à la fin chacun rencontrera Jésus-Christ."
+  }
+ }
+}

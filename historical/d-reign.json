@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He will rule the way kings do now.",
+    "truth": "In most courts a rich man is heard first. Isaiah saw a different court. There the poor man will not need a gift in his hand, and the quiet person will not be pushed aside.",
+    "ref": "Isaiah 11:4",
+    "verse": "“with righteousness shall he judge the poor, and reprove with equity for the meek of the earth”"
+   },
+   {
+    "say": "It is far away, so it has nothing to do with today.",
+    "truth": "The Savior was asked when the kingdom would come. He told them that it was closer than they thought. Wherever people obey the King, it has already begun. You can live by its laws this evening, at your own table.",
+    "ref": "Luke 17:21",
+    "verse": "“the kingdom of God is within you.”"
+   },
+   {
+    "say": "Peace will come because people grow wiser.",
+    "truth": "We have more schools than ever before, and we have more weapons too. The prophet Hosea heard who will end war. God says “I will”, and the last thing He mentions is a good night’s sleep without fear.",
+    "ref": "Hosea 2:18",
+    "verse": "“I will break the bow and the sword and the battle out of the earth, and will make them to lie down safely”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The world has been tired of its rulers for a long time. A King is coming who bled for His people, and His name is Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il régnera comme les rois d’aujourd’hui.",
+    "truth": "Dans la plupart des tribunaux, le riche est entendu en premier. Ésaïe a vu un autre tribunal. Là, le pauvre n’aura pas besoin d’apporter un cadeau, et la personne discrète ne sera pas mise de côté.",
+    "ref": "Ésaïe 11:4",
+    "verse": "« il jugera les pauvres avec équité, Et il prononcera avec droiture sur les malheureux de la terre »"
+   },
+   {
+    "say": "C’est loin, donc cela n’a rien à voir avec aujourd’hui.",
+    "truth": "On a demandé au Sauveur quand viendrait le royaume. Il leur a dit qu’il était plus près qu’ils ne le pensaient. Partout où l’on obéit au Roi, il a déjà commencé. Vous pouvez vivre selon ses lois dès ce soir, à votre propre table.",
+    "ref": "Luc 17:21",
+    "verse": "« le royaume de Dieu est au milieu de vous. »"
+   },
+   {
+    "say": "La paix viendra parce que les hommes deviendront plus sages.",
+    "truth": "Nous avons plus d’écoles que jamais, et plus d’armes aussi. Le prophète Osée a entendu qui mettra fin à la guerre. C’est Dieu qui dit qu’il le fera, et la dernière chose dont il parle, c’est de dormir sans avoir peur.",
+    "ref": "Osée 2:18",
+    "verse": "« je briserai dans le pays l’arc, l’épée et la guerre, et je les ferai reposer avec sécurité »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le monde est fatigué de ses dirigeants depuis longtemps. Un Roi vient qui a versé son sang pour son peuple, et son nom est Jésus-Christ."
+  }
+ }
+}

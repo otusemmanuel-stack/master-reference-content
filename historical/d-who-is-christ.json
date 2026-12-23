@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If He was already God, His life here was easy.",
+    "truth": "He was hungry and tired, and He was hurt by friends. He never sinned, but each time it cost Him something to say yes to His Father. The writer of Hebrews says that even He went to that school.",
+    "ref": "Hebrews 5:8",
+    "verse": "“Though he were a Son, yet learned he obedience by the things which he suffered”"
+   },
+   {
+    "say": "“Firstborn” only means that He came before the others.",
+    "truth": "In Israel the firstborn took care of the family and made sure that the others received their share. That is what the Savior does. He did not keep the inheritance. He came to bring us into it.",
+    "ref": "Romans 8:29",
+    "verse": "“the firstborn among many brethren.”"
+   },
+   {
+    "say": "The Creator of the world would never stoop to people like us.",
+    "truth": "He made the seas, and He washed the feet of fishermen. He left a throne and chose a workshop. No one took His glory from Him. He laid it down.",
+    "ref": "Philippians 2:7",
+    "verse": "“took upon him the form of a servant”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He was God before He was a baby, and He became a servant before He was crowned. That is Jesus Christ, and He calls us His brothers and sisters."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "S’il était déjà Dieu, sa vie ici a été facile.",
+    "truth": "Il a eu faim, il a été fatigué, et des amis l’ont blessé. Il n’a jamais péché, mais dire oui à son Père lui a coûté chaque fois. L’auteur de l’épître aux Hébreux dit que même lui est passé par cette école.",
+    "ref": "Hébreux 5:8",
+    "verse": "« a appris, bien qu’il fût Fils, l’obéissance par les choses qu’il a souffertes »"
+   },
+   {
+    "say": "« Premier-né » veut seulement dire qu’il est venu avant les autres.",
+    "truth": "En Israël, le premier-né prenait soin de la famille et veillait à ce que les autres aient leur part. C’est ce que fait le Sauveur. Il n’a pas gardé l’héritage pour lui. Il est venu nous y faire entrer.",
+    "ref": "Romains 8:29",
+    "verse": "« le premier-né entre plusieurs frères. »"
+   },
+   {
+    "say": "Le Créateur du monde ne s’abaisserait jamais jusqu’à des gens comme nous.",
+    "truth": "Il a fait les mers, et il a lavé les pieds de pêcheurs. Il a quitté un trône et choisi un atelier. Personne ne lui a pris sa gloire. Il l’a déposée.",
+    "ref": "Philippiens 2:7",
+    "verse": "« en prenant une forme de serviteur »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il était Dieu avant d’être un enfant, et il s’est fait serviteur avant d’être couronné. C’est Jésus-Christ, et il nous appelle ses frères et ses sœurs."
+  }
+ }
+}
