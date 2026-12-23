@@ -2217,7 +2217,7 @@
    ]
   },
   "What is the final state of the earth?": {
-   "id": "t-earth-2",
+   "id": "d-earth-end",
    "v": 1,
    "langs": [
     "en",
@@ -2225,7 +2225,7 @@
    ]
   },
   "Will everyone be resurrected?": {
-   "id": "t-resurrection-2",
+   "id": "d-everyone-rises",
    "v": 1,
    "langs": [
     "en",
@@ -2241,7 +2241,7 @@
    ]
   },
   "What is the significance of Jerusalem in the Bible and in the last days?": {
-   "id": "t-zion-2",
+   "id": "d-jerusalem",
    "v": 1,
    "langs": [
     "en",
@@ -2249,7 +2249,7 @@
    ]
   },
   "Why are sexual relations reserved for marriage? Is that outdated?": {
-   "id": "t-chastity-2",
+   "id": "d-kept-for-marriage",
    "v": 1,
    "langs": [
     "en",
@@ -2257,7 +2257,7 @@
    ]
   },
   "What does the Bible teach about the role of women in the Church?": {
-   "id": "t-women-2",
+   "id": "d-women-bible",
    "v": 1,
    "langs": [
     "en",

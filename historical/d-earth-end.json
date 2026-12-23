@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God will throw this world away and begin another.",
+    "truth": "A carpenter does not burn a good table because it is scratched. Paul said that all creation is waiting, like a prisoner who has heard that the door will open. What God made and called good, He means to set free.",
+    "ref": "Romans 8:21",
+    "verse": "“shall be delivered from the bondage of corruption into the glorious liberty of the children of God.”"
+   },
+   {
+    "say": "Too much sorrow has happened here for it to be heaven.",
+    "truth": "John was a prisoner on an island when he saw this. He had buried friends. He did not see a place where sorrow had never been. He saw a Father bending down to each face, and what He did there.",
+    "ref": "Revelation 21:4",
+    "verse": "“God shall wipe away all tears from their eyes; and there shall be no more death”"
+   },
+   {
+    "say": "Eternal life there will be still and empty.",
+    "truth": "The Bible begins with a river in a garden, and it ends with a river too. There are trees with fruit, and there are nations, and there is work to do for God. What John saw was alive.",
+    "ref": "Revelation 22:1",
+    "verse": "“a pure river of water of life, clear as crystal, proceeding out of the throne of God and of the Lamb.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The place where you were born, worked and wept can be the place where you live with God. Jesus Christ will make it new."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu jettera ce monde et en commencera un autre.",
+    "truth": "Un menuisier ne brûle pas une bonne table parce qu’elle est rayée. Paul a dit que toute la création attend, comme un prisonnier qui a appris que la porte va s’ouvrir. Ce que Dieu a fait et trouvé bon, il veut l’affranchir.",
+    "ref": "Romains 8:21",
+    "verse": "« sera affranchie de la servitude de la corruption, pour avoir part à la liberté de la gloire des enfants de Dieu. »"
+   },
+   {
+    "say": "Il y a eu ici trop de peine pour que ce soit le ciel.",
+    "truth": "Jean était prisonnier sur une île quand il a vu cela. Il avait enterré des amis. Il n’a pas vu un lieu où la peine n’avait jamais existé. Il a vu un Père se pencher vers chaque visage, et ce qu’il y faisait.",
+    "ref": "Apocalypse 21:4",
+    "verse": "« Il essuiera toute larme de leurs yeux, et la mort ne sera plus »"
+   },
+   {
+    "say": "La vie éternelle y sera immobile et vide.",
+    "truth": "La Bible commence par un fleuve dans un jardin, et elle se termine aussi par un fleuve. Il y a des arbres chargés de fruits, il y a des nations, et il y a une œuvre à faire pour Dieu. Ce que Jean a vu était vivant.",
+    "ref": "Apocalypse 22:1",
+    "verse": "« un fleuve d’eau de la vie, limpide comme du cristal, qui sortait du trône de Dieu et de l’agneau. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’endroit où vous êtes né, où vous avez travaillé et pleuré, peut être celui où vous vivrez avec Dieu. Jésus-Christ le renouvellera."
+  }
+ }
+}

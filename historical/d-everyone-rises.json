@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is against science, so it cannot be true.",
+    "truth": "We cannot explain how a seed becomes a mango tree, though we see it every year. Paul stood before a king and a roomful of educated people, and he did not argue. He asked them a question about God.",
+    "ref": "Acts 26:8",
+    "verse": "“Why should it be thought a thing incredible with you, that God should raise the dead?”"
+   },
+   {
+    "say": "My loved one was not a believer, so he will stay in the grave.",
+    "truth": "This gift does not depend on what a person believed. God told Ezekiel to speak to a whole people who had lost hope and called themselves dry bones. He did not say “I will open some of your graves”.",
+    "ref": "Ezekiel 37:12",
+    "verse": "“I will open your graves”"
+   },
+   {
+    "say": "If all will rise, it does not matter how I live.",
+    "truth": "All will rise, but we will not all rise to the same glory. The gift of life is free. What you do with this body now shapes the one you will be given. Abinadi was about to die for his words when he said why he was not afraid.",
+    "ref": "Mosiah 16:8",
+    "verse": "“there is a resurrection, therefore the grave hath no victory, and the sting of death is swallowed up in Christ.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "There is no grave that He has forgotten. Jesus Christ holds the key to every one of them, and He will use it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est contraire à la science, donc ce ne peut pas être vrai.",
+    "truth": "Nous ne savons pas tout expliquer de la graine qui devient un manguier, et pourtant nous le voyons chaque année. Paul se tenait devant un roi et une salle de gens instruits, et il n’a pas discuté. Il leur a posé une question sur Dieu.",
+    "ref": "Actes 26:8",
+    "verse": "« vous semble-t-il incroyable que Dieu ressuscite les morts ? »"
+   },
+   {
+    "say": "Mon proche n’était pas croyant, donc il restera dans la tombe.",
+    "truth": "Ce don ne dépend pas de ce qu’une personne a cru. Dieu a dit à Ézéchiel de parler à tout un peuple qui avait perdu espoir et se comparait à des os desséchés. Il n’a pas dit « J’ouvrirai quelques-unes de vos tombes ».",
+    "ref": "Ézéchiel 37:12",
+    "verse": "« j’ouvrirai vos sépulcres »"
+   },
+   {
+    "say": "Si tous ressusciteront, peu importe ma façon de vivre.",
+    "truth": "Tous ressusciteront, mais pas tous avec la même gloire. Le don de la vie est gratuit. Ce que vous faites de ce corps aujourd’hui prépare celui que vous recevrez. Abinadi allait mourir pour ses paroles quand il a dit pourquoi il n’avait pas peur.",
+    "ref": "Mosiah 16:8",
+    "verse": "« il y a une résurrection ; c’est pourquoi la tombe n’a pas de victoire, et l’aiguillon de la mort est englouti dans le Christ. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il n’y a pas de tombe qu’il ait oubliée. Jésus-Christ a la clé de chacune, et il s’en servira."
+  }
+ }
+}

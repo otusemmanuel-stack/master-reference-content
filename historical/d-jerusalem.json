@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God was glad to see the city punished.",
+    "truth": "A few days before His death the Savior came over the hill and saw Jerusalem shining below. The crowd was singing. He knew what was coming to those streets, and He could not sing with them.",
+    "ref": "Luke 19:41",
+    "verse": "“he beheld the city, and wept over it”"
+   },
+   {
+    "say": "It is only an old city that nations fight over.",
+    "truth": "Long before there was a city, Abraham climbed a hill in that land with the son he loved. God stopped his hand and gave a ram instead. He named the place for what God would do there. Two thousand years later the Father gave His own Son.",
+    "ref": "Genesis 22:14",
+    "verse": "“In the mount of the LORD it shall be seen.”"
+   },
+   {
+    "say": "The people who crucified Him could never be offered the gospel.",
+    "truth": "The risen Lord could have sent the Apostles anywhere first. Rome was greater, and Galilee was kinder. He chose the city that had shouted for His death. If forgiveness could begin there, it can begin anywhere.",
+    "ref": "Luke 24:47",
+    "verse": "“repentance and remission of sins should be preached in his name among all nations, beginning at Jerusalem.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He was rejected in that city, and He has not let it go. That is how Jesus Christ loves. He will come back to the very place where He was hurt."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu était content de voir la ville punie.",
+    "truth": "Quelques jours avant sa mort, le Sauveur est arrivé en haut de la colline et a vu Jérusalem briller en bas. La foule chantait. Il savait ce qui attendait ces rues, et il ne pouvait pas chanter avec eux.",
+    "ref": "Luc 19:41",
+    "verse": "« en la voyant, pleura sur elle »"
+   },
+   {
+    "say": "Ce n’est qu’une vieille ville que des nations se disputent.",
+    "truth": "Bien avant qu’il y ait une ville, Abraham a gravi une montagne de ce pays avec le fils qu’il aimait. Dieu a arrêté sa main et a donné un bélier à la place. Il a nommé ce lieu d’après ce que Dieu y ferait. Deux mille ans plus tard, le Père a donné son propre Fils.",
+    "ref": "Genèse 22:14",
+    "verse": "« A la montagne de l’Éternel il sera pourvu. »"
+   },
+   {
+    "say": "Ceux qui l’ont crucifié ne pouvaient plus recevoir l’Évangile.",
+    "truth": "Le Seigneur ressuscité aurait pu envoyer les apôtres n’importe où d’abord. Rome était plus grande, et la Galilée plus accueillante. Il a choisi la ville qui avait réclamé sa mort. Si le pardon a pu commencer là, il peut commencer partout.",
+    "ref": "Luc 24:47",
+    "verse": "« la repentance et le pardon des péchés seraient prêchés en son nom à toutes les nations, à commencer par Jérusalem. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il a été rejeté dans cette ville, et il ne l’a pas abandonnée. C’est ainsi que Jésus-Christ aime. Il reviendra à l’endroit même où on lui a fait mal."
+  }
+ }
+}

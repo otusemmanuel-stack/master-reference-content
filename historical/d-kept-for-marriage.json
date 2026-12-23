@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If we love each other, we do not need to wait.",
+    "truth": "Love that is real can wait, and it can sign its name. The Song of Solomon does not call love weak or wrong. It calls it a flame, and it asks for a seal. In those days a seal was a promise that no one could take back.",
+    "ref": "Song of Solomon 8:6",
+    "verse": "“Set me as a seal upon thine heart, as a seal upon thine arm: for love is strong as death”"
+   },
+   {
+    "say": "What two adults do in private is nobody’s business.",
+    "truth": "Joseph was far from home, and no one would have known. He was a slave, and he could have said that he had no choice. He thought of his master’s trust, and then he thought of Someone else who was in the room.",
+    "ref": "Genesis 39:9",
+    "verse": "“how then can I do this great wickedness, and sin against God”"
+   },
+   {
+    "say": "It is my body, so I decide.",
+    "truth": "You do decide, and that is why it matters. Paul told the Saints at Corinth something their city had never told them. Your body is not cheap. Someone holy wants to live there, and it was bought at a great price.",
+    "ref": "1 Corinthians 6:19",
+    "verse": "“your body is the temple of the Holy Ghost which is in you, which ye have of God”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "This law is a wall around a garden, and it was built by love. If you have stepped outside, Jesus Christ can lead you back in."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si nous nous aimons, nous n’avons pas besoin d’attendre.",
+    "truth": "Un amour vrai peut attendre, et il peut signer de son nom. Le Cantique des Cantiques ne dit pas que l’amour est faible ou mauvais. Il dit que c’est une flamme, et il demande un sceau. En ce temps-là, un sceau était une promesse que l’on ne reprenait pas.",
+    "ref": "Cantique des Cantiques 8:6",
+    "verse": "« Mets-moi comme un sceau sur ton cœur, Comme un sceau sur ton bras ; Car l’amour est fort comme la mort »"
+   },
+   {
+    "say": "Ce que font deux adultes en privé ne regarde personne.",
+    "truth": "Joseph était loin de chez lui, et personne ne l’aurait su. Il était esclave, et il aurait pu dire qu’il n’avait pas le choix. Il a pensé à la confiance de son maître, puis à quelqu’un d’autre qui était dans la pièce.",
+    "ref": "Genèse 39:9",
+    "verse": "« Comment ferais-je un aussi grand mal et pécherais-je contre Dieu »"
+   },
+   {
+    "say": "C’est mon corps, donc c’est moi qui décide.",
+    "truth": "C’est vous qui décidez, et c’est pourquoi cela compte. Paul a dit aux saints de Corinthe une chose que leur ville ne leur avait jamais dite. Votre corps n’est pas sans valeur. Quelqu’un de saint veut y habiter, et il a été racheté à un grand prix.",
+    "ref": "1 Corinthiens 6:19",
+    "verse": "« votre corps est le temple du Saint-Esprit qui est en vous, que vous avez reçu de Dieu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Cette loi est un mur autour d’un jardin, et c’est l’amour qui l’a bâti. Si vous en êtes sorti, Jésus-Christ peut vous y ramener."
+  }
+ }
+}

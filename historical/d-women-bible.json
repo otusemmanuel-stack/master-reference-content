@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Women belong in the kitchen, and men should learn the doctrine.",
+    "truth": "Many people in that day would have agreed. Then Mary of Bethany sat down where students sat. Her own sister asked the Savior to send her back to the pots. He would not do it. He said that she had chosen well.",
+    "ref": "Luke 10:39",
+    "verse": "“sat at Jesus’ feet, and heard his word.”"
+   },
+   {
+    "say": "The Lord’s work was carried by twelve men alone.",
+    "truth": "Who bought the bread? Luke gives us their names. Joanna was the wife of an officer in Herod’s own palace. She and others travelled with the Savior and helped to pay for it. Most readers go past the line without seeing it.",
+    "ref": "Luke 8:3",
+    "verse": "“many others, which ministered unto him of their substance”"
+   },
+   {
+    "say": "What a woman teaches at home is a small thing.",
+    "truth": "Two thousand young men went to war and not one was killed. When they told Helaman why they were not afraid to go, they did not speak of him or of their training. They told him who had taught them.",
+    "ref": "Alma 56:48",
+    "verse": "“the words of their mothers, saying: We do not doubt our mothers knew it.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He taught women, healed them, trusted them and wept with them. No one who follows Jesus Christ may treat a daughter of God as less."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La place des femmes est à la cuisine, et c’est aux hommes d’apprendre la doctrine.",
+    "truth": "Beaucoup, à cette époque, auraient été d’accord. Puis Marie de Béthanie s’est assise là où s’asseyaient les élèves. Sa propre sœur a demandé au Sauveur de la renvoyer à ses marmites. Il a refusé. Il a dit qu’elle avait bien choisi.",
+    "ref": "Luc 10:39",
+    "verse": "« s’étant assise aux pieds du Seigneur, écoutait sa parole. »"
+   },
+   {
+    "say": "Seuls douze hommes portaient l’œuvre du Seigneur.",
+    "truth": "Qui achetait le pain ? Luc nous donne leurs noms. Jeanne était la femme d’un intendant d’Hérode lui-même. Elle voyageait avec le Sauveur, ainsi que d’autres femmes, et elles aidaient à payer les dépenses. La plupart des lecteurs passent sur cette ligne sans la voir.",
+    "ref": "Luc 8:3",
+    "verse": "« plusieurs autres, qui l’assistaient de leurs biens »"
+   },
+   {
+    "say": "Ce qu’une femme enseigne chez elle est peu de chose.",
+    "truth": "Deux mille jeunes gens sont partis à la guerre, et pas un n’a été tué. Quand ils ont dit à Hélaman pourquoi ils n’avaient pas peur d’y aller, ils n’ont mentionné ni lui ni leur entraînement. Ils lui ont dit qui les avait enseignés.",
+    "ref": "Alma 56:48",
+    "verse": "« les paroles de leurs mères, disant : Nous ne doutons pas que nos mères le savaient. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il a enseigné des femmes, il les a guéries, il leur a fait confiance et il a pleuré avec elles. Aucun disciple de Jésus-Christ ne peut traiter une fille de Dieu comme si elle valait moins."
+  }
+ }
+}
