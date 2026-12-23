@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The family at home pays the price, and God does not notice.",
+    "truth": "Peter told the Savior that he and the others had left everything. The Lord did not say that it cost nothing. He promised to give back more than was given, and He named this life first, then the life to come.",
+    "ref": "Luke 18:30",
+    "verse": "“receive manifold more in this present time, and in the world to come life everlasting.”"
+   },
+   {
+    "say": "A good bishop must do everything himself.",
+    "truth": "When the first Church grew, the Twelve could not serve every table and also give themselves to prayer and the word. They did not try. They asked for others to be called. Letting people help is part of the Lord’s order, and it helps them grow.",
+    "ref": "Acts 6:3",
+    "verse": "“look ye out among you seven men of honest report, full of the Holy Ghost and wisdom, whom we may appoint over this business”"
+   },
+   {
+    "say": "A farmer or a teacher cannot guide my soul. He has no training.",
+    "truth": "His training comes with the calling. The Lord promised the bishop a gift that no school can give: to discern, which means to see what is truly there. That gift is for you, when you sit in front of him.",
+    "ref": "Doctrine and Covenants 46:27",
+    "verse": "“unto the bishop of the church, and unto such as God shall appoint and ordain to watch over the church and to be elders unto the church, are to have it given unto them to discern all those gifts”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A bishop gives hours, and God gives them back in ways no money can buy. In serving, he comes to know Jesus Christ, who gave everything."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est la famille à la maison qui paie, et Dieu ne le remarque pas.",
+    "truth": "Pierre a dit au Sauveur que lui et les autres avaient tout quitté. Le Seigneur n’a pas dit que cela ne coûtait rien. Il a promis de rendre plus que ce qui avait été donné, d’abord dans cette vie, puis dans la vie à venir.",
+    "ref": "Luc 18:30",
+    "verse": "« beaucoup plus dans ce siècle-ci, et, dans le siècle à venir, la vie éternelle. »"
+   },
+   {
+    "say": "Un bon évêque doit tout faire lui-même.",
+    "truth": "Quand la première Église a grandi, les Douze ne pouvaient pas à la fois servir toutes les tables et se consacrer à la prière et à la parole. Ils n’ont pas essayé. Ils ont demandé que d’autres soient appelés. Laisser les gens aider fait partie de l’ordre du Seigneur, et cela les fait grandir.",
+    "ref": "Actes 6:3",
+    "verse": "« choisissez parmi vous sept hommes, de qui l’on rende un bon témoignage, qui soient pleins d’Esprit-Saint et de sagesse, et que nous chargerons de cet emploi »"
+   },
+   {
+    "say": "Un cultivateur ou un professeur ne peut pas guider mon âme. Il n’est pas formé.",
+    "truth": "Sa formation vient avec l’appel. Le Seigneur a promis à l’évêque un don qu’aucune école ne peut donner : discerner, c’est-à-dire voir ce qui est vraiment là. Ce don est pour vous, quand vous êtes assis devant lui.",
+    "ref": "Doctrine et Alliances 46:27",
+    "verse": "« à l’évêque de l’Église et à ceux que Dieu désignera et ordonnera pour veiller sur l’Église et pour être anciens pour l’Église, de discerner tous ces dons »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un évêque donne des heures, et Dieu les lui rend d’une manière que l’argent ne peut acheter. En servant, il apprend à connaître Jésus-Christ, qui a tout donné."
+  }
+ }
+}

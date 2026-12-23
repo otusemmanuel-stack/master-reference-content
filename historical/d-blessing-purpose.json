@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Both tell me my future, so they are the same kind of thing.",
+    "truth": "A horoscope says that the stars have decided. A blessing says that God has promised, and that you may choose. One makes a person afraid of the sky. The other makes a person brave. Jeremiah warned Israel about the first kind.",
+    "ref": "Jeremiah 10:2",
+    "verse": "“be not dismayed at the signs of heaven”"
+   },
+   {
+    "say": "The promises will come true whatever I do.",
+    "truth": "God’s promises are sure, and they are joined to His laws. The blessing shows a road and what waits along it. It does not carry us down the road while we sleep.",
+    "ref": "Doctrine and Covenants 130:20",
+    "verse": "“There is a law, irrevocably decreed in heaven before the foundations of this world, upon which all blessings are predicated”"
+   },
+   {
+    "say": "My friend’s blessing is longer, so God expects more from him.",
+    "truth": "On the shore of Galilee, Peter looked at John and asked what would happen to him. The Lord’s answer was short. Your blessing is about you and Him.",
+    "ref": "John 21:22",
+    "verse": "“what is that to thee? follow thou me.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A patriarchal blessing comes from a Father who knows you, not from a sky that does not. It will always draw you toward Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les deux me disent mon avenir, donc c’est la même chose.",
+    "truth": "Un horoscope dit que les étoiles ont décidé. Une bénédiction dit que Dieu a promis, et que vous pouvez choisir. L’un fait craindre le ciel. L’autre donne du courage. Jérémie a averti Israël au sujet du premier.",
+    "ref": "Jérémie 10:2",
+    "verse": "« ne craignez pas les signes du ciel »"
+   },
+   {
+    "say": "Les promesses s’accompliront quoi que je fasse.",
+    "truth": "Les promesses de Dieu sont sûres, et elles sont liées à ses lois. La bénédiction montre une route et ce qui attend le long du chemin. Elle ne nous porte pas pendant que nous dormons.",
+    "ref": "Doctrine et Alliances 130:20",
+    "verse": "« Il y a une loi, irrévocablement décrétée dans les cieux avant la fondation de ce monde, sur laquelle reposent toutes les bénédictions »"
+   },
+   {
+    "say": "La bénédiction de mon ami est plus longue, donc Dieu attend plus de lui.",
+    "truth": "Au bord du lac de Galilée, Pierre a regardé Jean et a demandé ce qui lui arriverait. La réponse du Seigneur a été courte. Votre bénédiction parle de vous et de lui.",
+    "ref": "Jean 21:22",
+    "verse": "« que t’importe ? Toi, suis-moi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une bénédiction patriarcale vient d’un Père qui vous connaît, et non d’un ciel qui ne vous connaît pas. Elle vous attirera toujours vers Jésus-Christ."
+  }
+ }
+}

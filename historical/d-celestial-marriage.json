@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If we are sealed, our marriage will be happy on its own.",
+    "truth": "The sealing gives the plan and the promise. A husband and wife still build the house, one kind word and one honest talk at a time. Solomon named the tools.",
+    "ref": "Proverbs 24:3",
+    "verse": "“Through wisdom is an house builded; and by understanding it is established”"
+   },
+   {
+    "say": "The only difference is the place and the ceremony.",
+    "truth": "In a civil wedding two people make a promise to each other. In a sealing there are three. God Himself is part of the covenant. When one of the two grows tired, the third does not.",
+    "ref": "Ecclesiastes 4:12",
+    "verse": "“a threefold cord is not quickly broken.”"
+   },
+   {
+    "say": "Eternal marriage is only about the two of us.",
+    "truth": "A couple who are sealed receive the promises God made to Abraham and Sarah. Those promises are about children without number and about blessing other people. A sealing looks back to all our fathers and forward to all who will come.",
+    "ref": "Doctrine and Covenants 132:31",
+    "verse": "“This promise is yours also, because ye are of Abraham”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A sealing joins two people to each other, and both of them to God. When Jesus Christ is at the center, the marriage has a strength that is not only its own."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si nous sommes scellés, notre mariage sera heureux tout seul.",
+    "truth": "Le scellement donne le plan et la promesse. Le mari et la femme bâtissent la maison eux-mêmes, une parole aimable et une conversation honnête à la fois. Salomon a nommé les outils.",
+    "ref": "Proverbes 24:3",
+    "verse": "« C’est par la sagesse qu’une maison s’élève, Et par l’intelligence qu’elle s’affermit »"
+   },
+   {
+    "say": "La seule différence, c’est le lieu et la cérémonie.",
+    "truth": "Dans un mariage civil, deux personnes se font une promesse. Dans un scellement, il y en a trois. Dieu lui-même fait partie de l’alliance. Quand l’un des deux se fatigue, le troisième ne se fatigue pas.",
+    "ref": "Ecclésiaste 4:12",
+    "verse": "« la corde à trois fils ne se rompt pas facilement. »"
+   },
+   {
+    "say": "Le mariage éternel ne concerne que nous deux.",
+    "truth": "Un couple scellé reçoit les promesses que Dieu a faites à Abraham et à Sara. Ces promesses parlent d’enfants sans nombre et de bénédictions pour les autres. Un scellement regarde en arrière vers tous nos pères, et en avant vers tous ceux qui viendront.",
+    "ref": "Doctrine et Alliances 132:31",
+    "verse": "« Cette promesse est également pour toi, parce que tu es d’Abraham »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un scellement unit deux personnes l’une à l’autre, et toutes deux à Dieu. Quand Jésus-Christ est au centre, le mariage a une force qui n’est pas seulement la sienne."
+  }
+ }
+}

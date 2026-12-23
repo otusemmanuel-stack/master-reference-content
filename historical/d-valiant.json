@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A hard life shows that a person did something wrong before.",
+    "truth": "The disciples saw a man who had been blind from birth, and they asked whose sin had caused it. They thought that someone had to be guilty. The Savior shut that door, and then He healed the man.",
+    "ref": "John 9:3",
+    "verse": "“Neither hath this man sinned, nor his parents: but that the works of God should be made manifest in him”"
+   },
+   {
+    "say": "God sends His best children to rich and free places.",
+    "truth": "He sent His own Son to a poor home in a land ruled by foreigners. Under the law of Moses, a family brought a lamb to the temple. If they could not pay for one, they brought birds. Look at what Mary and Joseph brought.",
+    "ref": "Luke 2:24",
+    "verse": "“A pair of turtledoves, or two young pigeons.”"
+   },
+   {
+    "say": "A leader once taught it, so I must still believe it.",
+    "truth": "The Church has said that this idea was wrong, and we may let it go in peace. Moroni wrote about the weakness of those who serve God. Human faults belong to the people. The gospel of Jesus Christ belongs to God.",
+    "ref": "Mormon 8:17",
+    "verse": "“if there be faults they be the faults of a man”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No child arrives with a black mark beside his name. God sent you here with love, and Jesus Christ died for you as you are."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une vie difficile montre qu’on a fait quelque chose de mal avant.",
+    "truth": "Les disciples ont vu un homme aveugle de naissance, et ils ont demandé quel péché en était la cause. Ils pensaient qu’il fallait un coupable. Le Sauveur a fermé cette porte, puis il a guéri l’homme.",
+    "ref": "Jean 9:3",
+    "verse": "« Ce n’est pas que lui ou ses parents aient péché ; mais c’est afin que les œuvres de Dieu soient manifestées en lui »"
+   },
+   {
+    "say": "Dieu envoie ses meilleurs enfants dans les pays riches et libres.",
+    "truth": "Il a envoyé son propre Fils dans un foyer pauvre, dans un pays dominé par des étrangers. Selon la loi de Moïse, une famille apportait un agneau au temple. Si elle ne pouvait pas le payer, elle apportait des oiseaux. Regardez ce que Marie et Joseph ont apporté.",
+    "ref": "Luc 2:24",
+    "verse": "« deux tourterelles ou deux jeunes pigeons »"
+   },
+   {
+    "say": "Un dirigeant l’a enseigné autrefois, donc je dois encore le croire.",
+    "truth": "L’Église a dit que cette idée était fausse, et nous pouvons l’abandonner en paix. Moroni a parlé de la faiblesse de ceux qui servent Dieu. Les fautes humaines appartiennent aux hommes. L’Évangile de Jésus-Christ appartient à Dieu.",
+    "ref": "Mormon 8:17",
+    "verse": "« s’il y a des fautes, ce sont les fautes d’un homme »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucun enfant n’arrive avec une mauvaise note à côté de son nom. Dieu vous a envoyé ici avec amour, et Jésus-Christ est mort pour vous tel que vous êtes."
+  }
+ }
+}

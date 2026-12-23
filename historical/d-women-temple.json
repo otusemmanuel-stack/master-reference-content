@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Women have only a small part in God’s house.",
+    "truth": "When Mary and Joseph brought the baby to the temple, a widow named Anna was already there, serving God day and night. She recognised Him, and she told others. A woman was among the first to bear witness of Him in that holy place.",
+    "ref": "Luke 2:37",
+    "verse": "“departed not from the temple, but served God with fastings and prayers night and day.”"
+   },
+   {
+    "say": "God’s power reaches a woman only through a man.",
+    "truth": "The Lord spoke to Emma Smith by name. He gave her work to do and made her this promise directly. At the end He said that His words to her are for everyone. Her crown rests on her own faithfulness.",
+    "ref": "Doctrine and Covenants 25:15",
+    "verse": "“Keep my commandments continually, and a crown of righteousness thou shalt receive”"
+   },
+   {
+    "say": "In the temple the men act and the women only watch.",
+    "truth": "Both are taught. Both are clothed in white. Both make covenants and receive the promises. Isaiah saw the Lord clothing His people for joy, and he used two pictures side by side: the man on his wedding day and the woman on hers.",
+    "ref": "Isaiah 61:10",
+    "verse": "“he hath clothed me with the garments of salvation, he hath covered me with the robe of righteousness, as a bridegroom decketh himself with ornaments, and as a bride adorneth herself with her jewels”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "In the temple a woman makes her own covenants, wears the same white, and receives power from the same God. Jesus Christ has room there for every daughter."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les femmes n’ont qu’une petite place dans la maison de Dieu.",
+    "truth": "Quand Marie et Joseph ont apporté l’enfant au temple, une veuve nommée Anne y était déjà, servant Dieu jour et nuit. Elle l’a reconnu, et elle en a parlé aux autres. Une femme fut parmi les premières à témoigner de lui dans ce lieu saint.",
+    "ref": "Luc 2:37",
+    "verse": "« elle ne quittait pas le temple, et elle servait Dieu nuit et jour dans le jeûne et dans la prière. »"
+   },
+   {
+    "say": "Le pouvoir de Dieu n’atteint une femme qu’à travers un homme.",
+    "truth": "Le Seigneur a parlé à Emma Smith en l’appelant par son nom. Il lui a donné une œuvre et lui a fait cette promesse directement. À la fin, il a dit que ces paroles sont pour tous. Sa couronne dépend de sa propre fidélité.",
+    "ref": "Doctrine et Alliances 25:15",
+    "verse": "« Garde continuellement mes commandements, et tu recevras une couronne de justice »"
+   },
+   {
+    "say": "Au temple, les hommes agissent et les femmes regardent.",
+    "truth": "Tous deux sont instruits. Tous deux sont vêtus de blanc. Tous deux font des alliances et reçoivent les promesses. Ésaïe a vu le Seigneur vêtir son peuple pour la joie, et il a pris deux images côte à côte : l’homme le jour de ses noces, et la femme le jour des siennes.",
+    "ref": "Ésaïe 61:10",
+    "verse": "« il m’a revêtu des vêtements du salut, Il m’a couvert du manteau de la délivrance, Comme le fiancé s’orne d’un diadème, Comme la fiancée se pare de ses joyaux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Au temple, une femme fait ses propres alliances, porte le même blanc et reçoit le pouvoir du même Dieu. Jésus-Christ y a une place pour chaque fille."
+  }
+ }
+}

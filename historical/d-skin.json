@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Dark skin is something to be sorry for.",
+    "truth": "David looked at how God had made him, and he sang. That song belongs to every child in Africa, in Asia, in Europe and in the Americas. Teach it to your children.",
+    "ref": "Psalm 139:14",
+    "verse": "“I will praise thee; for I am fearfully and wonderfully made: marvellous are thy works”"
+   },
+   {
+    "say": "God saw the Nephites as better than the Lamanites.",
+    "truth": "Jacob told the Nephites the opposite. They looked down on their brothers, but the Lamanites were faithful to their wives and loved their children. In God’s sight, Jacob said, the people they despised were more righteous than they were.",
+    "ref": "Jacob 3:7",
+    "verse": "“their husbands love their wives, and their wives love their husbands; and their husbands and their wives love their children”"
+   },
+   {
+    "say": "Thinking that my people are a little better is a small fault.",
+    "truth": "It is the sin that broke the Nephites more than once. When people asked Alma to be their king, he refused, and he gave them the word of the Lord about it. It is as plain as any commandment.",
+    "ref": "Mosiah 23:7",
+    "verse": "“Ye shall not esteem one flesh above another”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God made every colour of skin, and He called His work good. In Jesus Christ there is no higher people and no lower people."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Avoir la peau foncée est quelque chose à regretter.",
+    "truth": "David a regardé comment Dieu l’avait créé, et il a chanté. Ce chant appartient à chaque enfant d’Afrique, d’Asie, d’Europe et des Amériques. Apprenez-le à vos enfants.",
+    "ref": "Psaumes 139:14",
+    "verse": "« Je te loue de ce que je suis une créature si merveilleuse. Tes œuvres sont admirables »"
+   },
+   {
+    "say": "Dieu voyait les Néphites comme meilleurs que les Lamanites.",
+    "truth": "Jacob a dit le contraire aux Néphites. Ils méprisaient leurs frères, mais les Lamanites étaient fidèles à leurs épouses et aimaient leurs enfants. Aux yeux de Dieu, a dit Jacob, ceux qu’ils méprisaient étaient plus justes qu’eux.",
+    "ref": "Jacob 3:7",
+    "verse": "« leurs maris aiment leurs épouses, et leurs épouses aiment leurs maris ; et leurs maris et leurs épouses aiment leurs enfants »"
+   },
+   {
+    "say": "Penser que mon peuple est un peu meilleur est une petite faute.",
+    "truth": "C’est le péché qui a brisé les Néphites plus d’une fois. Quand des gens ont demandé à Alma d’être leur roi, il a refusé et leur a donné la parole du Seigneur à ce sujet. Elle est aussi claire que n’importe quel commandement.",
+    "ref": "Mosiah 23:7",
+    "verse": "« Vous n’estimerez pas une chair au-dessus d’une autre »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a fait toutes les couleurs de peau, et il a dit que son œuvre était bonne. En Jésus-Christ, il n’y a pas de peuple supérieur ni de peuple inférieur."
+  }
+ }
+}

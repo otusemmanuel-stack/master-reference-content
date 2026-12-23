@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A temple is a larger chapel for Sunday worship.",
+    "truth": "On Sunday we meet in chapels, and anyone may walk in. Temples are closed that day. They are for ordinances and for quiet learning. Isaiah saw people from many nations going up to such a house, and he said what they hoped to find.",
+    "ref": "Isaiah 2:3",
+    "verse": "“he will teach us of his ways, and we will walk in his paths”"
+   },
+   {
+    "say": "White clothing is worn to look special.",
+    "truth": "It does the opposite. A judge and a cleaner sit side by side, and no one can tell which is which. Before God there is no rank. John saw all the redeemed dressed that way.",
+    "ref": "Revelation 7:9",
+    "verse": "“a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues”"
+   },
+   {
+    "say": "I did not understand everything, so something is wrong with me.",
+    "truth": "The temple teaches with symbols, and symbols open slowly. The men who walked beside the Savior often saw what a day had meant only much later. Go back. The Spirit will add a little each time.",
+    "ref": "John 12:16",
+    "verse": "“These things understood not his disciples at the first: but when Jesus was glorified, then remembered they”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The temple is God’s school for His children. The lesson is always the same: who we are, where we are going, and that Jesus Christ is the way."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un temple est une plus grande chapelle pour le culte du dimanche.",
+    "truth": "Le dimanche, nous nous réunissons dans des chapelles, et tout le monde peut entrer. Les temples sont fermés ce jour-là. Ils servent aux ordonnances et à l’instruction, dans le calme. Ésaïe a vu des gens de nombreux pays monter vers une telle maison, et il a dit ce qu’ils espéraient y trouver.",
+    "ref": "Ésaïe 2:3",
+    "verse": "« Afin qu’il nous enseigne ses voies, Et que nous marchions dans ses sentiers »"
+   },
+   {
+    "say": "On porte du blanc pour paraître spécial.",
+    "truth": "C’est le contraire. Un juge et une femme de ménage sont assis côte à côte, et personne ne peut les distinguer. Devant Dieu, il n’y a pas de rang. Jean a vu tous les rachetés vêtus ainsi.",
+    "ref": "Apocalypse 7:9",
+    "verse": "« il y avait une grande foule, que personne ne pouvait compter, de toute nation, de toute tribu, de tout peuple, et de toute langue »"
+   },
+   {
+    "say": "Je n’ai pas tout compris, donc quelque chose ne va pas chez moi.",
+    "truth": "Le temple enseigne par des symboles, et les symboles s’ouvrent lentement. Les hommes qui marchaient avec le Sauveur n’ont souvent compris le sens d’une journée que bien plus tard. Retournez-y. L’Esprit ajoutera un peu à chaque fois.",
+    "ref": "Jean 12:16",
+    "verse": "« Ses disciples ne comprirent pas d’abord ces choses ; mais, lorsque Jésus eut été glorifié, ils se souvinrent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le temple est l’école de Dieu pour ses enfants. La leçon est toujours la même : qui nous sommes, où nous allons, et que Jésus-Christ est le chemin."
+  }
+ }
+}

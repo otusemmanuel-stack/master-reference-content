@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "To “contend for the faith” means to win arguments.",
+    "truth": "Jude wanted the Saints to hold on, not to fight people. Paul told Timothy how a servant of the Lord behaves when others do not agree. A gentle person can be very firm.",
+    "ref": "2 Timothy 2:24",
+    "verse": "“And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient”"
+   },
+   {
+    "say": "“Once” means that God had nothing more to give.",
+    "truth": "Peter used the same word about the Savior’s suffering. He suffered once, and it was enough for all time. Yet its power reaches a new person every day. What God gives once and for all does not stop working.",
+    "ref": "1 Peter 3:18",
+    "verse": "“Christ also hath once suffered for sins, the just for the unjust, that he might bring us to God”"
+   },
+   {
+    "say": "To accept more light is to leave the faith of the fathers.",
+    "truth": "People said that about Paul. He stood before a Roman governor and answered them. He had not dropped one word of the old scriptures. He had found the One they were waiting for.",
+    "ref": "Acts 24:14",
+    "verse": "“so worship I the God of my fathers, believing all things which are written in the law and in the prophets”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The faith was given whole, and it is still alive. We keep it by listening, by living it, and by staying close to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "« Combattre pour la foi » veut dire gagner des disputes.",
+    "truth": "Jude voulait que les saints tiennent bon, non qu’ils se battent contre les gens. Paul a dit à Timothée comment un serviteur du Seigneur se conduit quand on n’est pas d’accord avec lui. Une personne douce peut être très ferme.",
+    "ref": "2 Timothée 2:24",
+    "verse": "« Or, il ne faut pas qu’un serviteur du Seigneur ait des querelles ; il doit, au contraire, avoir de la condescendance pour tous, être propre à enseigner, doué de patience »"
+   },
+   {
+    "say": "« Une fois » veut dire que Dieu n’avait plus rien à donner.",
+    "truth": "Pierre a employé le même mot pour les souffrances du Sauveur. Il a souffert une fois, et cela a suffi pour tous les temps. Pourtant, son pouvoir atteint une nouvelle personne chaque jour. Ce que Dieu donne une fois pour toutes ne cesse pas d’agir.",
+    "ref": "1 Pierre 3:18",
+    "verse": "« Christ aussi a souffert une fois pour les péchés, lui juste pour des injustes, afin de nous amener à Dieu »"
+   },
+   {
+    "say": "Accepter plus de lumière, c’est quitter la foi des pères.",
+    "truth": "On l’a dit de Paul. Il s’est tenu devant un gouverneur romain et leur a répondu. Il n’avait pas abandonné une seule parole des anciennes Écritures. Il avait trouvé celui qu’elles attendaient.",
+    "ref": "Actes 24:14",
+    "verse": "« je sers le Dieu de mes pères selon la voie qu’ils appellent une secte, croyant tout ce qui est écrit dans la loi et dans les prophètes »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La foi a été donnée entière, et elle est toujours vivante. Nous la gardons en écoutant, en la vivant et en restant proches de Jésus-Christ."
+  }
+ }
+}

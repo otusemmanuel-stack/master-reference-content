@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is only an old name with no meaning for me.",
+    "truth": "The high priest of Israel wore twelve stones, and a tribe was named on each one. He carried them over his heart when he went in before God. Our High Priest, Jesus Christ, does the same. Your name is there.",
+    "ref": "Exodus 28:29",
+    "verse": "“Aaron shall bear the names of the children of Israel in the breastplate of judgment upon his heart”"
+   },
+   {
+    "say": "Being of Israel is a special honour for a few.",
+    "truth": "God chose Abraham’s family so that everyone else could be blessed through it. A tribe is a call to serve. That is why the children of Abraham knock on doors, search for names and carry the gospel far from home.",
+    "ref": "Genesis 12:3",
+    "verse": "“in thee shall all families of the earth be blessed.”"
+   },
+   {
+    "say": "My sister’s blessing names another tribe, so one of them is wrong.",
+    "truth": "Many family lines meet in each of us, so two children of the same parents may be given different tribes. It has happened before. Two brothers, Ephraim and Manasseh, became the fathers of two tribes.",
+    "ref": "Genesis 48:5",
+    "verse": "“as Reuben and Simeon, they shall be mine.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "To belong to a tribe is to have a family and a work. The family is Israel, and the work is to bring people to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce n’est qu’un vieux nom sans importance pour moi.",
+    "truth": "Le souverain sacrificateur d’Israël portait douze pierres, et chacune avait le nom d’une tribu. Il les portait sur son cœur quand il entrait devant Dieu. Jésus-Christ, notre souverain sacrificateur, fait de même. Votre nom y est.",
+    "ref": "Exode 28:29",
+    "verse": "« il portera sur son cœur les noms des fils d’Israël »"
+   },
+   {
+    "say": "Être d’Israël est un honneur réservé à quelques-uns.",
+    "truth": "Dieu a choisi la famille d’Abraham pour que tous les autres soient bénis par elle. Une tribu est un appel à servir. C’est pourquoi les enfants d’Abraham frappent aux portes, cherchent des noms et portent l’Évangile loin de chez eux.",
+    "ref": "Genèse 12:3",
+    "verse": "« toutes les familles de la terre seront bénies en toi. »"
+   },
+   {
+    "say": "La bénédiction de ma sœur nomme une autre tribu, donc l’une des deux est fausse.",
+    "truth": "De nombreuses lignées se rencontrent en chacun de nous, et deux enfants des mêmes parents peuvent donc recevoir des tribus différentes. C’est déjà arrivé. Deux frères, Éphraïm et Manassé, sont devenus les pères de deux tribus.",
+    "ref": "Genèse 48:5",
+    "verse": "« Éphraïm et Manassé seront à moi, comme Ruben et Siméon. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Appartenir à une tribu, c’est avoir une famille et une œuvre. La famille, c’est Israël, et l’œuvre, c’est d’amener les gens à Jésus-Christ."
+  }
+ }
+}

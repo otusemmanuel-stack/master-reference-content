@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A family always leaves its mark in the blood of a people.",
+    "truth": "It may not. When a small family joins a much larger people, its genes can disappear in time, even though its children live on. All Israel went into Egypt as one household. Count them.",
+    "ref": "Genesis 46:27",
+    "verse": "“all the souls of the house of Jacob, which came into Egypt, were threescore and ten”"
+   },
+   {
+    "say": "The book says that everyone in the Americas came from Lehi.",
+    "truth": "It never says so. Lehi himself knew that others would come to that land, and that God would be the one to bring them. He was speaking about many peoples and many times.",
+    "ref": "2 Nephi 1:6",
+    "verse": "“there shall none come into this land save they shall be brought by the hand of the Lord.”"
+   },
+   {
+    "say": "A believer should stay away from science.",
+    "truth": "All truth belongs to God, so we have nothing to fear from learning. When the Lord told the Saints what to study, He began with the heavens and went down to what lies under the ground.",
+    "ref": "Doctrine and Covenants 88:79",
+    "verse": "“Of things both in heaven and in the earth, and under the earth; things which have been, things which are, things which must shortly come to pass”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Study can answer many good questions. The question that matters most is whether Jesus Christ lives, and the Book of Mormon was written to answer it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une famille laisse toujours sa trace dans le sang d’un peuple.",
+    "truth": "Pas toujours. Quand une petite famille se joint à un peuple bien plus nombreux, ses gènes peuvent disparaître avec le temps, alors que ses descendants vivent encore. Tout Israël est entré en Égypte comme une seule maisonnée. Comptez-les.",
+    "ref": "Genèse 46:27",
+    "verse": "« Le total des personnes de la famille de Jacob qui vinrent en Égypte était de soixante-dix »"
+   },
+   {
+    "say": "Le livre dit que tous les habitants des Amériques viennent de Léhi.",
+    "truth": "Il ne le dit jamais. Léhi lui-même savait que d’autres viendraient dans ce pays, et que ce serait Dieu qui les amènerait. Il parlait de nombreux peuples et de nombreuses époques.",
+    "ref": "2 Néphi 1:6",
+    "verse": "« nul ne viendra dans cette terre s’il n’y est amené par la main du Seigneur. »"
+   },
+   {
+    "say": "Un croyant devrait se tenir loin de la science.",
+    "truth": "Toute vérité appartient à Dieu, nous n’avons donc rien à craindre de l’étude. Quand le Seigneur a dit aux saints quoi étudier, il a commencé par les cieux et il est descendu jusqu’à ce qui se trouve sous terre.",
+    "ref": "Doctrine et Alliances 88:79",
+    "verse": "« des choses qui se trouvent dans le ciel, sur la terre et sous la terre ; des choses qui ont été, des choses qui sont, des choses qui doivent arriver sous peu »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’étude peut répondre à beaucoup de bonnes questions. La plus importante est de savoir si Jésus-Christ vit, et le Livre de Mormon a été écrit pour y répondre."
+  }
+ }
+}

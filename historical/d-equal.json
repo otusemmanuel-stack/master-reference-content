@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A wife will be her husband’s servant in heaven.",
+    "truth": "Read the Lord’s promise to a husband and wife who are sealed and stay faithful. He gives it to both at once. This verse has no “he” and no “she”, only “they”.",
+    "ref": "Doctrine and Covenants 132:20",
+    "verse": "“Then shall they be gods, because they have no end; therefore shall they be from everlasting to everlasting, because they continue”"
+   },
+   {
+    "say": "God speaks to the man, and the man tells the woman.",
+    "truth": "Rebekah carried twins, and she was troubled. She went to the Lord with her own question, and He answered her. What she learned from Him shaped the history of Israel.",
+    "ref": "Genesis 25:22",
+    "verse": "“she went to enquire of the LORD.”"
+   },
+   {
+    "say": "“Help meet” means that Eve was made lower than Adam.",
+    "truth": "The Hebrew word for the help that Eve gave is also used for God when He helps Israel. No one thinks that He is lower than the people He saves. It is a word of strength.",
+    "ref": "Psalm 33:20",
+    "verse": "“he is our help and our shield.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God does not raise one by lowering the other. He made both in His image, and through Jesus Christ He offers both the same glory."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Au ciel, une femme sera la servante de son mari.",
+    "truth": "Lisez la promesse du Seigneur au mari et à la femme qui sont scellés et restent fidèles. Il la donne aux deux ensemble. Dans ce verset, il n’y a ni « il » ni « elle », seulement « ils ».",
+    "ref": "Doctrine et Alliances 132:20",
+    "verse": "« Alors ils seront dieux, parce qu’ils n’ont pas de fin ; c’est pourquoi, ils seront de toute éternité à toute éternité, parce qu’ils continuent »"
+   },
+   {
+    "say": "Dieu parle à l’homme, et l’homme le dit à la femme.",
+    "truth": "Rebecca portait des jumeaux, et elle était inquiète. Elle est allée poser elle-même sa question au Seigneur, et il lui a répondu. Ce qu’elle a appris de lui a marqué l’histoire d’Israël.",
+    "ref": "Genèse 25:22",
+    "verse": "« Elle alla consulter l’Éternel. »"
+   },
+   {
+    "say": "« Une aide » veut dire qu’Ève a été créée inférieure à Adam.",
+    "truth": "Le mot hébreu qui parle de l’aide d’Ève est aussi employé pour Dieu quand il secourt Israël. Personne ne pense qu’il est inférieur au peuple qu’il sauve. C’est un mot de force.",
+    "ref": "Psaumes 33:20",
+    "verse": "« Il est notre secours et notre bouclier. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’élève pas l’un en abaissant l’autre. Il a créé les deux à son image, et par Jésus-Christ il offre aux deux la même gloire."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The oath is my promise to God.",
+    "truth": "The covenant has two sides, but the oath is His. A man’s promise can be weak, so the Father puts His own word under it. That is why the blessing is safe. It rests on Someone who cannot lie.",
+    "ref": "Titus 1:2",
+    "verse": "“eternal life, which God, that cannot lie, promised before the world began”"
+   },
+   {
+    "say": "To magnify a calling is to look important in it.",
+    "truth": "To magnify is to give the work its true size. Jacob and his brother Joseph did it by carrying the people in their hearts and teaching them with all their strength. The calling grew. They did not try to.",
+    "ref": "Jacob 1:19",
+    "verse": "“we did magnify our office unto the Lord, taking upon us the responsibility”"
+   },
+   {
+    "say": "“All that my Father hath” means power and riches.",
+    "truth": "On the night before He died, the Savior spoke to His Father about what they share. The Father keeps nothing back from the Son, and the Son keeps nothing back from those who follow Him. The gift is a life shared with God. It is not a prize to own.",
+    "ref": "John 17:10",
+    "verse": "“And all mine are thine, and thine are mine; and I am glorified in them.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God has given His word. A man answers by serving with all his heart. What he receives in the end is a share in the life of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le serment est la promesse que je fais à Dieu.",
+    "truth": "L’alliance a deux côtés, mais le serment vient de lui. La promesse d’un homme peut être faible, alors le Père met sa propre parole en dessous. C’est pourquoi la bénédiction est sûre. Elle repose sur quelqu’un qui ne peut pas mentir.",
+    "ref": "Tite 1:2",
+    "verse": "« la vie éternelle, promise dès les plus anciens temps par le Dieu qui ne ment point »"
+   },
+   {
+    "say": "Magnifier un appel, c’est y paraître important.",
+    "truth": "Magnifier, c’est donner à l’œuvre sa vraie grandeur. Jacob et son frère Joseph l’ont fait en portant le peuple dans leur cœur et en l’enseignant de toutes leurs forces. C’est l’appel qui grandissait. Eux ne cherchaient pas à grandir.",
+    "ref": "Jacob 1:19",
+    "verse": "« nous magnifiâmes notre ministère pour le Seigneur, assumant la responsabilité »"
+   },
+   {
+    "say": "« Tout ce que mon Père a » veut dire le pouvoir et les richesses.",
+    "truth": "La nuit avant sa mort, le Sauveur a parlé à son Père de ce qu’ils partagent. Le Père ne garde rien pour lui seul, et le Fils ne garde rien loin de ceux qui le suivent. Le don est une vie partagée avec Dieu. Ce n’est pas un prix à posséder.",
+    "ref": "Jean 17:10",
+    "verse": "« tout ce qui est à moi est à toi, et ce qui est à toi est à moi »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a donné sa parole. L’homme répond en servant de tout son cœur. Ce qu’il reçoit à la fin, c’est une part à la vie de Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If a prophet can be wrong, I may choose what I like.",
+    "truth": "On the day the Church was organised, the Lord told the members how to receive His prophet. He used the word “patience”. He knew that it would be needed. Patience and faith go together, and He promised great blessings to those who have both.",
+    "ref": "Doctrine and Covenants 21:5",
+    "verse": "“For his word ye shall receive, as if from mine own mouth, in all patience and faith.”"
+   },
+   {
+    "say": "A real prophet always has the answer ready.",
+    "truth": "Some men came to Moses with a problem he had never met. He could have guessed. He told them to wait while he asked the Lord. A prophet is safe to follow because he knows where to go for the answer.",
+    "ref": "Numbers 9:8",
+    "verse": "“Stand still, and I will hear what the LORD will command concerning you.”"
+   },
+   {
+    "say": "God would not keep a leader who grows tired or afraid.",
+    "truth": "Elijah had called down fire from heaven. Soon after, he lay under a tree and asked to die. God did not replace him that day. He let him sleep, and He sent an angel with bread.",
+    "ref": "1 Kings 19:7",
+    "verse": "“Arise and eat; because the journey is too great for thee.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God has only ever had weak people to work with, and He has done great things through them. Our trust is in Jesus Christ, who leads His Church."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si un prophète peut se tromper, je peux choisir ce qui me plaît.",
+    "truth": "Le jour où l’Église a été organisée, le Seigneur a dit aux membres comment recevoir son prophète. Il a employé le mot « patience ». Il savait qu’il en faudrait. La patience et la foi vont ensemble, et il a promis de grandes bénédictions à ceux qui ont les deux.",
+    "ref": "Doctrine et Alliances 21:5",
+    "verse": "« vous recevrez sa parole, en toute patience et avec une foi absolue, comme si elle sortait de ma propre bouche. »"
+   },
+   {
+    "say": "Un vrai prophète a toujours la réponse toute prête.",
+    "truth": "Des hommes sont venus voir Moïse avec un problème qu’il n’avait jamais rencontré. Il aurait pu deviner. Il leur a dit d’attendre pendant qu’il interrogeait le Seigneur. On peut suivre un prophète parce qu’il sait où aller chercher la réponse.",
+    "ref": "Nombres 9:8",
+    "verse": "« Attendez que je sache ce que l’Éternel vous ordonne. »"
+   },
+   {
+    "say": "Dieu ne garderait pas un dirigeant qui se fatigue ou qui a peur.",
+    "truth": "Élie avait fait descendre le feu du ciel. Peu après, il s’est couché sous un arbre et a demandé à mourir. Dieu ne l’a pas remplacé ce jour-là. Il l’a laissé dormir, et il a envoyé un ange avec du pain.",
+    "ref": "1 Rois 19:7",
+    "verse": "« Lève-toi, mange, car le chemin est trop long pour toi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu n’a jamais eu que des gens faibles pour l’aider, et il a fait de grandes choses par eux. Notre confiance est en Jésus-Christ, qui dirige son Église."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God ranks people by whether they are married.",
+    "truth": "God is not giving a reward for a wedding. He wants to share His own kind of life, and He lives as a Father with a family. Marriage belongs to the highest glory because of what that life is. His whole work is to bring us there.",
+    "ref": "Moses 1:39",
+    "verse": "“this is my work and my glory, to bring to pass the immortality and eternal life of man.”"
+   },
+   {
+    "say": "Once we have been to the temple, how we live at home is our own affair.",
+    "truth": "The temple gives us the pattern of heaven, and the home is where we learn it. A person is getting ready for the highest glory when he holds his tongue, says he is sorry and begins again. Paul described that life.",
+    "ref": "Ephesians 4:2",
+    "verse": "“With all lowliness and meekness, with longsuffering, forbearing one another in love”"
+   },
+   {
+    "say": "We were sealed late in life, so we have lost our best years.",
+    "truth": "Sarah was past the age for children when God kept His word to her. She had counted the years, and then she counted on Him. Eternity does not start on the wedding day of the young. It has room for those who come late.",
+    "ref": "Hebrews 11:11",
+    "verse": "“she judged him faithful who had promised.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The highest glory is to live as our heavenly parents live, in love that never ends. Jesus Christ will let no faithful person miss it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu classe les gens selon qu’ils sont mariés ou non.",
+    "truth": "Dieu ne donne pas une récompense pour un mariage. Il veut partager sa propre vie, et il vit comme un Père avec une famille. Le mariage fait partie de la plus haute gloire à cause de ce qu’est cette vie. Toute son œuvre est de nous y amener.",
+    "ref": "Moïse 1:39",
+    "verse": "« voici mon œuvre et ma gloire : réaliser l’immortalité et la vie éternelle de l’homme. »"
+   },
+   {
+    "say": "Une fois que nous sommes allés au temple, notre façon de vivre à la maison ne regarde que nous.",
+    "truth": "Le temple nous montre le modèle du ciel, et c’est au foyer que nous l’apprenons. On se prépare à la plus haute gloire quand on retient sa langue, qu’on demande pardon et qu’on recommence. Paul a décrit cette vie.",
+    "ref": "Éphésiens 4:2",
+    "verse": "« en toute humilité et douceur, avec patience, vous supportant les uns les autres avec charité »"
+   },
+   {
+    "say": "Nous avons été scellés tard, donc nous avons perdu nos meilleures années.",
+    "truth": "Sara avait passé l’âge d’avoir des enfants quand Dieu a tenu sa parole. Elle avait compté les années, puis elle a compté sur lui. L’éternité ne commence pas seulement le jour du mariage des jeunes. Elle a de la place pour ceux qui arrivent tard.",
+    "ref": "Hébreux 11:11",
+    "verse": "« elle crut à la fidélité de celui qui avait fait la promesse. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La plus haute gloire, c’est de vivre comme vivent nos parents célestes, dans un amour qui ne finit jamais. Jésus-Christ ne laissera aucune personne fidèle la manquer."
+  }
+ }
+}

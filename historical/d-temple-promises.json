@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Sacrifice ended when people stopped offering animals.",
+    "truth": "Blood offerings pointed to the Savior, and they ended with Him. Then He asked for something harder to give than a lamb. We lay down pride, and the sin we have been holding on to.",
+    "ref": "3 Nephi 9:20",
+    "verse": "“ye shall offer for a sacrifice unto me a broken heart and a contrite spirit”"
+   },
+   {
+    "say": "Consecration means giving all my money to the Church.",
+    "truth": "To consecrate is to make a thing holy by giving it to God. It covers your time, your skill and your daily work. The surprise is what God does with it. Nephi said that He turns it back to bless the one who gave.",
+    "ref": "2 Nephi 32:9",
+    "verse": "“he will consecrate thy performance unto thee, that thy performance may be for the welfare of thy soul”"
+   },
+   {
+    "say": "More promises only make life heavier.",
+    "truth": "God never asks for a promise without giving strength to keep it. In a prayer for the first temple of our day, Joseph Smith asked for what the Lord’s people should carry with them when they went out.",
+    "ref": "Doctrine and Covenants 109:22",
+    "verse": "“thy servants may go forth from this house armed with thy power, and that thy name may be upon them”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Each covenant asks for something and gives back far more. In the end we give God our whole heart, and He gives us Jesus Christ and all that He has."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le sacrifice a pris fin quand on a cessé d’offrir des animaux.",
+    "truth": "Les offrandes de sang annonçaient le Sauveur, et elles ont pris fin avec lui. Alors il a demandé une chose plus difficile à donner qu’un agneau. Nous déposons notre orgueil, et le péché que nous gardions.",
+    "ref": "3 Néphi 9:20",
+    "verse": "« vous m’offrirez en sacrifice un cœur brisé et un esprit contrit »"
+   },
+   {
+    "say": "La consécration, c’est donner tout mon argent à l’Église.",
+    "truth": "Consacrer, c’est rendre une chose sainte en la donnant à Dieu. Cela comprend votre temps, vos talents et votre travail de chaque jour. La surprise, c’est ce que Dieu en fait. Néphi a dit qu’il la fait revenir pour bénir celui qui a donné.",
+    "ref": "2 Néphi 32:9",
+    "verse": "« qu’il consacre votre œuvre à vous-mêmes, afin que votre œuvre soit pour le bien-être de votre âme »"
+   },
+   {
+    "say": "Plus de promesses rendent seulement la vie plus lourde.",
+    "truth": "Dieu ne demande jamais une promesse sans donner la force de la tenir. Dans la prière pour le premier temple de notre époque, Joseph Smith a demandé ce que le peuple du Seigneur devait emporter en sortant.",
+    "ref": "Doctrine et Alliances 109:22",
+    "verse": "« tes serviteurs sortent de cette maison, armés de ton pouvoir, que ton nom soit sur eux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque alliance demande quelque chose et rend bien plus. À la fin, nous donnons à Dieu tout notre cœur, et il nous donne Jésus-Christ et tout ce qu’il a."
+  }
+ }
+}

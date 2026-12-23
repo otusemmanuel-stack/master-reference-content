@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Eden was only a beautiful garden.",
+    "truth": "It was the first place on earth where people walked and talked with God. Many years later Solomon built the temple and had its walls covered with trees, flowers and angels. To walk in was like coming home to the garden.",
+    "ref": "1 Kings 6:29",
+    "verse": "“he carved all the walls of the house round about with carved figures of cherubims and palm trees and open flowers”"
+   },
+   {
+    "say": "God put an angel at the tree of life because He was angry.",
+    "truth": "Alma taught his son that it was mercy. If they had eaten from that tree at once, they would have lived for ever in their sins. God gave them time. Your life is that same gift of time.",
+    "ref": "Alma 42:5",
+    "verse": "“he would have lived forever, according to the word of God, having no space for repentance”"
+   },
+   {
+    "say": "Eve had only regret for the rest of her life.",
+    "truth": "When she learned about the Savior, she was glad. She understood that children, wisdom and joy had come through a hard road, and that God had prepared all of it. She is the first woman whose testimony we can read.",
+    "ref": "Moses 5:11",
+    "verse": "“the joy of our redemption, and the eternal life which God giveth unto all the obedient.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The first man and woman left the presence of God and were shown the way back. That way is Jesus Christ, and each of us walks it too."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Éden n’était qu’un beau jardin.",
+    "truth": "C’était le premier endroit sur terre où des humains marchaient et parlaient avec Dieu. Bien plus tard, Salomon a bâti le temple et en a fait couvrir les murs d’arbres, de fleurs et d’anges. Y entrer, c’était comme revenir au jardin.",
+    "ref": "1 Rois 6:29",
+    "verse": "« Il fit sculpter sur tout le pourtour des murs de la maison, à l’intérieur et à l’extérieur, des chérubins, des palmes et des fleurs épanouies »"
+   },
+   {
+    "say": "Dieu a placé un ange près de l’arbre de vie parce qu’il était en colère.",
+    "truth": "Alma a enseigné à son fils que c’était de la miséricorde. S’ils avaient mangé de cet arbre tout de suite, ils auraient vécu à jamais dans leurs péchés. Dieu leur a donné du temps. Votre vie est ce même don de temps.",
+    "ref": "Alma 42:5",
+    "verse": "« il aurait vécu à jamais, selon la parole de Dieu, n’ayant aucun temps pour le repentir »"
+   },
+   {
+    "say": "Ève n’a eu que des regrets jusqu’à la fin de sa vie.",
+    "truth": "Quand elle a appris la venue du Sauveur, elle s’est réjouie. Elle a compris que les enfants, la sagesse et la joie étaient venus par un chemin difficile, et que Dieu avait tout préparé. C’est la première femme dont nous pouvons lire le témoignage.",
+    "ref": "Moïse 5:11",
+    "verse": "« la joie de notre rédemption et la vie éternelle que Dieu donne à tous ceux qui obéissent. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le premier homme et la première femme ont quitté la présence de Dieu, et le chemin du retour leur a été montré. Ce chemin est Jésus-Christ, et chacun de nous le parcourt aussi."
+  }
+ }
+}

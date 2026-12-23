@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Joseph Smith thought of the temple only after he became a Mason.",
+    "truth": "He became a Mason in March 1842. More than a year before, in January 1841, the Lord had told him to build a house in Nauvoo and why: God Himself would reveal ordinances there. The promise came first.",
+    "ref": "Doctrine and Covenants 124:41",
+    "verse": "“I deign to reveal unto my church things which have been kept hid from before the foundation of the world”"
+   },
+   {
+    "say": "If it came from God, it would look like nothing people had ever seen.",
+    "truth": "God usually begins with what people know. The Savior taught with nets, seeds and bread. A form can be familiar while the truth in it comes straight from heaven. Nephi explained why God teaches this way.",
+    "ref": "2 Nephi 31:3",
+    "verse": "“he speaketh unto men according to their language, unto their understanding”"
+   },
+   {
+    "say": "In the end, both teach the same thing.",
+    "truth": "Masonry teaches men to be good to one another, and that is worthy. The temple teaches about the Creation, the Fall and the Atonement, and how men and women can return to the presence of God. Only one Person opened that way.",
+    "ref": "Hebrews 9:24",
+    "verse": "“Christ is not entered into the holy places made with hands, which are the figures of the true; but into heaven itself, now to appear in the presence of God for us”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Ask what a thing is for, and you will know what it is. The temple is there to bring people to the Father through Jesus Christ, and to bind families for ever."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Joseph Smith n’a pensé au temple qu’après être devenu maçon.",
+    "truth": "Il est devenu maçon en mars 1842. Plus d’un an auparavant, en janvier 1841, le Seigneur lui avait dit de bâtir une maison à Nauvoo, et pourquoi : Dieu lui-même y révélerait des ordonnances. La promesse est venue en premier.",
+    "ref": "Doctrine et Alliances 124:41",
+    "verse": "« je daigne révéler à mon Église des choses qui ont été cachées dès avant la fondation du monde »"
+   },
+   {
+    "say": "Si cela venait de Dieu, cela ne ressemblerait à rien de connu.",
+    "truth": "Dieu commence d’habitude par ce que les gens connaissent. Le Sauveur a enseigné avec des filets, des semences et du pain. Une forme peut être familière alors que la vérité qu’elle porte vient tout droit du ciel. Néphi a expliqué pourquoi Dieu enseigne ainsi.",
+    "ref": "2 Néphi 31:3",
+    "verse": "« il parle aux hommes selon leur langage, pour qu’ils comprennent »"
+   },
+   {
+    "say": "Au fond, les deux enseignent la même chose.",
+    "truth": "La franc-maçonnerie enseigne aux hommes à être bons les uns envers les autres, et c’est une bonne chose. Le temple enseigne la Création, la Chute et l’Expiation, et comment les hommes et les femmes peuvent retourner en présence de Dieu. Une seule personne a ouvert ce chemin.",
+    "ref": "Hébreux 9:24",
+    "verse": "« Christ n’est pas entré dans un sanctuaire fait de main d’homme, en imitation du véritable, mais il est entré dans le ciel même, afin de comparaître maintenant pour nous devant la face de Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Demandez à quoi sert une chose, et vous saurez ce qu’elle est. Le temple existe pour amener les gens au Père par Jésus-Christ, et pour unir les familles à jamais."
+  }
+ }
+}

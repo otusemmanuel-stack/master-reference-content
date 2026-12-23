@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "In heaven we will think only of God, and family will not matter.",
+    "truth": "When Jacob knew that he was dying, he called his twelve sons. He was not afraid of being alone. He spoke of death as going to join his own people. A Father does not become jealous when His children love one another.",
+    "ref": "Genesis 49:29",
+    "verse": "“I am to be gathered unto my people”"
+   },
+   {
+    "say": "My family is too broken to last for ever.",
+    "truth": "Joseph’s brothers sold him as a slave. Years later he had power over them. He wept, he fed them, and he brought them close again. God can use even a deep wound to save a family.",
+    "ref": "Genesis 50:20",
+    "verse": "“ye thought evil against me; but God meant it unto good”"
+   },
+   {
+    "say": "It happens by itself to all who love each other.",
+    "truth": "Love is the reason, and the sealing is the way. Love gives us the wish to stay together, but we have no power over death. God does. He gave a man on earth the right to seal, so that love can keep what it holds.",
+    "ref": "Doctrine and Covenants 132:46",
+    "verse": "“whatsoever you seal on earth shall be sealed in heaven”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God is a Father, and He builds heaven as a family. Jesus Christ makes it possible for those who love one another to stay together."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Au ciel, nous ne penserons qu’à Dieu, et la famille ne comptera plus.",
+    "truth": "Quand Jacob a su qu’il allait mourir, il a appelé ses douze fils. Il n’avait pas peur d’être seul. Il parlait de la mort comme d’un retour auprès des siens. Un Père n’est pas jaloux quand ses enfants s’aiment.",
+    "ref": "Genèse 49:29",
+    "verse": "« Je vais être recueilli auprès de mon peuple »"
+   },
+   {
+    "say": "Ma famille est trop brisée pour durer à jamais.",
+    "truth": "Les frères de Joseph l’avaient vendu comme esclave. Des années plus tard, il avait pouvoir sur eux. Il a pleuré, il les a nourris et il les a rapprochés de lui. Dieu peut se servir même d’une blessure profonde pour sauver une famille.",
+    "ref": "Genèse 50:20",
+    "verse": "« Vous aviez médité de me faire du mal : Dieu l’a changé en bien »"
+   },
+   {
+    "say": "Cela arrive tout seul à ceux qui s’aiment.",
+    "truth": "L’amour est la raison, et le scellement est le moyen. L’amour nous donne le désir de rester ensemble, mais nous n’avons aucun pouvoir sur la mort. Dieu en a. Il a donné à un homme sur la terre le droit de sceller, afin que l’amour garde ce qu’il tient.",
+    "ref": "Doctrine et Alliances 132:46",
+    "verse": "« tout ce que tu scelles sur la terre sera scellé dans les cieux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu est un Père, et il bâtit le ciel comme une famille. Jésus-Christ permet à ceux qui s’aiment de rester ensemble."
+  }
+ }
+}

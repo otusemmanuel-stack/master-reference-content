@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God asks for a temple only when His people can afford it.",
+    "truth": "The Saints at Kirtland were poor. Men worked on the walls by day and guarded them at night, and women spun and sewed to clothe the workers. Paul had seen the same thing in Macedonia: people with almost nothing gave the most.",
+    "ref": "2 Corinthians 8:2",
+    "verse": "“the abundance of their joy and their deep poverty abounded unto the riches of their liberality.”"
+   },
+   {
+    "say": "They soon had to leave it, so it was all for nothing.",
+    "truth": "In about two years most of the Saints were driven from Kirtland. But the keys given in that house went with them. Every missionary sent out and every family sealed today goes back to that one week in 1836. God’s work is larger than its walls.",
+    "ref": "Isaiah 55:11",
+    "verse": "“it shall not return unto me void, but it shall accomplish that which I please”"
+   },
+   {
+    "say": "A vision like that was for one day and two men.",
+    "truth": "Listen to what the Lord said there. He was speaking about His people and about days to come. He still visits His house, most often by the Spirit, and He names one condition.",
+    "ref": "Doctrine and Covenants 110:8",
+    "verse": "“I will appear unto my servants, and speak unto them with mine own voice, if my people will keep my commandments”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Saints gave what they had, and heaven opened. The building was left behind, but what Jesus Christ gave there is still blessing the world."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu ne demande un temple que lorsque son peuple en a les moyens.",
+    "truth": "Les saints de Kirtland étaient pauvres. Les hommes travaillaient aux murs le jour et les gardaient la nuit, et les femmes filaient et cousaient pour vêtir les ouvriers. Paul avait vu la même chose en Macédoine : ceux qui n’avaient presque rien donnaient le plus.",
+    "ref": "2 Corinthiens 8:2",
+    "verse": "« leur joie débordante et leur pauvreté profonde ont produit avec abondance de riches libéralités de leur part. »"
+   },
+   {
+    "say": "Ils ont dû le quitter peu après, donc tout cela n’a servi à rien.",
+    "truth": "En deux ans environ, la plupart des saints ont été chassés de Kirtland. Mais les clés données dans cette maison sont parties avec eux. Chaque missionnaire envoyé et chaque famille scellée aujourd’hui remontent à cette seule semaine de 1836. L’œuvre de Dieu est plus grande que ses murs.",
+    "ref": "Ésaïe 55:11",
+    "verse": "« Elle ne retourne point à moi sans effet, Sans avoir exécuté ma volonté »"
+   },
+   {
+    "say": "Une telle vision était pour un seul jour et pour deux hommes.",
+    "truth": "Écoutez ce que le Seigneur y a dit. Il parlait de son peuple et des jours à venir. Il visite encore sa maison, le plus souvent par l’Esprit, et il nomme une condition.",
+    "ref": "Doctrine et Alliances 110:8",
+    "verse": "« j’apparaîtrai à mes serviteurs et je leur parlerai de ma propre voix, si mon peuple garde mes commandements »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les saints ont donné ce qu’ils avaient, et le ciel s’est ouvert. Le bâtiment a été laissé derrière eux, mais ce que Jésus-Christ y a donné bénit encore le monde."
+  }
+ }
+}

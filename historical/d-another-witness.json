@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is mostly a history of wars.",
+    "truth": "The wars are there, but they are not the reason for the book. Nephi told us at the start what he was trying to do, and he left out things that would only please the world.",
+    "ref": "1 Nephi 6:4",
+    "verse": "“For the fulness of mine intent is that I may persuade men to come unto the God of Abraham, and the God of Isaac, and the God of Jacob, and be saved.”"
+   },
+   {
+    "say": "These people never met Him, so they cannot be witnesses.",
+    "truth": "About two thousand five hundred people stood around the temple in the land Bountiful. The risen Lord did not ask them to believe from a distance. He let each of them come and touch Him.",
+    "ref": "3 Nephi 11:15",
+    "verse": "“the multitude went forth, and thrust their hands into his side, and did feel the prints of the nails”"
+   },
+   {
+    "say": "It adds nothing new about His Atonement.",
+    "truth": "We know from the Bible that He bore our sins. Alma taught something more. He also took on our pains and our weakness, so that He would know from the inside how to help us. He does not guess what your sorrow is like. He has felt it.",
+    "ref": "Alma 7:12",
+    "verse": "“he will take upon him their infirmities, that his bowels may be filled with mercy, according to the flesh, that he may know according to the flesh how to succor his people according to their infirmities.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Two books, written an ocean apart, bear witness of one Savior. Jesus Christ is known best when both are open."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est surtout une histoire de guerres.",
+    "truth": "Les guerres y sont, mais elles ne sont pas la raison du livre. Néphi nous a dit dès le début ce qu’il voulait faire, et il a laissé de côté ce qui ne plairait qu’au monde.",
+    "ref": "1 Néphi 6:4",
+    "verse": "« Car tout mon dessein est de persuader les hommes de venir au Dieu d’Abraham, et au Dieu d’Isaac, et au Dieu de Jacob, et d’être sauvés. »"
+   },
+   {
+    "say": "Ces gens ne l’ont jamais rencontré, ils ne peuvent donc pas être des témoins.",
+    "truth": "Environ deux mille cinq cents personnes se tenaient autour du temple au pays d’Abondance. Le Seigneur ressuscité ne leur a pas demandé de croire de loin. Il a laissé chacune venir le toucher.",
+    "ref": "3 Néphi 11:15",
+    "verse": "« la multitude s’avança et mit la main dans son côté, et toucha la marque des clous »"
+   },
+   {
+    "say": "Il n’ajoute rien de nouveau sur son Expiation.",
+    "truth": "Nous savons par la Bible qu’il a porté nos péchés. Alma a enseigné autre chose encore. Il a aussi pris sur lui nos douleurs et nos faiblesses, afin de savoir de l’intérieur comment nous aider. Il ne devine pas ce qu’est votre peine. Il l’a ressentie.",
+    "ref": "Alma 7:12",
+    "verse": "« il prendra sur lui ses infirmités, afin que ses entrailles soient remplies de miséricorde, selon la chair, afin qu’il sache, selon la chair, comment secourir son peuple selon ses infirmités. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Deux livres, écrits de part et d’autre d’un océan, rendent témoignage d’un seul Sauveur. C’est quand les deux sont ouverts qu’on connaît le mieux Jésus-Christ."
+  }
+ }
+}

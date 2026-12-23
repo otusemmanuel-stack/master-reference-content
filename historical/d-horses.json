@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A word in scripture must mean exactly what it means today.",
+    "truth": "The King James Bible says that a candlestick stood in the tabernacle. But no candle ever burned there. It was a lamp, and it burned oil. The translators chose a word that their readers knew.",
+    "ref": "Exodus 27:20",
+    "verse": "“pure oil olive beaten for the light, to cause the lamp to burn always”"
+   },
+   {
+    "say": "If they had steel and silk, we should be able to pick them up.",
+    "truth": "Steel rusts and silk rots, most of all where the ground is wet. After many hundreds of years, very little is left. The Savior spoke of this when He told us where to keep our real treasure.",
+    "ref": "Matthew 6:19",
+    "verse": "“treasures upon earth, where moth and rust doth corrupt”"
+   },
+   {
+    "say": "One question I cannot answer means that I cannot trust the book.",
+    "truth": "An angel once asked Nephi a hard question. Nephi did not pretend. He said what he was sure of, and then he said what he did not know. You can do both, and still be a person of faith.",
+    "ref": "1 Nephi 11:17",
+    "verse": "“I know that he loveth his children; nevertheless, I do not know the meaning of all things.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Some small questions may stay open for a while. The witness of the book does not depend on them, because it comes from the Holy Ghost and speaks of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un mot des Écritures doit vouloir dire exactement ce qu’il veut dire aujourd’hui.",
+    "truth": "La Bible dit qu’un chandelier se tenait dans le tabernacle. Pourtant, aucune chandelle n’y a jamais brûlé. C’était une lampe à huile. Les traducteurs ont choisi un mot que leurs lecteurs connaissaient.",
+    "ref": "Exode 27:20",
+    "verse": "« l’huile pure d’olives concassées, afin d’entretenir les lampes continuellement »"
+   },
+   {
+    "say": "S’ils avaient de l’acier et de la soie, nous devrions pouvoir les ramasser.",
+    "truth": "L’acier rouille et la soie pourrit, surtout là où la terre est humide. Après des centaines d’années, il en reste très peu. Le Sauveur en a parlé quand il nous a dit où garder notre vrai trésor.",
+    "ref": "Matthieu 6:19",
+    "verse": "« des trésors sur la terre, où la teigne et la rouille détruisent »"
+   },
+   {
+    "say": "Une seule question sans réponse veut dire que je ne peux pas faire confiance au livre.",
+    "truth": "Un ange a un jour posé une question difficile à Néphi. Néphi n’a pas fait semblant. Il a dit ce dont il était sûr, puis il a dit ce qu’il ne savait pas. Vous pouvez faire les deux, et rester une personne de foi.",
+    "ref": "1 Néphi 11:17",
+    "verse": "« Je sais qu’il aime ses enfants ; néanmoins, je ne connais pas la signification de tout. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Quelques petites questions peuvent rester ouvertes un temps. Le témoignage du livre n’en dépend pas, car il vient du Saint-Esprit et parle de Jésus-Christ."
+  }
+ }
+}

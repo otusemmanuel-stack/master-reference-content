@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The change in 1978 was only a decision made by men.",
+    "truth": "Official Declaration 2 tells how it came. President Kimball and his brethren pleaded with the Lord for many hours in an upper room of the temple. They were praying for faithful people who had waited a long time. God answered, and those who were there knew it.",
+    "ref": "Psalm 102:17",
+    "verse": "“He will regard the prayer of the destitute, and not despise their prayer.”"
+   },
+   {
+    "say": "Black Saints had no real place in the Church before then.",
+    "truth": "Elijah Able was ordained to the priesthood in Joseph Smith’s day, and he served missions. Jane Manning James walked hundreds of miles to join the Saints in Nauvoo, crossed the plains, and stayed true to her death. They kept their faith at a great cost. Heaven saw it.",
+    "ref": "Revelation 2:19",
+    "verse": "“I know thy works, and charity, and service, and faith, and thy patience”"
+   },
+   {
+    "say": "It must mean that God loved them less.",
+    "truth": "We do not know why it began or why it lasted. We do know who their Father is. The prophet Malachi asked two questions, and each one has only one answer.",
+    "ref": "Malachi 2:10",
+    "verse": "“Have we not all one father? hath not one God created us?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We do not invent reasons for what God has not explained. We hold to what He has said: every person is His child, and every blessing of Jesus Christ is open to all."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le changement de 1978 n’était qu’une décision d’hommes.",
+    "truth": "La Déclaration officielle 2 raconte comment c’est arrivé. Le président Kimball et ses frères ont supplié le Seigneur pendant de longues heures dans une salle haute du temple. Ils priaient pour des gens fidèles qui attendaient depuis longtemps. Dieu a répondu, et ceux qui étaient là l’ont su.",
+    "ref": "Psaumes 102:17",
+    "verse": "« Il est attentif à la prière du misérable, Il ne dédaigne pas sa prière. »"
+   },
+   {
+    "say": "Les saints noirs n’avaient pas de vraie place dans l’Église avant cela.",
+    "truth": "Elijah Able a été ordonné à la prêtrise du temps de Joseph Smith, et il a fait des missions. Jane Manning James a marché des centaines de kilomètres pour rejoindre les saints à Nauvoo, a traversé les plaines et est restée fidèle jusqu’à sa mort. Ils ont gardé la foi à grand prix. Le ciel l’a vu.",
+    "ref": "Apocalypse 2:19",
+    "verse": "« Je connais tes œuvres, ton amour, ta foi, ton fidèle service, ta constance »"
+   },
+   {
+    "say": "Cela doit vouloir dire que Dieu les aimait moins.",
+    "truth": "Nous ne savons pas pourquoi cela a commencé ni pourquoi cela a duré. Nous savons qui est leur Père. Le prophète Malachie a posé deux questions, et chacune n’a qu’une seule réponse.",
+    "ref": "Malachie 2:10",
+    "verse": "« N’avons-nous pas tous un seul père ? N’est-ce pas un seul Dieu qui nous a créés ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous n’inventons pas de raisons pour ce que Dieu n’a pas expliqué. Nous tenons à ce qu’il a dit : chaque personne est son enfant, et toutes les bénédictions de Jésus-Christ sont ouvertes à tous."
+  }
+ }
+}

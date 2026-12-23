@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A covenant with God is a deal between two equals.",
+    "truth": "In Abraham’s time, two people who made a covenant walked together between the pieces of an offering. That night Abraham did not walk. He watched, and a fire from God passed through. God was showing who would carry the weight of the promise.",
+    "ref": "Genesis 15:17",
+    "verse": "“behold a smoking furnace, and a burning lamp that passed between those pieces.”"
+   },
+   {
+    "say": "I must keep it by my own strength.",
+    "truth": "That was the lesson of the old law: people promised, and people failed. In the new covenant God works from the inside. He gives His Spirit, and what was a rule becomes a wish.",
+    "ref": "Ezekiel 36:27",
+    "verse": "“I will put my spirit within you, and cause you to walk in my statutes”"
+   },
+   {
+    "say": "I left it for years, so God has cancelled His side.",
+    "truth": "Moses told Israel that they would break the covenant and be carried far away. Before it even happened, God had already said what He would do. “Everlasting” describes Him.",
+    "ref": "Leviticus 26:44",
+    "verse": "“I will not cast them away, neither will I abhor them, to destroy them utterly, and to break my covenant with them”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God made the promise, God gives the strength, and God does not let go. All of it is sealed by the blood of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Une alliance avec Dieu est un accord entre deux égaux.",
+    "truth": "Du temps d’Abraham, deux personnes qui faisaient une alliance marchaient ensemble entre les morceaux d’une offrande. Cette nuit-là, Abraham n’a pas marché. Il a regardé, et un feu venu de Dieu est passé. Dieu montrait qui porterait le poids de la promesse.",
+    "ref": "Genèse 15:17",
+    "verse": "« ce fut une fournaise fumante, et des flammes passèrent entre les animaux partagés. »"
+   },
+   {
+    "say": "Je dois la garder par mes propres forces.",
+    "truth": "C’était la leçon de l’ancienne loi : les gens promettaient, et ils échouaient. Dans la nouvelle alliance, Dieu agit de l’intérieur. Il donne son Esprit, et ce qui était une règle devient un désir.",
+    "ref": "Ézéchiel 36:27",
+    "verse": "« Je mettrai mon esprit en vous, et je ferai en sorte que vous suiviez mes ordonnances »"
+   },
+   {
+    "say": "Je l’ai abandonnée pendant des années, donc Dieu a annulé sa part.",
+    "truth": "Moïse a dit à Israël qu’il romprait l’alliance et serait emmené au loin. Avant même que cela n’arrive, Dieu avait déjà dit ce qu’il ferait. C’est lui que décrit le mot « éternelle ».",
+    "ref": "Lévitique 26:44",
+    "verse": "« je ne les rejetterai pourtant point, et je ne les aurai point en horreur jusqu’à les exterminer, jusqu’à rompre mon alliance avec eux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a fait la promesse, Dieu donne la force, et Dieu ne lâche pas. Tout est scellé par le sang de Jésus-Christ."
+  }
+ }
+}

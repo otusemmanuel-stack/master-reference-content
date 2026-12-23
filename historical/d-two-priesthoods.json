@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The Aaronic Priesthood is only practice for boys.",
+    "truth": "John the Baptist was the son of a priest of Aaron’s line. By that priesthood he baptized the Son of God in the Jordan. A deacon who passes the sacrament today serves in the same priesthood. Listen to what the Savior said of John.",
+    "ref": "Matthew 11:11",
+    "verse": "“Among them that are born of women there hath not risen a greater than John the Baptist”"
+   },
+   {
+    "say": "Melchizedek was an old king, and only his name was borrowed.",
+    "truth": "His people had become very wicked. He did not punish them with an army. He preached, they repented, and there was peace. That is what this priesthood is for: it changes hearts and brings peace. His name reminds every man who holds it.",
+    "ref": "Alma 13:18",
+    "verse": "“Melchizedek did establish peace in the land in his days”"
+   },
+   {
+    "say": "“Outward ordinances” have nothing to do with the heart.",
+    "truth": "The hands that bless the bread must belong to someone the Lord is making clean. Malachi saw the Savior working on the sons of Levi as a man works on silver, until their offering was right. What we do outside must grow from what He does inside.",
+    "ref": "Malachi 3:3",
+    "verse": "“he shall purify the sons of Levi, and purge them as gold and silver”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "One priesthood opens the gate and the other leads further in. Both are the power of Jesus Christ, and both bring people to Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La Prêtrise d’Aaron n’est qu’un entraînement pour les garçons.",
+    "truth": "Jean-Baptiste était le fils d’un sacrificateur de la lignée d’Aaron. Par cette prêtrise, il a baptisé le Fils de Dieu dans le Jourdain. Un diacre qui distribue la Sainte-Cène aujourd’hui sert dans la même prêtrise. Écoutez ce que le Sauveur a dit de Jean.",
+    "ref": "Matthieu 11:11",
+    "verse": "« parmi ceux qui sont nés de femmes, il n’en a point paru de plus grand que Jean-Baptiste »"
+   },
+   {
+    "say": "Melchisédek était un ancien roi, et on n’a emprunté que son nom.",
+    "truth": "Son peuple était devenu très méchant. Il ne l’a pas puni avec une armée. Il a prêché, le peuple s’est repenti, et la paix est venue. Voilà à quoi sert cette prêtrise : elle change les cœurs et apporte la paix. Son nom le rappelle à tout homme qui la détient.",
+    "ref": "Alma 13:18",
+    "verse": "« Melchisédek, de son vivant, fit régner la paix dans le pays »"
+   },
+   {
+    "say": "Les « ordonnances extérieures » n’ont rien à voir avec le cœur.",
+    "truth": "Les mains qui bénissent le pain doivent appartenir à quelqu’un que le Seigneur purifie. Malachie a vu le Sauveur travailler les fils de Lévi comme on travaille l’argent, jusqu’à ce que leur offrande soit juste. Ce que nous faisons au-dehors doit venir de ce qu’il fait au-dedans.",
+    "ref": "Malachie 3:3",
+    "verse": "« Il purifiera les fils de Lévi, Il les épurera comme on épure l’or et l’argent »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une prêtrise ouvre la porte et l’autre conduit plus loin. Les deux sont le pouvoir de Jésus-Christ, et les deux amènent les gens à lui."
+  }
+ }
+}

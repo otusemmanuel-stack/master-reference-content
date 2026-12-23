@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "To be fair, God must give everyone the same thing at the same time.",
+    "truth": "Being fair is not the same as being equal on every day. God looks at what a person was given and at what he did with it. Those of us who have heard the gospel are not God’s favourites. We are the ones who owe the most.",
+    "ref": "Luke 12:48",
+    "verse": "“For unto whomsoever much is given, of him shall be much required”"
+   },
+   {
+    "say": "People who never heard of Christ lived in complete darkness.",
+    "truth": "A grandmother in a village long ago knew that it was wrong to steal and good to feed a stranger. Mormon taught where that comes from. The Savior was already at her side, before anyone told her His name.",
+    "ref": "Moroni 7:16",
+    "verse": "“the Spirit of Christ is given to every man, that he may know good from evil”"
+   },
+   {
+    "say": "If the Church were from God, most people would be in it.",
+    "truth": "Nephi saw our day. He saw the Church of the Lamb in every land, and he was told its size. God has often used a few to bless the many. Noah’s family was eight people.",
+    "ref": "1 Nephi 14:12",
+    "verse": "“I beheld the church of the Lamb of God, and its numbers were few”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God counts His children one at a time, not in crowds. Because of Jesus Christ, not one of them will be judged by a light he never had."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Pour être juste, Dieu doit donner à tous la même chose en même temps.",
+    "truth": "Être juste, ce n’est pas être pareil chaque jour. Dieu regarde ce qu’une personne a reçu et ce qu’elle en a fait. Ceux d’entre nous qui ont entendu l’Évangile ne sont pas les préférés de Dieu. Nous sommes ceux qui doivent le plus.",
+    "ref": "Luc 12:48",
+    "verse": "« On demandera beaucoup à qui l’on a beaucoup donné »"
+   },
+   {
+    "say": "Ceux qui n’ont jamais entendu parler du Christ ont vécu dans une obscurité totale.",
+    "truth": "Une grand-mère, dans un village d’autrefois, savait qu’il est mal de voler et bien de nourrir un étranger. Mormon a enseigné d’où cela vient. Le Sauveur était déjà près d’elle, avant que quelqu’un lui dise son nom.",
+    "ref": "Moroni 7:16",
+    "verse": "« l’Esprit du Christ est donné à tout homme afin qu’il puisse discerner le bien du mal »"
+   },
+   {
+    "say": "Si l’Église venait de Dieu, la plupart des gens en feraient partie.",
+    "truth": "Néphi a vu notre époque. Il a vu l’Église de l’Agneau dans tous les pays, et il a vu sa taille. Dieu s’est souvent servi d’un petit nombre pour bénir le grand nombre. La famille de Noé comptait huit personnes.",
+    "ref": "1 Néphi 14:12",
+    "verse": "« je vis l’Église de l’Agneau de Dieu, et ses membres n’étaient qu’un petit nombre »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu compte ses enfants un par un, pas en foules. Grâce à Jésus-Christ, aucun ne sera jugé d’après une lumière qu’il n’a jamais eue."
+  }
+ }
+}

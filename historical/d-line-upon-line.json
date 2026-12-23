@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God could show me everything now, and He is holding it back.",
+    "truth": "A blind man in Bethsaida was healed in two steps. After the first touch he could see, but not clearly. The Savior did not leave him there. He touched him again. Seeing a little is not failure. It is the middle of a miracle.",
+    "ref": "Mark 8:24",
+    "verse": "“I see men as trees, walking.”"
+   },
+   {
+    "say": "I will start to obey when I understand more.",
+    "truth": "Light works the other way. A lamp shows the next few steps, and when you take them it shows a few more. The Lord tied the two things together: to receive, and to continue.",
+    "ref": "Doctrine and Covenants 50:24",
+    "verse": "“he that receiveth light, and continueth in God, receiveth more light; and that light groweth brighter and brighter until the perfect day”"
+   },
+   {
+    "say": "If God were strong, He would do it all in one day.",
+    "truth": "He told Israel why He would not clear the promised land in a year. There were not yet enough people to live in it, and wild animals would have taken it over. He gives at the speed at which we can keep the gift.",
+    "ref": "Exodus 23:30",
+    "verse": "“By little and little I will drive them out from before thee, until thou be increased, and inherit the land.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God gives each truth when it can bless us. Walk in the light you have today, and Jesus Christ will bring you to more."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu pourrait tout me montrer maintenant, et il le retient.",
+    "truth": "Un aveugle de Bethsaïda a été guéri en deux temps. Après le premier toucher, il voyait, mais pas clairement. Le Sauveur ne l’a pas laissé ainsi. Il l’a touché de nouveau. Voir un peu n’est pas un échec. C’est le milieu d’un miracle.",
+    "ref": "Marc 8:24",
+    "verse": "« J’aperçois les hommes, mais j’en vois comme des arbres, et qui marchent. »"
+   },
+   {
+    "say": "Je commencerai à obéir quand je comprendrai mieux.",
+    "truth": "La lumière fonctionne dans l’autre sens. Une lampe montre les prochains pas, et quand vous les faites, elle en montre d’autres. Le Seigneur a lié les deux choses : recevoir et persévérer.",
+    "ref": "Doctrine et Alliances 50:24",
+    "verse": "« celui qui reçoit la lumière et persévère en Dieu reçoit davantage de lumière ; et cette lumière devient de plus en plus brillante jusqu’au jour parfait »"
+   },
+   {
+    "say": "Si Dieu était puissant, il ferait tout en un seul jour.",
+    "truth": "Il a dit à Israël pourquoi il ne viderait pas la terre promise en un an. Il n’y avait pas encore assez de monde pour l’habiter, et les bêtes sauvages l’auraient envahie. Il donne à la vitesse à laquelle nous pouvons garder le don.",
+    "ref": "Exode 23:30",
+    "verse": "« Je les chasserai peu à peu loin de ta face, jusqu’à ce que tu augmentes en nombre et que tu puisses prendre possession du pays. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu donne chaque vérité quand elle peut nous bénir. Marchez dans la lumière que vous avez aujourd’hui, et Jésus-Christ vous en donnera davantage."
+  }
+ }
+}

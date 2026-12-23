@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I wear the sign, the rest does not matter much.",
+    "truth": "God gave Abraham a mark for his whole family. In time some were proud of the mark and forgot the promise. Paul told them that a sign has life only when the heart keeps the same covenant.",
+    "ref": "Romans 2:29",
+    "verse": "“circumcision is that of the heart, in the spirit”"
+   },
+   {
+    "say": "When pain is over, it should leave no mark.",
+    "truth": "The Savior rose with a perfect body, and yet He kept the prints of the nails. He asked the people to touch them, one by one. He keeps those marks because of what they tell us: He loved us to the end.",
+    "ref": "3 Nephi 11:14",
+    "verse": "“feel the prints of the nails in my hands and in my feet, that ye may know that I am the God of Israel”"
+   },
+   {
+    "say": "If the Church does not explain them in public, I may guess and teach my guess.",
+    "truth": "A guess can sound like doctrine and lead a friend away. Those who receive holy things learn when to speak and when to be quiet. Alma taught that this is a commandment, and God gives more to those who respect it.",
+    "ref": "Alma 12:9",
+    "verse": "“It is given unto many to know the mysteries of God; nevertheless they are laid under a strict command that they shall not impart only according to the portion of his word which he doth grant”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "What God asks us to remember is always greater than the thing that reminds us. Every holy reminder points to Jesus Christ and to the promises we made with Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si je porte le signe, le reste compte peu.",
+    "truth": "Dieu avait donné à Abraham une marque pour toute sa famille. Avec le temps, certains étaient fiers de la marque et oubliaient la promesse. Paul leur a dit qu’un signe n’est vivant que si le cœur garde la même alliance.",
+    "ref": "Romains 2:29",
+    "verse": "« la circoncision, c’est celle du cœur, selon l’esprit »"
+   },
+   {
+    "say": "Quand la souffrance est finie, elle ne devrait laisser aucune marque.",
+    "truth": "Le Sauveur est ressuscité avec un corps parfait, et pourtant il a gardé la marque des clous. Il a demandé aux gens de la toucher, un par un. Il garde ces marques à cause de ce qu’elles nous disent : il nous a aimés jusqu’au bout.",
+    "ref": "3 Néphi 11:14",
+    "verse": "« toucher la marque des clous dans mes mains et dans mes pieds, afin que vous sachiez que je suis le Dieu d’Israël »"
+   },
+   {
+    "say": "Si l’Église ne les explique pas en public, je peux deviner et enseigner mon idée.",
+    "truth": "Une supposition peut ressembler à de la doctrine et égarer un ami. Ceux qui reçoivent des choses saintes apprennent quand parler et quand se taire. Alma a enseigné que c’est un commandement, et Dieu donne davantage à ceux qui le respectent.",
+    "ref": "Alma 12:9",
+    "verse": "« Il est donné à beaucoup de connaître les mystères de Dieu ; néanmoins, le commandement strict leur est imposé de n’en rien communiquer si ce n’est selon la partie de sa parole qu’il accorde »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce que Dieu nous demande de nous rappeler est toujours plus grand que l’objet qui nous le rappelle. Chaque rappel sacré montre Jésus-Christ et les promesses que nous avons faites avec lui."
+  }
+ }
+}

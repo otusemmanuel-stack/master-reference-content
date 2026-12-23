@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "When scripture says “white”, it is always speaking of skin.",
+    "truth": "Daniel saw the last days, and an angel told him what would happen to many people. No one thinks that he meant their skin. It is a word for a life that has been washed.",
+    "ref": "Daniel 12:10",
+    "verse": "“Many shall be purified, and made white, and tried”"
+   },
+   {
+    "say": "The promise was only for one family.",
+    "truth": "Read two verses further. Nephi sees the same work spreading to every people on earth. What God will do for the children of Lehi, He will do for all who come.",
+    "ref": "2 Nephi 30:8",
+    "verse": "“the Lord God shall commence his work among all nations, kindreds, tongues, and people”"
+   },
+   {
+    "say": "People become pure by trying harder.",
+    "truth": "We cannot scrub our own hearts. Moses prayed for a beauty that comes from God and rests on His people. We turn to the Savior, and He does the washing.",
+    "ref": "Psalm 90:17",
+    "verse": "“let the beauty of the LORD our God be upon us”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The change is in the heart, and Jesus Christ is the one who makes it. He offers it to every nation in the same way."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Quand les Écritures disent « blanc », elles parlent toujours de la peau.",
+    "truth": "Daniel a vu les derniers jours, et un ange lui a dit ce qui arriverait à beaucoup de gens. Personne ne pense qu’il parlait de leur peau. C’est un mot pour une vie qui a été lavée.",
+    "ref": "Daniel 12:10",
+    "verse": "« Plusieurs seront purifiés, blanchis et épurés »"
+   },
+   {
+    "say": "La promesse n’était que pour une seule famille.",
+    "truth": "Lisez deux versets plus loin. Néphi voit la même œuvre s’étendre à tous les peuples de la terre. Ce que Dieu fera pour les enfants de Léhi, il le fera pour tous ceux qui viennent.",
+    "ref": "2 Néphi 30:8",
+    "verse": "« le Seigneur Dieu commencera son œuvre parmi toutes les nations, tribus, langues et peuples »"
+   },
+   {
+    "say": "On devient pur en faisant plus d’efforts.",
+    "truth": "Nous ne pouvons pas laver notre propre cœur. Moïse a demandé dans sa prière une grâce qui vient de Dieu et repose sur son peuple. Nous nous tournons vers le Sauveur, et c’est lui qui lave.",
+    "ref": "Psaumes 90:17",
+    "verse": "« Que la grâce de l’Éternel, notre Dieu, soit sur nous »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le changement est dans le cœur, et c’est Jésus-Christ qui l’opère. Il l’offre à chaque nation de la même façon."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "An adopted child has a weaker place in the family.",
+    "truth": "When an adopted child is sealed, the blessings are the same as if the child had been born to those parents in the covenant. Esther was an orphan whom Mordecai took as his daughter. Through that adopted girl, God saved a nation.",
+    "ref": "Esther 2:7",
+    "verse": "“whom Mordecai, when her father and mother were dead, took for his own daughter”"
+   },
+   {
+    "say": "If my children are sealed to me, they will surely be saved.",
+    "truth": "A sealing gives a child a strong tie to come back along. It does not choose for the child. Moses put life and death before every family in Israel, and he begged each person to choose. We do the same, with patience and with love.",
+    "ref": "Deuteronomy 30:19",
+    "verse": "“choose life, that both thou and thy seed may live”"
+   },
+   {
+    "say": "I am the only member in my family, so there is no chain.",
+    "truth": "Every chain has a first link. Joshua stood before all Israel and spoke for his own house, whatever others would do. You may be the one that your grandchildren, and your grandparents, will thank.",
+    "ref": "Joshua 24:15",
+    "verse": "“as for me and my house, we will serve the LORD.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A sealing tells a child: you belong, and you always will. Through Jesus Christ no child is left standing outside the family of God."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un enfant adopté a une place plus faible dans la famille.",
+    "truth": "Quand un enfant adopté est scellé, les bénédictions sont les mêmes que s’il était né de ces parents dans l’alliance. Esther était une orpheline que Mardochée avait prise pour fille. Par cette enfant adoptée, Dieu a sauvé une nation.",
+    "ref": "Esther 2:7",
+    "verse": "« A la mort de son père et de sa mère, Mardochée l’avait adoptée pour fille »"
+   },
+   {
+    "say": "Si mes enfants me sont scellés, ils seront sûrement sauvés.",
+    "truth": "Un scellement donne à l’enfant un lien solide pour revenir. Il ne choisit pas à sa place. Moïse a mis la vie et la mort devant chaque famille d’Israël, et il a supplié chacun de choisir. Nous faisons de même, avec patience et avec amour.",
+    "ref": "Deutéronome 30:19",
+    "verse": "« Choisis la vie, afin que tu vives, toi et ta postérité »"
+   },
+   {
+    "say": "Je suis le seul membre de ma famille, donc il n’y a pas de chaîne.",
+    "truth": "Toute chaîne a un premier maillon. Josué s’est tenu devant tout Israël et a parlé pour sa propre maison, quoi que fassent les autres. Vous êtes peut-être celui que vos petits-enfants, et vos grands-parents, remercieront.",
+    "ref": "Josué 24:15",
+    "verse": "« Moi et ma maison, nous servirons l’Éternel. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un scellement dit à un enfant : tu as ta place ici, et tu l’auras toujours. Par Jésus-Christ, aucun enfant ne reste en dehors de la famille de Dieu."
+  }
+ }
+}

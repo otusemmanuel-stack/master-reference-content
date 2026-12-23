@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If it is true, its members should all be good examples.",
+    "truth": "The Lord called His Church true and living, and in the same breath He said whom He was speaking about. The Church has what we need to be saved. The people in it are the ones being saved, and we are not finished.",
+    "ref": "Doctrine and Covenants 1:30",
+    "verse": "“speaking unto the church collectively and not individually”"
+   },
+   {
+    "say": "Once I know it is true, I have arrived.",
+    "truth": "Knowing is the door, not the house. Evil spirits knew who the Savior was, and it did not change them. A testimony does its work when it turns into a way of living.",
+    "ref": "James 2:19",
+    "verse": "“the devils also believe, and tremble.”"
+   },
+   {
+    "say": "I cannot say “I know” yet, so I should be quiet.",
+    "truth": "The Lord counts belief as a gift too. Some are given to know, and some are given to believe what those people say. He promised both groups the same thing. Say what you can say honestly.",
+    "ref": "Doctrine and Covenants 46:14",
+    "verse": "“To others it is given to believe on their words, that they also might have eternal life if they continue faithful.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "To know that the Church is true is to know whose it is. It belongs to Jesus Christ, and He is patient with everyone in it."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si elle est vraie, tous ses membres devraient être de bons exemples.",
+    "truth": "Le Seigneur a appelé son Église vraie et vivante, et dans la même phrase il a dit de qui il parlait. L’Église a ce qu’il nous faut pour être sauvés. Ceux qui en font partie sont en train d’être sauvés, et nous ne sommes pas achevés.",
+    "ref": "Doctrine et Alliances 1:30",
+    "verse": "« je parle ici à l’Église dans son ensemble et non aux membres individuellement »"
+   },
+   {
+    "say": "Une fois que je sais qu’elle est vraie, je suis arrivé.",
+    "truth": "Savoir, c’est la porte, ce n’est pas la maison. Les mauvais esprits savaient qui était le Sauveur, et cela ne les a pas changés. Un témoignage fait son œuvre quand il devient une façon de vivre.",
+    "ref": "Jacques 2:19",
+    "verse": "« les démons le croient aussi, et ils tremblent. »"
+   },
+   {
+    "say": "Je ne peux pas encore dire « je sais », donc je devrais me taire.",
+    "truth": "Le Seigneur considère que croire est aussi un don. À certains il est donné de savoir, et à d’autres de croire ce que ceux-là disent. Il a promis la même chose aux deux. Dites ce que vous pouvez dire honnêtement.",
+    "ref": "Doctrine et Alliances 46:14",
+    "verse": "« À d’autres, il est donné de croire en leurs paroles, afin d’avoir, eux aussi, la vie éternelle, s’ils restent fidèles. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Savoir que l’Église est vraie, c’est savoir à qui elle est. Elle appartient à Jésus-Christ, et il est patient avec tous ceux qui en font partie."
+  }
+ }
+}

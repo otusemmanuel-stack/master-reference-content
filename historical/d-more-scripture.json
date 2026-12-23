@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They all say the same thing, so one is enough.",
+    "truth": "Each one opens a door the others leave closed. The Book of Mormon explains why the Fall was needed. The Doctrine and Covenants teaches how the Church is led. The Pearl of Great Price gives back words of Moses that had been lost. God told Moses that this would happen.",
+    "ref": "Moses 1:41",
+    "verse": "“I will raise up another like unto thee; and they shall be had again among the children of men, among as many as shall believe”"
+   },
+   {
+    "say": "More books only bring more arguments.",
+    "truth": "People have read one Bible and divided into many churches. A second witness helps to settle what the first one means. Joseph in Egypt saw the two records meet, long before either was finished, and he saw what they would do together.",
+    "ref": "2 Nephi 3:12",
+    "verse": "“shall grow together, unto the confounding of false doctrines and laying down of contentions”"
+   },
+   {
+    "say": "Scripture is something from long ago.",
+    "truth": "Every page of the Bible was once new. Someone heard the Lord and wrote it down. In 1831 the Lord told a few young missionaries that their words, too, would be scripture when the Holy Ghost moved them. He has not become silent.",
+    "ref": "Doctrine and Covenants 68:4",
+    "verse": "“whatsoever they shall speak when moved upon by the Holy Ghost shall be scripture”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Each book adds a voice, and all the voices say one name. Read them together and you will know Jesus Christ better than any one of them could show you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils disent tous la même chose, donc un seul suffit.",
+    "truth": "Chacun ouvre une porte que les autres laissent fermée. Le Livre de Mormon explique pourquoi la Chute était nécessaire. Les Doctrine et Alliances enseignent comment l’Église est dirigée. La Perle de Grand Prix rend des paroles de Moïse qui avaient été perdues. Dieu avait dit à Moïse que cela arriverait.",
+    "ref": "Moïse 1:41",
+    "verse": "« j’en susciterai un autre semblable à toi. Et elles seront de nouveau parmi les enfants des hommes — parmi tous ceux qui croient »"
+   },
+   {
+    "say": "Plus de livres n’apportent que plus de disputes.",
+    "truth": "Les hommes ont lu une seule Bible et se sont divisés en de nombreuses églises. Un deuxième témoin aide à établir ce que le premier veut dire. Joseph, en Égypte, a vu les deux annales se rejoindre, bien avant qu’elles soient achevées, et il a vu ce qu’elles feraient ensemble.",
+    "ref": "2 Néphi 3:12",
+    "verse": "« se rejoindra pour confondre les fausses doctrines, et mettre fin aux querelles »"
+   },
+   {
+    "say": "Les Écritures appartiennent au passé.",
+    "truth": "Chaque page de la Bible a un jour été nouvelle. Quelqu’un a entendu le Seigneur et l’a écrite. En 1831, le Seigneur a dit à quelques jeunes missionnaires que leurs paroles aussi seraient Écriture quand le Saint-Esprit les inspirerait. Il n’est pas devenu muet.",
+    "ref": "Doctrine et Alliances 68:4",
+    "verse": "« tout ce qu’ils diront sous l’inspiration du Saint-Esprit sera Écriture »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque livre ajoute une voix, et toutes les voix disent un seul nom. Lisez-les ensemble, et vous connaîtrez Jésus-Christ mieux qu’un seul livre ne pourrait vous le montrer."
+  }
+ }
+}

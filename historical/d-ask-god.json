@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I am not sure that God is there, so I cannot pray.",
+    "truth": "Then tell Him that. A Lamanite king had never prayed to God in his life. He began with “if”, and he offered everything he had. God answered that prayer, and it changed a nation.",
+    "ref": "Alma 22:18",
+    "verse": "“if there is a God, and if thou art God, wilt thou make thyself known unto me, and I will give away all my sins to know thee”"
+   },
+   {
+    "say": "I asked, and nothing came. The answer must be no.",
+    "truth": "A seed under the ground also looks like nothing. God may be preparing you, or the answer may already be growing in small ways. Habakkuk stood on the wall and waited, and the Lord said this to him.",
+    "ref": "Habakkuk 2:3",
+    "verse": "“though it tarry, wait for it; because it will surely come”"
+   },
+   {
+    "say": "If God spoke to me, I would know at once.",
+    "truth": "The boy Samuel heard the Lord three times in one night, and each time he thought it was old Eli. He was not wicked. He was new. Eli gave him a short prayer, and it is a good one for anybody.",
+    "ref": "1 Samuel 3:9",
+    "verse": "“Speak, LORD; for thy servant heareth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Come as you are and speak plainly. God wants to be found, and the first thing He will teach you is that Jesus Christ is His Son."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je ne suis pas sûr que Dieu existe, donc je ne peux pas prier.",
+    "truth": "Alors dites-le-lui. Un roi lamanite n’avait jamais prié Dieu de sa vie. Il a commencé par « si », et il a offert tout ce qu’il avait. Dieu a répondu à cette prière, et elle a changé une nation.",
+    "ref": "Alma 22:18",
+    "verse": "« s’il y a un Dieu, et si tu es Dieu, veuille te faire connaître »"
+   },
+   {
+    "say": "J’ai demandé, et rien n’est venu. La réponse doit être non.",
+    "truth": "Une graine sous la terre ressemble aussi à rien. Dieu vous prépare peut-être, ou la réponse grandit déjà par petites touches. Habacuc se tenait sur la muraille et attendait, et le Seigneur lui a dit ceci.",
+    "ref": "Habacuc 2:3",
+    "verse": "« Si elle tarde, attends-la, Car elle s’accomplira, elle s’accomplira certainement »"
+   },
+   {
+    "say": "Si Dieu me parlait, je le saurais tout de suite.",
+    "truth": "Le jeune Samuel a entendu le Seigneur trois fois en une nuit, et chaque fois il a cru que c’était le vieil Éli. Il n’était pas méchant. Il débutait. Éli lui a appris une courte prière, et elle est bonne pour tout le monde.",
+    "ref": "1 Samuel 3:9",
+    "verse": "« Parle, Éternel, car ton serviteur écoute »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Venez comme vous êtes et parlez simplement. Dieu veut qu’on le trouve, et la première chose qu’il vous apprendra, c’est que Jésus-Christ est son Fils."
+  }
+ }
+}

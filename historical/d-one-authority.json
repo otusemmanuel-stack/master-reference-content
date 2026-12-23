@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Then the good Christians who came before worked for nothing.",
+    "truth": "Many gave their lives so that ordinary people could read the Bible. God used them to prepare the world for the Restoration. Without their courage, a farm boy in New York would have had no Bible to open. God gives each servant a part.",
+    "ref": "1 Corinthians 3:6",
+    "verse": "“I have planted, Apollos watered; but God gave the increase.”"
+   },
+   {
+    "say": "Every church holds a piece of the authority.",
+    "truth": "Truth can be found in many places, and we are glad of it. Authority is different. It is the right to act for the Lord, so it must come from Him. Paul could have written “many”. Look at the word he chose instead, three times.",
+    "ref": "Ephesians 4:5",
+    "verse": "“One Lord, one faith, one baptism”"
+   },
+   {
+    "say": "It is proud to say that you have God’s authority.",
+    "truth": "It would be, if a person had taken it. John the Baptist had crowds and fame, and he knew where it all came from. The claim is not “we are better”. The claim is “this was given to us, and it belongs to Him”.",
+    "ref": "John 3:27",
+    "verse": "“A man can receive nothing, except it be given him from heaven.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Authority is a gift to be shared, never a reason for pride. God works with every good person, and through His priesthood He offers all of them the fulness that Jesus Christ prepared."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Alors les bons chrétiens d’avant ont travaillé pour rien.",
+    "truth": "Beaucoup ont donné leur vie pour que les gens ordinaires puissent lire la Bible. Dieu s’est servi d’eux pour préparer le monde au Rétablissement. Sans leur courage, un jeune fermier de l’État de New York n’aurait pas eu de Bible à ouvrir. Dieu donne à chaque serviteur sa part.",
+    "ref": "1 Corinthiens 3:6",
+    "verse": "« J’ai planté, Apollos a arrosé, mais Dieu a fait croître »"
+   },
+   {
+    "say": "Chaque église détient un morceau de l’autorité.",
+    "truth": "On trouve la vérité en beaucoup d’endroits, et nous en sommes heureux. L’autorité est différente. C’est le droit d’agir pour le Seigneur, elle doit donc venir de lui. Paul aurait pu écrire « plusieurs ». Regardez le mot qu’il a choisi, trois fois.",
+    "ref": "Éphésiens 4:5",
+    "verse": "« un seul Seigneur, une seule foi, un seul baptême »"
+   },
+   {
+    "say": "C’est de l’orgueil de dire qu’on a l’autorité de Dieu.",
+    "truth": "Ce le serait, si quelqu’un l’avait prise. Jean-Baptiste avait les foules et la renommée, et il savait d’où tout cela venait. Nous ne disons pas « nous sommes meilleurs ». Nous disons « ceci nous a été donné, et c’est à lui ».",
+    "ref": "Jean 3:27",
+    "verse": "« Un homme ne peut recevoir que ce qui lui a été donné du ciel. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’autorité est un don à partager, jamais une raison d’être fier. Dieu travaille avec toute personne de bien, et par sa prêtrise il offre à toutes la plénitude que Jésus-Christ a préparée."
+  }
+ }
+}

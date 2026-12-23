@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A commandment that hurts cannot come from love.",
+    "truth": "In Gethsemane the Son of God asked if there was another way. The Father loved Him perfectly, and the cup was not taken away. God may ask something very hard of a person He loves. He also sent an angel to strengthen Him.",
+    "ref": "Luke 22:42",
+    "verse": "“not my will, but thine, be done.”"
+   },
+   {
+    "say": "My feelings are who I am.",
+    "truth": "Feelings are real, and they matter. But they are not the deepest thing about you. Long before you felt anything on this earth, you had a Father. The Spirit can tell you this Himself.",
+    "ref": "Romans 8:16",
+    "verse": "“The Spirit itself beareth witness with our spirit, that we are the children of God”"
+   },
+   {
+    "say": "The Savior cannot understand a struggle that does not go away.",
+    "truth": "He was tempted, and it was not easy for Him. The Bible says that He suffered. That is why He does not look at you as a judge who has never been there. He comes as someone who can help.",
+    "ref": "Hebrews 2:18",
+    "verse": "“For in that he himself hath suffered being tempted, he is able to succour them that are tempted.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You are a child of God before you are anything else. Jesus Christ knows what this costs you, and He will not leave you to carry it by yourself."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un commandement qui fait mal ne peut pas venir de l’amour.",
+    "truth": "À Gethsémané, le Fils de Dieu a demandé s’il y avait un autre chemin. Le Père l’aimait parfaitement, et la coupe n’a pas été enlevée. Dieu peut demander une chose très difficile à quelqu’un qu’il aime. Il a aussi envoyé un ange pour le fortifier.",
+    "ref": "Luc 22:42",
+    "verse": "« que ma volonté ne se fasse pas, mais la tienne. »"
+   },
+   {
+    "say": "Mes sentiments sont ce que je suis.",
+    "truth": "Les sentiments sont réels, et ils comptent. Mais ils ne sont pas ce qu’il y a de plus profond en vous. Bien avant que vous ressentiez quoi que ce soit sur cette terre, vous aviez un Père. L’Esprit peut vous le dire lui-même.",
+    "ref": "Romains 8:16",
+    "verse": "« L’Esprit lui-même rend témoignage à notre esprit que nous sommes enfants de Dieu. »"
+   },
+   {
+    "say": "Le Sauveur ne peut pas comprendre une lutte qui ne s’en va pas.",
+    "truth": "Il a été tenté, et cela n’a pas été facile pour lui. La Bible dit qu’il a souffert. C’est pourquoi il ne vous regarde pas comme un juge qui n’a jamais connu cela. Il vient comme quelqu’un qui peut aider.",
+    "ref": "Hébreux 2:18",
+    "verse": "« ayant été tenté lui-même dans ce qu’il a souffert, il peut secourir ceux qui sont tentés. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous êtes un enfant de Dieu avant d’être quoi que ce soit d’autre. Jésus-Christ sait ce que cela vous coûte, et il ne vous laissera pas le porter seul."
+  }
+ }
+}

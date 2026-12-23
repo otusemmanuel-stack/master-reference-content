@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If Joseph spoke about the plates, he was claiming revelation.",
+    "truth": "A prophet has thoughts of his own, like anyone else. There is no record that Joseph Smith said God had shown him what was on those plates, and no translation was ever printed. The Lord had already taught what makes writing holy.",
+    "ref": "Doctrine and Covenants 9:9",
+    "verse": "“you cannot write that which is sacred save it be given you from me.”"
+   },
+   {
+    "say": "The men who made the plates won.",
+    "truth": "They made them to catch a prophet. They waited for a false scripture, and it never came. For years their trick proved nothing at all. One of Job’s friends knew how such plans end.",
+    "ref": "Job 5:12",
+    "verse": "“He disappointeth the devices of the crafty, so that their hands cannot perform their enterprise.”"
+   },
+   {
+    "say": "A true prophet never speaks from his own mind.",
+    "truth": "David told the prophet Nathan that he wanted to build a temple. Nathan answered at once and told him to do it. That night God sent him back with a different answer. Nathan was a true prophet, and he was humble enough to go back.",
+    "ref": "2 Samuel 7:3",
+    "verse": "“Go, do all that is in thine heart; for the LORD is with thee.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The plates were a trick, and nothing holy came from them. God guards His own word. The scripture that Joseph Smith did give us leads us to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si Joseph a parlé des plaques, il prétendait avoir une révélation.",
+    "truth": "Un prophète a ses propres pensées, comme tout le monde. Rien ne montre que Joseph Smith ait dit que Dieu lui avait révélé ce qu’il y avait sur ces plaques, et aucune traduction n’a jamais été imprimée. Le Seigneur avait déjà enseigné ce qui rend un écrit saint.",
+    "ref": "Doctrine et Alliances 9:9",
+    "verse": "« tu ne peux écrire ce qui est sacré que si cela t’est donné de moi. »"
+   },
+   {
+    "say": "Les hommes qui ont fabriqué les plaques ont gagné.",
+    "truth": "Ils les ont fabriquées pour prendre un prophète au piège. Ils attendaient de fausses Écritures, et elles ne sont jamais venues. Pendant des années, leur ruse n’a rien prouvé du tout. Un ami de Job savait comment finissent de tels projets.",
+    "ref": "Job 5:12",
+    "verse": "« Il anéantit les projets des hommes rusés, Et leurs mains ne peuvent les accomplir »"
+   },
+   {
+    "say": "Un vrai prophète ne parle jamais de lui-même.",
+    "truth": "David a dit au prophète Nathan qu’il voulait bâtir un temple. Nathan a répondu aussitôt et lui a dit de le faire. Cette nuit-là, Dieu l’a renvoyé avec une autre réponse. Nathan était un vrai prophète, et il était assez humble pour revenir.",
+    "ref": "2 Samuel 7:3",
+    "verse": "« Va, fais tout ce que tu as dans le cœur, car l’Éternel est avec toi. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les plaques étaient un piège, et rien de saint n’en est sorti. Dieu garde sa propre parole. Les Écritures que Joseph Smith nous a données nous mènent à Jésus-Christ."
+  }
+ }
+}

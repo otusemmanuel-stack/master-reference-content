@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Jacob was only teaching a rule.",
+    "truth": "He said that it hurt him to speak about it in front of the women and children. Some had come to be comforted. God had heard their crying, and that is why He sent His prophet that day. Behind the commandment are people God loves.",
+    "ref": "Jacob 2:35",
+    "verse": "“Ye have broken the hearts of your tender wives, and lost the confidence of your children”"
+   },
+   {
+    "say": "Those men were following an old command of God.",
+    "truth": "No prophet had asked it of them. Jacob says where it came from: hearts that were growing hard. They wanted something, and then they looked in scripture for permission. That is still a danger for any of us.",
+    "ref": "Jacob 1:15",
+    "verse": "“began to grow hard in their hearts, and indulge themselves somewhat in wicked practices”"
+   },
+   {
+    "say": "If God asked it once, stopping it must be wrong.",
+    "truth": "The Lord gave the Saints this answer when enemies kept them from building a temple He had commanded. He looks at the heart that tried to obey. He who gives a command may also end it.",
+    "ref": "Doctrine and Covenants 124:49",
+    "verse": "“it behooveth me to require that work no more at the hands of those sons of men, but to accept of their offerings.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jacob defended wives and children whose hearts were broken. God hears those tears. Jesus Christ asks every husband to be faithful, gentle and true."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Jacob n’enseignait qu’une règle.",
+    "truth": "Il a dit qu’il souffrait d’en parler devant les femmes et les enfants. Certains étaient venus pour être consolés. Dieu avait entendu leurs pleurs, et c’est pourquoi il a envoyé son prophète ce jour-là. Derrière le commandement, il y a des personnes que Dieu aime.",
+    "ref": "Jacob 2:35",
+    "verse": "« Vous avez brisé le cœur de vos tendres épouses et perdu la confiance de vos enfants »"
+   },
+   {
+    "say": "Ces hommes suivaient un ancien commandement de Dieu.",
+    "truth": "Aucun prophète ne le leur avait demandé. Jacob dit d’où cela venait : des cœurs qui s’endurcissaient. Ils voulaient quelque chose, puis ils ont cherché une permission dans les Écritures. Ce danger existe encore pour chacun de nous.",
+    "ref": "Jacob 1:15",
+    "verse": "« commença à s’endurcir dans son cœur et à se livrer quelque peu à des pratiques mauvaises »"
+   },
+   {
+    "say": "Si Dieu l’a demandé une fois, y mettre fin doit être mal.",
+    "truth": "Le Seigneur a donné cette réponse aux saints quand des ennemis les ont empêchés de bâtir un temple qu’il avait commandé. Il regarde le cœur qui a essayé d’obéir. Celui qui donne un commandement peut aussi y mettre fin.",
+    "ref": "Doctrine et Alliances 124:49",
+    "verse": "« il me convient de ne plus la requérir de la part de ces fils des hommes, mais d’accepter leurs offrandes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jacob a défendu des épouses et des enfants au cœur brisé. Dieu entend ces larmes. Jésus-Christ demande à chaque mari d’être fidèle, doux et vrai."
+  }
+ }
+}

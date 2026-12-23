@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God put up a veil because He wants to stay far away.",
+    "truth": "Look at where He put it. He asked for a tent in the middle of the camp, among ordinary families. The veil protected a people who were not yet ready. It also told them that He was very near, on the other side.",
+    "ref": "Exodus 29:45",
+    "verse": "“And I will dwell among the children of Israel, and will be their God.”"
+   },
+   {
+    "say": "When the veil was torn, God was finished with temples.",
+    "truth": "The disciples did not think so. They had seen the risen Lord go up to heaven. They came back to Jerusalem full of joy, and Luke tells us where they went.",
+    "ref": "Luke 24:53",
+    "verse": "“were continually in the temple, praising and blessing God”"
+   },
+   {
+    "say": "No one ever sees past the veil.",
+    "truth": "A man called the brother of Jared asked the Lord to touch sixteen small stones and give them light. His faith was so strong that he saw the finger of the Lord, and then the Lord Himself. The veil is real, but it is not stronger than faith.",
+    "ref": "Ether 3:20",
+    "verse": "“he could not be kept from within the veil; therefore he saw Jesus”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The veil is a door with a name on it, and the name is Jesus Christ. God hung it because He means to bring us through."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu a mis un voile parce qu’il veut rester loin.",
+    "truth": "Regardez où il l’a mis. Il a demandé une tente au milieu du camp, parmi des familles ordinaires. Le voile protégeait un peuple qui n’était pas encore prêt. Il leur disait aussi que Dieu était tout près, de l’autre côté.",
+    "ref": "Exode 29:45",
+    "verse": "« J’habiterai au milieu des enfants d’Israël, et je serai leur Dieu. »"
+   },
+   {
+    "say": "Quand le voile s’est déchiré, Dieu en avait fini avec les temples.",
+    "truth": "Les disciples ne le pensaient pas. Ils avaient vu le Seigneur ressuscité monter au ciel. Ils sont revenus à Jérusalem remplis de joie, et Luc nous dit où ils allaient.",
+    "ref": "Luc 24:53",
+    "verse": "« ils étaient continuellement dans le temple, louant et bénissant Dieu. »"
+   },
+   {
+    "say": "Personne ne voit jamais au-delà du voile.",
+    "truth": "Un homme appelé le frère de Jared a demandé au Seigneur de toucher seize petites pierres pour leur donner de la lumière. Sa foi était si forte qu’il a vu le doigt du Seigneur, puis le Seigneur lui-même. Le voile est réel, mais il n’est pas plus fort que la foi.",
+    "ref": "Éther 3:20",
+    "verse": "« on ne pouvait le garder à l’extérieur du voile ; c’est pourquoi, il vit Jésus »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le voile est une porte qui porte un nom, et ce nom est Jésus-Christ. Dieu l’a suspendu parce qu’il veut nous faire passer."
+  }
+ }
+}

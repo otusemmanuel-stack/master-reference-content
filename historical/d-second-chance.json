@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The names on temple cards are only old records.",
+    "truth": "Behind each name is someone who laughed, worked and buried people they loved. The world may have forgotten them. In His house each name is spoken aloud, one at a time, and God gives it a place.",
+    "ref": "Isaiah 56:5",
+    "verse": "“I will give them an everlasting name, that shall not be cut off.”"
+   },
+   {
+    "say": "Those who have died are only waiting.",
+    "truth": "President Joseph F. Smith saw the spirit world, and it was full of work. Faithful people who had died were teaching those who sat in darkness. Your work here and their work there are one work.",
+    "ref": "Doctrine and Covenants 138:57",
+    "verse": "“the faithful elders of this dispensation, when they depart from mortal life, continue their labors”"
+   },
+   {
+    "say": "My father refused the gospel here, so nothing more can be done.",
+    "truth": "We do not judge what another person truly understood. Only God can. In the vision, the gospel was taught to the ignorant and also to people who had once turned the prophets away. Keep loving him, and leave the judging to the Savior.",
+    "ref": "Doctrine and Covenants 138:32",
+    "verse": "“Thus was the gospel preached to those who had died in their sins, without a knowledge of the truth, or in transgression, having rejected the prophets.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Every name in the temple belongs to a living person. Jesus Christ opened the prison, and He lets us help to bring them home."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les noms sur les cartes du temple ne sont que de vieilles archives.",
+    "truth": "Derrière chaque nom, il y a quelqu’un qui a ri, travaillé et enterré des êtres chers. Le monde les a peut-être oubliés. Dans sa maison, chaque nom est prononcé à haute voix, un par un, et Dieu lui donne une place.",
+    "ref": "Ésaïe 56:5",
+    "verse": "« Je leur donnerai un nom éternel, Qui ne périra pas. »"
+   },
+   {
+    "say": "Ceux qui sont morts ne font qu’attendre.",
+    "truth": "Le président Joseph F. Smith a vu le monde des esprits, et on y travaillait partout. Des personnes fidèles qui étaient mortes enseignaient celles qui étaient dans les ténèbres. Votre œuvre ici et leur œuvre là-bas ne font qu’une.",
+    "ref": "Doctrine et Alliances 138:57",
+    "verse": "« quand ils quittent la vie mortelle, les anciens fidèles de notre dispensation continuent leurs labeurs »"
+   },
+   {
+    "say": "Mon père a refusé l’Évangile ici, donc on ne peut plus rien faire.",
+    "truth": "Nous ne jugeons pas ce qu’une autre personne a vraiment compris. Dieu seul le peut. Dans la vision, l’Évangile était enseigné aux ignorants, et aussi à des gens qui avaient autrefois rejeté les prophètes. Continuez de l’aimer, et laissez le jugement au Sauveur.",
+    "ref": "Doctrine et Alliances 138:32",
+    "verse": "« C’est ainsi que l’Évangile fut prêché à ceux qui étaient morts dans leurs péchés, sans connaître la vérité, ou en transgression, ayant rejeté les prophètes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Chaque nom porté au temple appartient à une personne vivante. Jésus-Christ a ouvert la prison, et il nous laisse aider à les ramener chez eux."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If no one can show the place, it never happened.",
+    "truth": "Moses is one of the greatest names in the Bible. He led a whole nation, and he was buried by the Lord. Ask where. The Bible gives a plain answer, and no one doubts that he lived.",
+    "ref": "Deuteronomy 34:6",
+    "verse": "“no man knoweth of his sepulchre unto this day.”"
+   },
+   {
+    "say": "I have found the right map, so I should teach it at church.",
+    "truth": "You may study and have your own opinion. Church leaders ask us not to teach it as if the Church had said it. Paul gave Timothy the same rule: leave what only starts arguments, and teach what builds faith.",
+    "ref": "1 Timothy 1:4",
+    "verse": "“endless genealogies, which minister questions, rather than godly edifying”"
+   },
+   {
+    "say": "The land was special, whatever the people did.",
+    "truth": "The promise always had an “if” in it. Two nations in the Book of Mormon forgot the Lord, and they lost everything in the best of lands. No soil is holy by itself. People make a place holy when they serve God there.",
+    "ref": "2 Nephi 1:7",
+    "verse": "“if it so be that they shall serve him according to the commandments which he hath given, it shall be a land of liberty unto them”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God told us who, and He told us why. He left the map open. What He wants us to find in that land is Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si personne ne peut montrer l’endroit, cela n’a jamais eu lieu.",
+    "truth": "Moïse est l’un des plus grands noms de la Bible. Il a conduit toute une nation, et c’est le Seigneur qui l’a enterré. Demandez où. La Bible donne une réponse claire, et les croyants ne doutent pas qu’il a vécu.",
+    "ref": "Deutéronome 34:6",
+    "verse": "« Personne n’a connu son sépulcre jusqu’à ce jour. »"
+   },
+   {
+    "say": "J’ai trouvé la bonne carte, donc je devrais l’enseigner à l’église.",
+    "truth": "Vous pouvez étudier et avoir votre avis. Les dirigeants de l’Église nous demandent de ne pas l’enseigner comme si l’Église l’avait dit. Paul a donné la même règle à Timothée : laisser ce qui ne fait que créer des disputes, et enseigner ce qui bâtit la foi.",
+    "ref": "1 Timothée 1:4",
+    "verse": "« des généalogies sans fin, qui produisent des discussions plutôt qu’elles n’avancent l’œuvre de Dieu »"
+   },
+   {
+    "say": "Le pays était spécial, quoi que fassent les gens.",
+    "truth": "La promesse a toujours eu un « si ». Deux nations du Livre de Mormon ont oublié le Seigneur, et elles ont tout perdu dans le meilleur des pays. Aucune terre n’est sainte toute seule. Ce sont les gens qui rendent un lieu saint en y servant Dieu.",
+    "ref": "2 Néphi 1:7",
+    "verse": "« s’ils le servent selon les commandements qu’il a donnés, ce sera pour eux une terre de liberté »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu nous a dit qui, et il nous a dit pourquoi. Il a laissé la carte ouverte. Ce qu’il veut que nous trouvions dans ce pays, c’est Jésus-Christ."
+  }
+ }
+}

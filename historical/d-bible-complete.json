@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "What God said to people long ago is all we need now.",
+    "truth": "God told Noah to build an ark. That word saved Noah’s family, but Moses needed a different word, and so did Peter. Truth does not change. The storms do, and God speaks to His children about the storm they are in.",
+    "ref": "Hebrews 11:7",
+    "verse": "“By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house”"
+   },
+   {
+    "say": "People who know their scriptures well do not need a living voice.",
+    "truth": "In the Savior’s day, some leaders could repeat long parts of scripture by heart. They knew every line, and the Man it was written about stood in front of them. He told them what was missing.",
+    "ref": "John 5:40",
+    "verse": "“ye will not come to me, that ye might have life.”"
+   },
+   {
+    "say": "New revelation would push the Bible aside.",
+    "truth": "One of the first laws that the Lord gave to this Church told its teachers what to teach from. The Bible comes first in the list.",
+    "ref": "Doctrine and Covenants 42:12",
+    "verse": "“shall teach the principles of my gospel, which are in the Bible and the Book of Mormon”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A father who loves his children keeps talking to them. God has spoken, God is speaking, and His word always brings us to Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce que Dieu a dit autrefois suffit pour aujourd’hui.",
+    "truth": "Dieu a dit à Noé de bâtir une arche. Cette parole a sauvé la famille de Noé, mais Moïse avait besoin d’une autre parole, et Pierre aussi. La vérité ne change pas. Les tempêtes changent, et Dieu parle à ses enfants de celle qu’ils traversent.",
+    "ref": "Hébreux 11:7",
+    "verse": "« C’est par la foi que Noé, divinement averti des choses qu’on ne voyait pas encore, et saisi d’une crainte respectueuse, construisit une arche pour sauver sa famille »"
+   },
+   {
+    "say": "Ceux qui connaissent bien leurs Écritures n’ont pas besoin d’une voix vivante.",
+    "truth": "Au temps du Sauveur, certains chefs récitaient par cœur de longs passages des Écritures. Ils connaissaient chaque ligne, et celui dont elles parlaient se tenait devant eux. Il leur a dit ce qui manquait.",
+    "ref": "Jean 5:40",
+    "verse": "« vous ne voulez pas venir à moi pour avoir la vie ! »"
+   },
+   {
+    "say": "Une nouvelle révélation mettrait la Bible de côté.",
+    "truth": "L’une des premières lois que le Seigneur a données à cette Église disait à ses instructeurs dans quoi enseigner. La Bible est la première de la liste.",
+    "ref": "Doctrine et Alliances 42:12",
+    "verse": "« enseigneront les principes de mon Évangile qui sont dans la Bible et le Livre de Mormon »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un père qui aime ses enfants continue de leur parler. Dieu a parlé, Dieu parle, et sa parole nous amène toujours à Jésus-Christ."
+  }
+ }
+}

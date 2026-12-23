@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I did not cry, the Spirit was not there.",
+    "truth": "Tears can come with the Spirit, and they can come with a sad film. Look for something else. Enos prayed all day, and he told us where the answer arrived: a clear thought that was not his own.",
+    "ref": "Enos 1:10",
+    "verse": "“the voice of the Lord came into my mind”"
+   },
+   {
+    "say": "Others feel fire, and I never do. My witness is weak.",
+    "truth": "Some people are given a sudden light, and some a slow morning. Some feel it most when they serve, and some when they read. One Spirit chooses the way that suits each child of God.",
+    "ref": "1 Corinthians 12:11",
+    "verse": "“dividing to every man severally as he will.”"
+   },
+   {
+    "say": "A true witness takes away every question.",
+    "truth": "John the Baptist had seen the Spirit come down upon the Savior. Later, alone in prison, he sent friends with a question. The Lord did not scold him. He sent back an answer, and then He praised John before the crowd.",
+    "ref": "Matthew 11:3",
+    "verse": "“Art thou he that should come, or do we look for another?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A feeling is about me. A witness is about Jesus Christ. It brings light to the mind, peace to the heart, and a wish to be better."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si je n’ai pas pleuré, l’Esprit n’était pas là.",
+    "truth": "Les larmes peuvent venir avec l’Esprit, et elles peuvent venir avec un film triste. Cherchez autre chose. Énos a prié toute la journée, et il nous a dit où la réponse est arrivée : une pensée claire qui n’était pas la sienne.",
+    "ref": "Énos 1:10",
+    "verse": "« la voix du Seigneur parvint encore à mon esprit »"
+   },
+   {
+    "say": "D’autres ressentent un feu, et moi jamais. Mon témoignage est faible.",
+    "truth": "Certains reçoivent une lumière soudaine, et d’autres un matin qui se lève doucement. Certains le sentent surtout en servant, d’autres en lisant. Un seul Esprit choisit la manière qui convient à chaque enfant de Dieu.",
+    "ref": "1 Corinthiens 12:11",
+    "verse": "« les distribuant à chacun en particulier comme il veut. »"
+   },
+   {
+    "say": "Un vrai témoignage enlève toutes les questions.",
+    "truth": "Jean-Baptiste avait vu l’Esprit descendre sur le Sauveur. Plus tard, seul en prison, il a envoyé des amis avec une question. Le Seigneur ne l’a pas grondé. Il lui a fait porter une réponse, puis il a fait l’éloge de Jean devant la foule.",
+    "ref": "Matthieu 11:3",
+    "verse": "« Es-tu celui qui doit venir, ou devons-nous en attendre un autre ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une émotion parle de moi. Un témoignage parle de Jésus-Christ. Il apporte de la lumière à l’esprit, de la paix au cœur et le désir de devenir meilleur."
+  }
+ }
+}

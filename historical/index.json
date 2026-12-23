@@ -442,7 +442,7 @@
   },
   "What Are Priesthood Keys?": {
    "id": "t-keys",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -850,7 +850,7 @@
   },
   "Can God Weep? What Enoch's Vision Teaches Us.": {
    "id": "t-god-weeps",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -905,7 +905,7 @@
    ]
   },
   "Why Does God Reveal His Truth Gradually, Line upon Line?": {
-   "id": "t-why-hidden",
+   "id": "d-line-upon-line",
    "v": 1,
    "langs": [
     "en",
@@ -937,7 +937,7 @@
    ]
   },
   "Why Do Bishops and Other Local Leaders Sacrifice Their Time Without Financial Compensation?": {
-   "id": "t-unpaid",
+   "id": "d-bishop-time",
    "v": 1,
    "langs": [
     "en",
@@ -946,7 +946,7 @@
   },
   "Can the devil deceive even good people? Doesn't God protect the faithful?": {
    "id": "t-satan",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -954,7 +954,7 @@
   },
   "Is Satan a real being with real power? Isn't evil just an absence of good?": {
    "id": "t-satan",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1161,7 +1161,7 @@
    ]
   },
   "Is a Spiritual Witness from God or Simply an Emotional Feeling?": {
-   "id": "t-testimony",
+   "id": "d-witness-feeling",
    "v": 1,
    "langs": [
     "en",
@@ -1177,7 +1177,7 @@
    ]
   },
   "What Does It Really Mean to Know That the Church Is True?": {
-   "id": "t-testimony",
+   "id": "d-know-church",
    "v": 1,
    "langs": [
     "en",
@@ -1185,7 +1185,7 @@
    ]
   },
   "How Can I Pray and Receive a Personal Witness of the Truth?": {
-   "id": "t-testimony",
+   "id": "d-ask-god",
    "v": 1,
    "langs": [
     "en",
@@ -1313,7 +1313,7 @@
    ]
   },
   "Why Do Adam and Eve Matter to Temple Worship?": {
-   "id": "t-fall",
+   "id": "d-adam-temple",
    "v": 1,
    "langs": [
     "en",
@@ -1441,7 +1441,7 @@
    ]
   },
   "Why Can Women Perform Temple Ordinances but Are Not Ordained to Priesthood Offices?": {
-   "id": "t-women",
+   "id": "d-women-temple",
    "v": 1,
    "langs": [
     "en",
@@ -1449,7 +1449,7 @@
    ]
   },
   "Are Men and Women Equal Before God in Eternity?": {
-   "id": "t-women",
+   "id": "d-equal",
    "v": 1,
    "langs": [
     "en",
@@ -1473,7 +1473,7 @@
    ]
   },
   "Does \"The Faith Once Delivered\" Mean Revelation Has Ended?": {
-   "id": "t-more-word",
+   "id": "d-once-delivered",
    "v": 1,
    "langs": [
     "en",
@@ -1497,7 +1497,7 @@
    ]
   },
   "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings": {
-   "id": "t-think",
+   "id": "d-prophet-mistakes",
    "v": 1,
    "langs": [
     "en",
@@ -1513,7 +1513,7 @@
    ]
   },
   "What Is the Purpose of a Patriarchal Blessing, and How Is It Different from a Horoscope?": {
-   "id": "t-patriarchal",
+   "id": "d-blessing-purpose",
    "v": 1,
    "langs": [
     "en",
@@ -1521,7 +1521,7 @@
    ]
   },
   "Why Are People Assigned a Tribe of Israel in Patriarchal Blessings? Is It Literal or Symbolic?": {
-   "id": "t-patriarchal",
+   "id": "d-tribe",
    "v": 1,
    "langs": [
     "en",
@@ -1546,14 +1546,14 @@
   },
   "Why Are Temples Not Open to Everyone After Dedication?": {
    "id": "t-temple-open",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
    ]
   },
   "What Happens Inside Temples, and Why Are the Ordinances Sacred?": {
-   "id": "t-temple-open",
+   "id": "d-inside",
    "v": 1,
    "langs": [
     "en",
@@ -1561,7 +1561,7 @@
    ]
   },
   "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?": {
-   "id": "t-temple-open",
+   "id": "d-temple-promises",
    "v": 1,
    "langs": [
     "en",
@@ -1585,7 +1585,7 @@
    ]
   },
   "Does the Bible Support the Doctrine That Families Can Be Together Forever?": {
-   "id": "t-eternal-marriage",
+   "id": "d-forever",
    "v": 1,
    "langs": [
     "en",
@@ -1593,7 +1593,7 @@
    ]
   },
   "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?": {
-   "id": "t-eternal-marriage",
+   "id": "d-celestial-marriage",
    "v": 1,
    "langs": [
     "en",
@@ -1601,7 +1601,7 @@
    ]
   },
   "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?": {
-   "id": "t-single",
+   "id": "d-highest",
    "v": 1,
    "langs": [
     "en",
@@ -1625,7 +1625,7 @@
    ]
   },
   "What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?": {
-   "id": "t-sealing-hope",
+   "id": "d-second-chance",
    "v": 1,
    "langs": [
     "en",
@@ -1641,7 +1641,7 @@
    ]
   },
   "How Are Children Connected to the Eternal Family Through Temple Sealing?": {
-   "id": "t-sealing-hope",
+   "id": "d-children-sealed",
    "v": 1,
    "langs": [
     "en",
@@ -1658,7 +1658,7 @@
   },
   "What Is the True Purpose and Spiritual Significance of Temple Garments?": {
    "id": "t-garment",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1666,14 +1666,14 @@
   },
   "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?": {
    "id": "t-temples-always",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
    ]
   },
   "What Was the Kirtland Temple, and What Happened There?": {
-   "id": "t-temples-always",
+   "id": "d-kirtland",
    "v": 1,
    "langs": [
     "en",
@@ -1729,7 +1729,7 @@
    ]
   },
   "Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?": {
-   "id": "t-priesthood",
+   "id": "d-keys",
    "v": 1,
    "langs": [
     "en",
@@ -1737,7 +1737,7 @@
    ]
   },
   "What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?": {
-   "id": "t-priesthood",
+   "id": "d-oath",
    "v": 1,
    "langs": [
     "en",
@@ -1745,7 +1745,7 @@
    ]
   },
   "What Is the Difference Between the Aaronic and Melchizedek Priesthoods?": {
-   "id": "t-priesthood",
+   "id": "d-two-priesthoods",
    "v": 1,
    "langs": [
     "en",
@@ -1753,7 +1753,7 @@
    ]
   },
   "Is Priesthood Authority from God Found in Only One Church?": {
-   "id": "t-only-church",
+   "id": "d-one-authority",
    "v": 1,
    "langs": [
     "en",
@@ -1777,7 +1777,7 @@
    ]
   },
   "Why Do We Need Living Apostles When We Already Have Their Writings?": {
-   "id": "t-living-voice",
+   "id": "d-living-apostles",
    "v": 1,
    "langs": [
     "en",
@@ -1817,7 +1817,7 @@
    ]
   },
   "Why did past prophets teach that Black people were less valiant in the pre-existence?": {
-   "id": "t-race",
+   "id": "d-valiant",
    "v": 1,
    "langs": [
     "en",
@@ -1825,7 +1825,7 @@
    ]
   },
   "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?": {
-   "id": "t-race",
+   "id": "d-1978",
    "v": 1,
    "langs": [
     "en",
@@ -1945,7 +1945,7 @@
    ]
   },
   "What Is the Connection Between Temple Ceremonies and Freemasonry?": {
-   "id": "t-symbols",
+   "id": "d-masonry",
    "v": 1,
    "langs": [
     "en",
@@ -1961,7 +1961,7 @@
    ]
   },
   "What Do the Marks on Temple Garments Represent?": {
-   "id": "t-symbols",
+   "id": "d-marks",
    "v": 1,
    "langs": [
     "en",
@@ -1969,7 +1969,7 @@
    ]
   },
   "What Is the Meaning of the Temple Veil and Its Symbolic Marks?": {
-   "id": "t-symbols",
+   "id": "d-veil",
    "v": 1,
    "langs": [
     "en",
@@ -1985,7 +1985,7 @@
    ]
   },
   "What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?": {
-   "id": "t-promise",
+   "id": "d-everlasting-covenant",
    "v": 1,
    "langs": [
     "en",
@@ -2034,7 +2034,7 @@
   },
   "What does the Bible teach about Satan, and how much power does he actually have?": {
    "id": "t-satan",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2049,7 +2049,7 @@
    ]
   },
   "How can God be no respecter of persons if only a small part of humanity has heard the gospel in this life?": {
-   "id": "t-dead",
+   "id": "d-fair-chance",
    "v": 1,
    "langs": [
     "en",
@@ -2153,7 +2153,7 @@
    ]
   },
   "If the Bible Is Complete, Why Does God Continue to Reveal His Word?": {
-   "id": "t-more-word",
+   "id": "d-bible-complete",
    "v": 1,
    "langs": [
     "en",
@@ -2177,7 +2177,7 @@
    ]
   },
   "What does \"pure and delightsome\" mean in 2 Nephi 30:6?": {
-   "id": "t-race",
+   "id": "d-delightsome",
    "v": 1,
    "langs": [
     "en",
@@ -2185,7 +2185,7 @@
    ]
   },
   "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?": {
-   "id": "t-race",
+   "id": "d-skin",
    "v": 1,
    "langs": [
     "en",
@@ -2201,7 +2201,7 @@
    ]
   },
   "What Was the Relationship Between Freemasonry and the Temple Endowment?": {
-   "id": "t-symbols",
+   "id": "d-masonry",
    "v": 1,
    "langs": [
     "en",
@@ -2273,7 +2273,7 @@
    ]
   },
   "Why Are the Book of Mormon, Doctrine and Covenants and Pearl of Great Price Needed Alongside the Bible?": {
-   "id": "t-another-book",
+   "id": "d-more-scripture",
    "v": 1,
    "langs": [
     "en",
@@ -2281,7 +2281,7 @@
    ]
   },
   "Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?": {
-   "id": "t-another-book",
+   "id": "d-another-witness",
    "v": 1,
    "langs": [
     "en",
@@ -2297,7 +2297,7 @@
    ]
   },
   "Where Did the Book of Mormon Events Take Place? What Do We Actually Know About Its Geography?": {
-   "id": "t-proof",
+   "id": "d-geography",
    "v": 1,
    "langs": [
     "en",
@@ -2305,7 +2305,7 @@
    ]
   },
   "Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?": {
-   "id": "t-proof",
+   "id": "d-dna",
    "v": 1,
    "langs": [
     "en",
@@ -2313,7 +2313,7 @@
    ]
   },
   "What Were the Kinderhook Plates, and What Do They Reveal About Joseph Smith's Translation?": {
-   "id": "t-proof",
+   "id": "d-kinderhook",
    "v": 1,
    "langs": [
     "en",
@@ -2329,7 +2329,7 @@
    ]
   },
   "Did Horses, Steel and Silk Exist in Ancient America? Understanding the Book of Mormon's References": {
-   "id": "t-proof",
+   "id": "d-horses",
    "v": 1,
    "langs": [
     "en",
@@ -2345,7 +2345,7 @@
    ]
   },
   "If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?": {
-   "id": "t-plural",
+   "id": "d-jacob-two",
    "v": 1,
    "langs": [
     "en",
@@ -2377,7 +2377,7 @@
    ]
   },
   "Why is acting on same-sex attraction called a sin, but not the attraction itself?": {
-   "id": "t-attraction",
+   "id": "d-attraction-act",
    "v": 1,
    "langs": [
     "en",
@@ -2490,7 +2490,7 @@
   },
   "What does the Bible say about divorce and remarriage? Does God forgive broken marriages?": {
    "id": "t-divorce",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2498,7 +2498,7 @@
   },
   "Is divorce ever right? What is \"just cause\"?": {
    "id": "t-divorce",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2546,7 +2546,7 @@
   },
   "Should mothers work outside the home?": {
    "id": "t-mothers",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2946,7 +2946,7 @@
   },
   "How should a person choose a spouse? Does God choose for us?": {
    "id": "t-spouse",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2978,7 +2978,7 @@
   },
   "Why does the Lord warn so strongly against anger and a violent temper?": {
    "id": "t-anger",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"

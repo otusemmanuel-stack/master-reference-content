@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "An apostle had to be one of the men who walked with Him in Galilee.",
+    "truth": "Paul did not walk with Him there. He met the Lord after the Resurrection, on a road, when he was still an enemy of the Church. The calling comes from the living Christ, and He is still living.",
+    "ref": "1 Corinthians 15:8",
+    "verse": "“And last of all he was seen of me also, as of one born out of due time.”"
+   },
+   {
+    "say": "There were twelve, and when they died the work was closed.",
+    "truth": "The New Testament keeps adding names. Judas was replaced. Later Luke gives the title to a man from Cyprus who had once sold a field to help the poor. The Lord kept calling them while the Church had places for them.",
+    "ref": "Acts 14:14",
+    "verse": "“the apostles, Barnabas and Paul”"
+   },
+   {
+    "say": "A letter does as much as a visit.",
+    "truth": "One of the writers of the New Testament did not think so. He put down his pen, because there were things he wanted to say in person. The Lord’s way has always been to send someone.",
+    "ref": "2 John 1:12",
+    "verse": "“I would not write with paper and ink: but I trust to come unto you, and speak face to face”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A letter can teach us. A living witness can also hear us, bless us and send us. Jesus Christ still gives His Church apostles because He still has work for them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un apôtre devait être l’un des hommes qui avaient marché avec lui en Galilée.",
+    "truth": "Paul n’a pas marché avec lui là-bas. Il a rencontré le Seigneur après la résurrection, sur une route, alors qu’il était encore un ennemi de l’Église. L’appel vient du Christ vivant, et il est toujours vivant.",
+    "ref": "1 Corinthiens 15:8",
+    "verse": "« Après eux tous, il m’est aussi apparu à moi »"
+   },
+   {
+    "say": "Ils étaient douze, et à leur mort l’œuvre était terminée.",
+    "truth": "Le Nouveau Testament continue d’ajouter des noms. Judas a été remplacé. Plus tard, Luc donne ce titre à un homme de Chypre qui avait vendu un champ pour aider les pauvres. Le Seigneur continuait d’en appeler tant que l’Église leur faisait une place.",
+    "ref": "Actes 14:14",
+    "verse": "« Les apôtres Barnabas et Paul »"
+   },
+   {
+    "say": "Une lettre fait autant qu’une visite.",
+    "truth": "L’un des auteurs du Nouveau Testament ne le pensait pas. Il a posé sa plume, parce qu’il y avait des choses qu’il voulait dire en personne. La manière du Seigneur a toujours été d’envoyer quelqu’un.",
+    "ref": "2 Jean 1:12",
+    "verse": "« je n’ai pas voulu le faire avec le papier et l’encre ; mais j’espère aller chez vous, et vous parler bouche à bouche »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une lettre peut nous instruire. Un témoin vivant peut aussi nous écouter, nous bénir et nous envoyer. Jésus-Christ donne encore des apôtres à son Église parce qu’il a encore une œuvre pour eux."
+  }
+ }
+}
