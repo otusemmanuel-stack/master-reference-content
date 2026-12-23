@@ -1,0 +1,8 @@
+Quiet music for the Teleprompter in Master Reference.
+
+soft_piano.m4a, warm_strings.m4a and quiet_guitar.m4a are original pieces made for this app.
+They are free to use in any video, by anyone, for any purpose (CC0 1.0).
+
+The instruments come from recordings that are also CC0 1.0 (public domain dedication):
+- VSCO 2 Community Edition (piano and strings), github.com/sgossner/VSCO-2-CE
+- Spanish Classical Guitar by FreePats, github.com/freepats/spanish-classical-guitar
