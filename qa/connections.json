@@ -437,7 +437,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     }
    ]
   },
@@ -627,7 +627,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     },
     {
      "to": "Why Is Baptism by Priesthood Authority Necessary?",
@@ -677,7 +677,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     }
    ]
   },
@@ -3897,7 +3897,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     }
    ]
   },
@@ -3917,7 +3917,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     }
    ]
   },
@@ -3942,7 +3942,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     },
     {
      "to": "Why Is Baptism by Priesthood Authority Necessary?",
@@ -3982,7 +3982,7 @@
     {
      "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
      "side": "Melchizedek Priesthood",
-     "side_fr": "La prêtrise de Melchisédek"
+     "side_fr": "La Prêtrise de Melchisédek"
     },
     {
      "to": "Why Do We Need Living Apostles When We Already Have Their Writings?",
@@ -5833,6 +5833,1786 @@
      "to": "How Can God Hear Every Prayer If He Has a Body?",
      "side": "Prayer",
      "side_fr": "La prière"
+    }
+   ]
+  },
+  {
+   "match": "If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?",
+   "links": [
+    {
+     "to": "Can someone eventually move from the Telestial Kingdom to the Celestial Kingdom over eternity?",
+     "side": "Moving between kingdoms",
+     "side_fr": "Passer d’un royaume à l’autre"
+    },
+    {
+     "to": "Can Sin Separate Us from God's Presence Forever?",
+     "side": "Separation from God",
+     "side_fr": "La séparation d’avec Dieu"
+    },
+    {
+     "to": "What Happens to a Family's Temple Sealing When One Spouse Leaves the Church?",
+     "side": "Sealing and one spouse",
+     "side_fr": "Le scellement et un seul conjoint"
+    }
+   ]
+  },
+  {
+   "match": "Why Is the Name Mormon Used When the Church Belongs to Jesus Christ?",
+   "links": [
+    {
+     "to": "Why Does the Church Claim to Be the Only True and Living Church?",
+     "side": "The true church",
+     "side_fr": "La véritable Église"
+    },
+    {
+     "to": "Is the Jesus Christ of the restored gospel the same as the Jesus Christ of other Christians?",
+     "side": "Same Jesus Christ",
+     "side_fr": "Le même Jésus-Christ"
+    },
+    {
+     "to": "If Christ Established One Church, Why Are There So Many Churches Today?",
+     "side": "Many churches",
+     "side_fr": "Tant d’Églises"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Baptismal Covenant?",
+   "links": [
+    {
+     "to": "What Does Baptism Symbolize in Scripture?",
+     "side": "What baptism means",
+     "side_fr": "Le sens du baptême"
+    },
+    {
+     "to": "Who may take the sacrament, and how should one prepare?",
+     "side": "Preparing for the sacrament",
+     "side_fr": "Se préparer à la Sainte-Cène"
+    },
+    {
+     "to": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+     "side": "Temple covenants",
+     "side_fr": "Les alliances du temple"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Holy Ghost's Role in Forgiveness After Baptism?",
+   "links": [
+    {
+     "to": "What are the steps of true repentance?",
+     "side": "Steps of repentance",
+     "side_fr": "Les étapes du repentir"
+    },
+    {
+     "to": "What Does It Mean to Receive the Holy Ghost as a Constant Companion?",
+     "side": "Receiving the Holy Ghost",
+     "side_fr": "Recevoir le Saint-Esprit"
+    },
+    {
+     "to": "Who may take the sacrament, and how should one prepare?",
+     "side": "Preparing for the sacrament",
+     "side_fr": "Se préparer à la Sainte-Cène"
+    }
+   ]
+  },
+  {
+   "match": "What Does Baptism Symbolize in Scripture?",
+   "links": [
+    {
+     "to": "Why is baptism by immersion needed?",
+     "side": "Baptism by immersion",
+     "side_fr": "Le baptême par immersion"
+    },
+    {
+     "to": "What Is the Baptismal Covenant?",
+     "side": "The baptismal covenant",
+     "side_fr": "L’alliance du baptême"
+    },
+    {
+     "to": "What does it mean to be born again?",
+     "side": "Born again",
+     "side_fr": "Né de nouveau"
+    }
+   ]
+  },
+  {
+   "match": "If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?",
+   "links": [
+    {
+     "to": "Why was plural marriage stopped if it was once allowed?",
+     "side": "The end of plural marriage",
+     "side_fr": "La fin du mariage plural"
+    },
+    {
+     "to": "What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
+     "side": "Helen Mar Kimball",
+     "side_fr": "Helen Mar Kimball"
+    },
+    {
+     "to": "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?",
+     "side": "Celestial marriage",
+     "side_fr": "Le mariage céleste"
+    }
+   ]
+  },
+  {
+   "match": "Why was plural marriage stopped if it was once allowed?",
+   "links": [
+    {
+     "to": "If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?",
+     "side": "The Book of Mormon on marriage",
+     "side_fr": "Le Livre de Mormon et le mariage"
+    },
+    {
+     "to": "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?",
+     "side": "Celestial marriage",
+     "side_fr": "Le mariage céleste"
+    },
+    {
+     "to": "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings",
+     "side": "Can prophets err?",
+     "side_fr": "Les prophètes se trompent-ils ?"
+    }
+   ]
+  },
+  {
+   "match": "Do the Curse of Cain or the Curse of Ham apply to certain races?",
+   "links": [
+    {
+     "to": "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
+     "side": "Skin and God’s favour",
+     "side_fr": "La peau et la faveur de Dieu"
+    },
+    {
+     "to": "What does \"pure and delightsome\" mean in 2 Nephi 30:6?",
+     "side": "“Pure and delightsome”",
+     "side_fr": "« Pur et agréable »"
+    },
+    {
+     "to": "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?",
+     "side": "Priesthood before 1978",
+     "side_fr": "La prêtrise avant 1978"
+    }
+   ]
+  },
+  {
+   "match": "What does scripture teach about marriage, and how should people with same-sex attraction be treated?",
+   "links": [
+    {
+     "to": "Why is acting on same-sex attraction called a sin, but not the attraction itself?",
+     "side": "Attraction and action",
+     "side_fr": "L’attirance et les actes"
+    },
+    {
+     "to": "What is the position on gender identity and transgender people?",
+     "side": "Gender and identity",
+     "side_fr": "Le genre et l’identité"
+    },
+    {
+     "to": "Why did God ordain marriage and family?",
+     "side": "Why marriage",
+     "side_fr": "Pourquoi le mariage"
+    }
+   ]
+  },
+  {
+   "match": "What is the position on gender identity and transgender people?",
+   "links": [
+    {
+     "to": "What does scripture teach about marriage, and how should people with same-sex attraction be treated?",
+     "side": "Love and the law of marriage",
+     "side_fr": "L’amour et la loi du mariage"
+    },
+    {
+     "to": "The Family: A Proclamation to the World",
+     "side": "The family proclamation",
+     "side_fr": "La proclamation sur la famille"
+    },
+    {
+     "to": "Does man have a spirit that is separate from the body?",
+     "side": "Spirit and body",
+     "side_fr": "L’esprit et le corps"
+    }
+   ]
+  },
+  {
+   "match": "Why is acting on same-sex attraction called a sin, but not the attraction itself?",
+   "links": [
+    {
+     "to": "What does scripture teach about marriage, and how should people with same-sex attraction be treated?",
+     "side": "Love and the law of marriage",
+     "side_fr": "L’amour et la loi du mariage"
+    },
+    {
+     "to": "Is Having a Wrong Thought a Sin? Understanding Temptation and Intent",
+     "side": "Thoughts and sin",
+     "side_fr": "Pensées et péché"
+    },
+    {
+     "to": "Why are sexual relations reserved for marriage? Is that outdated?",
+     "side": "Chastity",
+     "side_fr": "La chasteté"
+    }
+   ]
+  },
+  {
+   "match": "What does \"pure and delightsome\" mean in 2 Nephi 30:6?",
+   "links": [
+    {
+     "to": "Do the Curse of Cain or the Curse of Ham apply to certain races?",
+     "side": "No curse on any race",
+     "side_fr": "Aucune race n’est maudite"
+    },
+    {
+     "to": "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
+     "side": "Skin and God’s favour",
+     "side_fr": "La peau et la faveur de Dieu"
+    },
+    {
+     "to": "Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+     "side": "Native Americans",
+     "side_fr": "Les Amérindiens"
+    }
+   ]
+  },
+  {
+   "match": "How can God be no respecter of persons if only a small part of humanity has heard the gospel in this life?",
+   "links": [
+    {
+     "to": "Can Those Who Never Heard the Gospel Be Saved?",
+     "side": "Those who never heard",
+     "side_fr": "Ceux qui n’ont jamais entendu"
+    },
+    {
+     "to": "How Can the Dead Receive the Gospel?",
+     "side": "The dead receive the gospel",
+     "side_fr": "Les morts reçoivent l’Évangile"
+    },
+    {
+     "to": "Did God choose us before we were born? Doesn't that destroy equality?",
+     "side": "Chosen before birth",
+     "side_fr": "Choisis avant la naissance"
+    }
+   ]
+  },
+  {
+   "match": "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
+   "links": [
+    {
+     "to": "Do the Curse of Cain or the Curse of Ham apply to certain races?",
+     "side": "No curse on any race",
+     "side_fr": "Aucune race n’est maudite"
+    },
+    {
+     "to": "Why did past prophets teach that Black people were less valiant in the pre-existence?",
+     "side": "Premortal life and race",
+     "side_fr": "La vie prémortelle et la race"
+    },
+    {
+     "to": "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?",
+     "side": "Priesthood before 1978",
+     "side_fr": "La prêtrise avant 1978"
+    }
+   ]
+  },
+  {
+   "match": "Why are some traditional Christian practices not observed the same way in every church?",
+   "links": [
+    {
+     "to": "Why do some Christian churches mix Old and New Testament practices inconsistently?",
+     "side": "Old and New Testament practices",
+     "side_fr": "Les pratiques des deux Testaments"
+    },
+    {
+     "to": "Why did Christianity split into so many different churches?",
+     "side": "Why Christianity split",
+     "side_fr": "Pourquoi le christianisme s’est divisé"
+    },
+    {
+     "to": "How Did Christian Worship Change After the Apostles?",
+     "side": "Worship after the apostles",
+     "side_fr": "Le culte après les apôtres"
+    }
+   ]
+  },
+  {
+   "match": "Why are church meetings structured and scheduled?",
+   "links": [
+    {
+     "to": "Why are the terms Stake and Ward used?",
+     "side": "Stake and ward",
+     "side_fr": "Le pieu et la paroisse"
+    },
+    {
+     "to": "How are callings given and released in the Church?",
+     "side": "Callings",
+     "side_fr": "Les appels"
+    },
+    {
+     "to": "Why is worship quiet in some Sunday meetings, without dancing and singing aloud, compared to other churches?",
+     "side": "Quiet worship",
+     "side_fr": "Un culte paisible"
+    }
+   ]
+  },
+  {
+   "match": "What does the Bible say about divorce and remarriage? Does God forgive broken marriages?",
+   "links": [
+    {
+     "to": "Is divorce ever right? What is \"just cause\"?",
+     "side": "“Just cause” for divorce",
+     "side_fr": "Un motif juste de divorce"
+    },
+    {
+     "to": "What does scripture say about adultery and rebuilding trust after infidelity?",
+     "side": "Rebuilding trust",
+     "side_fr": "Rebâtir la confiance"
+    },
+    {
+     "to": "Can the Atonement of Jesus Christ Heal a Broken Marriage?",
+     "side": "Healing a marriage",
+     "side_fr": "Guérir un mariage"
+    }
+   ]
+  },
+  {
+   "match": "What is ministering? Is Sunday worship enough?",
+   "links": [
+    {
+     "to": "Why are the terms Stake and Ward used?",
+     "side": "Stake and ward",
+     "side_fr": "Le pieu et la paroisse"
+    },
+    {
+     "to": "How are tithing and fast offerings used?",
+     "side": "Using tithing",
+     "side_fr": "L’usage de la dîme"
+    },
+    {
+     "to": "Why Do Local Church Leaders Serve Without Receiving a Salary?",
+     "side": "Serving without pay",
+     "side_fr": "Servir sans salaire"
+    }
+   ]
+  },
+  {
+   "match": "Do social standing, wealth, or education affect a person's standing before God?",
+   "links": [
+    {
+     "to": "What does the Bible say about wealth, and is the prosperity gospel scriptural?",
+     "side": "Wealth",
+     "side_fr": "La richesse"
+    },
+    {
+     "to": "Why is education emphasized? Doesn't the Spirit teach all we need to know?",
+     "side": "Education",
+     "side_fr": "L’instruction"
+    },
+    {
+     "to": "Did God choose us before we were born? Doesn't that destroy equality?",
+     "side": "Chosen before birth",
+     "side_fr": "Choisis avant la naissance"
+    }
+   ]
+  },
+  {
+   "match": "Why is education emphasized? Doesn't the Spirit teach all we need to know?",
+   "links": [
+    {
+     "to": "How Can a Person Acquire Spiritual Knowledge?",
+     "side": "Spiritual knowledge",
+     "side_fr": "La connaissance spirituelle"
+    },
+    {
+     "to": "Do social standing, wealth, or education affect a person's standing before God?",
+     "side": "Equal before God",
+     "side_fr": "Égaux devant Dieu"
+    },
+    {
+     "to": "Is Intelligence Eternal? What Did God Reveal?",
+     "side": "Intelligence",
+     "side_fr": "L’intelligence"
+    }
+   ]
+  },
+  {
+   "match": "Why are the terms Stake and Ward used?",
+   "links": [
+    {
+     "to": "Why are church meetings structured and scheduled?",
+     "side": "Order in meetings",
+     "side_fr": "L’ordre dans les réunions"
+    },
+    {
+     "to": "Why are church leaders called President or Bishop? What does the Bible say about titles?",
+     "side": "Titles of leaders",
+     "side_fr": "Les titres des dirigeants"
+    },
+    {
+     "to": "What is ministering? Is Sunday worship enough?",
+     "side": "Ministering",
+     "side_fr": "Le service pastoral"
+    }
+   ]
+  },
+  {
+   "match": "Can families adopt? What does scripture say about adoption?",
+   "links": [
+    {
+     "to": "How Are Children Connected to the Eternal Family Through Temple Sealing?",
+     "side": "Children and the family",
+     "side_fr": "Les enfants et la famille"
+    },
+    {
+     "to": "What do the scriptures say about family planning and having children?",
+     "side": "Family planning",
+     "side_fr": "La planification familiale"
+    },
+    {
+     "to": "What does scripture teach about abortion?",
+     "side": "The life of the unborn",
+     "side_fr": "La vie de l’enfant à naître"
+    }
+   ]
+  },
+  {
+   "match": "What does scripture teach about abortion?",
+   "links": [
+    {
+     "to": "Can families adopt? What does scripture say about adoption?",
+     "side": "Adoption",
+     "side_fr": "L’adoption"
+    },
+    {
+     "to": "What do the scriptures say about family planning and having children?",
+     "side": "Family planning",
+     "side_fr": "La planification familiale"
+    },
+    {
+     "to": "The Family: A Proclamation to the World",
+     "side": "The family proclamation",
+     "side_fr": "La proclamation sur la famille"
+    }
+   ]
+  },
+  {
+   "match": "How are children named and blessed in the Church?",
+   "links": [
+    {
+     "to": "Why Is Eight the Age of Accountability?",
+     "side": "Age of accountability",
+     "side_fr": "L’âge de responsabilité"
+    },
+    {
+     "to": "How should parents teach and discipline children?",
+     "side": "Teaching children",
+     "side_fr": "Enseigner aux enfants"
+    },
+    {
+     "to": "How Are Children Connected to the Eternal Family Through Temple Sealing?",
+     "side": "Children and the family",
+     "side_fr": "Les enfants et la famille"
+    }
+   ]
+  },
+  {
+   "match": "What does scripture teach about funerals, burial and cremation?",
+   "links": [
+    {
+     "to": "Why Is Death Part of God's Plan?",
+     "side": "Why we die",
+     "side_fr": "Pourquoi nous mourons"
+    },
+    {
+     "to": "Will everyone be resurrected?",
+     "side": "Everyone rises",
+     "side_fr": "Tous ressusciteront"
+    },
+    {
+     "to": "What does the Bible actually teach about life after death?",
+     "side": "Life after death",
+     "side_fr": "La vie après la mort"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Godhead?",
+   "links": [
+    {
+     "to": "Are there three separate Gods? Isn't that polytheism?",
+     "side": "Three beings",
+     "side_fr": "Trois êtres distincts"
+    },
+    {
+     "to": "What is the Trinity doctrine, and how does it differ from the view of the Godhead as three separate beings?",
+     "side": "The Trinity",
+     "side_fr": "La Trinité"
+    },
+    {
+     "to": "Is the Holy Ghost a Person or Just an Influence?",
+     "side": "The Holy Ghost",
+     "side_fr": "Le Saint-Esprit"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Plan of Salvation?",
+   "links": [
+    {
+     "to": "What is the plan of happiness, and where do families fit?",
+     "side": "The plan of happiness",
+     "side_fr": "Le plan du bonheur"
+    },
+    {
+     "to": "Is there a pre-mortal life? Where is that in the Bible?",
+     "side": "Before this life",
+     "side_fr": "Avant cette vie"
+    },
+    {
+     "to": "What is the purpose of life on earth?",
+     "side": "Purpose of life",
+     "side_fr": "Le but de la vie"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Atonement of Jesus Christ?",
+   "links": [
+    {
+     "to": "The Infinite Atonement of Jesus Christ: What Does Infinite Mean?",
+     "side": "Infinite Atonement",
+     "side_fr": "L’expiation infinie"
+    },
+    {
+     "to": "Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
+     "side": "Gethsemane",
+     "side_fr": "Gethsémané"
+    },
+    {
+     "to": "The Fall of Adam: Why Was It Necessary in God's Plan?",
+     "side": "The Fall",
+     "side_fr": "La chute"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Restoration of the Gospel?",
+   "links": [
+    {
+     "to": "Why Was the Gospel Restored Rather Than Reformed?",
+     "side": "Restored, not reformed",
+     "side_fr": "Rétabli, non réformé"
+    },
+    {
+     "to": "Did Christ's Original Church Really Fall Away? What About His Promise?",
+     "side": "The falling away",
+     "side_fr": "L’apostasie"
+    },
+    {
+     "to": "Joseph Smith's First Vision: The Foundation of the Restoration",
+     "side": "The First Vision",
+     "side_fr": "La Première Vision"
+    }
+   ]
+  },
+  {
+   "match": "What Are Prophets and Why Is Revelation Needed Today?",
+   "links": [
+    {
+     "to": "Why Does God Still Call Living Prophets When We Already Have the Bible?",
+     "side": "Living prophets",
+     "side_fr": "Les prophètes vivants"
+    },
+    {
+     "to": "Does the Bible Teach Us to Follow Living Prophets?",
+     "side": "Following living prophets",
+     "side_fr": "Suivre les prophètes vivants"
+    },
+    {
+     "to": "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings",
+     "side": "Can prophets err?",
+     "side_fr": "Les prophètes se trompent-ils ?"
+    }
+   ]
+  },
+  {
+   "match": "What Are Priesthood Keys?",
+   "links": [
+    {
+     "to": "Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+     "side": "Keys and the Holy Ghost",
+     "side_fr": "Les clés et le Saint-Esprit"
+    },
+    {
+     "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
+     "side": "Melchizedek Priesthood",
+     "side_fr": "La Prêtrise de Melchisédek"
+    },
+    {
+     "to": "Why Is Baptism by Priesthood Authority Necessary?",
+     "side": "Authority to baptize",
+     "side_fr": "L’autorité pour baptiser"
+    }
+   ]
+  },
+  {
+   "match": "What Are Ordinances and Covenants?",
+   "links": [
+    {
+     "to": "What Is the Baptismal Covenant?",
+     "side": "The baptismal covenant",
+     "side_fr": "L’alliance du baptême"
+    },
+    {
+     "to": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+     "side": "Temple covenants",
+     "side_fr": "Les alliances du temple"
+    },
+    {
+     "to": "Why Is Baptism by Priesthood Authority Necessary?",
+     "side": "Authority to baptize",
+     "side_fr": "L’autorité pour baptiser"
+    }
+   ]
+  },
+  {
+   "match": "Why Are Marriage and Family Central to God's Plan?",
+   "links": [
+    {
+     "to": "Why did God ordain marriage and family?",
+     "side": "Why marriage",
+     "side_fr": "Pourquoi le mariage"
+    },
+    {
+     "to": "The Family: A Proclamation to the World",
+     "side": "The family proclamation",
+     "side_fr": "La proclamation sur la famille"
+    },
+    {
+     "to": "Does the Bible Support the Doctrine That Families Can Be Together Forever?",
+     "side": "Families forever",
+     "side_fr": "Les familles pour toujours"
+    }
+   ]
+  },
+  {
+   "match": "What Are the Commandments of God and Why Does He Give Them?",
+   "links": [
+    {
+     "to": "Why does God give commandments?",
+     "side": "Why commandments",
+     "side_fr": "Pourquoi des commandements"
+    },
+    {
+     "to": "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
+     "side": "Faith and obedience",
+     "side_fr": "La foi et l’obéissance"
+    },
+    {
+     "to": "Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
+     "side": "Sermon on the Mount",
+     "side_fr": "Le Sermon sur la montagne"
+    }
+   ]
+  },
+  {
+   "match": "How Can a Person Acquire Spiritual Knowledge?",
+   "links": [
+    {
+     "to": "How Can I Pray and Receive a Personal Witness of the Truth?",
+     "side": "Praying to know",
+     "side_fr": "Prier pour savoir"
+    },
+    {
+     "to": "Is a Spiritual Witness from God or Simply an Emotional Feeling?",
+     "side": "A spiritual witness",
+     "side_fr": "Un témoignage spirituel"
+    },
+    {
+     "to": "Why is education emphasized? Doesn't the Spirit teach all we need to know?",
+     "side": "Education",
+     "side_fr": "L’instruction"
+    }
+   ]
+  },
+  {
+   "match": "Blood Atonement: Can Anyone Pay for Sin with Their Own Blood?",
+   "links": [
+    {
+     "to": "The Infinite Atonement of Jesus Christ: What Does Infinite Mean?",
+     "side": "Infinite Atonement",
+     "side_fr": "L’expiation infinie"
+    },
+    {
+     "to": "Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness",
+     "side": "Sins not forgiven",
+     "side_fr": "Les péchés non pardonnés"
+    },
+    {
+     "to": "What Is the Atonement of Jesus Christ?",
+     "side": "The Atonement",
+     "side_fr": "L’expiation"
+    }
+   ]
+  },
+  {
+   "match": "Must Church Leaders Be Married? What Does the Bible Teach?",
+   "links": [
+    {
+     "to": "Why did God ordain marriage and family?",
+     "side": "Why marriage",
+     "side_fr": "Pourquoi le mariage"
+    },
+    {
+     "to": "Why are church leaders called President or Bishop? What does the Bible say about titles?",
+     "side": "Titles of leaders",
+     "side_fr": "Les titres des dirigeants"
+    },
+    {
+     "to": "Was Jesus Christ Married? What Do the Scriptures Tell Us?",
+     "side": "Was the Savior married?",
+     "side_fr": "Le Sauveur était-il marié ?"
+    }
+   ]
+  },
+  {
+   "match": "Articles of Faith",
+   "links": [
+    {
+     "to": "Joseph Smith's First Vision: The Foundation of the Restoration",
+     "side": "The First Vision",
+     "side_fr": "La Première Vision"
+    },
+    {
+     "to": "Why do some Christians not use the Apostles' Creed or the Nicene Creed?",
+     "side": "The creeds",
+     "side_fr": "Les credo"
+    },
+    {
+     "to": "What Is the Restoration of the Gospel?",
+     "side": "The Restoration",
+     "side_fr": "Le Rétablissement"
+    }
+   ]
+  },
+  {
+   "match": "How does the Theory of Everything in physics compare with the concept of miracles?",
+   "links": [
+    {
+     "to": "Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
+     "side": "Faith and miracles",
+     "side_fr": "La foi et les miracles"
+    },
+    {
+     "to": "Did God create the earth out of nothing?",
+     "side": "Creation",
+     "side_fr": "La création"
+    },
+    {
+     "to": "What is truth, and how can anyone know it?",
+     "side": "Truth",
+     "side_fr": "La vérité"
+    }
+   ]
+  },
+  {
+   "match": "Is There a Heavenly Mother? What Has Been Revealed?",
+   "links": [
+    {
+     "to": "Heavenly Mother: What Do We Know About Her Name and Role?",
+     "side": "What we know about Her",
+     "side_fr": "Ce que nous savons d’elle"
+    },
+    {
+     "to": "Our Divine Potential: Can We Become Like God?",
+     "side": "Our divine potential",
+     "side_fr": "Notre potentiel divin"
+    },
+    {
+     "to": "Is there a pre-mortal life? Where is that in the Bible?",
+     "side": "Before this life",
+     "side_fr": "Avant cette vie"
+    }
+   ]
+  },
+  {
+   "match": "Can God Weep? What Enoch's Vision Teaches Us.",
+   "links": [
+    {
+     "to": "How Can God Hear Every Prayer If He Has a Body?",
+     "side": "Prayer",
+     "side_fr": "La prière"
+    },
+    {
+     "to": "Does God Have a Body? Understanding the Bible's Description of God.",
+     "side": "God's body",
+     "side_fr": "Le corps de Dieu"
+    },
+    {
+     "to": "Must moral agency be preserved at all costs, even allowing wickedness?",
+     "side": "Protecting agency",
+     "side_fr": "Protéger le libre arbitre"
+    }
+   ]
+  },
+  {
+   "match": "Was Jesus Christ Married? What Do the Scriptures Tell Us?",
+   "links": [
+    {
+     "to": "Why did God ordain marriage and family?",
+     "side": "Why marriage",
+     "side_fr": "Pourquoi le mariage"
+    },
+    {
+     "to": "Must Church Leaders Be Married? What Does the Bible Teach?",
+     "side": "Leaders and marriage",
+     "side_fr": "Les dirigeants et le mariage"
+    },
+    {
+     "to": "Was Jesus Christ Really Born of a Virgin?",
+     "side": "Virgin birth",
+     "side_fr": "La naissance virginale"
+    }
+   ]
+  },
+  {
+   "match": "Heavenly Mother: What Do We Know About Her Name and Role?",
+   "links": [
+    {
+     "to": "Is There a Heavenly Mother? What Has Been Revealed?",
+     "side": "Heavenly Mother",
+     "side_fr": "La Mère céleste"
+    },
+    {
+     "to": "Why Pray to Heavenly Father Instead of Praying to Jesus Christ?",
+     "side": "Praying to the Father",
+     "side_fr": "Prier le Père"
+    },
+    {
+     "to": "Are Men and Women Equal Before God in Eternity?",
+     "side": "Men and women equal",
+     "side_fr": "Hommes et femmes égaux"
+    }
+   ]
+  },
+  {
+   "match": "What can a single person do who wants to marry and cannot?",
+   "links": [
+    {
+     "to": "Can Those Who Never Marry in This Life Receive the Blessings of Eternal Marriage?",
+     "side": "Those who never marry",
+     "side_fr": "Ceux qui ne se marient pas"
+    },
+    {
+     "to": "How should a person choose a spouse? Does God choose for us?",
+     "side": "Choosing a spouse",
+     "side_fr": "Choisir un conjoint"
+    },
+    {
+     "to": "What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?",
+     "side": "Eternal sealings",
+     "side_fr": "Les scellements éternels"
+    }
+   ]
+  },
+  {
+   "match": "Can a single parent still raise a gospel-centered home?",
+   "links": [
+    {
+     "to": "How should parents teach and discipline children?",
+     "side": "Teaching children",
+     "side_fr": "Enseigner aux enfants"
+    },
+    {
+     "to": "Why should children honour their parents?",
+     "side": "Honouring parents",
+     "side_fr": "Honorer ses parents"
+    },
+    {
+     "to": "What is ministering? Is Sunday worship enough?",
+     "side": "Ministering",
+     "side_fr": "Le service pastoral"
+    }
+   ]
+  },
+  {
+   "match": "How should a person respond to abuse in the home, and does forgiveness mean staying?",
+   "links": [
+    {
+     "to": "What Role Should a Bishop Play When Someone Seeks Help After Sexual Trauma?",
+     "side": "Help after trauma",
+     "side_fr": "L’aide après un traumatisme"
+    },
+    {
+     "to": "Can God Weep? What Enoch's Vision Teaches Us.",
+     "side": "God weeps with us",
+     "side_fr": "Dieu pleure avec nous"
+    },
+    {
+     "to": "Why does the Lord warn so strongly against anger and a violent temper?",
+     "side": "Anger",
+     "side_fr": "La colère"
+    }
+   ]
+  },
+  {
+   "match": "Is divorce ever right? What is \"just cause\"?",
+   "links": [
+    {
+     "to": "What does the Bible say about divorce and remarriage? Does God forgive broken marriages?",
+     "side": "Divorce and remarriage",
+     "side_fr": "Le divorce et le remariage"
+    },
+    {
+     "to": "Can the Atonement of Jesus Christ Heal a Broken Marriage?",
+     "side": "Healing a marriage",
+     "side_fr": "Guérir un mariage"
+    },
+    {
+     "to": "What does forgiveness require in a marriage that has been hurt?",
+     "side": "Forgiveness in marriage",
+     "side_fr": "Le pardon dans le mariage"
+    }
+   ]
+  },
+  {
+   "match": "What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
+   "links": [
+    {
+     "to": "If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?",
+     "side": "The Book of Mormon on marriage",
+     "side_fr": "Le Livre de Mormon et le mariage"
+    },
+    {
+     "to": "Why was plural marriage stopped if it was once allowed?",
+     "side": "The end of plural marriage",
+     "side_fr": "La fin du mariage plural"
+    },
+    {
+     "to": "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings",
+     "side": "Can prophets err?",
+     "side_fr": "Les prophètes se trompent-ils ?"
+    }
+   ]
+  },
+  {
+   "match": "What Was the Relationship Between Freemasonry and the Temple Endowment?",
+   "links": [
+    {
+     "to": "What Is the Connection Between Temple Ceremonies and Freemasonry?",
+     "side": "Temple ceremonies and Freemasonry",
+     "side_fr": "Le temple et la franc-maçonnerie"
+    },
+    {
+     "to": "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
+     "side": "Temples in scripture",
+     "side_fr": "Les temples dans les Écritures"
+    },
+    {
+     "to": "Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
+     "side": "Temple symbols",
+     "side_fr": "Les symboles du temple"
+    }
+   ]
+  },
+  {
+   "match": "Why Did Joseph Smith Run for President in 1844?",
+   "links": [
+    {
+     "to": "How Can We Know Joseph Smith Was a Prophet Despite Opposition?",
+     "side": "A prophet despite opposition",
+     "side_fr": "Un prophète malgré l’opposition"
+    },
+    {
+     "to": "Does the Bible Support Slavery? Understanding the Scriptural Context",
+     "side": "Slavery",
+     "side_fr": "L’esclavage"
+    },
+    {
+     "to": "Joseph Smith's First Vision: The Foundation of the Restoration",
+     "side": "The First Vision",
+     "side_fr": "La Première Vision"
+    }
+   ]
+  },
+  {
+   "match": "Why did past prophets teach that Black people were less valiant in the pre-existence?",
+   "links": [
+    {
+     "to": "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
+     "side": "Skin and God’s favour",
+     "side_fr": "La peau et la faveur de Dieu"
+    },
+    {
+     "to": "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?",
+     "side": "Priesthood before 1978",
+     "side_fr": "La prêtrise avant 1978"
+    },
+    {
+     "to": "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings",
+     "side": "Can prophets err?",
+     "side_fr": "Les prophètes se trompent-ils ?"
+    }
+   ]
+  },
+  {
+   "match": "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?",
+   "links": [
+    {
+     "to": "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
+     "side": "Skin and God’s favour",
+     "side_fr": "La peau et la faveur de Dieu"
+    },
+    {
+     "to": "Why did past prophets teach that Black people were less valiant in the pre-existence?",
+     "side": "Premortal life and race",
+     "side_fr": "La vie prémortelle et la race"
+    },
+    {
+     "to": "Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
+     "side": "Melchizedek Priesthood",
+     "side_fr": "La Prêtrise de Melchisédek"
+    }
+   ]
+  },
+  {
+   "match": "What Role Should a Bishop Play When Someone Seeks Help After Sexual Trauma?",
+   "links": [
+    {
+     "to": "How should a person respond to abuse in the home, and does forgiveness mean staying?",
+     "side": "Safety in the home",
+     "side_fr": "La sécurité au foyer"
+    },
+    {
+     "to": "What Is the Atonement of Jesus Christ?",
+     "side": "The Atonement",
+     "side_fr": "L’expiation"
+    },
+    {
+     "to": "Can God Weep? What Enoch's Vision Teaches Us.",
+     "side": "God weeps with us",
+     "side_fr": "Dieu pleure avec nous"
+    }
+   ]
+  },
+  {
+   "match": "How Did the Role of the Presiding Bishopric Change Over Time?",
+   "links": [
+    {
+     "to": "How are tithing and fast offerings used?",
+     "side": "Using tithing",
+     "side_fr": "L’usage de la dîme"
+    },
+    {
+     "to": "Why are church leaders called President or Bishop? What does the Bible say about titles?",
+     "side": "Titles of leaders",
+     "side_fr": "Les titres des dirigeants"
+    },
+    {
+     "to": "Why Do Local Church Leaders Serve Without Receiving a Salary?",
+     "side": "Serving without pay",
+     "side_fr": "Servir sans salaire"
+    }
+   ]
+  },
+  {
+   "match": "Why do some churches not use the title Reverend for their clergy?",
+   "links": [
+    {
+     "to": "Why are church leaders called President or Bishop? What does the Bible say about titles?",
+     "side": "Titles of leaders",
+     "side_fr": "Les titres des dirigeants"
+    },
+    {
+     "to": "Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?",
+     "side": "Priesthood offices",
+     "side_fr": "Les offices de la prêtrise"
+    },
+    {
+     "to": "Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?",
+     "side": "Unpaid ministry",
+     "side_fr": "Un ministère non rémunéré"
+    }
+   ]
+  },
+  {
+   "match": "How were the twelve apostles of Jesus Christ killed?",
+   "links": [
+    {
+     "to": "How Did Persecution Affect the Early Church?",
+     "side": "Persecution",
+     "side_fr": "La persécution"
+    },
+    {
+     "to": "Why Do We Need Living Apostles When We Already Have Their Writings?",
+     "side": "Living apostles",
+     "side_fr": "Les apôtres vivants"
+    },
+    {
+     "to": "Did the Apostasy Begin While the Apostles Were Still Alive?",
+     "side": "When the apostasy began",
+     "side_fr": "Quand l’apostasie a commencé"
+    }
+   ]
+  },
+  {
+   "match": "Why do some Christian churches mix Old and New Testament practices inconsistently?",
+   "links": [
+    {
+     "to": "Why are some traditional Christian practices not observed the same way in every church?",
+     "side": "Christian customs",
+     "side_fr": "Les coutumes chrétiennes"
+    },
+    {
+     "to": "How Did Christian Worship Change After the Apostles?",
+     "side": "Worship after the apostles",
+     "side_fr": "Le culte après les apôtres"
+    },
+    {
+     "to": "What is the origin of tithing, and is 10% the correct amount for Christians today?",
+     "side": "Origin of tithing",
+     "side_fr": "L’origine de la dîme"
+    }
+   ]
+  },
+  {
+   "match": "What is Africa's place in the history of Christianity?",
+   "links": [
+    {
+     "to": "Do the Curse of Cain or the Curse of Ham apply to certain races?",
+     "side": "No curse on any race",
+     "side_fr": "Aucune race n’est maudite"
+    },
+    {
+     "to": "How Did Persecution Affect the Early Church?",
+     "side": "Persecution",
+     "side_fr": "La persécution"
+    },
+    {
+     "to": "Is the gathering of Israel literal? Isn't that symbolic?",
+     "side": "Gathering of Israel",
+     "side_fr": "Le rassemblement d’Israël"
+    }
+   ]
+  },
+  {
+   "match": "What is the significance of Jerusalem in the Bible and in the last days?",
+   "links": [
+    {
+     "to": "Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
+     "side": "New Jerusalem",
+     "side_fr": "La Nouvelle Jérusalem"
+    },
+    {
+     "to": "Will Christ return to Independence, Missouri as well as Jerusalem?",
+     "side": "Independence, Missouri",
+     "side_fr": "Independence, Missouri"
+    },
+    {
+     "to": "Is the gathering of Israel literal? Isn't that symbolic?",
+     "side": "Gathering of Israel",
+     "side_fr": "Le rassemblement d’Israël"
+    }
+   ]
+  },
+  {
+   "match": "What were the Crusades, and what do they mean for Christians today?",
+   "links": [
+    {
+     "to": "Why did Christianity split into so many different churches?",
+     "side": "Why Christianity split",
+     "side_fr": "Pourquoi le christianisme s’est divisé"
+    },
+    {
+     "to": "Why Did God Command Violence in the Old Testament?",
+     "side": "Violence in the Old Testament",
+     "side_fr": "La violence dans l’Ancien Testament"
+    },
+    {
+     "to": "What is the origin of the Pope, and does this office have a biblical foundation?",
+     "side": "The Pope",
+     "side_fr": "Le pape"
+    }
+   ]
+  },
+  {
+   "match": "How Did Baptism Grow from a Simple Act into a Long Ceremony?",
+   "links": [
+    {
+     "to": "Why is baptism by immersion needed?",
+     "side": "Baptism by immersion",
+     "side_fr": "Le baptême par immersion"
+    },
+    {
+     "to": "How did sprinkling and pouring come to replace immersion in Christian baptism?",
+     "side": "Sprinkling and pouring",
+     "side_fr": "L’aspersion et l’affusion"
+    },
+    {
+     "to": "How Did Christian Worship Change After the Apostles?",
+     "side": "Worship after the apostles",
+     "side_fr": "Le culte après les apôtres"
+    }
+   ]
+  },
+  {
+   "match": "Why Did Early Writers Struggle to Explain the Baptism of a Sinless Jesus?",
+   "links": [
+    {
+     "to": "Why Was Jesus Christ Baptized When He Had No Sin?",
+     "side": "Christ’s baptism",
+     "side_fr": "Le baptême du Christ"
+    },
+    {
+     "to": "Was baptism practised in every age, from Adam on?",
+     "side": "Baptism through the ages",
+     "side_fr": "Le baptême à travers les âges"
+    },
+    {
+     "to": "What Does Baptism Symbolize in Scripture?",
+     "side": "What baptism means",
+     "side_fr": "Le sens du baptême"
+    }
+   ]
+  },
+  {
+   "match": "Why Do Similar Rites Appear in So Many Ancient Religions?",
+   "links": [
+    {
+     "to": "Was the gospel preached to Adam? Isn't the gospel a New Testament concept?",
+     "side": "Gospel to Adam",
+     "side_fr": "L’Évangile à Adam"
+    },
+    {
+     "to": "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
+     "side": "Temples in scripture",
+     "side_fr": "Les temples dans les Écritures"
+    },
+    {
+     "to": "How Did Greek Philosophy Change Early Christianity?",
+     "side": "Greek philosophy",
+     "side_fr": "La philosophie grecque"
+    }
+   ]
+  },
+  {
+   "match": "Why don't the women in the church cover their hair with cloth, as directed by the Bible?",
+   "links": [
+    {
+     "to": "Why do some women not cover their heads while attending Sunday meetings?",
+     "side": "Worship without a covering",
+     "side_fr": "Le culte sans se couvrir"
+    },
+    {
+     "to": "What does the Bible teach about the role of women in the Church?",
+     "side": "Women in the Bible",
+     "side_fr": "Les femmes dans la Bible"
+    },
+    {
+     "to": "Why are some traditional Christian practices not observed the same way in every church?",
+     "side": "Christian customs",
+     "side_fr": "Les coutumes chrétiennes"
+    }
+   ]
+  },
+  {
+   "match": "Why do some Christians not use the Apostles' Creed or the Nicene Creed?",
+   "links": [
+    {
+     "to": "What is the Trinity doctrine, and how does it differ from the view of the Godhead as three separate beings?",
+     "side": "The Trinity",
+     "side_fr": "La Trinité"
+    },
+    {
+     "to": "How Did Greek Philosophy Change Early Christianity?",
+     "side": "Greek philosophy",
+     "side_fr": "La philosophie grecque"
+    },
+    {
+     "to": "Articles of Faith",
+     "side": "Articles of Faith",
+     "side_fr": "Les Articles de foi"
+    }
+   ]
+  },
+  {
+   "match": "Why do some women not cover their heads while attending Sunday meetings?",
+   "links": [
+    {
+     "to": "Why don't the women in the church cover their hair with cloth, as directed by the Bible?",
+     "side": "Head covering",
+     "side_fr": "La tête couverte"
+    },
+    {
+     "to": "What does the Bible teach about the role of women in the Church?",
+     "side": "Women in the Bible",
+     "side_fr": "Les femmes dans la Bible"
+    },
+    {
+     "to": "Why does modesty in dress matter to God?",
+     "side": "Modesty",
+     "side_fr": "La pudeur"
+    }
+   ]
+  },
+  {
+   "match": "Why do some men always clean-shave? Is that part of doctrine? In the Bible, people kept beards.",
+   "links": [
+    {
+     "to": "Why does modesty in dress matter to God?",
+     "side": "Modesty",
+     "side_fr": "La pudeur"
+    },
+    {
+     "to": "Why are some traditional Christian practices not observed the same way in every church?",
+     "side": "Christian customs",
+     "side_fr": "Les coutumes chrétiennes"
+    },
+    {
+     "to": "Do social standing, wealth, or education affect a person's standing before God?",
+     "side": "Equal before God",
+     "side_fr": "Égaux devant Dieu"
+    }
+   ]
+  },
+  {
+   "match": "Grace and Works: What Does Salvation Actually Require?",
+   "links": [
+    {
+     "to": "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
+     "side": "Faith and obedience",
+     "side_fr": "La foi et l’obéissance"
+    },
+    {
+     "to": "Faith and Works: Why Paul and James Agree",
+     "side": "Faith and works",
+     "side_fr": "La foi et les œuvres"
+    },
+    {
+     "to": "Will We Be Judged by Our Works? Understanding Faith, Grace and Judgment",
+     "side": "Judged by our works",
+     "side_fr": "Jugés selon nos œuvres"
+    }
+   ]
+  },
+  {
+   "match": "The Law of Chastity: Why Does It Matter If Grace Can Forgive Sin?",
+   "links": [
+    {
+     "to": "Why are sexual relations reserved for marriage? Is that outdated?",
+     "side": "Chastity",
+     "side_fr": "La chasteté"
+    },
+    {
+     "to": "Can God Forgive Sexual Sin and Make a Person Clean Again?",
+     "side": "Clean again",
+     "side_fr": "Pur de nouveau"
+    },
+    {
+     "to": "What are the steps of true repentance?",
+     "side": "Steps of repentance",
+     "side_fr": "Les étapes du repentir"
+    }
+   ]
+  },
+  {
+   "match": "Will We Be Judged by Our Works? Understanding Faith, Grace and Judgment",
+   "links": [
+    {
+     "to": "How will everyone be judged?",
+     "side": "Judgment",
+     "side_fr": "Le jugement"
+    },
+    {
+     "to": "Grace and Works: What Does Salvation Actually Require?",
+     "side": "Grace and works",
+     "side_fr": "La grâce et les œuvres"
+    },
+    {
+     "to": "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
+     "side": "Faith and obedience",
+     "side_fr": "La foi et l’obéissance"
+    }
+   ]
+  },
+  {
+   "match": "Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+   "links": [
+    {
+     "to": "Is Having a Wrong Thought a Sin? Understanding Temptation and Intent",
+     "side": "Thoughts and sin",
+     "side_fr": "Pensées et péché"
+    },
+    {
+     "to": "Can God Forgive Sexual Sin and Make a Person Clean Again?",
+     "side": "Clean again",
+     "side_fr": "Pur de nouveau"
+    },
+    {
+     "to": "What are the steps of true repentance?",
+     "side": "Steps of repentance",
+     "side_fr": "Les étapes du repentir"
+    }
+   ]
+  },
+  {
+   "match": "Can the Atonement of Jesus Christ Heal a Broken Marriage?",
+   "links": [
+    {
+     "to": "What does forgiveness require in a marriage that has been hurt?",
+     "side": "Forgiveness in marriage",
+     "side_fr": "Le pardon dans le mariage"
+    },
+    {
+     "to": "What does scripture say about adultery and rebuilding trust after infidelity?",
+     "side": "Rebuilding trust",
+     "side_fr": "Rebâtir la confiance"
+    },
+    {
+     "to": "What Is the Atonement of Jesus Christ?",
+     "side": "The Atonement",
+     "side_fr": "L’expiation"
+    }
+   ]
+  },
+  {
+   "match": "Can God Forgive Sexual Sin and Make a Person Clean Again?",
+   "links": [
+    {
+     "to": "What are the steps of true repentance?",
+     "side": "Steps of repentance",
+     "side_fr": "Les étapes du repentir"
+    },
+    {
+     "to": "The Law of Chastity: Why Does It Matter If Grace Can Forgive Sin?",
+     "side": "The law of chastity",
+     "side_fr": "La loi de chasteté"
+    },
+    {
+     "to": "Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness",
+     "side": "Sins not forgiven",
+     "side_fr": "Les péchés non pardonnés"
+    }
+   ]
+  },
+  {
+   "match": "What Does It Mean to Be Perfect as God Is Perfect?",
+   "links": [
+    {
+     "to": "Our Divine Potential: Can We Become Like God?",
+     "side": "Our divine potential",
+     "side_fr": "Notre potentiel divin"
+    },
+    {
+     "to": "Overcoming the Natural Man: How Does Christ Change Our Nature?",
+     "side": "A changed nature",
+     "side_fr": "Une nature changée"
+    },
+    {
+     "to": "Grace and Works: What Does Salvation Actually Require?",
+     "side": "Grace and works",
+     "side_fr": "La grâce et les œuvres"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Connection Between Temple Ceremonies and Freemasonry?",
+   "links": [
+    {
+     "to": "What Was the Relationship Between Freemasonry and the Temple Endowment?",
+     "side": "Freemasonry and the endowment",
+     "side_fr": "La franc-maçonnerie et la dotation"
+    },
+    {
+     "to": "Why Do Similar Rites Appear in So Many Ancient Religions?",
+     "side": "Similar ancient rites",
+     "side_fr": "Des rites anciens semblables"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    }
+   ]
+  },
+  {
+   "match": "What Is the True Purpose and Spiritual Significance of Temple Garments?",
+   "links": [
+    {
+     "to": "What Do the Marks on Temple Garments Represent?",
+     "side": "Marks on the garment",
+     "side_fr": "Les marques sur le garment"
+    },
+    {
+     "to": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+     "side": "Temple covenants",
+     "side_fr": "Les alliances du temple"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    }
+   ]
+  },
+  {
+   "match": "Are Temple Signs and Tokens Secret Requirements for Entering Heaven?",
+   "links": [
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    },
+    {
+     "to": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+     "side": "Temple covenants",
+     "side_fr": "Les alliances du temple"
+    },
+    {
+     "to": "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?",
+     "side": "Temple marriage",
+     "side_fr": "Le mariage au temple"
+    }
+   ]
+  },
+  {
+   "match": "Why Were the Former Symbolic Penalties Removed from the Temple Ceremony?",
+   "links": [
+    {
+     "to": "Do Temple Ordinances Ever Change in Wording or Method?",
+     "side": "Changes in ordinances",
+     "side_fr": "Les changements dans les ordonnances"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    },
+    {
+     "to": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+     "side": "Temple covenants",
+     "side_fr": "Les alliances du temple"
+    }
+   ]
+  },
+  {
+   "match": "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?",
+   "links": [
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    },
+    {
+     "to": "What Is the Baptismal Covenant?",
+     "side": "The baptismal covenant",
+     "side_fr": "L’alliance du baptême"
+    },
+    {
+     "to": "What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?",
+     "side": "New and everlasting covenant",
+     "side_fr": "L’alliance nouvelle et éternelle"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Second Anointing, and What Is Its Place in Temple Worship?",
+   "links": [
+    {
+     "to": "What does it mean to make one's calling and election sure?",
+     "side": "Calling and election",
+     "side_fr": "La vocation et l’élection"
+    },
+    {
+     "to": "What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?",
+     "side": "Holy Spirit of Promise",
+     "side_fr": "Le Saint-Esprit de promesse"
+    },
+    {
+     "to": "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?",
+     "side": "Temple marriage",
+     "side_fr": "Le mariage au temple"
+    }
+   ]
+  },
+  {
+   "match": "Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
+   "links": [
+    {
+     "to": "What Is the Meaning of the Temple Veil and Its Symbolic Marks?",
+     "side": "The temple veil",
+     "side_fr": "Le voile du temple"
+    },
+    {
+     "to": "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
+     "side": "Temples in scripture",
+     "side_fr": "Les temples dans les Écritures"
+    },
+    {
+     "to": "What Is the Connection Between Temple Ceremonies and Freemasonry?",
+     "side": "Temple ceremonies and Freemasonry",
+     "side_fr": "Le temple et la franc-maçonnerie"
+    }
+   ]
+  },
+  {
+   "match": "What Do the Marks on Temple Garments Represent?",
+   "links": [
+    {
+     "to": "What Is the True Purpose and Spiritual Significance of Temple Garments?",
+     "side": "Temple garments",
+     "side_fr": "Les garments du temple"
+    },
+    {
+     "to": "What Is the Meaning of the Temple Veil and Its Symbolic Marks?",
+     "side": "The temple veil",
+     "side_fr": "Le voile du temple"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    }
+   ]
+  },
+  {
+   "match": "What Is the Meaning of the Temple Veil and Its Symbolic Marks?",
+   "links": [
+    {
+     "to": "Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
+     "side": "Temple symbols",
+     "side_fr": "Les symboles du temple"
+    },
+    {
+     "to": "What Do the Marks on Temple Garments Represent?",
+     "side": "Marks on the garment",
+     "side_fr": "Les marques sur le garment"
+    },
+    {
+     "to": "Why Are Temples Not Open to Everyone After Dedication?",
+     "side": "Temples after dedication",
+     "side_fr": "Les temples après la dédicace"
+    }
+   ]
+  },
+  {
+   "match": "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
+   "links": [
+    {
+     "to": "Why Are Temples Not Open to Everyone After Dedication?",
+     "side": "Temples after dedication",
+     "side_fr": "Les temples après la dédicace"
+    },
+    {
+     "to": "What Was the Kirtland Temple, and What Happened There?",
+     "side": "The Kirtland Temple",
+     "side_fr": "Le temple de Kirtland"
+    },
+    {
+     "to": "Why Do Similar Rites Appear in So Many Ancient Religions?",
+     "side": "Similar ancient rites",
+     "side_fr": "Des rites anciens semblables"
+    }
+   ]
+  },
+  {
+   "match": "Do Temple Ordinances Ever Change in Wording or Method?",
+   "links": [
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    },
+    {
+     "to": "If God Never Changes, Why Does He Continue to Give New Revelation?",
+     "side": "God does not change",
+     "side_fr": "Dieu ne change pas"
+    },
+    {
+     "to": "How Was the Sacrament Changed After the Apostles?",
+     "side": "Sacrament after the apostles",
+     "side_fr": "La Sainte-Cène après les apôtres"
+    }
+   ]
+  },
+  {
+   "match": "Why Do Adam and Eve Matter to Temple Worship?",
+   "links": [
+    {
+     "to": "The Fall of Adam: Why Was It Necessary in God's Plan?",
+     "side": "The Fall",
+     "side_fr": "La chute"
+    },
+    {
+     "to": "Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
+     "side": "Marriage after death",
+     "side_fr": "Le mariage après la mort"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    }
+   ]
+  },
+  {
+   "match": "Does Scripture Speak of a New Name Given by God?",
+   "links": [
+    {
+     "to": "What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?",
+     "side": "Holy Spirit of Promise",
+     "side_fr": "Le Saint-Esprit de promesse"
+    },
+    {
+     "to": "What does it mean to be born again?",
+     "side": "Born again",
+     "side_fr": "Né de nouveau"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
+    }
+   ]
+  },
+  {
+   "match": "Are Men and Women Equal Before God in Eternity?",
+   "links": [
+    {
+     "to": "Why did God ordain marriage and family?",
+     "side": "Why marriage",
+     "side_fr": "Pourquoi le mariage"
+    },
+    {
+     "to": "Do Women Receive Priesthood Power and Exercise Priesthood Authority?",
+     "side": "Women and priesthood power",
+     "side_fr": "Les femmes et la puissance de la prêtrise"
+    },
+    {
+     "to": "What does the Bible teach about the role of women in the Church?",
+     "side": "Women in the Bible",
+     "side_fr": "Les femmes dans la Bible"
+    }
+   ]
+  },
+  {
+   "match": "What Was the Kirtland Temple, and What Happened There?",
+   "links": [
+    {
+     "to": "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
+     "side": "Temples in scripture",
+     "side_fr": "Les temples dans les Écritures"
+    },
+    {
+     "to": "How Did Elijah Fulfill Malachi's Prophecy?",
+     "side": "Elijah’s promise",
+     "side_fr": "La promesse d’Élie"
+    },
+    {
+     "to": "What Happens Inside Temples, and Why Are the Ordinances Sacred?",
+     "side": "Inside the temple",
+     "side_fr": "Dans le temple"
     }
    ]
   }
