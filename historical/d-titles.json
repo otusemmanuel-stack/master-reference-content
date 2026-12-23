@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A title makes one member better than another.",
+    "truth": "The bishop will be released one day and sit in the back row again. He was your brother before the call, and he will be your brother after it. The Savior warned His disciples about loving titles, and He told them why.",
+    "ref": "Matthew 23:8",
+    "verse": "“one is your Master, even Christ; and all ye are brethren.”"
+   },
+   {
+    "say": "To be president is to be served.",
+    "truth": "In the world, important people have others to carry their bags. The Savior said that it would be the other way round among us. If you want to find the greatest person in a ward or branch, look for the one stacking the chairs.",
+    "ref": "Mark 10:43",
+    "verse": "“whosoever will be great among you, shall be your minister”"
+   },
+   {
+    "say": "It would be humbler to use no titles at all.",
+    "truth": "A title can remind a man of his duty each time he hears it. The Savior did not refuse His own. He agreed with it, and at that moment He had just finished washing their feet.",
+    "ref": "John 13:13",
+    "verse": "“Ye call me Master and Lord: and ye say well; for so I am.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The highest title anyone can wear is disciple of Jesus Christ. It is open to all of us."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un titre rend un membre meilleur qu’un autre.",
+    "truth": "L’évêque sera relevé un jour et retrouvera sa place au dernier rang. Il était votre frère avant l’appel, et il le sera après. Le Sauveur a mis ses disciples en garde contre l’amour des titres, et il leur a dit pourquoi.",
+    "ref": "Matthieu 23:8",
+    "verse": "« un seul est votre Maître, et vous êtes tous frères. »"
+   },
+   {
+    "say": "Être président, c’est être servi.",
+    "truth": "Dans le monde, les gens importants ont quelqu’un pour porter leurs sacs. Le Sauveur a dit que ce serait l’inverse parmi nous. Si vous cherchez le plus grand dans une paroisse ou une branche, regardez celui qui range les chaises.",
+    "ref": "Marc 10:43",
+    "verse": "« quiconque veut être grand parmi vous, qu’il soit votre serviteur »"
+   },
+   {
+    "say": "Il serait plus humble de n’employer aucun titre.",
+    "truth": "Un titre peut rappeler à un homme son devoir chaque fois qu’il l’entend. Le Sauveur n’a pas refusé le sien. Il l’a accepté, et à ce moment-là il venait de leur laver les pieds.",
+    "ref": "Jean 13:13",
+    "verse": "« Vous m’appelez Maître et Seigneur ; et vous dites bien, car je le suis. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le plus haut titre que l’on puisse porter est celui de disciple de Jésus-Christ. Il est ouvert à chacun de nous."
+  }
+ }
+}

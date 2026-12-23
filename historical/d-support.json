@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God never planned for His servants to be supported.",
+    "truth": "The tribe of Levi was not given a share of the land as the other tribes were. They were to give their days to the tabernacle, so the Lord told the other tribes to feed them. He explained it to them in plain words.",
+    "ref": "Numbers 18:31",
+    "verse": "“it is your reward for your service in the tabernacle of the congregation.”"
+   },
+   {
+    "say": "If they had faith, they would find a way without help.",
+    "truth": "Nehemiah came back to Jerusalem and found the house of God nearly empty. The singers and the Levites had not lost their faith. They had children to feed. He asked the people to start giving again, and the songs came back.",
+    "ref": "Nehemiah 13:10",
+    "verse": "“the Levites and the singers, that did the work, were fled every one to his field.”"
+   },
+   {
+    "say": "Help with living costs proves that they do it for the money.",
+    "truth": "Many of them left good careers when the call came. Paul once thanked the Saints at Philippi for a gift they had sent him in prison. He was glad of it. But look at what he said he was hoping for.",
+    "ref": "Philippians 4:17",
+    "verse": "“Not because I desire a gift: but I desire fruit that may abound to your account.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "What matters is whom a man is serving. Those who serve Jesus Christ with a true heart are not working for pay, even when their needs are met."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu n’a jamais prévu que ses serviteurs soient soutenus.",
+    "truth": "La tribu de Lévi n’a pas reçu de part du pays comme les autres tribus. Elle devait consacrer ses journées au tabernacle, alors le Seigneur a demandé aux autres tribus de la nourrir. Il le leur a expliqué simplement.",
+    "ref": "Nombres 18:31",
+    "verse": "« c’est votre salaire pour le service que vous faites dans la tente d’assignation. »"
+   },
+   {
+    "say": "S’ils avaient la foi, ils se débrouilleraient sans aide.",
+    "truth": "Néhémie est revenu à Jérusalem et a trouvé la maison de Dieu presque vide. Les chantres et les Lévites n’avaient pas perdu la foi. Ils avaient des enfants à nourrir. Il a demandé au peuple de recommencer à donner, et les chants sont revenus.",
+    "ref": "Néhémie 13:10",
+    "verse": "« les Lévites et les chantres chargés du service s’étaient enfuis chacun dans son territoire. »"
+   },
+   {
+    "say": "Une aide pour vivre prouve qu’ils le font pour l’argent.",
+    "truth": "Beaucoup ont quitté une bonne carrière quand l’appel est venu. Paul a un jour remercié les saints de Philippes d’un don envoyé dans sa prison. Il en était heureux. Mais regardez ce qu’il disait espérer.",
+    "ref": "Philippiens 4:17",
+    "verse": "« Ce n’est pas que je recherche les dons ; mais je recherche le fruit qui abonde pour votre compte. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce qui compte, c’est de savoir qui un homme sert. Ceux qui servent Jésus-Christ d’un cœur sincère ne travaillent pas pour de l’argent, même quand on pourvoit à leurs besoins."
+  }
+ }
+}

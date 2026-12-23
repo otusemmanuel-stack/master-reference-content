@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A happy plan would have no death in it.",
+    "truth": "Alma’s son thought the same. Alma asked him to picture Adam living for ever in his sins, with no time to change and no way back to God. Death is a door in the plan, and the plan would not work without it.",
+    "ref": "Alma 42:8",
+    "verse": "“that would destroy the great plan of happiness.”"
+   },
+   {
+    "say": "Happiness means having no problems.",
+    "truth": "David hid in caves and buried a son. He still wrote about joy, and he knew where it is kept. It is not in an easy year. It is in being near God, and that can begin in a very hard one.",
+    "ref": "Psalm 16:11",
+    "verse": "“in thy presence is fulness of joy”"
+   },
+   {
+    "say": "In heaven we will be spirits, and we will not need bodies.",
+    "truth": "You will hug people there. Jacob could hardly contain himself when he taught this. The spirit goes back into the body, and nothing can part them again. The hands you miss will be hands.",
+    "ref": "2 Nephi 9:13",
+    "verse": "“the spirit and the body is restored to itself again, and all men become incorruptible, and immortal”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God did not send us here to see who would fail. He sent us to become like Him, and He sent Jesus Christ to bring us home together."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un plan de bonheur ne comporterait pas la mort.",
+    "truth": "Le fils d’Alma le pensait aussi. Alma lui a demandé d’imaginer Adam vivant à jamais dans ses péchés, sans temps pour changer et sans chemin vers Dieu. La mort est une porte dans le plan, et le plan ne marcherait pas sans elle.",
+    "ref": "Alma 42:8",
+    "verse": "« cela détruirait le grand plan du bonheur. »"
+   },
+   {
+    "say": "Le bonheur, c’est de ne pas avoir de problèmes.",
+    "truth": "David s’est caché dans des grottes et a enterré un fils. Il a pourtant écrit sur la joie, et il savait où elle se trouve. Elle n’est pas dans une année facile. Elle est auprès de Dieu, et cela peut commencer dans une année très dure.",
+    "ref": "Psaumes 16:11",
+    "verse": "« Il y a d’abondantes joies devant ta face »"
+   },
+   {
+    "say": "Au ciel, nous serons des esprits, et nous n’aurons pas besoin de corps.",
+    "truth": "Vous y serrerez des gens dans vos bras. Jacob contenait à peine sa joie quand il enseignait cela. L’esprit revient dans le corps, et rien ne peut plus les séparer. Les mains qui vous manquent seront de vraies mains.",
+    "ref": "2 Néphi 9:13",
+    "verse": "« l’esprit et le corps sont rendus l’un à l’autre, et tous les hommes deviennent incorruptibles et immortels »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu ne nous a pas envoyés ici pour voir qui échouerait. Il nous a envoyés pour que nous devenions comme lui, et il a envoyé Jésus-Christ pour nous ramener ensemble à la maison."
+  }
+ }
+}

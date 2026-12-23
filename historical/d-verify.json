@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A prophet knows things in a way that I never can.",
+    "truth": "Alma was the high priest over the whole Church, and an angel had once spoken to him. When he told the people how he knew, he did not mention the angel. He spoke of something any of them could do that same week.",
+    "ref": "Alma 5:46",
+    "verse": "“I have fasted and prayed many days that I might know these things of myself”"
+   },
+   {
+    "say": "I must have every answer before I take one step.",
+    "truth": "Nathanael had a fair doubt. Nothing important had ever come from Nazareth. Philip could not explain it all, so he gave his friend an invitation. Nathanael went, and he found out for himself.",
+    "ref": "John 1:46",
+    "verse": "“Can there any good thing come out of Nazareth? Philip saith unto him, Come and see.”"
+   },
+   {
+    "say": "Time will never tell us anything.",
+    "truth": "A teacher of the law named Gamaliel saw how angry the council was with the Apostles. He told them to leave the men alone and watch. If it was only a human work, it would fall by itself. If not, he warned them what they would be doing.",
+    "ref": "Acts 5:39",
+    "verse": "“if it be of God, ye cannot overthrow it”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A true prophet is glad to be tested. He points to Jesus Christ, and he sends you to God for the answer."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un prophète sait les choses d’une façon qui m’est impossible.",
+    "truth": "Alma était le grand prêtre de toute l’Église, et un ange lui avait parlé un jour. Quand il a dit au peuple comment il savait, il n’a pas parlé de l’ange. Il a parlé d’une chose que chacun d’eux pouvait faire la semaine même.",
+    "ref": "Alma 5:46",
+    "verse": "« j’ai jeûné et prié de nombreux jours afin de connaître ces choses par moi-même »"
+   },
+   {
+    "say": "Je dois avoir toutes les réponses avant de faire un seul pas.",
+    "truth": "Nathanaël avait un doute raisonnable. Rien d’important n’était jamais venu de Nazareth. Philippe ne pouvait pas tout expliquer, alors il a invité son ami. Nathanaël y est allé, et il a découvert par lui-même.",
+    "ref": "Jean 1:46",
+    "verse": "« Peut-il venir de Nazareth quelque chose de bon ? Philippe lui répondit : Viens, et vois. »"
+   },
+   {
+    "say": "Le temps ne nous apprendra jamais rien.",
+    "truth": "Un docteur de la loi nommé Gamaliel voyait la colère du conseil contre les apôtres. Il leur a dit de laisser ces hommes tranquilles et d’attendre. Si l’œuvre était humaine, elle tomberait d’elle-même. Sinon, il les a prévenus de ce qu’ils feraient.",
+    "ref": "Actes 5:39",
+    "verse": "« si elle vient de Dieu, vous ne pourrez la détruire »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un vrai prophète est heureux qu’on le mette à l’épreuve. Il montre Jésus-Christ, et il vous envoie demander la réponse à Dieu."
+  }
+ }
+}

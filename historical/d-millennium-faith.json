@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "People will be forced to believe.",
+    "truth": "God had the power to force us from the beginning, and He has never used it. A king can make a man bow, but not love. The Lord’s own rule about conscience does not change when He comes to reign.",
+    "ref": "Doctrine and Covenants 134:4",
+    "verse": "“men are amenable to him, and to him only, for the exercise of it”"
+   },
+   {
+    "say": "Good people of other faiths will be put out.",
+    "truth": "Those who lived with honour will be there, and they will bring their questions with them. Zechariah saw how it will happen. It looks less like a law and more like someone catching hold of a friend’s sleeve.",
+    "ref": "Zechariah 8:23",
+    "verse": "“We will go with you: for we have heard that God is with you.”"
+   },
+   {
+    "say": "We will still argue about who was right.",
+    "truth": "Much of our arguing comes from what we do not know. The day is coming when He will answer the questions that divided families and nations. Until then we can speak softly.",
+    "ref": "Doctrine and Covenants 101:32",
+    "verse": "“in that day when the Lord shall come, he shall reveal all things”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No one will be dragged to Him. When they see Jesus Christ as He is, they will want to come."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les gens seront forcés de croire.",
+    "truth": "Dieu avait dès le début le pouvoir de nous forcer, et il ne s’en est jamais servi. Un roi peut obliger un homme à s’incliner, mais pas à aimer. La règle du Seigneur sur la conscience ne change pas quand il vient régner.",
+    "ref": "Doctrine et Alliances 134:4",
+    "verse": "« les hommes sont responsables devant lui, et devant lui seul, de l’exercice de leur religion »"
+   },
+   {
+    "say": "Les gens de bien des autres religions seront chassés.",
+    "truth": "Ceux qui ont vécu avec honneur seront là, et ils apporteront leurs questions. Zacharie a vu comment cela se passera. Cela ressemble moins à une loi qu’à quelqu’un qui attrape la manche d’un ami.",
+    "ref": "Zacharie 8:23",
+    "verse": "« Nous irons avec vous, car nous avons appris que Dieu est avec vous. »"
+   },
+   {
+    "say": "Nous nous disputerons encore pour savoir qui avait raison.",
+    "truth": "Une grande partie de nos disputes vient de ce que nous ne savons pas. Le jour vient où il répondra aux questions qui ont divisé des familles et des nations. D’ici là, nous pouvons parler doucement.",
+    "ref": "Doctrine et Alliances 101:32",
+    "verse": "« ce jour-là où le Seigneur viendra, il révélera tout »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Personne ne sera traîné vers lui. Quand ils verront Jésus-Christ tel qu’il est, ils voudront venir."
+  }
+ }
+}

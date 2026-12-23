@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I am giving God something of mine.",
+    "truth": "David gathered gold for the temple, and he had given more than anyone. Then he laughed at himself a little in his prayer. Who can give God a present? A child buys his father a gift with his father’s money.",
+    "ref": "1 Chronicles 29:14",
+    "verse": "“all things come of thee, and of thine own have we given thee.”"
+   },
+   {
+    "say": "I will pay when there is something left over.",
+    "truth": "There is never anything left over. Those who pay first will tell you so, and so will those who pay last. Solomon was good with money, and he said where on the list to put the Lord.",
+    "ref": "Proverbs 3:9",
+    "verse": "“Honour the LORD with thy substance, and with the firstfruits of all thine increase”"
+   },
+   {
+    "say": "God is only interested in the money.",
+    "truth": "He does not need it. He is watching to see whether we can be trusted. Money is a small thing to Him, a kind of practice. The Savior asked what will happen when He wants to give us something greater.",
+    "ref": "Luke 16:11",
+    "verse": "“If therefore ye have not been faithful in the unrighteous mammon, who will commit to your trust the true riches?”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Ten parts came from Him, and He asks for one. Jesus Christ gave everything, and He watches how we hold what is left."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je donne à Dieu quelque chose qui est à moi.",
+    "truth": "David rassemblait de l’or pour le temple, et il avait donné plus que quiconque. Puis, dans sa prière, il s’est étonné de lui-même. Qui peut faire un cadeau à Dieu ? Un enfant achète un présent à son père avec l’argent de son père.",
+    "ref": "1 Chroniques 29:14",
+    "verse": "« Tout vient de toi, et nous recevons de ta main ce que nous t’offrons. »"
+   },
+   {
+    "say": "Je paierai quand il restera quelque chose.",
+    "truth": "Il ne reste jamais rien. Ceux qui paient en premier vous le diront, et ceux qui paient en dernier aussi. Salomon savait gérer l’argent, et il a dit à quelle place mettre le Seigneur.",
+    "ref": "Proverbes 3:9",
+    "verse": "« Honore l’Éternel avec tes biens, Et avec les prémices de tout ton revenu »"
+   },
+   {
+    "say": "Dieu ne s’intéresse qu’à l’argent.",
+    "truth": "Il n’en a pas besoin. Il regarde si l’on peut nous faire confiance. L’argent est peu de chose pour lui, une sorte d’exercice. Le Sauveur a demandé ce qui arrivera quand il voudra nous donner quelque chose de plus grand.",
+    "ref": "Luc 16:11",
+    "verse": "« Si donc vous n’avez pas été fidèles dans les richesses injustes, qui vous confiera les véritables ? »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les dix parts viennent de lui, et il en demande une. Jésus-Christ a tout donné, et il regarde comment nous tenons le reste."
+  }
+ }
+}

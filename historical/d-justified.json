@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Only people with a clean record can be justified.",
+    "truth": "Two men went to the temple to pray. One listed his good deeds. The other stood far off, and he could only ask for mercy. The Savior tells us which one went home right with God.",
+    "ref": "Luke 18:14",
+    "verse": "“this man went down to his house justified rather than the other”"
+   },
+   {
+    "say": "I make myself holy by trying harder.",
+    "truth": "Trying matters, and so does fasting, and so does prayer. Yet when Mormon explained how hearts were made holy in the days of Helaman, he named one thing. They had stopped holding something back.",
+    "ref": "Helaman 3:35",
+    "verse": "“sanctification cometh because of their yielding their hearts unto God.”"
+   },
+   {
+    "say": "These are long words for scholars.",
+    "truth": "The prophet Zechariah saw them as a picture. A man named Joshua stood before the Lord in filthy clothes, with Satan there to accuse him. The dirty clothes were taken off. Then he was given clean ones. That is the whole lesson.",
+    "ref": "Zechariah 3:4",
+    "verse": "“I have caused thine iniquity to pass from thee, and I will clothe thee with change of raiment”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He clears your name, and then He heals your heart. Jesus Christ never does the first without wanting to do the second."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Seuls ceux qui ont un passé propre peuvent être justifiés.",
+    "truth": "Deux hommes sont montés au temple pour prier. L’un a énuméré ses bonnes actions. L’autre se tenait loin, et il ne pouvait que demander miséricorde. Le Sauveur nous dit lequel est rentré chez lui en règle avec Dieu.",
+    "ref": "Luc 18:14",
+    "verse": "« celui-ci descendit dans sa maison justifié, plutôt que l’autre »"
+   },
+   {
+    "say": "Je me rends saint en faisant plus d’efforts.",
+    "truth": "Les efforts comptent, le jeûne aussi, la prière aussi. Pourtant, quand Mormon a expliqué comment des cœurs sont devenus saints au temps d’Hélaman, il a nommé une seule chose. Ils avaient cessé de garder quelque chose pour eux.",
+    "ref": "Hélaman 3:35",
+    "verse": "« sanctification qui venait de ce qu’ils avaient livré leur cœur à Dieu. »"
+   },
+   {
+    "say": "Ce sont de grands mots pour les savants.",
+    "truth": "Le prophète Zacharie les a vus comme un tableau. Un homme nommé Josué se tenait devant le Seigneur avec des vêtements sales, et Satan était là pour l’accuser. On lui a ôté les vêtements sales. Puis on lui en a donné de propres. Toute la leçon est là.",
+    "ref": "Zacharie 3:4",
+    "verse": "« je t’enlève ton iniquité, et je te revêts d’habits de fête »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il efface votre dette, puis il guérit votre cœur. Jésus-Christ ne fait jamais la première chose sans vouloir faire la seconde."
+  }
+ }
+}

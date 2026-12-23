@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Today, educated people have grown out of believing in him.",
+    "truth": "A thief is happiest when the family is sure that there are no thieves. Nephi saw our day, and he heard what the enemy would whisper to clever people. It is his best disguise.",
+    "ref": "2 Nephi 28:22",
+    "verse": "“he saith unto them: I am no devil, for there is none”"
+   },
+   {
+    "say": "I would know him if he came near me.",
+    "truth": "He almost never looks like evil. He looks like a shortcut, or like a feeling that says you deserve it. Paul warned good church people about this, because they were the ones being fooled.",
+    "ref": "2 Corinthians 11:14",
+    "verse": "“Satan himself is transformed into an angel of light.”"
+   },
+   {
+    "say": "If he is after me, I have no hope.",
+    "truth": "Satan asked for Simon Peter. The Savior told Peter so, and then He told him something better: “I have prayed for thee”. Peter did fall that night, and he got up again. Someone who prays for you is stronger than someone who hunts you.",
+    "ref": "Luke 22:31",
+    "verse": "“Satan hath desired to have you, that he may sift you as wheat”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Satan is real, but he is not strong enough to take what you place in the hands of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Aujourd’hui, les gens instruits ne croient plus à cela.",
+    "truth": "Un voleur n’est jamais aussi content que lorsque la famille est sûre qu’il n’y a pas de voleurs. Néphi a vu notre époque, et il a entendu ce que l’ennemi chuchoterait aux gens intelligents. C’est son meilleur déguisement.",
+    "ref": "2 Néphi 28:22",
+    "verse": "« Je ne suis pas un démon, car il n’y en a pas »"
+   },
+   {
+    "say": "Je le reconnaîtrais s’il s’approchait de moi.",
+    "truth": "Il ne ressemble presque jamais au mal. Il ressemble à un raccourci, ou à une voix qui dit que vous le méritez bien. Paul en a averti de bons croyants, car c’étaient eux qu’on trompait.",
+    "ref": "2 Corinthiens 11:14",
+    "verse": "« Satan lui-même se déguise en ange de lumière. »"
+   },
+   {
+    "say": "S’il me poursuit, je n’ai aucun espoir.",
+    "truth": "Satan a réclamé Simon Pierre. Le Sauveur l’a dit à Pierre, puis il lui a dit quelque chose de meilleur : il avait prié pour lui. Pierre est tombé cette nuit-là, et il s’est relevé. Celui qui prie pour vous est plus fort que celui qui vous poursuit.",
+    "ref": "Luc 22:31",
+    "verse": "« Satan vous a réclamés, pour vous cribler comme le froment »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Satan est réel, mais il n’est pas assez fort pour prendre ce que vous mettez entre les mains de Jésus-Christ."
+  }
+ }
+}

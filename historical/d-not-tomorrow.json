@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I still have plenty of time.",
+    "truth": "A farmer in one of the Savior’s stories had a good year. He planned bigger barns and many years of rest. He was a hard worker, and he had thought of everything except one thing.",
+    "ref": "Luke 12:20",
+    "verse": "“this night thy soul shall be required of thee”"
+   },
+   {
+    "say": "I will come when I feel ready.",
+    "truth": "Lot believed the angels, and still he could not make himself leave. Morning was coming, and he stood there. God did not leave him because he was slow. If you cannot start, ask for a hand.",
+    "ref": "Genesis 19:16",
+    "verse": "“while he lingered, the men laid hold upon his hand, and upon the hand of his wife, and upon the hand of his two daughters; the LORD being merciful unto him”"
+   },
+   {
+    "say": "Repentance is sad, so I put it off to enjoy my life.",
+    "truth": "It is the end of a heavy load. Nobody says “I will put my load down next year”. Paul had felt what it is to be free, and he could not understand why anyone would wait.",
+    "ref": "2 Corinthians 6:2",
+    "verse": "“behold, now is the accepted time; behold, now is the day of salvation.)”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ is ready now. You will never find Him too busy, and He is always glad to see you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "J’ai encore tout le temps.",
+    "truth": "Un cultivateur, dans une histoire du Sauveur, avait eu une bonne année. Il prévoyait des greniers plus grands et de longues années de repos. Il travaillait dur, et il avait pensé à tout, sauf à une chose.",
+    "ref": "Luc 12:20",
+    "verse": "« cette nuit même ton âme te sera redemandée »"
+   },
+   {
+    "say": "Je viendrai quand je me sentirai prêt.",
+    "truth": "Lot croyait les anges, et pourtant il n’arrivait pas à partir. Le matin venait, et il restait là. Dieu ne l’a pas abandonné parce qu’il était lent. Si vous n’arrivez pas à commencer, demandez une main.",
+    "ref": "Genèse 19:16",
+    "verse": "« comme il tardait, les hommes le saisirent par la main, lui, sa femme et ses deux filles, car l’Éternel voulait l’épargner »"
+   },
+   {
+    "say": "Le repentir est triste, donc je le remets pour profiter de la vie.",
+    "truth": "C’est la fin d’un lourd fardeau. Personne ne dit « Je poserai mon fardeau l’an prochain ». Paul avait senti ce que c’est que d’être libre, et il ne comprenait pas pourquoi on attendrait.",
+    "ref": "2 Corinthiens 6:2",
+    "verse": "« Voici maintenant le temps favorable, voici maintenant le jour du salut. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ est prêt maintenant. Vous le trouverez toujours libre, et toujours heureux de vous voir."
+  }
+ }
+}

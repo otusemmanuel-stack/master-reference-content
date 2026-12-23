@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He may already have come in secret.",
+    "truth": "People will tell you that He is in a certain house or a certain desert place, and that only their group has seen Him. The Savior expected this, and He told us what to do about it.",
+    "ref": "Matthew 24:26",
+    "verse": "“if they shall say unto you, Behold, he is in the desert; go not”"
+   },
+   {
+    "say": "Only the good will see the last coming.",
+    "truth": "Some appearances are for a few. The great one is for all. John thought of the soldiers who had held the nails and the spear. He had stood near the cross that day, and he knew that they too would look at Him again.",
+    "ref": "Revelation 1:7",
+    "verse": "“he cometh with clouds; and every eye shall see him”"
+   },
+   {
+    "say": "Someone in the Church must know the day.",
+    "truth": "No prophet has been told, and any person who names a date has not heard it from God. Even angels are waiting. The Lord settled the matter in 1831.",
+    "ref": "Doctrine and Covenants 49:7",
+    "verse": "“the hour and the day no man knoweth, neither the angels in heaven, nor shall they know until he comes”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Those who have learned to know Him in small moments will be glad on the great day. Jesus Christ will not come as a stranger to them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il est peut-être déjà venu en secret.",
+    "truth": "Des gens vous diront qu’il est dans telle maison ou dans tel désert, et que seul leur groupe l’a vu. Le Sauveur s’y attendait, et il nous a dit quoi faire.",
+    "ref": "Matthieu 24:26",
+    "verse": "« Si donc on vous dit : Voici, il est dans le désert, n’y allez pas »"
+   },
+   {
+    "say": "Seuls les bons verront la dernière venue.",
+    "truth": "Certaines apparitions sont pour quelques-uns. La grande sera pour tous. Jean pensait aux soldats qui avaient tenu les clous et la lance. Il était près de la croix ce jour-là, et il savait qu’eux aussi le regarderaient de nouveau.",
+    "ref": "Apocalypse 1:7",
+    "verse": "« il vient avec les nuées. Et tout œil le verra, même ceux qui l’ont percé »"
+   },
+   {
+    "say": "Quelqu’un dans l’Église doit connaître le jour.",
+    "truth": "Aucun prophète ne l’a appris, et celui qui annonce une date ne la tient pas de Dieu. Même les anges attendent. Le Seigneur a réglé la question en 1831.",
+    "ref": "Doctrine et Alliances 49:7",
+    "verse": "« l’heure et le jour, nul ne les connaît, ni les anges dans le ciel, et ils ne le sauront pas avant qu’il ne vienne »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ceux qui ont appris à le connaître dans les petits moments seront heureux au grand jour. Jésus-Christ ne viendra pas à eux comme un étranger."
+  }
+ }
+}

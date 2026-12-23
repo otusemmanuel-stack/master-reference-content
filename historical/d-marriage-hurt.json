@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If I forgive, I must never feel angry again.",
+    "truth": "Anger is a feeling, and it may come back when a song or a street reminds you. Paul did not say that you will not feel it. He told us not to feed it, and he told us when to put it down.",
+    "ref": "Ephesians 4:26",
+    "verse": "“Be ye angry, and sin not: let not the sun go down upon your wrath”"
+   },
+   {
+    "say": "We never need to talk about it again.",
+    "truth": "Silence can look like peace. Joseph’s brothers had sold him, and he forgave them. But first there were tears, and after the tears there was something that had been missing for more than twenty years.",
+    "ref": "Genesis 45:15",
+    "verse": "“he kissed all his brethren, and wept upon them: and after that his brethren talked with him”"
+   },
+   {
+    "say": "I forgave, so I must trust again tomorrow.",
+    "truth": "Forgiveness is given. Trust is grown. The one who broke it has to plant it again with small true acts, week after week. The Proverbs describe the home that you are both working for.",
+    "ref": "Proverbs 31:11",
+    "verse": "“The heart of her husband doth safely trust in her”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He forgave you first. Two people who both remember that can begin again, and Jesus Christ will stand between them."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si je pardonne, je ne dois plus jamais ressentir de colère.",
+    "truth": "La colère est un sentiment, et elle peut revenir quand une chanson ou une rue vous rappelle ce qui s’est passé. Paul n’a pas dit que vous ne la sentiriez pas. Il nous a dit de ne pas la nourrir, et quand la déposer.",
+    "ref": "Éphésiens 4:26",
+    "verse": "« Si vous vous mettez en colère, ne péchez point ; que le soleil ne se couche pas sur votre colère »"
+   },
+   {
+    "say": "Nous n’avons plus jamais besoin d’en parler.",
+    "truth": "Le silence peut ressembler à la paix. Les frères de Joseph l’avaient vendu, et il leur a pardonné. Mais il y a d’abord eu des larmes, et après les larmes, quelque chose qui manquait depuis plus de vingt ans.",
+    "ref": "Genèse 45:15",
+    "verse": "« Il embrassa aussi tous ses frères, en pleurant. Après quoi, ses frères s’entretinrent avec lui »"
+   },
+   {
+    "say": "J’ai pardonné, donc je dois de nouveau faire confiance demain.",
+    "truth": "Le pardon se donne. La confiance pousse. Celui qui l’a brisée doit la replanter par de petits actes sincères, semaine après semaine. Les Proverbes décrivent le foyer pour lequel vous travaillez tous les deux.",
+    "ref": "Proverbes 31:11",
+    "verse": "« Le cœur de son mari a confiance en elle »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il vous a pardonné le premier. Deux personnes qui s’en souviennent peuvent recommencer, et Jésus-Christ se tiendra entre elles."
+  }
+ }
+}

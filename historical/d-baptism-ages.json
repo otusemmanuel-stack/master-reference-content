@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Noah only warned people about rain.",
+    "truth": "He preached the gospel for many years, and he told them by whose name they could be saved. The flood came because they would not listen. The invitation had been there first, and he told them that it was not new.",
+    "ref": "Moses 8:24",
+    "verse": "“be baptized in the name of Jesus Christ, the Son of God, even as our fathers”"
+   },
+   {
+    "say": "The Jews had never heard of being born of water.",
+    "truth": "When Nicodemus was puzzled, the Savior was surprised at him. He was a famous teacher, and he had read the prophets all his life. The Savior spoke as if a teacher of Israel should have known.",
+    "ref": "John 3:10",
+    "verse": "“Art thou a master of Israel, and knowest not these things?”"
+   },
+   {
+    "say": "God changes His plan as the world changes.",
+    "truth": "If He had one way for Adam and another way for you, which of you would He love more? He has one Son, one gospel and one door. The last prophet of the Old Testament wrote down what God said about Himself.",
+    "ref": "Malachi 3:6",
+    "verse": "“I am the LORD, I change not”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Adam went into the water because of a Savior who had not yet come. You go because He has come. It is the same Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Noé n’a fait qu’avertir les gens qu’il allait pleuvoir.",
+    "truth": "Il a prêché l’Évangile pendant de longues années, et il leur a dit au nom de qui ils pouvaient être sauvés. Le déluge est venu parce qu’ils n’ont pas voulu écouter. L’invitation était venue d’abord, et il leur a dit qu’elle n’était pas nouvelle.",
+    "ref": "Moïse 8:24",
+    "verse": "« soyez baptisés au nom de Jésus-Christ, le Fils de Dieu, tout comme nos pères »"
+   },
+   {
+    "say": "Les Juifs n’avaient jamais entendu parler de naître d’eau.",
+    "truth": "Quand Nicodème s’est montré perplexe, le Sauveur s’est étonné. C’était un maître célèbre, qui lisait les prophètes depuis toujours. Le Sauveur lui a parlé comme si un docteur d’Israël aurait dû savoir.",
+    "ref": "Jean 3:10",
+    "verse": "« Tu es le docteur d’Israël, et tu ne sais pas ces choses ! »"
+   },
+   {
+    "say": "Dieu change son plan quand le monde change.",
+    "truth": "S’il avait un chemin pour Adam et un autre pour vous, lequel de vous deux aimerait-il le plus ? Il a un seul Fils, un seul Évangile et une seule porte. Le dernier prophète de l’Ancien Testament a écrit ce que Dieu disait de lui-même.",
+    "ref": "Malachie 3:6",
+    "verse": "« je suis l’Éternel, je ne change pas »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Adam est entré dans l’eau à cause d’un Sauveur qui n’était pas encore venu. Vous y entrez parce qu’il est venu. C’est le même Jésus-Christ."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "My husband or wife left me, so God counts it against me.",
+    "truth": "You cannot force another person to keep a promise. Paul was asked about someone whose partner had gone, and he did not put the blame on the one who was left. He spoke of peace.",
+    "ref": "1 Corinthians 7:15",
+    "verse": "“God hath called us to peace.”"
+   },
+   {
+    "say": "Now I will always be marked by it.",
+    "truth": "God could have used many pictures for His love. He chose a wife who had been sent away and was grieving, and He said that He was the one calling her back. He did not look at her and see a failure.",
+    "ref": "Isaiah 54:6",
+    "verse": "“the LORD hath called thee as a woman forsaken and grieved in spirit”"
+   },
+   {
+    "say": "We argue often, so we should end it.",
+    "truth": "Every marriage has cold seasons. Danger is a reason to get safe at once, and so is harm to a child. But ordinary hurt can heal. Before you count the wounds, bring them to the One who knows how to treat them.",
+    "ref": "Psalm 147:3",
+    "verse": "“He healeth the broken in heart, and bindeth up their wounds.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A marriage may end. God’s care for you does not. Jesus Christ knows what it is to be left by those who had promised to stay."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Mon mari ou ma femme m’a quitté, donc Dieu m’en tient rigueur.",
+    "truth": "On ne peut pas forcer quelqu’un à tenir sa promesse. On a interrogé Paul au sujet d’une personne dont le conjoint était parti, et il n’a pas mis la faute sur celle qui restait. Il a parlé de paix.",
+    "ref": "1 Corinthiens 7:15",
+    "verse": "« Dieu nous a appelés à vivre en paix. »"
+   },
+   {
+    "say": "Maintenant, j’en porterai toujours la marque.",
+    "truth": "Dieu aurait pu choisir bien des images pour parler de son amour. Il a choisi une épouse renvoyée et pleine de chagrin, et il a dit que c’était lui qui la rappelait. En la regardant, il n’a pas vu un échec.",
+    "ref": "Ésaïe 54:6",
+    "verse": "« l’Éternel te rappelle comme une femme délaissée et au cœur attristé »"
+   },
+   {
+    "say": "Nous nous disputons souvent, donc nous devrions y mettre fin.",
+    "truth": "Tout mariage connaît des saisons froides. Le danger est une raison de se mettre tout de suite à l’abri, et le mal fait à un enfant aussi. Mais les blessures ordinaires peuvent guérir. Avant de les compter, apportez-les à celui qui sait les soigner.",
+    "ref": "Psaumes 147:3",
+    "verse": "« Il guérit ceux qui ont le cœur brisé, Et il panse leurs blessures. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Un mariage peut prendre fin. L’amour de Dieu pour vous, non. Jésus-Christ sait ce que c’est que d’être abandonné par ceux qui avaient promis de rester."
+  }
+ }
+}

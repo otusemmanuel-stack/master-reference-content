@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "It is only for prophets.",
+    "truth": "The Lord said this to Alma, who had once been a wicked king’s priest. His spirit was troubled, and he was praying about how to help people who had sinned. The promise came in the middle of ordinary service.",
+    "ref": "Mosiah 26:20",
+    "verse": "“I covenant with thee that thou shalt have eternal life”"
+   },
+   {
+    "say": "I should worry about whether I have it.",
+    "truth": "Those who chase the feeling of being chosen can forget to feed the hungry. Paul did not stop to measure himself. He had one thing to do, and it was in front of him.",
+    "ref": "Philippians 3:13",
+    "verse": "“this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before”"
+   },
+   {
+    "say": "God wants to keep me unsure.",
+    "truth": "He wants His children to feel safe. In 1831 He spoke to a small group of elders who had just been corrected for their mistakes. This is what He called them, and He called them so before they were finished.",
+    "ref": "Doctrine and Covenants 50:41",
+    "verse": "“Fear not, little children, for you are mine, and I have overcome the world”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You do not have to run ahead of God. Stay with Jesus Christ today, and let Him say the rest when He is ready."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "C’est réservé aux prophètes.",
+    "truth": "Le Seigneur l’a dit à Alma, qui avait été le prêtre d’un roi méchant. Il avait l’esprit troublé, et il priait pour savoir comment aider des gens qui avaient péché. La promesse est venue au milieu d’un service ordinaire.",
+    "ref": "Mosiah 26:20",
+    "verse": "« je fais alliance avec toi que tu auras la vie éternelle »"
+   },
+   {
+    "say": "Je devrais m’inquiéter de savoir si je l’ai.",
+    "truth": "Ceux qui courent après le sentiment d’être élus peuvent oublier de nourrir les affamés. Paul ne s’arrêtait pas pour se mesurer. Il avait une seule chose à faire, et elle était devant lui.",
+    "ref": "Philippiens 3:13",
+    "verse": "« je fais une chose : oubliant ce qui est en arrière et me portant vers ce qui est en avant »"
+   },
+   {
+    "say": "Dieu veut me laisser dans le doute.",
+    "truth": "Il veut que ses enfants se sentent en sécurité. En 1831, il a parlé à un petit groupe d’anciens qu’il venait de corriger pour leurs erreurs. Voici comment il les a appelés, avant même qu’ils soient achevés.",
+    "ref": "Doctrine et Alliances 50:41",
+    "verse": "« Ne craignez pas, petits enfants, car vous êtes à moi, et j’ai vaincu le monde »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous n’avez pas à courir devant Dieu. Restez avec Jésus-Christ aujourd’hui, et laissez-le dire le reste quand il le voudra."
+  }
+ }
+}

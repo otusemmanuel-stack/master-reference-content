@@ -897,7 +897,7 @@
    ]
   },
   "Why believe in a prophet who receives revelation that cannot be verified?": {
-   "id": "t-why-hidden",
+   "id": "d-verify",
    "v": 1,
    "langs": [
     "en",
@@ -913,7 +913,7 @@
    ]
   },
   "Why are there paid general authorities if the Bible condemns paid ministry?": {
-   "id": "t-unpaid",
+   "id": "d-support",
    "v": 1,
    "langs": [
     "en",
@@ -953,8 +953,8 @@
    ]
   },
   "Is Satan a real being with real power? Isn't evil just an absence of good?": {
-   "id": "t-satan",
-   "v": 2,
+   "id": "d-satan-person",
+   "v": 1,
    "langs": [
     "en",
     "fr"
@@ -993,7 +993,7 @@
    ]
   },
   "Is the earth itself a living creation that feels the effects of righteousness and sin?": {
-   "id": "t-earth",
+   "id": "d-earth-alive",
    "v": 1,
    "langs": [
     "en",
@@ -1122,7 +1122,7 @@
   },
   "What Is the Holy Ghost's Role in Forgiveness After Baptism?": {
    "id": "d-forgive-after",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2041,7 +2041,7 @@
    ]
   },
   "Was baptism practised in every age, from Adam on?": {
-   "id": "t-gospel-adam",
+   "id": "d-baptism-ages",
    "v": 1,
    "langs": [
     "en",
@@ -2081,7 +2081,7 @@
    ]
   },
   "What are the two resurrections, and who comes forth in each?": {
-   "id": "t-resurrection",
+   "id": "d-two-resurrections",
    "v": 1,
    "langs": [
     "en",
@@ -2097,7 +2097,7 @@
    ]
   },
   "What are the signs before the Second Coming?": {
-   "id": "t-return",
+   "id": "d-signs",
    "v": 1,
    "langs": [
     "en",
@@ -2105,7 +2105,7 @@
    ]
   },
   "Will Christ appear more than once before His Second Coming?": {
-   "id": "t-return",
+   "id": "d-appearings",
    "v": 1,
    "langs": [
     "en",
@@ -2121,7 +2121,7 @@
    ]
   },
   "Faith and Works: Why Paul and James Agree": {
-   "id": "t-judged",
+   "id": "d-paul-james",
    "v": 1,
    "langs": [
     "en",
@@ -2129,7 +2129,7 @@
    ]
   },
   "How will everyone be judged?": {
-   "id": "t-judged",
+   "id": "d-judgment",
    "v": 1,
    "langs": [
     "en",
@@ -2137,7 +2137,7 @@
    ]
   },
   "What does it mean to be born again?": {
-   "id": "t-change",
+   "id": "d-born-again",
    "v": 1,
    "langs": [
     "en",
@@ -2145,7 +2145,7 @@
    ]
   },
   "What is the difference between justification and sanctification?": {
-   "id": "t-change",
+   "id": "d-justified",
    "v": 1,
    "langs": [
     "en",
@@ -2193,7 +2193,7 @@
    ]
   },
   "What does the Bible actually teach about life after death?": {
-   "id": "t-spirits",
+   "id": "d-after-death",
    "v": 1,
    "langs": [
     "en",
@@ -2209,7 +2209,7 @@
    ]
   },
   "What does it mean to make one's calling and election sure?": {
-   "id": "t-promise",
+   "id": "d-election",
    "v": 1,
    "langs": [
     "en",
@@ -2233,7 +2233,7 @@
    ]
   },
   "What are Babylon and Zion?": {
-   "id": "t-zion-2",
+   "id": "d-babylon",
    "v": 1,
    "langs": [
     "en",
@@ -2401,7 +2401,7 @@
    ]
   },
   "Why are some traditional Christian practices not observed the same way in every church?": {
-   "id": "t-traditions",
+   "id": "d-customs",
    "v": 1,
    "langs": [
     "en",
@@ -2417,7 +2417,7 @@
    ]
   },
   "Why do some Christians not use the Apostles' Creed or the Nicene Creed?": {
-   "id": "t-traditions",
+   "id": "d-creed",
    "v": 1,
    "langs": [
     "en",
@@ -2425,7 +2425,7 @@
    ]
   },
   "Why are church leaders called President or Bishop? What does the Bible say about titles?": {
-   "id": "t-titles",
+   "id": "d-titles",
    "v": 1,
    "langs": [
     "en",
@@ -2441,7 +2441,7 @@
    ]
   },
   "Why do missionaries focus on conversion and not only on helping people?": {
-   "id": "t-missionaries",
+   "id": "d-bread-and-word",
    "v": 1,
    "langs": [
     "en",
@@ -2449,7 +2449,7 @@
    ]
   },
   "Why do missionaries give so much of their time to this work? Is it extreme?": {
-   "id": "t-missionaries",
+   "id": "d-two-years",
    "v": 1,
    "langs": [
     "en",
@@ -2457,7 +2457,7 @@
    ]
   },
   "Why is missionary work usually done one person at a time and not through crusades or street preaching?": {
-   "id": "t-missionaries",
+   "id": "d-by-one",
    "v": 1,
    "langs": [
     "en",
@@ -2481,7 +2481,7 @@
    ]
   },
   "Why are the terms Stake and Ward used?": {
-   "id": "t-order",
+   "id": "d-stake-ward",
    "v": 1,
    "langs": [
     "en",
@@ -2497,15 +2497,15 @@
    ]
   },
   "Is divorce ever right? What is \"just cause\"?": {
-   "id": "t-divorce",
-   "v": 2,
+   "id": "d-divorce",
+   "v": 1,
    "langs": [
     "en",
     "fr"
    ]
   },
   "What does forgiveness require in a marriage that has been hurt?": {
-   "id": "t-trust",
+   "id": "d-marriage-hurt",
    "v": 1,
    "langs": [
     "en",
@@ -2537,7 +2537,7 @@
    ]
   },
   "Is intimacy in marriage only for having children?": {
-   "id": "t-having-children",
+   "id": "d-married-love",
    "v": 1,
    "langs": [
     "en",
@@ -2569,7 +2569,7 @@
    ]
   },
   "What is the origin of tithing, and is 10% the correct amount for Christians today?": {
-   "id": "t-offering",
+   "id": "d-tenth",
    "v": 1,
    "langs": [
     "en",
@@ -2673,7 +2673,7 @@
    ]
   },
   "What is the plan of happiness, and where do families fit?": {
-   "id": "t-purpose",
+   "id": "d-plan",
    "v": 1,
    "langs": [
     "en",
@@ -2705,7 +2705,7 @@
    ]
   },
   "Why should repentance not be put off?": {
-   "id": "t-repent",
+   "id": "d-not-tomorrow",
    "v": 1,
    "langs": [
     "en",
@@ -2753,7 +2753,7 @@
    ]
   },
   "Who may take the sacrament, and how should one prepare?": {
-   "id": "t-sacrament",
+   "id": "d-table",
    "v": 1,
    "langs": [
     "en",
@@ -2761,7 +2761,7 @@
    ]
   },
   "Why is the sacrament taken every Sunday? Isn't that too frequent?": {
-   "id": "t-sacrament",
+   "id": "d-every-sunday",
    "v": 1,
    "langs": [
     "en",
@@ -2793,7 +2793,7 @@
    ]
   },
   "Why do members not buy and sell on Sunday, yet they pay for transportation?": {
-   "id": "t-sabbath",
+   "id": "d-sunday-buying",
    "v": 1,
    "langs": [
     "en",
@@ -2825,7 +2825,7 @@
    ]
   },
   "Why don't members clap hands in Church meetings?": {
-   "id": "t-worship",
+   "id": "d-quiet",
    "v": 1,
    "langs": [
     "en",
@@ -2873,7 +2873,7 @@
    ]
   },
   "What are the duties of husbands and wives?": {
-   "id": "t-husband-wife",
+   "id": "d-husband-wife",
    "v": 1,
    "langs": [
     "en",
@@ -2913,7 +2913,7 @@
    ]
   },
   "Will everyone join the Church during the Millennium?": {
-   "id": "t-millennium",
+   "id": "d-millennium-faith",
    "v": 1,
    "langs": [
     "en",
@@ -2993,7 +2993,7 @@
    ]
   },
   "What is the origin of Purgatory, and what does the Bible actually say about the state of the dead?": {
-   "id": "t-hell",
+   "id": "d-purgatory",
    "v": 1,
    "langs": [
     "en",
@@ -3033,7 +3033,7 @@
    ]
   },
   "Did Jesus Christ really exist? What is the evidence?": {
-   "id": "t-evidence",
+   "id": "d-he-lived",
    "v": 1,
    "langs": [
     "en",

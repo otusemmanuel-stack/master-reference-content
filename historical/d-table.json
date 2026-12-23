@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I had a bad week, so I should not take it.",
+    "truth": "If only people with perfect weeks could take it, the trays would come back full. Bring your ordinary faults and your wish to do better. A serious sin needs more help, and the bishop or branch president will walk with you.",
+    "ref": "Mark 2:17",
+    "verse": "“I came not to call the righteous, but sinners to repentance.”"
+   },
+   {
+    "say": "God looks for people who do everything exactly right.",
+    "truth": "King Hezekiah invited all Israel to the Passover. Many came from far away and had not prepared in the right way. He prayed for those who had set their hearts on God, and the Lord heard him and healed them.",
+    "ref": "2 Chronicles 30:19",
+    "verse": "“That prepareth his heart to seek God”"
+   },
+   {
+    "say": "If I have not been baptized, there is nothing here for me.",
+    "truth": "The meeting is for you too. Sing, listen and pray, and feel no shame that you have not made the promise yet. The bread is a promise that follows another promise. If your heart wants it, that may be the Lord inviting you to the water.",
+    "ref": "3 Nephi 18:11",
+    "verse": "“this shall ye always do to those who repent and are baptized in my name”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Come with an honest heart. The table belongs to Jesus Christ, and He knows why you came."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "J’ai eu une mauvaise semaine, donc je ne devrais pas la prendre.",
+    "truth": "Si seuls ceux qui ont des semaines parfaites pouvaient la prendre, les plateaux reviendraient pleins. Apportez vos fautes ordinaires et votre désir de mieux faire. Un péché grave demande plus d’aide, et l’évêque ou le président de branche vous accompagnera.",
+    "ref": "Marc 2:17",
+    "verse": "« Je ne suis pas venu appeler des justes, mais des pécheurs. »"
+   },
+   {
+    "say": "Dieu cherche des gens qui font tout exactement comme il faut.",
+    "truth": "Le roi Ézéchias a invité tout Israël à la Pâque. Beaucoup sont venus de loin et ne s’étaient pas préparés comme il fallait. Il a prié pour ceux qui avaient tourné leur cœur vers Dieu, et l’Éternel l’a entendu et les a guéris.",
+    "ref": "2 Chroniques 30:19",
+    "verse": "« à tous ceux qui ont appliqué leur cœur à chercher Dieu »"
+   },
+   {
+    "say": "Si je ne suis pas baptisé, il n’y a rien ici pour moi.",
+    "truth": "La réunion est aussi pour vous. Chantez, écoutez, priez, et n’ayez pas honte de ne pas avoir encore fait la promesse. Le pain est une promesse qui en suit une autre. Si votre cœur le désire, c’est peut-être le Seigneur qui vous invite à venir dans l’eau.",
+    "ref": "3 Néphi 18:11",
+    "verse": "« vous le ferez toujours à ceux qui se repentent et sont baptisés en mon nom »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Venez avec un cœur honnête. La table est à Jésus-Christ, et il sait pourquoi vous êtes venu."
+  }
+ }
+}

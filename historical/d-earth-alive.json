@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Nature is only dead matter.",
+    "truth": "When the Savior rode into Jerusalem, some men told Him to quiet the crowd. His answer sounds like a figure of speech, and perhaps it was one. But the wind had obeyed Him, and the ground shook when He died.",
+    "ref": "Luke 19:40",
+    "verse": "“if these should hold their peace, the stones would immediately cry out.”"
+   },
+   {
+    "say": "The earth is ours, so we can use it up.",
+    "truth": "We are guests who have been handed the keys. The Lord told the Saints that He made it with His own hands, and that in caring for the poor and for the ground we answer to Him.",
+    "ref": "Doctrine and Covenants 104:14",
+    "verse": "“built the earth, my very handiwork; and all things therein are mine”"
+   },
+   {
+    "say": "God made the world only to be useful.",
+    "truth": "He could have made food without taste and flowers without colour. He gave us mangoes and sunsets. He told us that it was partly for the joy of looking at them. Beauty is one of the ways He says that He loves us.",
+    "ref": "Doctrine and Covenants 59:18",
+    "verse": "“both to please the eye and to gladden the heart”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The ground under your feet was made by Jesus Christ under His Father’s direction, and it will be made new by Him. Walk on it with thanks."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La nature n’est que de la matière morte.",
+    "truth": "Quand le Sauveur est entré à Jérusalem sur un âne, des hommes lui ont demandé de faire taire la foule. Sa réponse ressemble à une image, et c’en était peut-être une. Mais le vent lui avait obéi, et la terre a tremblé quand il est mort.",
+    "ref": "Luc 19:40",
+    "verse": "« s’ils se taisent, les pierres crieront ! »"
+   },
+   {
+    "say": "La terre est à nous, donc nous pouvons l’épuiser.",
+    "truth": "Nous sommes des invités à qui l’on a confié les clés. Le Seigneur a dit aux saints qu’il l’a faite de ses propres mains, et que nous lui rendons compte de notre façon de nous occuper des pauvres et de la terre.",
+    "ref": "Doctrine et Alliances 104:14",
+    "verse": "« bâti la terre, mon œuvre, et tout ce qui s’y trouve est à moi »"
+   },
+   {
+    "say": "Dieu a fait le monde seulement pour qu’il soit utile.",
+    "truth": "Il aurait pu faire une nourriture sans goût et des fleurs sans couleur. Il nous a donné des mangues et des couchers de soleil. Il nous a dit que c’était aussi pour la joie de les regarder. La beauté est une de ses façons de nous dire qu’il nous aime.",
+    "ref": "Doctrine et Alliances 59:18",
+    "verse": "« pour plaire à l’œil et pour réjouir le cœur »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le sol sous vos pieds a été créé par Jésus-Christ sous la direction de son Père, et il le renouvellera. Marchez-y avec reconnaissance."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Without a creed, a church has no clear belief.",
+    "truth": "A man from Ethiopia asked Philip if he could be baptized. Philip asked him one thing, and he answered in one sentence. Nobody asked him to explain how God is made. That was enough to begin.",
+    "ref": "Acts 8:37",
+    "verse": "“I believe that Jesus Christ is the Son of God.”"
+   },
+   {
+    "say": "God is too great to be known. We can only define Him.",
+    "truth": "Moses did not have a definition. He had a friend. When he came out of the tent his face was shining, and what he knew about God came from being with Him.",
+    "ref": "Exodus 33:11",
+    "verse": "“spake unto Moses face to face, as a man speaketh unto his friend”"
+   },
+   {
+    "say": "Those who wrote the creeds must have been bad men.",
+    "truth": "Many of them loved the Savior and suffered for Him. They used the best words they had, and they had no prophet among them. We can honour their love and still build on a firmer place.",
+    "ref": "1 Corinthians 2:5",
+    "verse": "“your faith should not stand in the wisdom of men, but in the power of God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Eternal life is to know the Father and Jesus Christ. They are not a puzzle to solve. They are persons to love."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Sans credo, une église n’a pas de croyance claire.",
+    "truth": "Un homme d’Éthiopie a demandé à Philippe s’il pouvait être baptisé. Philippe lui a demandé une seule chose, et il a répondu en une phrase. Personne ne lui a demandé d’expliquer la nature de Dieu. Cela suffisait pour commencer.",
+    "ref": "Actes 8:37",
+    "verse": "« Je crois que Jésus-Christ est le Fils de Dieu. »"
+   },
+   {
+    "say": "Dieu est trop grand pour être connu. On ne peut que le définir.",
+    "truth": "Moïse n’avait pas une définition. Il avait un ami. Quand il sortait de la tente, son visage brillait, et ce qu’il savait de Dieu venait du temps passé avec lui.",
+    "ref": "Exode 33:11",
+    "verse": "« parlait avec Moïse face à face, comme un homme parle à son ami »"
+   },
+   {
+    "say": "Ceux qui ont écrit les credo devaient être de mauvais hommes.",
+    "truth": "Beaucoup d’entre eux aimaient le Sauveur et ont souffert pour lui. Ils ont employé les meilleurs mots qu’ils avaient, et ils n’avaient pas de prophète parmi eux. Nous pouvons honorer leur amour et bâtir sur un lieu plus ferme.",
+    "ref": "1 Corinthiens 2:5",
+    "verse": "« votre foi fût fondée, non sur la sagesse des hommes, mais sur la puissance de Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La vie éternelle, c’est connaître le Père et Jésus-Christ. Ils ne sont pas une énigme à résoudre. Ce sont des personnes à aimer."
+  }
+ }
+}

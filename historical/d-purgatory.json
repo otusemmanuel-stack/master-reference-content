@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Suffering after death pays for what I did.",
+    "truth": "No amount of our pain could ever pay it. If it could, the Savior would not have needed to come. The letter to the Hebrews says who did the cleansing, and it says that He then sat down, as a man does when the work is finished.",
+    "ref": "Hebrews 1:3",
+    "verse": "“when he had by himself purged our sins, sat down on the right hand of the Majesty on high”"
+   },
+   {
+    "say": "Nothing more can happen for those who have died.",
+    "truth": "Those who first spoke of cleansing after death were reaching for something true. Death does not stop a person from repenting. In 1918 President Joseph F. Smith saw the dead being taught, and he saw how they are set free.",
+    "ref": "Doctrine and Covenants 138:58",
+    "verse": "“The dead who repent will be redeemed, through obedience to the ordinances of the house of God”"
+   },
+   {
+    "say": "God keeps bringing up sins that I have left.",
+    "truth": "King Hezekiah was dying, and God gave him more years. When he was well he wrote a song about it. He said where God had put his sins. You cannot see what is behind your back, and God will not turn round to look.",
+    "ref": "Isaiah 38:17",
+    "verse": "“thou hast cast all my sins behind thy back.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "There is hope beyond the grave, and it has a name. The One who cleanses is Jesus Christ, on this side and on the other."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "La souffrance après la mort paie ce que j’ai fait.",
+    "truth": "Aucune de nos souffrances ne pourrait jamais le payer. Si elle le pouvait, le Sauveur n’aurait pas eu besoin de venir. L’épître aux Hébreux dit qui a fait la purification, et elle dit qu’il s’est ensuite assis, comme on le fait quand l’ouvrage est terminé.",
+    "ref": "Hébreux 1:3",
+    "verse": "« a fait la purification des péchés et s’est assis à la droite de la majesté divine dans les lieux très hauts »"
+   },
+   {
+    "say": "Plus rien ne peut arriver à ceux qui sont morts.",
+    "truth": "Ceux qui ont parlé les premiers d’une purification après la mort cherchaient une chose vraie. La mort n’empêche pas de se repentir. En 1918, le président Joseph F. Smith a vu les morts être enseignés, et il a vu comment ils sont libérés.",
+    "ref": "Doctrine et Alliances 138:58",
+    "verse": "« Les morts qui se repentent seront rachetés en obéissant aux ordonnances de la maison de Dieu. »"
+   },
+   {
+    "say": "Dieu ramène sans cesse les péchés que j’ai quittés.",
+    "truth": "Le roi Ézéchias était mourant, et Dieu lui a donné d’autres années. Une fois guéri, il a écrit un chant. Il a dit où Dieu avait mis ses péchés. On ne voit pas ce qui est derrière son dos, et Dieu ne se retournera pas pour regarder.",
+    "ref": "Ésaïe 38:17",
+    "verse": "« tu as jeté derrière toi tous mes péchés. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il y a de l’espérance au-delà de la tombe, et elle a un nom. Celui qui purifie est Jésus-Christ, de ce côté-ci et de l’autre."
+  }
+ }
+}

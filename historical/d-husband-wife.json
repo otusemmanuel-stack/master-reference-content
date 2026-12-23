@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The husband decides, and the wife obeys.",
+    "truth": "Abraham was a great prophet, and he and Sarah once disagreed about a painful family matter. He did not know what to do. God told him whose voice he should listen to that day.",
+    "ref": "Genesis 21:12",
+    "verse": "“in all that Sarah hath said unto thee, hearken unto her voice”"
+   },
+   {
+    "say": "Because he holds the priesthood, she must do what he says.",
+    "truth": "The priesthood gives a man no right to give orders at home. The Lord told Joseph Smith that the moment someone uses it to control another person, its power is gone. Only one way works.",
+    "ref": "Doctrine and Covenants 121:41",
+    "verse": "“only by persuasion, by long-suffering, by gentleness and meekness, and by love unfeigned”"
+   },
+   {
+    "say": "We both do our duty, so nothing needs to be said.",
+    "truth": "Many a wife has cooked ten thousand meals and wondered whether anyone saw. Many a husband has too. The last chapter of Proverbs does not end with her work. It ends with what her family told her.",
+    "ref": "Proverbs 31:28",
+    "verse": "“her husband also, and he praiseth her.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The best thing you can do for your husband or wife is to walk closer to Jesus Christ. Two people who come nearer to Him come nearer to each other."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le mari décide, et la femme obéit.",
+    "truth": "Abraham était un grand prophète, et Sara et lui étaient un jour en désaccord sur une affaire de famille douloureuse. Il ne savait que faire. Dieu lui a dit quelle voix écouter ce jour-là.",
+    "ref": "Genèse 21:12",
+    "verse": "« Accorde à Sara tout ce qu’elle te demandera »"
+   },
+   {
+    "say": "Comme il détient la prêtrise, elle doit faire ce qu’il dit.",
+    "truth": "La prêtrise ne donne à aucun homme le droit de donner des ordres chez lui. Le Seigneur a dit à Joseph Smith que dès que quelqu’un s’en sert pour dominer une autre personne, son pouvoir s’en va. Une seule façon marche.",
+    "ref": "Doctrine et Alliances 121:41",
+    "verse": "« par la persuasion, par la longanimité, par la gentillesse et la douceur, et par l’amour sincère »"
+   },
+   {
+    "say": "Nous faisons tous deux notre devoir, donc il n’y a rien à dire.",
+    "truth": "Bien des femmes ont préparé dix mille repas en se demandant si quelqu’un le voyait. Bien des maris aussi. Le dernier chapitre des Proverbes ne se termine pas sur son travail. Il parle de ce que sa famille lui dit.",
+    "ref": "Proverbes 31:28",
+    "verse": "« Son mari se lève, et lui donne des louanges »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le plus beau cadeau à faire à votre mari ou à votre femme est de marcher plus près de Jésus-Christ. Deux personnes qui s’approchent de lui s’approchent l’une de l’autre."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I need a dramatic moment like Paul’s, or it did not happen.",
+    "truth": "For most people it is quiet, and it takes time. You notice one day that you no longer enjoy what you used to enjoy. The Savior compared it to something you cannot see, though you can tell when it has passed.",
+    "ref": "John 3:8",
+    "verse": "“The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth”"
+   },
+   {
+    "say": "Good feelings are enough to keep me alive in the Spirit.",
+    "truth": "A newborn has to be fed. Peter told new believers what had given them life in the first place. It is the same thing that will keep them growing, and it may be lying closed beside your bed.",
+    "ref": "1 Peter 1:23",
+    "verse": "“Being born again, not of corruptible seed, but of incorruptible, by the word of God”"
+   },
+   {
+    "say": "If I still have faults, I was not born again.",
+    "truth": "A baby cannot walk, and no one says that it was never born. New life starts small. Paul looked at the Saints he had baptized at Philippi, with all their faults, and he was not worried.",
+    "ref": "Philippians 1:6",
+    "verse": "“he which hath begun a good work in you will perform it”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "No child is born by its own strength. It is God who gives new life, through Jesus Christ, and He knows how to raise what He has brought to birth."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il me faut un moment spectaculaire comme celui de Paul, sinon rien n’est arrivé.",
+    "truth": "Pour la plupart des gens, c’est paisible, et cela prend du temps. Vous remarquez un jour que vous n’aimez plus ce que vous aimiez avant. Le Sauveur l’a comparé à une chose qu’on ne voit pas, mais dont on sait qu’elle est passée.",
+    "ref": "Jean 3:8",
+    "verse": "« Le vent souffle où il veut, et tu en entends le bruit ; mais tu ne sais d’où il vient, ni où il va »"
+   },
+   {
+    "say": "De bons sentiments suffisent à me garder vivant dans l’Esprit.",
+    "truth": "Un nouveau-né doit être nourri. Pierre a dit aux nouveaux croyants ce qui leur avait donné la vie au départ. C’est la même chose qui les fera grandir, et elle est peut-être fermée à côté de votre lit.",
+    "ref": "1 Pierre 1:23",
+    "verse": "« puisque vous avez été régénérés, non par une semence corruptible, mais par une semence incorruptible, par la parole vivante et permanente de Dieu »"
+   },
+   {
+    "say": "Si j’ai encore des défauts, je ne suis pas né de nouveau.",
+    "truth": "Un bébé ne sait pas marcher, et personne ne dit qu’il n’est jamais né. Une vie nouvelle commence petite. Paul regardait les saints de Philippes, avec tous leurs défauts, et il n’était pas inquiet.",
+    "ref": "Philippiens 1:6",
+    "verse": "« celui qui a commencé en vous cette bonne œuvre la rendra parfaite »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Aucun enfant ne naît par sa propre force. C’est Dieu qui donne la vie nouvelle, par Jésus-Christ, et il sait élever ce qu’il a fait naître."
+  }
+ }
+}

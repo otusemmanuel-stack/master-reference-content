@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "If a practice is very old, it must be right.",
+    "truth": "The brass serpent was very old, and God Himself had told Moses to make it. Hundreds of years later people were burning incense to it. King Hezekiah broke it in pieces. A good thing had taken God’s place.",
+    "ref": "2 Kings 18:4",
+    "verse": "“brake in pieces the brasen serpent that Moses had made: for unto those days the children of Israel did burn incense to it”"
+   },
+   {
+    "say": "Christians who do things differently are our enemies.",
+    "truth": "John once told the Savior that he had stopped a man from doing good because the man was not in their group. He expected to be praised. We can hold to what God has restored and still thank Him for every good Christian.",
+    "ref": "Luke 9:50",
+    "verse": "“Forbid him not: for he that is not against us is for us.”"
+   },
+   {
+    "say": "Every difference is a matter of heaven or hell.",
+    "truth": "Some things are ordinances from God, and we have no right to change them. Others are customs, like the days people choose to remember. Paul knew the difference, and he asked for patience.",
+    "ref": "Romans 14:5",
+    "verse": "“One man esteemeth one day above another: another esteemeth every day alike”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Keep whatever brings you to Jesus Christ. Let go of whatever stands in front of Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Si une pratique est très ancienne, elle doit être juste.",
+    "truth": "Le serpent d’airain était très ancien, et Dieu lui-même avait dit à Moïse de le faire. Des siècles plus tard, on brûlait des parfums devant lui. Le roi Ézéchias l’a mis en pièces. Une bonne chose avait pris la place de Dieu.",
+    "ref": "2 Rois 18:4",
+    "verse": "« mit en pièces le serpent d’airain que Moïse avait fait, car les enfants d’Israël avaient jusqu’alors brûlé des parfums devant lui »"
+   },
+   {
+    "say": "Les chrétiens qui font autrement sont nos ennemis.",
+    "truth": "Jean a un jour dit au Sauveur qu’il avait arrêté un homme qui faisait le bien parce qu’il n’était pas de leur groupe. Il s’attendait à des félicitations. Nous pouvons tenir à ce que Dieu a rétabli et le remercier pour chaque bon chrétien.",
+    "ref": "Luc 9:50",
+    "verse": "« Ne l’en empêchez pas, lui répondit Jésus ; car qui n’est pas contre vous est pour vous. »"
+   },
+   {
+    "say": "Chaque différence est une question de ciel ou d’enfer.",
+    "truth": "Certaines choses sont des ordonnances de Dieu, et nous n’avons pas le droit de les changer. D’autres sont des coutumes, comme les jours que l’on choisit de célébrer. Paul connaissait la différence, et il demandait de la patience.",
+    "ref": "Romains 14:5",
+    "verse": "« Tel fait une distinction entre les jours ; tel autre les estime tous égaux »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Gardez tout ce qui vous mène à Jésus-Christ. Laissez tout ce qui se tient devant lui."
+  }
+ }
+}

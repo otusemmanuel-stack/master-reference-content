@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "I can live in both if I am careful.",
+    "truth": "Lot did not move into Sodom in one day. First he only turned his tent so that it faced the city. Later we find him living inside. We usually go where our door is looking.",
+    "ref": "Genesis 13:12",
+    "verse": "“pitched his tent toward Sodom.”"
+   },
+   {
+    "say": "To leave Babylon I must get away from people who do not believe.",
+    "truth": "Daniel lived in the real Babylon for most of his life. He worked for its kings, and he was the best man they had. He kept one window open. Babylon was all around him, and it never got inside.",
+    "ref": "Daniel 6:10",
+    "verse": "“his windows being open in his chamber toward Jerusalem, he kneeled upon his knees three times a day, and prayed, and gave thanks before his God”"
+   },
+   {
+    "say": "Once I have left, it does not matter what I miss.",
+    "truth": "Lot’s wife was already out of the city. Angels had led her by the hand. Her feet were free, but her heart was still in the house she had left. The Savior asked us to remember her.",
+    "ref": "Genesis 19:26",
+    "verse": "“his wife looked back from behind him, and she became a pillar of salt”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Two cities are being built, and we lay a stone in one of them each day. In Zion the King is Jesus Christ, and there is room for you."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Je peux vivre dans les deux si je fais attention.",
+    "truth": "Lot ne s’est pas installé à Sodome en un jour. Il a d’abord tourné sa tente vers la ville. Plus tard, nous le trouvons à l’intérieur. Nous allons en général là où notre porte regarde.",
+    "ref": "Genèse 13:12",
+    "verse": "« dressa ses tentes jusqu’à Sodome. »"
+   },
+   {
+    "say": "Pour quitter Babylone, je dois fuir ceux qui ne croient pas.",
+    "truth": "Daniel a vécu presque toute sa vie dans la vraie Babylone. Il a travaillé pour ses rois, et il était leur meilleur homme. Il gardait une fenêtre ouverte. Babylone était tout autour de lui, et elle n’est jamais entrée en lui.",
+    "ref": "Daniel 6:10",
+    "verse": "« les fenêtres de la chambre supérieure étaient ouvertes dans la direction de Jérusalem ; et trois fois le jour il se mettait à genoux, il priait, et il louait son Dieu »"
+   },
+   {
+    "say": "Une fois parti, peu importe ce que je regrette.",
+    "truth": "La femme de Lot était déjà hors de la ville. Des anges l’avaient prise par la main. Ses pieds étaient libres, mais son cœur était encore dans la maison qu’elle quittait. Le Sauveur nous a demandé de nous souvenir d’elle.",
+    "ref": "Genèse 19:26",
+    "verse": "« La femme de Lot regarda en arrière, et elle devint une statue de sel »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Deux villes se construisent, et nous posons chaque jour une pierre dans l’une d’elles. À Sion, le Roi est Jésus-Christ, et il y a de la place pour vous."
+  }
+ }
+}

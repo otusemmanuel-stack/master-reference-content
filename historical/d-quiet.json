@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Silence means that we did not like it.",
+    "truth": "Some moments are too full for noise. John saw heaven itself, with its choirs and trumpets, and then he heard something he had not expected. It lasted a good while.",
+    "ref": "Revelation 8:1",
+    "verse": "“there was silence in heaven about the space of half an hour.”"
+   },
+   {
+    "say": "Quiet worship is cold worship.",
+    "truth": "You can sing with all your heart, and you should. The Lord told Emma Smith what He hears when we do. He does not hear a performance. That is why no one needs to applaud it.",
+    "ref": "Doctrine and Covenants 25:12",
+    "verse": "“the song of the righteous is a prayer unto me”"
+   },
+   {
+    "say": "The one who sang or spoke will feel hurt.",
+    "truth": "Tell him afterwards. Take his hand and say which line helped you. He will remember that longer than clapping. And all of us are safer when we do not learn to need applause. John saw what it did to some leaders.",
+    "ref": "John 12:43",
+    "verse": "“For they loved the praise of men more than the praise of God.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "After the last note, let the quiet belong to Him. Jesus Christ hears a heart that says thank you without a sound."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Le silence veut dire que nous n’avons pas aimé.",
+    "truth": "Certains moments sont trop pleins pour le bruit. Jean a vu le ciel même, avec ses chœurs et ses trompettes, puis il a entendu une chose à laquelle il ne s’attendait pas. Elle a duré un bon moment.",
+    "ref": "Apocalypse 8:1",
+    "verse": "« il y eut dans le ciel un silence d’environ une demi-heure. »"
+   },
+   {
+    "say": "Une adoration calme est une adoration froide.",
+    "truth": "Vous pouvez chanter de tout votre cœur, et vous devriez. Le Seigneur a dit à Emma Smith ce qu’il entend alors. Il n’entend pas un spectacle. C’est pourquoi personne n’a besoin d’applaudir.",
+    "ref": "Doctrine et Alliances 25:12",
+    "verse": "« le chant des justes est une prière pour moi »"
+   },
+   {
+    "say": "Celui qui a chanté ou parlé sera blessé.",
+    "truth": "Dites-le-lui après. Prenez sa main et dites quelle phrase vous a aidé. Il s’en souviendra plus longtemps que des applaudissements. Et il vaut mieux pour nous tous ne pas apprendre à en avoir besoin. Jean a vu ce que cela a fait à certains chefs.",
+    "ref": "Jean 12:43",
+    "verse": "« Car ils aimèrent la gloire des hommes plus que la gloire de Dieu. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Après la dernière note, que le silence soit pour lui. Jésus-Christ entend un cœur qui dit merci sans bruit."
+  }
+ }
+}

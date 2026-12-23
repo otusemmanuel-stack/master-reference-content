@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "The prophets of old knew nothing about this.",
+    "truth": "An angel told Daniel about it when he was an old man in Babylon. He used a very gentle word for death. He also told Daniel that people would not all wake up to the same morning.",
+    "ref": "Daniel 12:2",
+    "verse": "“many of them that sleep in the dust of the earth shall awake, some to everlasting life”"
+   },
+   {
+    "say": "Only famous Saints will be in the first one.",
+    "truth": "The Savior was at dinner in a rich man’s house. He looked at the guests and told His host whom he should have invited: the poor, the lame and the blind. They could never pay him back. He said when the payment would come.",
+    "ref": "Luke 14:14",
+    "verse": "“thou shalt be recompensed at the resurrection of the just.”"
+   },
+   {
+    "say": "Those who come last are thrown away by God.",
+    "truth": "No one is cheated in the resurrection. Even of the very last, who would have nothing to do with Him, the Lord says that they return to a place of their own. God gives all the good that a person is willing to take.",
+    "ref": "Doctrine and Covenants 88:32",
+    "verse": "“to enjoy that which they are willing to receive”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Jesus Christ will call every name. Live so that His voice will be the one you have been waiting for."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Les prophètes d’autrefois n’en savaient rien.",
+    "truth": "Un ange en a parlé à Daniel quand il était un vieil homme à Babylone. Il a employé un mot très doux pour parler de la mort. Il a dit aussi à Daniel que tous ne se réveilleraient pas au même matin.",
+    "ref": "Daniel 12:2",
+    "verse": "« Plusieurs de ceux qui dorment dans la poussière de la terre se réveilleront, les uns pour la vie éternelle »"
+   },
+   {
+    "say": "Seuls les saints célèbres seront dans la première.",
+    "truth": "Le Sauveur dînait chez un homme riche. Il a regardé les invités et a dit à son hôte qui il aurait dû inviter : les pauvres, les boiteux et les aveugles. Ils ne pourraient jamais lui rendre la pareille. Il a dit quand viendrait la récompense.",
+    "ref": "Luc 14:14",
+    "verse": "« elle te sera rendue à la résurrection des justes. »"
+   },
+   {
+    "say": "Ceux qui viennent en dernier sont rejetés par Dieu.",
+    "truth": "Personne n’est lésé dans la résurrection. Même des tout derniers, qui n’ont rien voulu de lui, le Seigneur dit qu’ils retournent dans un lieu qui est le leur. Dieu donne tout le bien qu’une personne est disposée à prendre.",
+    "ref": "Doctrine et Alliances 88:32",
+    "verse": "« pour jouir de ce qu’ils sont disposés à recevoir »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Jésus-Christ appellera chaque nom. Vivez de façon que sa voix soit celle que vous attendez."
+  }
+ }
+}

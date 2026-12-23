@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Paul did not care how believers lived.",
+    "truth": "He cared so much that he filled his letters with it. When he told the Galatians that circumcision could not save them, he also told them what kind of faith does count. It is a faith that gets up and does something for somebody.",
+    "ref": "Galatians 5:6",
+    "verse": "“faith which worketh by love.”"
+   },
+   {
+    "say": "To call Jesus Christ my Lord is all He asks.",
+    "truth": "A lord is someone whose word you follow. The Savior noticed that some people loved the title and forgot the rest. He asked them one honest question, and He is still waiting for our answer.",
+    "ref": "Luke 6:46",
+    "verse": "“And why call ye me, Lord, Lord, and do not the things which I say?”"
+   },
+   {
+    "say": "Then my good works are my gift to God, and we share the glory.",
+    "truth": "Even the wish to do good came from Him. Paul had given up everything for the gospel, and he never said “Look at what I did”. He knew who had saved him, and why.",
+    "ref": "Titus 3:5",
+    "verse": "“Not by works of righteousness which we have done, but according to his mercy he saved us”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Faith is the root, and good works are the fruit. Jesus Christ is the one who gives life to the tree."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Paul ne se souciait pas de la façon de vivre des croyants.",
+    "truth": "Il s’en souciait tellement que ses lettres en sont pleines. Quand il a dit aux Galates que la circoncision ne pouvait pas les sauver, il leur a dit aussi quelle foi compte vraiment. C’est une foi qui se lève et fait quelque chose pour quelqu’un.",
+    "ref": "Galates 5:6",
+    "verse": "« la foi qui est agissante par la charité. »"
+   },
+   {
+    "say": "Appeler Jésus-Christ mon Seigneur est tout ce qu’il demande.",
+    "truth": "Un seigneur est quelqu’un dont on suit la parole. Le Sauveur a remarqué que certains aimaient le titre et oubliaient le reste. Il leur a posé une question honnête, et il attend encore notre réponse.",
+    "ref": "Luc 6:46",
+    "verse": "« Pourquoi m’appelez-vous Seigneur, Seigneur ! et ne faites-vous pas ce que je dis ? »"
+   },
+   {
+    "say": "Alors mes bonnes œuvres sont mon cadeau à Dieu, et nous partageons la gloire.",
+    "truth": "Même le désir de faire le bien est venu de lui. Paul avait tout quitté pour l’Évangile, et il n’a jamais dit « Regardez ce que j’ai fait ». Il savait qui l’avait sauvé, et pourquoi.",
+    "ref": "Tite 3:5",
+    "verse": "« il nous a sauvés, non à cause des œuvres de justice que nous aurions faites, mais selon sa miséricorde »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "La foi est la racine, et les bonnes œuvres sont le fruit. C’est Jésus-Christ qui donne la vie à l’arbre."
+  }
+ }
+}

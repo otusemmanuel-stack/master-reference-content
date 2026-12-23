@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God does not care how a church is arranged.",
+    "truth": "When Israel camped in the desert, He told each family where to put its tent. The tabernacle stood in the middle, and all the doors looked toward it. Order is a kindness. Everyone knows where he belongs and who will look for him.",
+    "ref": "Numbers 2:2",
+    "verse": "“Every man of the children of Israel shall pitch by his own standard, with the ensign of their father’s house”"
+   },
+   {
+    "say": "I could worship better in a big crowd that does not know me.",
+    "truth": "A crowd will not notice when you are missing. When the Church among the Nephites grew too large for one place, Alma did not build a bigger hall. He made smaller groups, each with someone to teach and to care.",
+    "ref": "Mosiah 25:21",
+    "verse": "“they did assemble themselves together in different bodies, being called churches”"
+   },
+   {
+    "say": "My ward would be fine without me.",
+    "truth": "Paul looked at a small church and saw a body. The knee does not ask if it is needed. You may be the one who greets the newcomer or who sits with the widow. If you stay at home, something stops moving.",
+    "ref": "Ephesians 4:16",
+    "verse": "“the whole body fitly joined together and compacted by that which every joint supplieth”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "A tent stands because many small stakes hold. In your ward or branch you are one of them, and Jesus Christ is the pole in the middle."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu ne se soucie pas de la façon dont une église est organisée.",
+    "truth": "Quand Israël campait dans le désert, il a dit à chaque famille où planter sa tente. Le tabernacle était au milieu, et toutes les portes le regardaient. L’ordre est une bonté. Chacun sait où est sa place et qui le cherchera.",
+    "ref": "Nombres 2:2",
+    "verse": "« Les enfants d’Israël camperont chacun près de sa bannière, sous les enseignes de la maison de ses pères »"
+   },
+   {
+    "say": "J’adorerais mieux dans une grande foule où personne ne me connaît.",
+    "truth": "Une foule ne remarque pas votre absence. Quand l’Église des Néphites est devenue trop grande pour un seul lieu, Alma n’a pas construit une salle plus vaste. Il a formé de plus petits groupes, chacun avec quelqu’un pour enseigner et prendre soin.",
+    "ref": "Mosiah 25:21",
+    "verse": "« ils s’assemblèrent en différents groupes, appelés Églises »"
+   },
+   {
+    "say": "Ma paroisse se passerait bien de moi.",
+    "truth": "Paul regardait une petite église et voyait un corps. Le genou ne se demande pas s’il est utile. Vous êtes peut-être celui qui accueille le nouveau venu ou qui s’assied près de la veuve. Si vous restez chez vous, quelque chose cesse de bouger.",
+    "ref": "Éphésiens 4:16",
+    "verse": "« tout le corps, bien coordonné et formant un solide assemblage, tire son accroissement »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Une tente tient debout parce que beaucoup de petits piquets tiennent bon. Dans votre paroisse ou votre branche, vous êtes l’un d’eux, et Jésus-Christ est le mât au centre."
+  }
+ }
+}

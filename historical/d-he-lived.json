@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "His story was made up long after everyone had died.",
+    "truth": "Paul wrote his first letter to Corinth only about twenty-five years after the cross. He told his readers that hundreds of people had seen the risen Lord. Then he added something that no liar would dare to add.",
+    "ref": "1 Corinthians 15:6",
+    "verse": "“of whom the greater part remain unto this present”"
+   },
+   {
+    "say": "The disciples had something to gain by saying so.",
+    "truth": "They gained prison and whips, and many of them were killed. People do sometimes die for a mistake. They do not often die for a story they know they invented. When the court ordered Peter and John to be silent, they gave this answer.",
+    "ref": "Acts 4:20",
+    "verse": "“we cannot but speak the things which we have seen and heard.”"
+   },
+   {
+    "say": "Those who saw Him had an advantage that I will never have.",
+    "truth": "Thomas put his hand out to the wounds, and he believed. The Savior was glad for him. Then He looked past Thomas, down all the years, and He said something about you.",
+    "ref": "John 20:29",
+    "verse": "“blessed are they that have not seen, and yet have believed.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "History can show that He lived. Only the Holy Ghost can show you that He is alive. Ask, and you will find that Jesus Christ is nearer than any book."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Son histoire a été inventée longtemps après la mort de tous.",
+    "truth": "Paul a écrit sa première lettre à Corinthe environ vingt-cinq ans seulement après la croix. Il a dit à ses lecteurs que des centaines de gens avaient vu le Seigneur ressuscité. Puis il a ajouté une chose qu’aucun menteur n’oserait ajouter.",
+    "ref": "1 Corinthiens 15:6",
+    "verse": "« dont la plupart sont encore vivants »"
+   },
+   {
+    "say": "Les disciples avaient quelque chose à gagner en le disant.",
+    "truth": "Ils y ont gagné la prison et le fouet, et beaucoup ont été tués. Il arrive que des gens meurent pour une erreur. Ils meurent rarement pour une histoire qu’ils savent avoir inventée. Quand le tribunal a ordonné à Pierre et à Jean de se taire, ils ont répondu ceci.",
+    "ref": "Actes 4:20",
+    "verse": "« nous ne pouvons pas ne pas parler de ce que nous avons vu et entendu. »"
+   },
+   {
+    "say": "Ceux qui l’ont vu avaient un avantage que je n’aurai jamais.",
+    "truth": "Thomas a pu tendre la main vers les blessures, et il a cru. Le Sauveur s’en est réjoui. Puis il a regardé au-delà de Thomas, à travers toutes les années, et il a dit quelque chose à votre sujet.",
+    "ref": "Jean 20:29",
+    "verse": "« Heureux ceux qui n’ont pas vu, et qui ont cru ! »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "L’histoire peut montrer qu’il a vécu. Seul le Saint-Esprit peut vous montrer qu’il est vivant. Demandez, et vous verrez que Jésus-Christ est plus proche qu’aucun livre."
+  }
+ }
+}

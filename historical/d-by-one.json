@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "He wanted crowds, so one person mattered little.",
+    "truth": "He was walking through Jericho with people pressing on every side. He stopped under a tree and looked up at a man nobody liked. He knew his name, and He invited Himself to dinner.",
+    "ref": "Luke 19:5",
+    "verse": "“Zacchaeus, make haste, and come down; for to day I must abide at thy house.”"
+   },
+   {
+    "say": "It is wrong to preach in public.",
+    "truth": "It is not wrong. Peter preached to thousands, and missionaries have spoken on street corners too. But a sermon to a crowd is where it begins. Paul told the elders of Ephesus where he had gone afterwards.",
+    "ref": "Acts 20:20",
+    "verse": "“have taught you publickly, and from house to house”"
+   },
+   {
+    "say": "I do not know enough to speak to anyone.",
+    "truth": "You know your friends, and that is what matters most. When Peter arrived at the house of Cornelius, he found it full. Cornelius did not yet know the gospel himself. He had simply gone round and invited people.",
+    "ref": "Acts 10:24",
+    "verse": "“Cornelius waited for them, and had called together his kinsmen and near friends.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "You were not reached as part of a crowd. Jesus Christ came for you, and He may be sending you to one other person this week."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Il voulait des foules, donc une seule personne comptait peu.",
+    "truth": "Il traversait Jéricho, pressé de tous côtés par la foule. Il s’est arrêté sous un arbre et a levé les yeux vers un homme que personne n’aimait. Il connaissait son nom, et il s’est invité chez lui.",
+    "ref": "Luc 19:5",
+    "verse": "« Zachée, hâte-toi de descendre ; car il faut que je demeure aujourd’hui dans ta maison. »"
+   },
+   {
+    "say": "Il est mal de prêcher en public.",
+    "truth": "Ce n’est pas mal. Pierre a prêché à des milliers de gens, et des missionnaires ont aussi parlé au coin des rues. Mais un sermon devant une foule n’est qu’un début. Paul a dit aux anciens d’Éphèse où il était allé ensuite.",
+    "ref": "Actes 20:20",
+    "verse": "« je n’ai pas craint de vous prêcher et de vous enseigner publiquement et dans les maisons »"
+   },
+   {
+    "say": "Je n’en sais pas assez pour parler à quelqu’un.",
+    "truth": "Vous connaissez vos amis, et c’est le plus important. Quand Pierre est arrivé chez Corneille, il a trouvé la maison pleine. Corneille ne connaissait pas encore l’Évangile lui-même. Il était simplement allé inviter des gens.",
+    "ref": "Actes 10:24",
+    "verse": "« Corneille les attendait, et avait invité ses parents et ses amis intimes. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Vous n’avez pas été touché au milieu d’une foule. Jésus-Christ est venu pour vous, et il vous envoie peut-être vers une autre personne cette semaine."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "They are losing the best years of their lives.",
+    "truth": "Many of them say afterwards that those were the best years. They learned to work, to pray and to love people unlike themselves. The psalm says how a planter goes out, and how he comes home.",
+    "ref": "Psalm 126:6",
+    "verse": "“He that goeth forth and weepeth, bearing precious seed, shall doubtless come again with rejoicing”"
+   },
+   {
+    "say": "Someone must be pushing them to go.",
+    "truth": "A mission has to be a free choice, or it does no good. The sons of Mosiah had been the worst of sinners. After they were forgiven they begged their father the king to let them go. This was why.",
+    "ref": "Mosiah 28:3",
+    "verse": "“they could not bear that any human soul should perish”"
+   },
+   {
+    "say": "It is cruel to their parents.",
+    "truth": "Hannah had waited years for a son. She made him a little coat each year and carried it to the temple where he served. She missed him, and she would not have taken him back. Ask her what the boy became.",
+    "ref": "1 Samuel 1:28",
+    "verse": "“I have lent him to the LORD”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "He gave thirty-three years and then His life. No one who has served Jesus Christ has ever been able to give Him more than he received."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ils perdent les meilleures années de leur vie.",
+    "truth": "Beaucoup disent ensuite que c’étaient justement les meilleures. Ils ont appris à travailler, à prier et à aimer des gens différents d’eux. Le psaume dit comment part celui qui sème, et comment il revient.",
+    "ref": "Psaumes 126:6",
+    "verse": "« Celui qui marche en pleurant, quand il porte la semence, Revient avec allégresse »"
+   },
+   {
+    "say": "Quelqu’un doit les pousser à partir.",
+    "truth": "Une mission doit être un choix libre, sinon elle ne sert à rien. Les fils de Mosiah avaient été les pires des pécheurs. Une fois pardonnés, ils ont supplié leur père, le roi, de les laisser partir. Voici pourquoi.",
+    "ref": "Mosiah 28:3",
+    "verse": "« ils ne pouvaient pas supporter qu’une seule âme humaine pérît »"
+   },
+   {
+    "say": "C’est cruel pour leurs parents.",
+    "truth": "Anne avait attendu un fils pendant des années. Chaque année, elle lui faisait une petite robe et la lui apportait au temple où il servait. Il lui manquait, et elle ne l’aurait pas repris. Demandez-lui ce que l’enfant est devenu.",
+    "ref": "1 Samuel 1:28",
+    "verse": "« je veux le prêter à l’Éternel »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Il a donné trente-trois ans, puis sa vie. Aucun de ceux qui ont servi Jésus-Christ n’a jamais pu lui donner plus que ce qu’il a reçu."
+  }
+ }
+}

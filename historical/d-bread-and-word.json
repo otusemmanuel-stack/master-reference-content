@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Food and medicine are what people really need.",
+    "truth": "They do need them, and we must help. The Savior fed five thousand people in one afternoon. The next day they were hungry again, and they came back for more bread. He told them kindly what they had missed.",
+    "ref": "John 6:26",
+    "verse": "“Ye seek me, not because ye saw the miracles, but because ye did eat of the loaves, and were filled”"
+   },
+   {
+    "say": "Conversion only adds a name to a list.",
+    "truth": "A father stops drinking. A mother who thought that she was worthless learns whose daughter she is. Their children grow up in a different home. The Savior told a woman at a well what He was offering her.",
+    "ref": "John 4:14",
+    "verse": "“the water that I shall give him shall be in him a well of water springing up into everlasting life”"
+   },
+   {
+    "say": "Missionaries see people as projects.",
+    "truth": "A few have made that mistake. A true missionary learns your children’s names and still writes to you ten years later. Paul reminded the Saints at Thessalonica what he had given them besides sermons.",
+    "ref": "1 Thessalonians 2:8",
+    "verse": "“not the gospel of God only, but also our own souls, because ye were dear unto us.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "Feed the hungry, and tell them who sent the bread. Jesus Christ never made us choose between the two."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce dont les gens ont vraiment besoin, c’est de nourriture et de médicaments.",
+    "truth": "Ils en ont besoin, et nous devons aider. Le Sauveur a nourri cinq mille personnes en un après-midi. Le lendemain, elles avaient de nouveau faim et revenaient chercher du pain. Il leur a dit avec bonté ce qu’elles n’avaient pas vu.",
+    "ref": "Jean 6:26",
+    "verse": "« vous me cherchez, non parce que vous avez vu des miracles, mais parce que vous avez mangé des pains et que vous avez été rassasiés »"
+   },
+   {
+    "say": "La conversion ne fait qu’ajouter un nom à une liste.",
+    "truth": "Un père cesse de boire. Une mère qui se croyait sans valeur apprend de qui elle est la fille. Leurs enfants grandissent dans un autre foyer. Le Sauveur a dit à une femme, près d’un puits, ce qu’il lui offrait.",
+    "ref": "Jean 4:14",
+    "verse": "« l’eau que je lui donnerai deviendra en lui une source d’eau qui jaillira jusque dans la vie éternelle »"
+   },
+   {
+    "say": "Les missionnaires voient les gens comme des projets.",
+    "truth": "Certains ont fait cette erreur. Un vrai missionnaire apprend le nom de vos enfants et vous écrit encore dix ans plus tard. Paul a rappelé aux saints de Thessalonique ce qu’il leur avait donné en plus des sermons.",
+    "ref": "1 Thessaloniciens 2:8",
+    "verse": "« non seulement vous donner l’Évangile de Dieu, mais encore nos propres vies, tant vous nous étiez devenus chers. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nourrissez ceux qui ont faim, et dites-leur qui a envoyé le pain. Jésus-Christ ne nous a jamais fait choisir entre les deux."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "Any use of money on Sunday is the same sin.",
+    "truth": "Ask what the money is for. A bus fare that takes a family to church serves the day. The Savior saw men who led their animals to water on the Sabbath and then scolded Him for healing. He asked them to think.",
+    "ref": "Luke 13:15",
+    "verse": "“doth not each one of you on the sabbath loose his ox or his ass from the stall, and lead him away to watering”"
+   },
+   {
+    "say": "I forgot to buy food, so I have no choice.",
+    "truth": "Emergencies happen, and God is not looking for a reason to blame us. But most Sundays are won or lost on Saturday. In the desert the Lord taught Israel to get ready the day before.",
+    "ref": "Exodus 16:23",
+    "verse": "“To morrow is the rest of the holy sabbath unto the LORD: bake that which ye will bake to day, and seethe that ye will seethe; and that which remaineth over lay up for you to be kept until the morning.”"
+   },
+   {
+    "say": "It only concerns me and my own rest.",
+    "truth": "When I shop, somebody has to stand behind the counter. Moses gave Israel a reason for this commandment that we often miss. They had once been the ones who were never allowed to stop.",
+    "ref": "Deuteronomy 5:15",
+    "verse": "“remember that thou wast a servant in the land of Egypt, and that the LORD thy God brought thee out thence through a mighty hand”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The day is a gift from Jesus Christ. Use it in a way that lets you, and others, come nearer to Him."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Tout usage d’argent le dimanche est le même péché.",
+    "truth": "Demandez-vous à quoi sert l’argent. Un ticket de bus qui emmène une famille à l’église sert ce jour. Le Sauveur voyait des hommes mener leurs bêtes boire le jour du sabbat, puis lui reprocher de guérir. Il leur a demandé de réfléchir.",
+    "ref": "Luc 13:15",
+    "verse": "« est-ce que chacun de vous, le jour du sabbat, ne détache pas de la crèche son bœuf ou son âne, pour le mener boire »"
+   },
+   {
+    "say": "J’ai oublié d’acheter à manger, donc je n’ai pas le choix.",
+    "truth": "Les urgences arrivent, et Dieu ne cherche pas un motif de nous blâmer. Mais la plupart des dimanches se gagnent ou se perdent le samedi. Dans le désert, le Seigneur a appris à Israël à se préparer la veille.",
+    "ref": "Exode 16:23",
+    "verse": "« Demain est le jour du repos, le sabbat consacré à l’Éternel ; faites cuire ce que vous avez à faire cuire, faites bouillir ce que vous avez à faire bouillir, et mettez en réserve jusqu’au matin tout ce qui restera. »"
+   },
+   {
+    "say": "Cela ne concerne que moi et mon repos.",
+    "truth": "Quand je fais des achats, quelqu’un doit se tenir derrière le comptoir. Moïse a donné à Israël une raison de ce commandement que nous oublions souvent. Ils avaient été, un jour, ceux qui n’avaient jamais le droit de s’arrêter.",
+    "ref": "Deutéronome 5:15",
+    "verse": "« Tu te souviendras que tu as été esclave au pays d’Égypte, et que l’Éternel, ton Dieu, t’en a fait sortir à main forte »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Ce jour est un cadeau de Jésus-Christ. Employez-le de façon à vous rapprocher de lui, vous et les autres."
+  }
+ }
+}

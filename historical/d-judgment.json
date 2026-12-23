@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "God will compare me with other people.",
+    "truth": "Rich men dropped heavy coins into the temple chest. Then a widow put in two of the smallest. The Savior called His disciples over to see. He was looking at what she had, and at how much of it she gave.",
+    "ref": "Mark 12:43",
+    "verse": "“this poor widow hath cast more in”"
+   },
+   {
+    "say": "That day will be only about my faults.",
+    "truth": "Paul said that hidden things will come to light, and we think at once of our secrets. But hidden good will come out as well: the meal you gave quietly, the anger you held back. Look at how his sentence ends.",
+    "ref": "1 Corinthians 4:5",
+    "verse": "“then shall every man have praise of God.”"
+   },
+   {
+    "say": "My own heart says that I am guilty, so I am lost.",
+    "truth": "Some of us are hard judges of ourselves. We have repented, and we still read the old charges every night. John was old and tender when he wrote to people like that. Your heart does not have the last word.",
+    "ref": "1 John 3:20",
+    "verse": "“God is greater than our heart, and knoweth all things.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The Judge is the same Jesus Christ who died so that you could stand there clean. He wants you to pass."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Dieu me comparera aux autres.",
+    "truth": "Des hommes riches jetaient de lourdes pièces dans le tronc du temple. Puis une veuve en a mis deux, des plus petites. Le Sauveur a appelé ses disciples pour qu’ils voient. Il regardait ce qu’elle avait, et quelle part elle en donnait.",
+    "ref": "Marc 12:43",
+    "verse": "« cette pauvre veuve a donné plus »"
+   },
+   {
+    "say": "Ce jour-là, il ne sera question que de mes fautes.",
+    "truth": "Paul a dit que les choses cachées viendront à la lumière, et nous pensons aussitôt à nos secrets. Mais le bien caché apparaîtra aussi : le repas donné en silence, la colère retenue. Regardez comment finit sa phrase.",
+    "ref": "1 Corinthiens 4:5",
+    "verse": "« Alors chacun recevra de Dieu la louange qui lui sera due. »"
+   },
+   {
+    "say": "Mon propre cœur me dit coupable, donc je suis perdu.",
+    "truth": "Certains d’entre nous se jugent durement. Nous nous sommes repentis, et nous relisons encore les anciennes accusations chaque soir. Jean était vieux et tendre quand il a écrit à des gens comme cela. Votre cœur n’a pas le dernier mot.",
+    "ref": "1 Jean 3:20",
+    "verse": "« Dieu est plus grand que notre cœur, et il connaît toutes choses. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Le Juge est ce même Jésus-Christ qui est mort pour que vous puissiez vous tenir là, pur. Il veut que vous réussissiez."
+  }
+ }
+}

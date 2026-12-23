@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "What we do often loses its meaning.",
+    "truth": "A mother who says “I love you” each night is not wearing it out. It becomes dull only if we stop thinking. Two tired disciples ate an ordinary supper with a stranger. Then He broke the bread, and they knew Him.",
+    "ref": "Luke 24:30",
+    "verse": "“he took bread, and blessed it, and brake, and gave to them”"
+   },
+   {
+    "say": "I will not forget Him, so once a year would do.",
+    "truth": "Israel had seen the sea open, and Moses was still afraid for them. He was not afraid of hard times. He was afraid of full houses, good wells and easy days. That is when people forget.",
+    "ref": "Deuteronomy 6:12",
+    "verse": "“beware lest thou forget the LORD, which brought thee forth out of the land of Egypt”"
+   },
+   {
+    "say": "If I miss one week, I miss nothing.",
+    "truth": "Thomas was away on the first Sunday, and he missed the risen Lord. We do not know why he was not there. The next Sunday he came, and so did the Savior. There was a word waiting for the whole room.",
+    "ref": "John 20:26",
+    "verse": "“then came Jesus, the doors being shut, and stood in the midst, and said, Peace be unto you.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "We need Him every week, so He comes every week. Take the bread slowly, and think of Jesus Christ."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Ce que l’on fait souvent perd son sens.",
+    "truth": "Une mère qui dit « Je t’aime » chaque soir n’use pas ces mots. Cela devient vide seulement si nous cessons d’y penser. Deux disciples fatigués prenaient un repas ordinaire avec un inconnu. Puis il a rompu le pain, et ils l’ont reconnu.",
+    "ref": "Luc 24:30",
+    "verse": "« il prit le pain ; et, après avoir rendu grâces, il le rompit, et le leur donna »"
+   },
+   {
+    "say": "Je ne l’oublierai pas, donc une fois par an suffirait.",
+    "truth": "Israël avait vu la mer s’ouvrir, et Moïse avait encore peur pour lui. Il ne craignait pas les temps durs. Il craignait les maisons pleines, les bons puits et les jours faciles. C’est alors que l’on oublie.",
+    "ref": "Deutéronome 6:12",
+    "verse": "« garde-toi d’oublier l’Éternel, qui t’a fait sortir du pays d’Égypte »"
+   },
+   {
+    "say": "Si je manque une semaine, je ne perds rien.",
+    "truth": "Thomas était absent le premier dimanche, et il a manqué le Seigneur ressuscité. Nous ne savons pas pourquoi. Le dimanche suivant, il est venu, et le Sauveur aussi. Une parole attendait tous ceux qui étaient dans la pièce.",
+    "ref": "Jean 20:26",
+    "verse": "« Jésus vint, les portes étant fermées, se présenta au milieu d’eux, et dit : La paix soit avec vous ! »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Nous avons besoin de lui chaque semaine, alors il vient chaque semaine. Prenez le pain lentement, et pensez à Jésus-Christ."
+  }
+ }
+}

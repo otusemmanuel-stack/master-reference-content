@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "A holy couple should be cool and serious.",
+    "truth": "Isaac and Rebekah had been married for years when a king looked out of his window and saw them. They were laughing and playing together, and he knew at once that she was his wife. Scripture tells it without blushing.",
+    "ref": "Genesis 26:8",
+    "verse": "“saw, and, behold, Isaac was sporting with Rebekah his wife.”"
+   },
+   {
+    "say": "One of us has the right to demand it.",
+    "truth": "It is given, and never taken. Husband and wife belong to each other equally, and love asks and waits. When Paul spoke of times apart, he said how that should be decided too.",
+    "ref": "1 Corinthians 7:5",
+    "verse": "“except it be with consent for a time”"
+   },
+   {
+    "say": "When we are old or cannot have children, this love has no purpose.",
+    "truth": "A couple who hold hands at eighty are still keeping their covenant. Tenderness gives comfort in sickness and in loss. The Song of Solomon says what the years cannot do to it.",
+    "ref": "Song of Solomon 8:7",
+    "verse": "“Many waters cannot quench love, neither can the floods drown it”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "God made this love, and He is not ashamed of it. Kept inside the covenant, it teaches a husband and a wife to give themselves, as Jesus Christ gave Himself."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Un couple saint devrait être froid et sérieux.",
+    "truth": "Isaac et Rebecca étaient mariés depuis des années quand un roi a regardé par sa fenêtre et les a vus. Ils riaient et plaisantaient ensemble, et il a compris aussitôt que c’était sa femme. Les Écritures le racontent sans rougir.",
+    "ref": "Genèse 26:8",
+    "verse": "« vit Isaac qui plaisantait avec Rebecca, sa femme. »"
+   },
+   {
+    "say": "L’un de nous a le droit de l’exiger.",
+    "truth": "Cela se donne et ne se prend jamais. Le mari et la femme sont l’un à l’autre de façon égale, et l’amour demande et attend. Quand Paul a parlé des temps de séparation, il a dit comment cela aussi doit se décider.",
+    "ref": "1 Corinthiens 7:5",
+    "verse": "« si ce n’est d’un commun accord pour un temps »"
+   },
+   {
+    "say": "Quand nous sommes âgés ou sans enfant, cet amour n’a plus de but.",
+    "truth": "Un couple qui se tient la main à quatre-vingts ans garde encore son alliance. La tendresse console dans la maladie et dans le deuil. Le Cantique des Cantiques dit ce que les années ne peuvent pas lui faire.",
+    "ref": "Cantique des Cantiques 8:7",
+    "verse": "« Les grandes eaux ne peuvent éteindre l’amour, Et les fleuves ne le submergeraient pas »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Dieu a créé cet amour, et il n’en a pas honte. Gardé dans l’alliance, il apprend au mari et à la femme à se donner, comme Jésus-Christ s’est donné."
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "en": {
+  "title": "What people often get wrong",
+  "intro": "Here is what some people say, and what scripture shows.",
+  "cards": [
+   {
+    "say": "When bad things happen, I should hide and be afraid.",
+    "truth": "The Savior spoke of wars and roaring seas, and then He told His friends how to stand when they saw them. It is not how frightened people stand. A mother in pain knows that a child is coming.",
+    "ref": "Luke 21:28",
+    "verse": "“look up, and lift up your heads; for your redemption draweth nigh.”"
+   },
+   {
+    "say": "If I study enough, I can work out the date.",
+    "truth": "He gave us a tree and not a calendar. When the leaves come out, nobody can tell you the hour that summer will begin, but nobody plants for winter. We are asked to know the season and to live ready.",
+    "ref": "Matthew 24:32",
+    "verse": "“When his branch is yet tender, and putteth forth leaves, ye know that summer is nigh”"
+   },
+   {
+    "say": "To be ready is to store food and nothing more.",
+    "truth": "A store of food is wise. But the Lord was speaking to the Saints about their hearts when He gave one of the kindest promises in modern scripture. Pray, keep the Sabbath, make peace at home. That is how fear leaves.",
+    "ref": "Doctrine and Covenants 38:30",
+    "verse": "“if ye are prepared ye shall not fear.”"
+   }
+  ],
+  "closing": {
+   "label": "WHAT THIS MEANS",
+   "text": "The signs are not there to frighten you. They are the footsteps of Jesus Christ, coming to the people He loves."
+  }
+ },
+ "fr": {
+  "title": "Ce que l’on confond souvent",
+  "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
+  "cards": [
+   {
+    "say": "Quand le mal arrive, je devrais me cacher et avoir peur.",
+    "truth": "Le Sauveur a parlé de guerres et de mers en furie, puis il a dit à ses amis comment se tenir quand ils les verraient. Ce n’est pas ainsi que se tiennent les gens effrayés. Une mère qui a mal sait qu’un enfant arrive.",
+    "ref": "Luc 21:28",
+    "verse": "« redressez-vous et levez vos têtes, parce que votre délivrance approche. »"
+   },
+   {
+    "say": "Si j’étudie assez, je peux calculer la date.",
+    "truth": "Il nous a donné un arbre et non un calendrier. Quand les feuilles sortent, personne ne peut dire à quelle heure l’été commencera, mais personne ne sème pour l’hiver. Il nous est demandé de connaître la saison et de vivre prêts.",
+    "ref": "Matthieu 24:32",
+    "verse": "« Dès que ses branches deviennent tendres, et que les feuilles poussent, vous connaissez que l’été est proche »"
+   },
+   {
+    "say": "Être prêt, c’est faire des réserves de nourriture et rien de plus.",
+    "truth": "Avoir des réserves est sage. Mais le Seigneur parlait aux saints de leur cœur quand il a fait l’une des plus douces promesses des Écritures modernes. Priez, gardez le sabbat, faites la paix chez vous. C’est ainsi que la peur s’en va.",
+    "ref": "Doctrine et Alliances 38:30",
+    "verse": "« si vous êtes préparés, vous ne craindrez pas. »"
+   }
+  ],
+  "closing": {
+   "label": "CE QUE CELA SIGNIFIE",
+   "text": "Les signes ne sont pas là pour vous effrayer. Ce sont les pas de Jésus-Christ, qui vient vers ceux qu’il aime."
+  }
+ }
+}
