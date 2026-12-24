@@ -10,7 +10,7 @@ from topics import TOPICS,AGAIN
 from piper_tts import PiperVoice,SynthesisConfig
 import sherpa_onnx as so
 # How Alba must be shown some words, so she says them the way they are said in church.
-NAMES={'Job':'Jobe','Nauvoo':'Naw-voo','Ephraim':'Eefrum','Manasseh':'Manassa','Caiaphas':'Kyafus','Philippi':'Philip-eye','Uchtdorf':'Ooktdorf','Dieter':'Deeter','Caesarea':'Sessa-reeya','Godhead':'God head','Scripture':'Scriptcher','Gethsemane':'Gethsemmany','Nephites':'Neefites','Nephi':'Neefye','Lehi':'Leehye','Melchizedek':'Melkizzerdeck','Cumorah':'Kuhmorah','Helaman':'Heelaman','Philemon':'Fileemun','Onesimus':'Oh-nessimus','Barnabas':'Barnabus','Abihu':'Abye-hoo','Ananias':'Ananighus','Moroni':'Mor-oh-nye','Lamanites':'Laymanites','Abinadi':'Abinnudye','Nicaea':'Nyseea','Nadab':'Naydab','Canaan':'Kaynen','Sodom':'Soddum','Levi':'Leevye','Aaronic':'Air-onnic','paraklētos':'para-klaytos','denieth':'deny-eth','AD':'Ay Dee','Helam':'Heelam','Lamanite':'Laymanite','Limhi':'Limhye','Didache':'Diddakay','Ænon':'Eenon','Emmaus':'Emmayus','Nebuchadnezzar':'Nebbuckadnezzer','Phebe':'Feebee','comest':'cummest','doeth':'doo-eth','Melchisedec':'Melkizzerdeck','Corianton':'Corry-anton','Shew':'Show','LORD':'Lord','GOD':'God','HOLINESS TO THE':'Holiness to the','Scriptures':'Scriptchers','Scriptural':'Scriptchural','Separate me':'Sepper-ate me','shew':'show','shewed':'showed'}
+NAMES={'Origen':'Orri-jen','Aurelian':'Aw-reelian','Hyrum':'Hy-rum','Cyprian':'Sipprian','Hijmans':'High-mans','Shechem':'Sheck-um','Telestial':'Till-estial','telestial':'till-estial','Keilah':'Key-eye-lah','live':'liv','Live':'Liv','Job':'Jobe','Nauvoo':'Naw-voo','Ephraim':'Eefrum','Manasseh':'Manassa','Caiaphas':'Kyafus','Philippi':'Philip-eye','Uchtdorf':'Ooktdorf','Dieter':'Deeter','Caesarea':'Sessa-reeya','Godhead':'God head','Scripture':'Scriptcher','Gethsemane':'Gethsemmany','Nephites':'Neefites','Nephi':'Neefye','Lehi':'Leehye','Melchizedek':'Melkizzerdeck','Cumorah':'Kuhmorah','Helaman':'Heelaman','Philemon':'Fileemun','Onesimus':'Oh-nessimus','Barnabas':'Barnabus','Abihu':'Abye-hoo','Ananias':'Ananighus','Moroni':'Mor-oh-nye','Lamanites':'Laymanites','Abinadi':'Abinnudye','Nicaea':'Nyseea','Nadab':'Naydab','Canaan':'Kaynen','Sodom':'Soddum','Levi':'Leevye','Aaronic':'Air-onnic','paraklētos':'para-klaytos','denieth':'deny-eth','AD':'Ay Dee','Helam':'Heelam','Lamanite':'Laymanite','Limhi':'Limhye','Didache':'Diddakay','Ænon':'Eenon','Emmaus':'Emmayus','Nebuchadnezzar':'Nebbuckadnezzer','Phebe':'Feebee','comest':'cummest','doeth':'doo-eth','Melchisedec':'Melkizzerdeck','Corianton':'Corry-anton','Shew':'Show','LORD':'Lord','GOD':'God','HOLINESS TO THE':'Holiness to the','Scriptures':'Scriptchers','Scriptural':'Scriptchural','Separate me':'Sepper-ate me','shew':'show','shewed':'showed'}
 REF=r'(?:Articles of Faith|(?:[1-4] )?(?:Doctrine and Covenants|Joseph Smith-History|[A-Z][a-z]+)) \d+:\d+(?:[–-]\d+)?'
 O={'1':'First','2':'Second','3':'Third','4':'Fourth'}
 def ref(m):
@@ -19,7 +19,10 @@ def ref(m):
     if b=='Articles of Faith': return f'Articles of Faith, number {v}'
     return f"{b} {c}, verse{'s '+v+' to '+w if w else ' '+v}"
 def year(m): return f"{ {'18':'eighteen','19':'nineteen','20':'twenty'}[m[1]]} {m[2] if int(m[2])>9 else 'oh '+m[2][1]}"
+# 'Read' in the past sounds like 'red'. Add a line for each new one.
+PAST=[('his home, read a promise','his home, red a promise'),('Nazareth and read from','Nazareth and red from'),('Abinadi read the','Abinadi red the'),('read with Revelation','red with Revelation'),('Read with Hebrews','Red with Hebrews')]
 def spoken(t):
+    for a,b in PAST:t=t.replace(a,b)
     t=re.sub(REF,lambda m:ref(m[0]),t);t=re.sub(r'\b(1[89])(\d\d)\b',year,t);t=re.sub(r'\s*(--|—)\s*',', ',t)
     for a,b in NAMES.items():t=re.sub(rf'\b{re.escape(a)}\b',b,t)
     return re.sub(r'[“”"*]','',t).replace('’',"'").strip()
