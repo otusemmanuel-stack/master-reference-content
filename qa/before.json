@@ -3,8 +3,8 @@
  "items": [
   {
    "match": "How Can God Hear Every Prayer If He Has a Body?",
-   "ask": "When you pray, what is honestly true for you?",
-   "ask_fr": "Quand vous priez, qu’est-ce qui est honnêtement vrai pour vous ?",
+   "ask": "When you pray, what is true for you?",
+   "ask_fr": "Quand vous priez, qu’est-ce qui est vrai pour vous ?",
    "choices": [
     "He hears me",
     "I hope He hears me",
@@ -453,8 +453,8 @@
   },
   {
    "match": "Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
-   "ask": "What is your honest place with the Book of Mormon?",
-   "ask_fr": "Où en êtes-vous honnêtement avec le Livre de Mormon ?",
+   "ask": "Where are you with the Book of Mormon?",
+   "ask_fr": "Où en êtes-vous avec le Livre de Mormon ?",
    "choices": [
     "I have read it and asked God",
     "I have read parts of it",
