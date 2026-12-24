@@ -5,22 +5,22 @@
   "minCode": 0,
   "notes": {
     "en": [
-      "Scriptures: read the Book of Mormon, Doctrine and Covenants and Pearl of Great Price beside the Bible",
-      "Highlight verses in six colours, and select several verses at once",
-      "Search and bookmark in the Book of Mormon, Doctrine and Covenants and Pearl of Great Price",
-      "Chapter headings, and swipe to turn chapters",
-      "Explain this chapter, in the Bible reading settings",
-      "Talk Assistant: prepare and practise your talk",
-      "Mission and Home improvements, and bug fixes"
+      "Audio lessons: listen to gospel topics",
+      "Journeys: guided study, about three minutes a day",
+      "Talk Teleprompter: write, practise and record your talk",
+      "Book of Mormon, Doctrine and Covenants and Pearl of Great Price beside the Bible",
+      "A new Home, Daily Story and Music page",
+      "Chart of Callings",
+      "Stronger answers, French improvements and bug fixes"
     ],
     "fr": [
-      "Écritures : lisez le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix à côté de la Bible",
-      "Surlignez des versets en six couleurs et sélectionnez plusieurs versets à la fois",
-      "Recherche et signets dans le Livre de Mormon, Doctrine et Alliances et la Perle de Grand Prix",
-      "Titres de chapitres, et glissez pour changer de chapitre",
-      "Expliquer ce chapitre, dans les réglages de lecture de la Bible",
-      "Assistant de discours : préparez et exercez votre discours",
-      "Améliorations de l'accueil et du mode Mission, et corrections de bogues"
+      "Leçons audio en anglais sur les thèmes de l'Évangile",
+      "Parcours : une étude guidée, environ trois minutes par jour",
+      "Téléprompteur de discours : écrivez, exercez-vous et filmez-vous",
+      "Livre de Mormon, Doctrine et Alliances et Perle de Grand Prix à côté de la Bible",
+      "Nouvel accueil, nouvelle histoire du jour et nouvelle page Musique",
+      "Tableau des appels",
+      "Réponses renforcées, français amélioré et corrections"
     ]
   },
   "groups": [
@@ -50,28 +50,56 @@
     },
     {
       "title": {
+        "en": "Listen and learn",
+        "fr": "Écouter et apprendre"
+      },
+      "items": {
+        "en": [
+          "New: Audio lessons. Open a topic and tap Listen to this topic. Lessons are in English for now. Save one to hear it with no internet",
+          "New: Read along, saved places, a sleep timer and soft music in the audio lessons",
+          "New: Journeys. Study Jesus Christ, the Restoration, the temple and more, about three minutes a day",
+          "New: Search the Scriptures. Follow one question through scripture, one day at a time, like who Melchizedek was",
+          "New: Keyboard Tunes in Music: hymn tunes without singing, for quiet study",
+          "New: Choose how the music sounds: Natural, Deeper bass, Clearer voices, Soft or Original",
+          "Better: A new Music page with a picture for each hymn"
+        ],
+        "fr": [
+          "Nouveau : Leçons audio. Ouvrez un thème et touchez Écouter ce thème. Les leçons sont en anglais pour le moment. Enregistrez-en une pour l'écouter sans internet",
+          "Nouveau : Suivre le texte, passages gardés, minuterie de sommeil et musique douce dans les leçons audio",
+          "Nouveau : Parcours. Étudiez Jésus-Christ, le Rétablissement, le temple et plus encore, environ trois minutes par jour",
+          "Nouveau : Sondez les Écritures. Suivez une question dans les Écritures, un jour à la fois, par exemple qui était Melchisédek",
+          "Nouveau : Au clavier, dans Musique : des mélodies de cantiques sans chant, pour étudier au calme",
+          "Nouveau : Choisissez le son de la musique : Naturel, Basses profondes, Voix plus claires, Doux ou Original",
+          "Amélioré : Une nouvelle page Musique avec une image pour chaque cantique"
+        ]
+      }
+    },
+    {
+      "title": {
         "en": "Home and Inbox",
         "fr": "Accueil et boîte de réception"
       },
       "items": {
         "en": [
+          "New: Serve. The middle button at the bottom opens the study modes, Talk Teleprompter, your Journal and Settings",
           "New: Inbox. The bell on Home opens your Inbox. It holds app updates, quiz wins, badges, your Sunday summary and the daily scripture reminder. Tap the bin to remove one, or tap Clear all",
           "New: A gold number on the bell shows how many items you have not seen yet",
           "New: Sunday summary card. It sits where the search bar is. Tap it once and it goes away",
-          "New: A new Home top: a greeting with your name, your own picture, and your streak beside the bell",
+          "New: A new Home top: a greeting with your name under it, and your study streak beside the bell. A gold flame means today's study is done",
           "Better: Music, Healing and Wondering cards sit under the Daily Story. The Music card shows moving bars while a hymn plays",
-          "Better: Daily Story opens out of its card, and each slide lifts in line by line. Tap Read now, then the bookmark to save a story. Saved stories are under Saved, in Stories",
-          "Better: Round progress rings on the section cards. The bell, your picture and the streak are easier to tap",
+          "Better: Daily Story has a new look, a picture for the day, one small step to do today, and an invitation to pray about the message. In English you can also listen to it",
+          "Better: When a topic is almost finished, its card says how many questions are left",
           "New: Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
         ],
         "fr": [
+          "Nouveau : Servir. Le bouton du milieu, en bas, ouvre les modes d'étude, le Téléprompteur de discours, votre journal et les Paramètres",
           "Nouveau : Boîte de réception. La cloche de l'accueil ouvre votre boîte de réception. Elle garde les mises à jour, les quiz réussis, les badges, votre résumé du dimanche et le rappel d'Écriture du jour. Touchez la corbeille pour en retirer un, ou touchez Tout effacer",
           "Nouveau : Un nombre doré sur la cloche indique combien d'éléments vous n'avez pas encore vus",
           "Nouveau : Carte du résumé du dimanche. Elle prend la place de la barre de recherche. Touchez-la une fois et elle disparaît",
-          "Nouveau : Un nouvel accueil : un message avec votre prénom, votre propre photo et votre série à côté de la cloche",
+          "Nouveau : Un nouvel accueil : un message avec votre prénom en dessous, et votre série d'étude à côté de la cloche. Une flamme dorée veut dire que l'étude du jour est faite",
           "Amélioré : Les cartes Musique, Guérison et Une question sont sous l'histoire du jour. La carte Musique montre des barres animées pendant un cantique",
-          "Amélioré : L'histoire du jour s'ouvre depuis sa carte, et chaque page apparaît ligne par ligne. Touchez Lire, puis le signet pour garder une histoire. Elle est dans Enregistrés, sous Histoires",
-          "Amélioré : Des anneaux de progression sur les cartes de sections. La cloche, votre photo et la série sont plus faciles à toucher",
+          "Amélioré : L'histoire du jour a une nouvelle présentation, une image du jour, une petite chose à faire aujourd'hui et une invitation à prier sur le message",
+          "Amélioré : Quand un thème est presque terminé, sa carte indique combien de questions il reste",
           "Nouveau : Recherche vocale avec le microphone, ou choix du lieu de recherche : Tout, Questions ou Sections"
         ]
       }
@@ -103,7 +131,7 @@
       },
       "items": {
         "en": [
-          "New: Think about this. One question at the end of an answer. The pen opens a new note in My Journal",
+          "New: Before and now. A question at the end of an answer. Come back later and see how your answer has changed. Only you see it",
           "New: Common mix-ups. A button under the Summary that opens a short list",
           "New: Same truth, another side. Related answers, closed until you tap",
           "New: Highlights. Select words in answers, the Bible and the Journal of Discourses. See them all in My Highlights",
@@ -114,7 +142,7 @@
           "Better: Stronger answers, 33 new Gospel Foundations questions, and a Historical page on many answers"
         ],
         "fr": [
-          "Nouveau : Une question de réflexion à la fin d'une réponse. Le stylo ouvre une nouvelle note dans Mon journal",
+          "Nouveau : Avant et maintenant. Une question à la fin d'une réponse. Revenez plus tard et voyez comment votre réponse a changé. Vous seul la voyez",
           "Nouveau : Confusions courantes. Un bouton sous le résumé qui ouvre une courte liste",
           "Nouveau : La même vérité, un autre angle. Des réponses liées, fermées jusqu'à ce que vous touchiez",
           "Nouveau : Surlignages. Sélectionnez des mots dans les réponses, la Bible et le Journal of Discourses. Retrouvez-les dans Mes surlignages",
@@ -179,15 +207,19 @@
       },
       "items": {
         "en": [
-          "New: Talk Assistant: prepare a talk, practise with a timer, record yourself, and read from a teleprompter",
-          "Better: Talk Assistant now follows your language. Talks, titles, story options and references show in French when the app is in French",
+          "New: Talk Teleprompter: prepare a talk, practise with a timer, record yourself, and read from a teleprompter",
+          "New: Teleprompter studio. Record yourself while you read, change the background, touch up the picture, remove long pauses and add a hymn",
+          "New: Invite friends. Your first use of the Teleprompter is free. One friend opens it for 30 days, and two friends keep it open for good",
+          "Better: Talk Teleprompter now follows your language. Talks, titles, story options and references show in French when the app is in French",
           "Better: Shared and exported talks end with \"Master Reference app\"",
           "New: Study mode in Talk: double tap to open and close",
           "Better: I am wondering talks like a person and uses your name. It reads answers aloud and takes a spoken question"
         ],
         "fr": [
-          "Nouveau : Assistant de discours : préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un télésouffleur",
-          "Amélioré : L'Assistant de discours suit maintenant votre langue. Discours, titres, options d'histoires et références s'affichent en français quand l'application est en français",
+          "Nouveau : Téléprompteur de discours : préparez un discours, exercez-vous avec un chronomètre, enregistrez-vous et lisez avec un téléprompteur",
+          "Nouveau : Studio du téléprompteur. Filmez-vous pendant que vous lisez, changez l'arrière-plan, retouchez l'image, retirez les longues pauses et ajoutez un cantique",
+          "Nouveau : Invitez des amis. La première utilisation du téléprompteur est gratuite. Un ami l'ouvre pour 30 jours, et deux amis le gardent ouvert pour toujours",
+          "Amélioré : Le Téléprompteur de discours suit maintenant votre langue. Discours, titres, options d'histoires et références s'affichent en français quand l'application est en français",
           "Amélioré : Les discours partagés et exportés se terminent par « Master Reference app »",
           "Nouveau : Mode étude dans Discours : touchez deux fois pour l'ouvrir et le fermer",
           "Amélioré : Une question parle comme une personne et utilise votre prénom. Elle lit les réponses à voix haute et accepte une question parlée"
@@ -225,12 +257,16 @@
         "en": [
           "New: Words You Will Hear, in General Beliefs. Every term opens with a tap",
           "New: Journal of Discourses: all 26 volumes, with a Study mode you open with a double tap. It is a download you choose, like the Yoruba Bible",
-          "Better: The hymn list now starts with \"Count Your Blessings\""
+          "Better: The hymn list now starts with \"Count Your Blessings\"",
+          "New: My gospel journey, in My Journal: the topics, chapters, questions and badges you have finished",
+          "Better: Your Google Drive backup now also keeps your study record, your reading plans, your badges and your streak"
         ],
         "fr": [
           "Nouveau : Mots que vous entendrez, dans Croyances générales. Chaque terme s'ouvre d'un toucher",
           "Nouveau : Journal of Discourses : les 26 volumes, avec un mode étude qui s'ouvre en touchant deux fois. C'est un téléchargement que vous choisissez, comme la Bible yoruba",
-          "Amélioré : La liste des cantiques commence maintenant par « Count Your Blessings »"
+          "Amélioré : La liste des cantiques commence maintenant par « Count Your Blessings »",
+          "Nouveau : Mon parcours dans l'Évangile, dans Mon journal : les thèmes, chapitres, questions et badges que vous avez terminés",
+          "Amélioré : La sauvegarde Google Drive garde maintenant aussi votre étude, vos plans de lecture, vos badges et votre série"
         ]
       }
     },
@@ -257,12 +293,22 @@
         "en": [
           "Better: Questions open faster, and the app starts faster",
           "Better: A lighter, faster app",
-          "New: A notice when a new version is ready"
+          "New: A notice when a new version is ready",
+          "New: A short welcome that asks what brought you here and what you want to study",
+          "New: One message a week, if you say yes. Every other reminder is your choice",
+          "New: Help improve the app. The app counts what is used, never who uses it. You can turn it off in Settings",
+          "Better: Settings are in clear groups and easier to read",
+          "Fixed: The app no longer closes when you come back after sharing a picture"
         ],
         "fr": [
           "Amélioré : Les questions s'ouvrent plus vite, et l'application démarre plus vite",
           "Amélioré : Une application plus légère et plus rapide",
-          "Nouveau : Un avis quand une nouvelle version est prête"
+          "Nouveau : Un avis quand une nouvelle version est prête",
+          "Nouveau : Un court accueil qui demande ce qui vous amène et ce que vous voulez étudier",
+          "Nouveau : Un message par semaine, si vous dites oui. Tous les autres rappels sont à votre choix",
+          "Nouveau : Aidez à améliorer l'application. Elle compte ce qui est utilisé, jamais qui l'utilise. Vous pouvez l'arrêter dans Paramètres",
+          "Amélioré : Les Paramètres sont en groupes clairs et plus faciles à lire",
+          "Corrigé : L'application ne se ferme plus quand vous revenez après avoir partagé une image"
         ]
       }
     }
@@ -270,14 +316,25 @@
   "highlights": [
     {
       "title": {
-        "en": "Your Inbox",
-        "fr": "Votre boîte de réception"
+        "en": "Journeys",
+        "fr": "Parcours"
       },
       "body": {
-        "en": "Tap the bell on Home. See updates, quiz wins and badges. Remove what you do not need.",
-        "fr": "Touchez la cloche sur l'accueil. Voyez les mises à jour, les quiz réussis et les badges. Retirez ce qui ne vous sert pas."
+        "en": "Study one subject step by step, about three minutes a day. Choose Jesus Christ, the Restoration, the temple and more.",
+        "fr": "Étudiez un sujet pas à pas, environ trois minutes par jour. Choisissez Jésus-Christ, le Rétablissement, le temple et plus encore."
       },
-      "route": "inbox"
+      "route": "learn"
+    },
+    {
+      "title": {
+        "en": "Talk Teleprompter",
+        "fr": "Téléprompteur de discours"
+      },
+      "body": {
+        "en": "Write your talk, practise it, then record yourself while you read.",
+        "fr": "Écrivez votre discours, exercez-vous, puis filmez-vous pendant que vous lisez."
+      },
+      "route": "talkAssistant"
     },
     {
       "title": {
@@ -289,17 +346,6 @@
         "fr": "Ouvrez Ordonnances, puis Approbations. Touchez un appel pour voir ses réponses."
       },
       "route": "ordinances"
-    },
-    {
-      "title": {
-        "en": "Talk Assistant in French",
-        "fr": "Assistant de discours en français"
-      },
-      "body": {
-        "en": "Talks, titles and references now follow your language. Prepare, practise and share.",
-        "fr": "Les discours, titres et références suivent maintenant votre langue. Préparez, exercez-vous et partagez."
-      },
-      "route": "talkAssistant"
     }
   ]
 }
