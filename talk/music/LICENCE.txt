@@ -1,7 +1,23 @@
-Quiet music for the Teleprompter in Master Reference.
+Music for the Teleprompter in Master Reference.
 
 soft_piano.m4a, warm_strings.m4a and quiet_guitar.m4a are original pieces made for this app.
-They are free to use in any video, by anyone, for any purpose (CC0 1.0).
+
+The files that begin with "hymn_" are old hymn tunes, played on a piano for this app with no singing.
+The tunes are in the public domain:
+- Amazing Grace: New Britain, American folk tune, 1829
+- All Creatures of Our God and King: Lasst uns erfreuen, Cologne, 1623 (new, simple harmony made for this app)
+- Brightly Beams Our Father's Mercy: Philip Paul Bliss, 1871
+- Come, Come, Ye Saints: English folk tune (Relief Society Song Book, 1919, no. 22)
+- Count Your Blessings: Edwin O. Excell, 1897
+- Did You Think to Pray?: William O. Perkins (1831-1902)
+- Guide Us, O Thou Great Jehovah: Cwm Rhondda, John Hughes, 1907
+- It Is Well with My Soul: Philip Paul Bliss, 1876
+- Now Let Us Rejoice: Henry Tucker (1826-1882) (Relief Society Song Book, 1919, no. 45)
+- Praise to the Lord, the Almighty: Lobe den Herren, Stralsund, 1665
+- The Spirit of God: about 1844 (Relief Society Song Book, 1919, no. 38)
+- We Thank Thee, O God, for a Prophet: Caroline Norton (1808-1877) (Relief Society Song Book, 1919, no. 41)
+
+These recordings are free to use in any video, by anyone, for any purpose (CC0 1.0).
 
 The instruments come from recordings that are also CC0 1.0 (public domain dedication):
 - VSCO 2 Community Edition (piano and strings), github.com/sgossner/VSCO-2-CE
