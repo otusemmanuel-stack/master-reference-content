@@ -81,23 +81,23 @@
       },
       "items": {
         "en": [
-          "New: Serve. The middle button at the bottom opens the study modes, Talk Teleprompter, your Journal and Settings",
+          "New: Serve. The middle button at the bottom opens Mission, I Am Wondering, the study modes and your Journal",
           "New: Inbox. The bell on Home opens your Inbox. It holds app updates, quiz wins, badges, your Sunday summary and the daily scripture reminder. Tap the bin to remove one, or tap Clear all",
           "New: A gold number on the bell shows how many items you have not seen yet",
           "New: Sunday summary card. It sits where the search bar is. Tap it once and it goes away",
           "New: A new Home top: a greeting with your name under it, and your study streak beside the bell. A gold flame means today's study is done",
-          "Better: Music, Healing and Wondering cards sit under the Daily Story. The Music card shows moving bars while a hymn plays",
+          "Better: Music, Talk and Healing cards sit under the Daily Story. Talk opens the teleprompter. The Music card shows moving bars while a hymn plays",
           "Better: Daily Story now has one small step to do today and an invitation to pray about the message. In English you can also listen to it",
           "Better: When a topic is almost finished, its card says how many questions are left",
           "New: Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
         ],
         "fr": [
-          "Nouveau : Servir. Le bouton du milieu, en bas, ouvre les modes d'étude, le Téléprompteur de discours, votre journal et les Paramètres",
+          "Nouveau : Servir. Le bouton du milieu, en bas, ouvre Mission, Je me pose une question, les modes d'étude et votre journal",
           "Nouveau : Boîte de réception. La cloche de l'accueil ouvre votre boîte de réception. Elle garde les mises à jour, les quiz réussis, les badges, votre résumé du dimanche et le rappel d'Écriture du jour. Touchez la corbeille pour en retirer un, ou touchez Tout effacer",
           "Nouveau : Un nombre doré sur la cloche indique combien d'éléments vous n'avez pas encore vus",
           "Nouveau : Carte du résumé du dimanche. Elle prend la place de la barre de recherche. Touchez-la une fois et elle disparaît",
           "Nouveau : Un nouvel accueil : un message avec votre prénom en dessous, et votre série d'étude à côté de la cloche. Une flamme dorée veut dire que l'étude du jour est faite",
-          "Amélioré : Les cartes Musique, Guérison et Une question sont sous l'histoire du jour. La carte Musique montre des barres animées pendant un cantique",
+          "Amélioré : Les cartes Musique, Discours et Guérison sont sous l'histoire du jour. Discours ouvre le téléprompteur. La carte Musique montre des barres animées pendant un cantique",
           "Amélioré : L'histoire du jour propose maintenant une petite chose à faire aujourd'hui et une invitation à prier sur le message",
           "Amélioré : Quand un thème est presque terminé, sa carte indique combien de questions il reste",
           "Nouveau : Recherche vocale avec le microphone, ou choix du lieu de recherche : Tout, Questions ou Sections"
@@ -203,7 +203,7 @@
     {
       "title": {
         "en": "Talks and I am wondering",
-        "fr": "Discours et Une question"
+        "fr": "Discours et Je me pose une question"
       },
       "items": {
         "en": [
@@ -222,7 +222,7 @@
           "Amélioré : Le Téléprompteur de discours suit maintenant votre langue. Discours, titres, options d'histoires et références s'affichent en français quand l'application est en français",
           "Amélioré : Les discours partagés et exportés se terminent par « Master Reference app »",
           "Nouveau : Mode étude dans Discours : touchez deux fois pour l'ouvrir et le fermer",
-          "Amélioré : Une question parle comme une personne et utilise votre prénom. Elle lit les réponses à voix haute et accepte une question parlée"
+          "Amélioré : Je me pose une question parle comme une personne et utilise votre prénom. Elle lit les réponses à voix haute et accepte une question parlée"
         ]
       }
     },
