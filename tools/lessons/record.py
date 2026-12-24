@@ -6,11 +6,11 @@ import json,re,subprocess,sys,os,hashlib,difflib,numpy as np,soundfile as sf
 from scipy.signal import resample_poly
 HERE=os.path.dirname(os.path.abspath(__file__));REPO=os.path.join(HERE,'..','..');W=os.environ.get('LESSON_WORK','/home/claude/tts')
 sys.path.insert(0,HERE)
-from topics import TOPICS
+from topics import TOPICS,AGAIN
 from piper_tts import PiperVoice,SynthesisConfig
 import sherpa_onnx as so
 # How Alba must be shown some words, so she says them the way they are said in church.
-NAMES={'Godhead':'God head','Scripture':'Scriptcher','Gethsemane':'Gethsemmany','Nephites':'Neefites','Nephi':'Neefye','Lehi':'Leehye','Melchizedek':'Melkizzerdeck','Cumorah':'Kuhmorah','Helaman':'Heelaman','Philemon':'Fileemun','Onesimus':'Oh-nessimus','Barnabas':'Barnabus','Abihu':'Abye-hoo','Ananias':'Ananighus','Moroni':'Mor-oh-nye','Lamanites':'Laymanites','Abinadi':'Abinnudye','Nicaea':'Nyseea','Nadab':'Naydab','Canaan':'Kaynen','Sodom':'Soddum','Levi':'Leevye','Aaronic':'Air-onnic','paraklētos':'para-klaytos','denieth':'deny-eth','Separate me':'Sepper-ate me','shew':'show','shewed':'showed'}
+NAMES={'Godhead':'God head','Scripture':'Scriptcher','Gethsemane':'Gethsemmany','Nephites':'Neefites','Nephi':'Neefye','Lehi':'Leehye','Melchizedek':'Melkizzerdeck','Cumorah':'Kuhmorah','Helaman':'Heelaman','Philemon':'Fileemun','Onesimus':'Oh-nessimus','Barnabas':'Barnabus','Abihu':'Abye-hoo','Ananias':'Ananighus','Moroni':'Mor-oh-nye','Lamanites':'Laymanites','Abinadi':'Abinnudye','Nicaea':'Nyseea','Nadab':'Naydab','Canaan':'Kaynen','Sodom':'Soddum','Levi':'Leevye','Aaronic':'Air-onnic','paraklētos':'para-klaytos','denieth':'deny-eth','AD':'Ay Dee','Helam':'Heelam','Lamanite':'Laymanite','Limhi':'Limhye','Didache':'Diddakay','Ænon':'Eenon','Emmaus':'Emmayus','Nebuchadnezzar':'Nebbuckadnezzer','Phebe':'Feebee','comest':'cummest','doeth':'doo-eth','Melchisedec':'Melkizzerdeck','Corianton':'Corry-anton','Shew':'Show','LORD':'Lord','GOD':'God','HOLINESS TO THE':'Holiness to the','Scriptures':'Scriptchers','Scriptural':'Scriptchural','Separate me':'Sepper-ate me','shew':'show','shewed':'showed'}
 REF=r'(?:Articles of Faith|(?:[1-4] )?(?:Doctrine and Covenants|Joseph Smith-History|[A-Z][a-z]+)) \d+:\d+(?:[–-]\d+)?'
 O={'1':'First','2':'Second','3':'Third','4':'Fourth'}
 def ref(m):
@@ -73,7 +73,7 @@ def make(q,ans,out):
                 if m[2]: sil(.2);say(m[2],1.0)
                 sil(.45)
             else:
-                for s in join(re.findall(r'.+?[.!?](?=\s+[A-Z“]|$)|.+$',x)): say(s.strip());sil(.3)
+                for s in join(re.findall(r'.+?(?<!\b[A-Z])[.!?](?=\s+[A-Z“]|$)|.+$',x)): say(s.strip());sil(.3)
         sil(.4)
     sil(.6);w=out+'.wav';sf.write(w,np.concatenate(A),R)
     subprocess.run(['ffmpeg','-v','error','-y','-i',w,'-af','highpass=f=70,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1:g=1.5,acompressor=threshold=-20dB:ratio=2:attack=15:release=180,loudnorm=I=-17:TP=-2:LRA=7','-ar','44100','-ac','1','-c:a','aac','-b:a','64k','-movflags','+faststart',out],check=True);os.remove(w)
@@ -84,6 +84,6 @@ if __name__=='__main__':
         for q in qs:
             n+=1
             if n%2!=int(sys.argv[1]): continue
-            mark=hashlib.sha1((q+live[q]).encode()).hexdigest()[:8];name=f'{sec}-{qs.index(q)+1}-{mark}';o=f'{W}/out/{name}'
+            mark=hashlib.sha1((q+live[q]+AGAIN.get(q,'')).encode()).hexdigest()[:8];name=f'{sec}-{qs.index(q)+1}-{mark}';o=f'{W}/out/{name}'
             if os.path.exists(o+'.json'): continue
             r=make(q,live[q],o+'.m4a');json.dump(dict(q=q,file=name+'.m4a',**r),open(o+'.json','w'),ensure_ascii=False);print(name,r['ms']//1000,len(r['cues']),len(r['low']),flush=True)

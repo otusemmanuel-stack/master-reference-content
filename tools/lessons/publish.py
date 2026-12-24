@@ -7,6 +7,7 @@ for f in glob.glob(W+'*.json'):
     d=json.load(open(f));made[d['q']]=d
 topics=[];used={'index.json'}
 for sec,pic,qs in TOPICS:
+    if not all(q in made for q in qs): print('not recorded yet:',sec);continue
     parts=[]
     for q in qs:
         d=made[q];shutil.copy(W+d['file'],OUT);used.add(d['file'])
