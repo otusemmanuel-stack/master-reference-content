@@ -20,4 +20,4 @@ TOPICS=[
 ('roots_origins', 'candle', ['How did infant baptism begin, and is it supported by scripture?', 'How did sprinkling and pouring come to replace immersion in Christian baptism?', 'What is the origin of Christmas, and is December 25 the actual birth date of Christ?']),
 ]
 # A question whose recording is made again although its words are the same. Any new mark gives the file a new name.
-AGAIN={'What is the Trinity doctrine, and how does it differ from the view of the Godhead as three separate beings?':'2','The Infinite Atonement of Jesus Christ: What Does Infinite Mean?':'2'}
+AGAIN={'Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings':'2','What is the Trinity doctrine, and how does it differ from the view of the Godhead as three separate beings?':'2','The Infinite Atonement of Jesus Christ: What Does Infinite Mean?':'2'}
