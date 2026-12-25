@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Study Together · Master Reference</title>
+<meta property="og:title" content="Study Together in Master Reference">
+<meta property="og:description" content="Read the same five gospel answers with your family and friends.">
+<style>
+:root{--p:#f7f9fe;--t:#0b1530;--m:#4a5778;--c:#fff}
+@media (prefers-color-scheme:dark){:root{--p:#0f131c;--t:#e8ebf3;--m:#a2acc1;--c:#1b2130}}
+*{box-sizing:border-box}body{margin:0;background:var(--p);color:var(--t);font:17px/1.5 system-ui,Roboto,sans-serif}
+main{max-width:440px;min-height:100vh;min-height:100svh;margin:0 auto;padding:28px 22px;display:flex;flex-direction:column;justify-content:center;gap:14px;text-align:center}
+h1{font:600 25px/1.25 Georgia,serif;margin:0}p{margin:0;color:var(--m)}
+a.b{display:block;text-decoration:none;border-radius:28px;padding:15px 18px;font-weight:600;background:#d9a930;color:#2c1f00}
+a.q{color:var(--t);font-weight:600;padding:10px;text-decoration:none;display:block}
+.c{background:var(--c);border-radius:16px;padding:12px;font-size:15px}.c b{display:block;font-size:26px;letter-spacing:.12em;color:var(--t)}
+</style>
+</head>
+<body>
+<main>
+<h1 id="h">You are invited to study together</h1>
+<p id="l">Read the same five gospel answers with your family or friends, each on your own phone.</p>
+<a class="b" id="o" href="#">Open Master Reference</a>
+<a class="q" id="g" href="https://play.google.com/store/apps/details?id=com.faq.masterreference">I do not have the app yet</a>
+<div class="c" id="k"><span id="s">Your code</span><b id="n"></b></div>
+<p id="a" style="font-size:14px">Master Reference works on Android phones and tablets.</p>
+</main>
+<script>
+// The code comes after the # in the link, so it is never sent to this page's host.
+(function(){
+var code=decodeURIComponent(location.hash.slice(1)).toUpperCase().replace(/[^A-Z0-9]/g,''),good=/^[A-HJKMNP-Z2-9]{6}$/.test(code),$=function(i){return document.getElementById(i)};
+var play='https://play.google.com/store/apps/details?id=com.faq.masterreference'+(good?'&referrer=together_'+code:'');
+$('g').href=play;
+if(good){$('n').textContent=code.slice(0,3)+' '+code.slice(3);
+$('o').href='intent://join/'+code+'#Intent;scheme=masterreference;package=com.faq.masterreference;S.browser_fallback_url='+encodeURIComponent(play)+';end'}
+else{$('k').hidden=true;$('o').href=play}
+if((navigator.language||'').toLowerCase().indexOf('fr')===0){document.documentElement.lang='fr';
+$('h').textContent='On vous invite à étudier ensemble';$('l').textContent='Lisez les cinq mêmes réponses sur l’Évangile, en famille ou entre amis, chacun sur son téléphone.';
+$('o').textContent='Ouvrir Master Reference';$('g').textContent='Je n’ai pas encore l’application';$('s').textContent='Votre code';$('a').textContent='Master Reference fonctionne sur les téléphones et tablettes Android.'}
+})();
+</script>
+</body>
+</html>
