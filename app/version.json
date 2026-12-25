@@ -61,7 +61,9 @@
           "New: Search the Scriptures. Follow one question through scripture, one day at a time, like who Melchizedek was",
           "New: Keyboard Tunes in Music: hymn tunes without singing, for quiet study",
           "New: Choose how the music sounds: Natural, Deeper bass, Clearer voices, Soft or Original",
-          "Better: A new Music page with a picture for each hymn"
+          "Better: A new Music page with a picture for each hymn",
+          "New: Choose what plays next. Tap the three dots on a hymn, then Play next, and set the order in Up next",
+          "New: Crossfade. One hymn gets softer while the next one begins. Find it in the music settings"
         ],
         "fr": [
           "Nouveau : Leçons audio. Ouvrez un thème et touchez Écouter ce thème. Les leçons sont en anglais pour le moment. Enregistrez-en une pour l'écouter sans internet",
@@ -70,7 +72,9 @@
           "Nouveau : Sondez les Écritures. Suivez une question dans les Écritures, un jour à la fois, par exemple qui était Melchisédek",
           "Nouveau : Au clavier, dans Musique : des mélodies de cantiques sans chant, pour étudier au calme",
           "Nouveau : Choisissez le son de la musique : Naturel, Basses profondes, Voix plus claires, Doux ou Original",
-          "Amélioré : Une nouvelle page Musique avec une image pour chaque cantique"
+          "Amélioré : Une nouvelle page Musique avec une image pour chaque cantique",
+          "Nouveau : Choisissez ce qui vient ensuite. Touchez les trois points d'un cantique, puis Lire ensuite, et réglez l'ordre dans À suivre",
+          "Nouveau : Fondu enchaîné. Un cantique s'adoucit pendant que le suivant commence. Il est dans les réglages de la musique"
         ]
       }
     },
@@ -114,13 +118,15 @@
           "New: Themes: Light, Dark and System Default, which follows your phone. Find them in Settings",
           "Better: Animations stop when Remove animations is on in your phone settings",
           "Better: The start screen is shorter, and shorter again after the first time you open the app",
-          "Fixed: Christmas reminders no longer open with \"Merry Christmas\". They show the day's verse"
+          "Fixed: Christmas reminders no longer open with \"Merry Christmas\". They show the day's verse",
+          "New: Use real black, for OLED and AMOLED screens, whenever the app is dark"
         ],
         "fr": [
           "Nouveau : Thèmes : Clair, Sombre et Réglage du système, qui suit votre téléphone. Ils sont dans Paramètres",
           "Amélioré : Les animations s'arrêtent quand « Supprimer les animations » est activé dans les réglages de votre téléphone",
           "Amélioré : L'écran de démarrage est plus court, et encore plus court après la première ouverture",
-          "Corrigé : Les rappels de Noël ne commencent plus par « Joyeux Noël ». Ils montrent le verset du jour"
+          "Corrigé : Les rappels de Noël ne commencent plus par « Joyeux Noël ». Ils montrent le verset du jour",
+          "Nouveau : Utiliser le noir pur, pour les écrans OLED et AMOLED, quand l'application est sombre"
         ]
       }
     },
