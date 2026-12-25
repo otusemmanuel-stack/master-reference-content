@@ -1,7 +1,7 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
 import json, os
-V = 3
+V = 4
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
@@ -259,12 +259,66 @@ S = [
     ('Une figure de Jésus-Christ', 'L’épître aux Hébreux enseigne que Jésus-Christ a accompli cette ancienne prophétie.', 'Melchisédek était une figure de Jésus-Christ, notre Roi, notre souverain sacrificateur et le Prince de la paix. Hébreux 7:3 dit « sans père, sans mère ». La traduction de Joseph Smith montre que ces mots parlent de la prêtrise, et non de l’homme.', 'Alma 13:18 ; Ésaïe 9:6 ; Traduction de Joseph Smith, Hébreux 7:3', 'Les Écritures ne décrivent pas sa mort.')),
   ]),
 ]
+# The one main point of each day (English, French). It stands on the last page, and at the top of the next day.
+POINTS = {
+ 'jesus_christ': [
+  ('Jesus Christ was with the Father before the world was.', 'Jésus-Christ était avec le Père avant que le monde fût.'),
+  ('He was born in Bethlehem, the Only Begotten Son of God.', 'Il est né à Bethléhem, le Fils unique de Dieu.'),
+  ('He was baptized to fulfill all righteousness.', 'Il a été baptisé pour accomplir toute justice.'),
+  ('He taught us to love one another.', 'Il nous a enseigné à nous aimer les uns les autres.'),
+  ('He took upon Himself the sins of the world.', 'Il a pris sur lui les péchés du monde.'),
+  ('He overcame death, so all will be resurrected.', 'Il a vaincu la mort, et tous ressusciteront.'),
+  ('He lives, and He will come again.', 'Il vit, et il reviendra.')],
+ 'godhead': [
+  ('The Father, the Son and the Holy Ghost are three separate beings.', 'Le Père, le Fils et le Saint-Esprit sont trois êtres distincts.'),
+  ('God is the Father of our spirits, and He knows each of us.', 'Dieu est le Père de notre esprit, et il connaît chacun de nous.'),
+  ('Jesus Christ is the Only Begotten Son of God in the flesh.', 'Jésus-Christ est le Fils unique de Dieu dans la chair.'),
+  ('The Holy Ghost bears witness of the Father and the Son.', 'Le Saint-Esprit rend témoignage du Père et du Fils.'),
+  ('We were created in the image of God.', 'Nous avons été créés à l’image de Dieu.'),
+  ('They are one in purpose, in love and in doctrine.', 'Ils sont un dans leur but, dans leur amour et dans leur doctrine.'),
+  ('We pray to our Heavenly Father in the name of Jesus Christ.', 'Nous prions notre Père céleste au nom de Jésus-Christ.')],
+ 'restoration': [
+  ('Jesus Christ established His Church and called Apostles.', 'Jésus-Christ a établi son Église et appelé des apôtres.'),
+  ('After the Apostles died, priesthood authority was taken from the earth.', 'Après la mort des apôtres, l’autorité de la prêtrise a été retirée de la terre.'),
+  ('Joseph Smith searched the scriptures for an answer.', 'Joseph Smith a sondé les Écritures pour trouver une réponse.'),
+  ('God the Father and Jesus Christ appeared to him.', 'Dieu le Père et Jésus-Christ lui sont apparus.'),
+  ('He translated the Book of Mormon by the gift and power of God.', 'Il a traduit le Livre de Mormon par le don et le pouvoir de Dieu.'),
+  ('Heavenly messengers conferred the priesthood upon Joseph and Oliver.', 'Des messagers célestes ont conféré la prêtrise à Joseph et à Oliver.'),
+  ('Jesus Christ leads His Church today through a living prophet.', 'Jésus-Christ dirige son Église aujourd’hui par un prophète vivant.')],
+ 'book_of_mormon': [
+  ('The Book of Mormon is another testament of Jesus Christ.', 'Le Livre de Mormon est un autre témoignage de Jésus-Christ.'),
+  ('The Lord led Lehi’s family to a promised land.', 'Le Seigneur a conduit la famille de Léhi vers une terre de promission.'),
+  ('King Benjamin taught the Atonement of Jesus Christ.', 'Le roi Benjamin a enseigné l’expiation de Jésus-Christ.'),
+  ('Faith grows when we nourish the word of God.', 'La foi grandit quand nous nourrissons la parole de Dieu.'),
+  ('The risen Savior visited and taught the Nephites.', 'Le Sauveur ressuscité a visité et instruit les Néphites.'),
+  ('Moroni hid up the plates for the latter days.', 'Moroni a caché les plaques pour les derniers jours.'),
+  ('We can ask God, and know that it is true.', 'Nous pouvons interroger Dieu et savoir qu’il est vrai.')],
+ 'temple': [
+  ('The temple is the house of the Lord.', 'Le temple est la maison du Seigneur.'),
+  ('The Lord’s people built temples in ancient times.', 'Le peuple du Seigneur construisait des temples autrefois.'),
+  ('The Savior appeared in the Kirtland Temple.', 'Le Sauveur est apparu dans le temple de Kirtland.'),
+  ('In the endowment, we make sacred covenants with God.', 'Dans la dotation, nous faisons des alliances sacrées avec Dieu.'),
+  ('Families can be sealed for time and all eternity.', 'Les familles peuvent être scellées pour le temps et pour toute l’éternité.'),
+  ('We receive ordinances in behalf of our ancestors.', 'Nous recevons des ordonnances en faveur de nos ancêtres.'),
+  ('We prepare to enter the temple worthily.', 'Nous nous préparons à entrer dignement au temple.')],
+ 'foundations': [
+  ('God prepared a plan so that we can return to Him.', 'Dieu a préparé un plan pour que nous retournions à lui.'),
+  ('Faith in the Lord Jesus Christ is the first principle of the gospel.', 'La foi au Seigneur Jésus-Christ est le premier principe de l’Évangile.'),
+  ('We can be forgiven because of the Atonement of Jesus Christ.', 'Nous pouvons être pardonnés grâce à l’expiation de Jésus-Christ.'),
+  ('Baptism is the first saving ordinance of the gospel.', 'Le baptême est la première ordonnance salvatrice de l’Évangile.'),
+  ('The gift of the Holy Ghost is conferred by the laying on of hands.', 'Le don du Saint-Esprit est conféré par l’imposition des mains.'),
+  ('In the sacrament, we renew our covenants.', 'Dans la Sainte-Cène, nous renouvelons nos alliances.'),
+  ('We stay on the covenant path all our life.', 'Nous restons toute notre vie sur le chemin des alliances.')],
+}
 def verse(b, c, v):
     return dict(ref=f'{ENB.get(b, b)} {c}:{v}', refFr=f'{FRB[b]} {c}:{v}', key=f'{b} {c}:{v}', text=EN[b][str(c)][str(v)].strip(), textFr=FR[b][str(c)][str(v)].strip())
 def day(d):
     pic, r, full, en, fr = d; k = ('title', 'lesson', 'lead', 'ask')
     return dict(pic=pic, full=full, verse=verse(*r), en=dict(zip(k, en)), fr=dict(zip(k, fr)))
 out = dict(v=V, journeys=[dict(id=j['id'], pic=j['pic'], en=dict(title=j['en'][0], line=j['en'][1]), fr=dict(title=j['fr'][0], line=j['fr'][1]), days=[day(d) for d in j['days']]) for j in J])
+for j in out['journeys']:
+    assert len(POINTS[j['id']]) == len(j['days'])
+    for d, (e, f) in zip(j['days'], POINTS[j['id']]): d['en']['point'] = e; d['fr']['point'] = f
 def sday(d):
     pic, r, en, fr = d; k = ('title', 'lead', 'lesson', 'proof', 'ask')
     return dict(pic=pic, full='', verse=verse(*r), en=dict(zip(k, en)), fr=dict(zip(k, fr)))
