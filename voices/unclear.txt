@@ -1,3915 +1,1808 @@
 [
 [
 "heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.55,
-"First, He is Father as Creator.",
-"First, his father is creator."
-],
-[
-"heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
+"What Does It Mean to Be Perfect as God Is Perfect?",
 0.5,
-"Helaman 14:12",
-"Helemon 14 verse 12"
+"Hebrews 6:1",
+"Hebrew 6 verse 1"
 ],
 [
 "heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
+"Why do missionaries travel in pairs?",
+0.5,
+"He that heareth you heareth me.",
+"T that hearth you hearth me."
+],
+[
+"heart",
+"Why do missionaries travel in pairs?",
 0.77,
-"I am come in my Father's name.",
-"I am coming my father's name."
+"Separate me Barnabas and Saul for the work whereunto I have called them.",
+"Separate me Barnabas and solve for the work, where I have called them."
 ],
 [
 "heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.0,
-", 12–13",
-"12-13"
-],
-[
-"heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.78,
-"The prophet Abinadi stood before King Noah and taught that",
-"The prophet had been at I stood before King Noah and taught that."
-],
-[
-"heart",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.5,
-"Mosiah 15:3",
-"Messiah 15 verse 3"
-],
-[
-"heart",
-"Do Women Receive Priesthood Power and Exercise Priesthood Authority?",
+"Why Can Women Perform Temple Ordinances but Are Not Ordained to Priesthood Offices?",
 0.67,
-"Romans 16:1–2",
-"Roman 16, verses 1 to 2."
+"3 Nephi 12:1",
+"3rd Nephi 12, verse 1"
 ],
 [
 "heart",
-"Why is the Sabbath kept on Sunday when the commandment says the seventh day?",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:7",
+"Heelaman 3 verse 7"
+],
+[
+"heart",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.75,
+"In the north they",
+"In the North Bay"
+],
+[
+"heart",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:9",
+"Heleman 3 verse 9"
+],
+[
+"heart",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:10",
+"Heelaman 3 verse 10"
+],
+[
+"heart",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:11",
+"Heelaman 3, verse 11"
+],
+[
+"heart",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.75,
+"Helaman 3:14 says that",
+"Heelaman 3, verse 14 says that."
+],
+[
+"heart",
+"What is the significance of Jerusalem in the Bible and in the last days?",
+0.75,
+"shall cleave in twain.",
+"She'll cleave in twain."
+],
+[
+"heart",
+"What is the significance of Jerusalem in the Bible and in the last days?",
+0.75,
+"3 Nephi 20:30–33",
+"3rd Nephi 20, verses 30 to 33."
+],
+[
+"heart",
+"Why do some Christian churches mix Old and New Testament practices inconsistently?",
+0.67,
+"3 Nephi 9:17",
+"3rd Nephi 9 verse 17"
+],
+[
+"heart",
+"Why do some Christian churches mix Old and New Testament practices inconsistently?",
+0.67,
+"Bring ye all the tithes into the storehouse.",
+"Bringy all the tides into the storehouse."
+],
+[
+"heart",
+"Why Did Early Writers Struggle to Explain the Baptism of a Sinless Jesus?",
 0.74,
-"Six days shalt thou labour, and do all thy work:",
-"6 days shall thou labor, and do all thy work."
+"for thus it becometh us to fulfil all righteousness.",
+"For thus it become with us to fulfill all righteousness."
 ],
 [
 "heart",
-"Why is the Sabbath kept on Sunday when the commandment says the seventh day?",
-0.74,
-"There remaineth therefore a rest to the people of God.",
-"Their remaineth, therefore, arrests to the people of God."
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.78,
-"Have ye received the Holy Ghost since ye believed?",
-"Have you received the holy ghost since you believed?"
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.29,
-"Matthew 3:3",
-"Mass you three verse three."
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.67,
-"one Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism"
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.75,
-"Alma then baptized Helam",
-"Alma then baptized Helium"
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.67,
-"King Limhi's people wished to be baptized",
-"King Lim Highs people wish to be baptized."
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.75,
-"in mine own name.",
-"in my own name."
-],
-[
-"heart",
-"Why Is Baptism Required to Join the Church?",
-0.0,
-"Acts 18:8",
-"Ex"
-],
-[
-"heart",
-"What is the purpose of Church discipline?",
-0.78,
-"of you it is required to forgive all men.",
-"A view it is required to forgive all men."
-],
-[
-"heart",
-"Are Men and Women Equal Before God in Eternity?",
-0.78,
-"Are Men and Women Equal Before God in Eternity?",
-"Our men and women equal before God and eternity."
-],
-[
-"heart",
-"Are Men and Women Equal Before God in Eternity?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"and to temperance patience;",
-"and to temperance patients."
-],
-[
-"heart",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"and to patience godliness;",
-"and to patients' godliness."
-],
-[
-"heart",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"2 Peter 1:5–7",
-"2nd Peter 1, verses 5 to 7."
-],
-[
-"heart",
-"What does it mean to make one's calling and election sure?",
-0.67,
-"2 Peter 1:19",
-"2nd Peter 1, verse 19"
-],
-[
-"heart",
-"What does it mean to make one's calling and election sure?",
-0.67,
-"2 Peter 1:19",
-"2nd Peter 1, verse 19"
-],
-[
-"heart",
-"How Can Ordinances for the Dead Respect Their Agency?",
-0.71,
-"A proxy ordinance is an offer, not a command.",
-"\"Approxy Ordnance\" is an offer, not a command."
-],
-[
-"heart",
-"How Can Ordinances for the Dead Respect Their Agency?",
-0.0,
-"Obadiah saw it coming:",
-"all all all all all all all all all all all all all all"
-],
-[
-"heart",
-"How did infant baptism begin, and is it supported by scripture?",
-0.5,
-"Acts 16:34",
-"Act 16, verse 34."
-],
-[
-"heart",
-"How did infant baptism begin, and is it supported by scripture?",
-0.5,
-"Moroni 8:9",
-"Marona 8, verse 9."
-],
-[
-"heart",
-"Is speaking in tongues required as evidence of receiving the Holy Ghost?",
-0.67,
-"Are all apostles? are all prophets? are all teachers?",
-"Our all apostles, our all prophets, our all teachers."
-],
-[
-"heart",
-"Was the Lord's Prayer meant to be repeated word for word?",
-0.0,
-"Alma taught,",
-"Almataut"
-],
-[
-"heart",
-"Why don't members clap hands in Church meetings?",
-0.77,
-"To every thing there is a season,",
-"To everything there is a season."
-],
-[
-"heart",
-"Why Does God Still Call Living Prophets When We Already Have the Bible?",
-0.79,
-"at sundry times and in divers manners spake in time past unto the fathers by the prophets.",
-"At sundry times, an endivers manners spake in time passed unto the fathers by the prophets."
-],
-[
-"heart",
-"Why did God ordain marriage and family?",
-0.75,
-"Lo, children are an heritage of the LORD.",
-"Low, children are in heritage of the Lord."
-],
-[
-"michael",
-"Our Divine Potential: Can We Become Like God?",
-0.62,
-"heirs of God, and joint-heirs with Christ.",
-"\"Airs of God\" and \"Join Tares with Christ.\""
-],
-[
-"michael",
-"What Is the Connection Between Temple Ceremonies and Freemasonry?",
-0.0,
-"Mosiah 2:1",
-"1."
-],
-[
-"michael",
-"What are the signs before the Second Coming?",
-0.78,
-"ye shall hear of wars and rumours of wars:",
-"\"You shall hear of wars and rumors of wars.\""
-],
-[
-"michael",
-"Was the gospel preached to Adam? Isn't the gospel a New Testament concept?",
-0.5,
-"four hundred and thirty years after.",
-"430 years after."
-],
-[
-"michael",
-"What is ministering? Is Sunday worship enough?",
-0.0,
-"Acts 20:20",
-"20."
-],
-[
-"michael",
-"What is ministering? Is Sunday worship enough?",
-0.75,
-"went about doing good.",
-"When about doing good?"
-],
-[
-"michael",
-"What is ministering? Is Sunday worship enough?",
-0.78,
-"Bear ye one another's burdens, and so fulfil the law of Christ.",
-"\"Bury one another's burdens, and so fulfill the law of Christ.\""
-],
-[
-"michael",
-"Why do some churches not speak in tongues like others do?",
-0.73,
-"Moroni wrote that these gifts",
-"Morone I wrote that these gifts"
-],
-[
-"michael",
-"Why do some churches not speak in tongues like others do?",
-0.71,
-"He asked, “do all speak with tongues? do all interpret?” and then encouraged them to",
-"He asked Duol speak with tongues, Duol interpret, and then encourage them to."
-],
-[
-"michael",
-"Why do some churches not speak in tongues like others do?",
-0.67,
-"1 Corinthians 14:27–28",
-"1 Corinthians 14, verses 27-28."
-],
-[
-"michael",
-"Was there a Council in Heaven before this world was created?",
-0.4,
-"John wrote of",
-"John Rotov"
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.11,
-"He said that God",
-"He He He He He He He He He He He He He He"
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.67,
-"That is called foreordination.",
-"That is called Forward Nation."
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.73,
-"Alma taught how these callings work.",
-"Almatyte how these callings work."
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.75,
-"Foreordination is not predestination.",
-"4. Ordination is not predestination."
-],
-[
-"michael",
-"Why should repentance not be put off?",
-0.78,
-"To day if ye will hear his voice, harden not your hearts.",
-"Today, if you will hear his voice, harden not your hearts."
-],
-[
-"michael",
-"The Infinite Atonement of Jesus Christ: What Does Infinite Mean?",
-0.4,
-"Peter wrote of",
-"Peter Rodev"
-],
-[
-"michael",
-"What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?",
-0.77,
-"He hath remembered his covenant for ever.",
-"He hath remembered his covenant forever."
-],
-[
-"michael",
-"Why Do Local Church Leaders Serve Without Receiving a Salary?",
-0.67,
-"Paul was a tentmaker.",
-"Paul was a tent maker."
-],
-[
-"michael",
-"Why Do Local Church Leaders Serve Without Receiving a Salary?",
-0.0,
-"Acts 20:33–34",
-"Ax 20, vs. 33-34"
-],
-[
-"michael",
-"Why Do Local Church Leaders Serve Without Receiving a Salary?",
-0.5,
-"Acts 20:35",
-"X20 verse 35"
-],
-[
-"michael",
-"If God Never Changes, Why Does He Continue to Give New Revelation?",
-0.7,
-"Jesus Christ the same yesterday, and to day, and for ever.",
-"Jesus Christ the same yesterday, and today and forever."
-],
-[
-"michael",
-"Do the Curse of Cain or the Curse of Ham apply to certain races?",
-0.67,
-"the seed of Cain were black.",
-"The seat of cane were black."
-],
-[
-"michael",
-"Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?",
-0.73,
-"the firstborn of every creature.",
-"The first born of every creature."
-],
-[
-"michael",
-"Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?",
-0.75,
-"John bore record that",
-"John Boar record that."
-],
-[
-"heart",
-"If Christ Established One Church, Why Are There So Many Churches Today?",
-0.67,
-"One Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"heart",
-"If Christ Established One Church, Why Are There So Many Churches Today?",
-0.67,
-"Acts 20:29–30",
-"Acts 20 versus 29 to 30."
-],
-[
-"heart",
-"If Christ Established One Church, Why Are There So Many Churches Today?",
-0.62,
-"except there come a falling away first.",
-"Except they're coming falling away first."
-],
-[
-"heart",
-"Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56."
-],
-[
-"heart",
-"What do the scriptures say about gambling?",
-0.75,
-"and your labour for that which satisfieth not?",
-"and your labor for that which satisfyeth not."
-],
-[
-"heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"but now mine eye seeth thee.",
-"But now mine I see the"
-],
-[
-"heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.67,
-"The Son is",
-"The sun is."
-],
-[
-"heart",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:17",
-"Heelaman 14 verse 17"
-],
-[
-"heart",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:16",
-"Heleman 14 verse 16"
-],
-[
-"heart",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:18",
-"Heleman 14 verse 18"
-],
-[
-"heart",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.4,
-"John saw it:",
-"John Sight"
-],
-[
-"heart",
-"Is Spirit Prison a literal place or a state of mind?",
-0.75,
-"a great gulf fixed.",
-"A great goal fixed."
-],
-[
-"heart",
-"Is Spirit Prison a literal place or a state of mind?",
-0.33,
-"They preached to",
-"They preach tool."
-],
-[
-"heart",
-"How Can God Hear Every Prayer If He Has a Body?",
-0.0,
-"At Emmaus,",
-"Adamaus"
-],
-[
-"heart",
-"Where Are the Golden Plates Today, and Why Can't Scientists Examine Them?",
-0.78,
-"wherefore they shall know of a surety that these things are true.",
-"Therefore, they shall know of assurity that these things are true."
-],
-[
-"heart",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.73,
-"The restored gospel teaches foreordination.",
-"The restored gospel teaches forward nation."
-],
-[
-"heart",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.0,
-"were",
-"W-R-"
-],
-[
-"heart",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.73,
-"Doctrine and Covenants 138:55–56",
-"Doctrine and Covenants section 138, v. 55-56."
-],
-[
-"heart",
-"Did Joseph Smith Really See God the Father and Jesus Christ?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56."
-],
-[
-"heart",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.55,
-"To Laodicea He said,",
-"To lay out a seeer he said."
-],
-[
-"heart",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.75,
-"Talmage described two stages.",
-"Talmadge described two stages."
-],
-[
-"heart",
-"Why is missionary work usually done one person at a time and not through crusades or street preaching?",
-0.71,
-"and there abide till ye go thence.",
-"and they're abide till he go thence."
-],
-[
-"heart",
-"Why is missionary work usually done one person at a time and not through crusades or street preaching?",
-0.78,
-"And when ye come into an house, salute it.",
-"And when you come into a house, salute it."
-],
-[
-"heart",
-"Understanding Revelation: Its Symbols, Visions and Message",
-0.5,
-"1 Nephi 14:20–22",
-"1st Nephi 14, vs. 20 to 22."
-],
-[
-"heart",
-"Understanding Revelation: Its Symbols, Visions and Message",
-0.67,
-"The sealed book",
-"The sealed buck."
-],
-[
-"heart",
-"Understanding Revelation: Its Symbols, Visions and Message",
-0.75,
-"1 Nephi 14:9–10",
-"1st Nephi 14, verses 9 to 10."
-],
-[
-"heart",
-"Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?",
-0.75,
-"The teacher is to",
-"The teacher is too."
-],
-[
-"heart",
-"What are the signs before the Second Coming?",
-0.78,
-"ye shall hear of wars and rumours of wars:",
-"You shall hear of wars and rumors of wars."
-],
-[
-"heart",
-"What are the signs before the Second Coming?",
-0.62,
-"except there come a falling away first.",
-"Except they're coming falling away first."
-],
-[
-"heart",
-"What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?",
-0.77,
-"He hath remembered his covenant for ever.",
-"He hath remembered his covenant forever."
-],
-[
-"heart",
-"Why Do Local Church Leaders Serve Without Receiving a Salary?",
-0.67,
-"Paul was a tentmaker.",
-"Paul was a tent maker."
-],
-[
-"heart",
-"Why Do Local Church Leaders Serve Without Receiving a Salary?",
-0.71,
-"the labourer is worthy of his hire.",
-"The laborer is worthy of his higher."
-],
-[
-"heart",
-"If God Never Changes, Why Does He Continue to Give New Revelation?",
-0.7,
-"Jesus Christ the same yesterday, and to day, and for ever.",
-"Jesus Christ the same yesterday, and today, and forever."
-],
-[
-"heart",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.67,
-"That is called foreordination.",
-"That is called forward nation."
-],
-[
-"heart",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.75,
-"Foreordination is not predestination.",
-"4. Nation is not predestination."
-],
-[
-"heart",
-"Why should repentance not be put off?",
-0.77,
-"Amulek taught the poor Zoramites that",
-"Amulek taught the poor Zora mites that."
-],
-[
-"heart",
-"Why should repentance not be put off?",
-0.78,
-"To day if ye will hear his voice, harden not your hearts.",
-"Today, if you will hear his voice, harden not your hearts."
-],
-[
-"heart",
-"Why should repentance not be put off?",
+"What Is the Plan of Salvation?",
 0.67,
 "3 Nephi 27:19",
 "3rd Nephi 27, verse 19."
 ],
 [
 "heart",
-"Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?",
-0.67,
-"3 Nephi 15:5",
-"3rd Nephi 15 verse 5"
-],
-[
-"heart",
-"Do the Curse of Cain or the Curse of Ham apply to certain races?",
-0.67,
-"lest any finding him should kill him.",
-"less than he finding him should kill him."
-],
-[
-"heart",
-"How should a person respond to abuse in the home, and does forgiveness mean staying?",
-0.78,
-"of you it is required to forgive all men.",
-"A view it is required to forgive all men."
-],
-[
-"heart",
-"Why confess serious sins to a bishop and not only to God?",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
 0.73,
-"Doctrine and Covenants 107:72–74",
-"Doctrine and Covenants section 107, v. 72-74."
+"In the thirty and fourth year,",
+"in the 30 and 4th year."
 ],
 [
 "heart",
-"Why confess serious sins to a bishop and not only to God?",
-0.76,
-"Everyday faults are taken to God in prayer. Solomon wrote,",
-"Every day faults are taken to God and prayer. Solomon wrote,"
-],
-[
-"heart",
-"Why confess serious sins to a bishop and not only to God?",
-0.74,
-"but whoso confesseth and forsaketh them shall have mercy.",
-"But who so confesseth and forsakeeth, them shall have mercy."
-],
-[
-"heart",
-"Was the gospel preached to Adam? Isn't the gospel a New Testament concept?",
-0.78,
-"had ye believed Moses, ye would have believed me:",
-"Had you believed Moses, you would have believed me."
-],
-[
-"heart",
-"Was the gospel preached to Adam? Isn't the gospel a New Testament concept?",
-0.5,
-"four hundred and thirty years after.",
-"430 years after."
-],
-[
-"heart",
-"Our Divine Potential: Can We Become Like God?",
-0.73,
-"I have said, Ye are gods;",
-"I have said, \"You're gods.\""
-],
-[
-"heart",
-"What is ministering? Is Sunday worship enough?",
-0.75,
-"went about doing good.",
-"When about doing good?"
-],
-[
-"heart",
-"What is ministering? Is Sunday worship enough?",
-0.78,
-"Bear ye one another's burdens, and so fulfil the law of Christ.",
-"\"Bury one another's burdens, and so fulfill the law of Christ.\""
-],
-[
-"heart",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.0,
-"He",
-"Here"
-],
-[
-"heart",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.71,
-"tarry ye here, and watch with me.",
-"Tari you here and watch with me."
-],
-[
-"heart",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.0,
-"Alma taught,",
-"Almataut"
-],
-[
-"heart",
-"Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?",
-0.73,
-"Paul and Aquila were tentmakers.",
-"Paul and Aquila were tent makers."
-],
-[
-"heart",
-"If the Bible Is Complete, Why Does God Continue to Reveal His Word?",
-0.79,
-"at sundry times and in divers manners spake in time past unto the fathers by the prophets.",
-"At sundry times, an endivers manners spake in time passed unto the fathers by the prophets."
-],
-[
-"heart",
-"Is there free agency when God already knows what we will do?",
-0.5,
-"Helaman 14:30",
-"Heleman 14 verse 30"
-],
-[
-"heart",
-"Is there free agency when God already knows what we will do?",
-0.6,
-"They will deliver thee up.",
-"They will deliver the app."
-],
-[
-"heart",
-"Is there free agency when God already knows what we will do?",
-0.75,
-"are agents unto themselves.",
-"Our agents unto themselves"
-],
-[
-"heart",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.75,
-"The sealing is done",
-"The ceiling is done."
-],
-[
-"heart",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.73,
-"Doctrine and Covenants 131:1–2",
-"Doctrine and Covenants section 131, v. 1-2."
-],
-[
-"heart",
-"Was there a literal war in heaven before this world began?",
-0.0,
-"He",
-"Here"
-],
-[
-"heart",
-"If God speaks to prophets, why doesn't He reveal everything clearly to everyone?",
-0.67,
-"1 Nephi 10:19",
-"1st Nephi 10, verse 19"
-],
-[
-"heart",
-"Bible Contradictions: Do the Different Accounts Really Disagree?",
-0.75,
-"The prophets were inspired.",
-"The profits were inspired."
-],
-[
-"heart",
-"Why is education emphasized? Doesn't the Spirit teach all we need to know?",
-0.5,
-"Daniel 1:17",
-"Daniel 1, for 17."
-],
-[
-"heart",
-"Why is education emphasized? Doesn't the Spirit teach all we need to know?",
-0.67,
-"unlearned and ignorant men.",
-"unlearn it and ignorant men."
-],
-[
-"heart",
-"Does the Book of Mormon Violate the Bible's Warning Against Adding to Scripture?",
-0.76,
-"What thing soever I command you, observe to do it:",
-"What things so ever I command you, observe to do it."
-],
-[
-"heart",
-"Why is baptism by immersion needed?",
-0.74,
-"for thus it becometh us to fulfil all righteousness.",
-"For thus it become with us to fulfill all righteousness."
-],
-[
-"heart",
-"Why is baptism by immersion needed?",
-0.4,
-"Matthew 3:15",
-"Mass you 3 verse 15"
-],
-[
-"heart",
-"Why Is the First Vision Central to the Restoration?",
-0.67,
-"Joseph Smith-History 1:14–18",
-"Joseph Smith History 1, v. 14-18"
-],
-[
-"heart",
-"Why Is the First Vision Central to the Restoration?",
-0.67,
-"Joseph Smith-History 1:19–20",
-"Joseph Smith History 1, v19-20."
-],
-[
-"heart",
-"How will everyone be judged?",
-0.75,
-"Alma told Zeezrom that",
-"Alma told Ziyezram that"
-],
-[
-"michael",
-"What Happens to a Family's Temple Sealing When One Spouse Leaves the Church?",
-0.74,
-"And a parent who returns can find the way back.",
-"An apparent who returns can find the way back."
-],
-[
-"michael",
-"Did the Loss of Christ's Original Church Mean That God Had Failed?",
-0.55,
-"there come a falling away first.",
-"They're coming falling away first."
-],
-[
-"michael",
-"Why did God ordain marriage and family?",
-0.77,
-"marriage is ordained of God unto man.",
-"\"Marriages ordained of God unto man.\""
-],
-[
-"michael",
-"Why did God ordain marriage and family?",
-0.75,
-"Lo, children are an heritage of the LORD.",
-"Low children are in heritage of the Lord."
-],
-[
-"michael",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.5,
-"Helaman 14:12",
-"Heelaman 14 verse 12"
-],
-[
-"michael",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.77,
-"I am come in my Father's name.",
-"I am coming my father's name"
-],
-[
-"michael",
-"Why Is Jesus Christ Sometimes Called the Father in Scripture?",
-0.77,
-"O my Father, if it be possible, let this cup pass from me:",
-"Oh, my father, if it be possible, let this cut past from me."
-],
-[
-"michael",
-"How did infant baptism begin, and is it supported by scripture?",
-0.0,
-"Mark 16:16",
-"16."
-],
-[
-"michael",
-"How did infant baptism begin, and is it supported by scripture?",
-0.67,
-"Acts 16:32",
-"16 verse 32"
-],
-[
-"michael",
-"How did infant baptism begin, and is it supported by scripture?",
-0.0,
-"Acts 16:34",
-"16."
-],
-[
-"michael",
-"Why Is Baptism Required to Join the Church?",
-0.78,
-"Have ye received the Holy Ghost since ye believed?",
-"Have you received the Holy Ghost since he believed?"
-],
-[
-"michael",
-"Why Is Baptism Required to Join the Church?",
-0.67,
-"one Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"michael",
-"Why Is Baptism Required to Join the Church?",
-0.75,
-"Alma then baptized Helam",
-"Alma then baptized Helim."
-],
-[
-"michael",
-"Why Is Baptism Required to Join the Church?",
-0.67,
-"King Limhi's people wished to be baptized",
-"King Lim High's people wish to be baptized."
-],
-[
-"michael",
-"Why Is Baptism Required to Join the Church?",
-0.11,
-"in mine own name.",
-"In my in my in my in my in my in my in my in"
-],
-[
-"michael",
-"What is the purpose of Church discipline?",
-0.78,
-"of you it is required to forgive all men.",
-"A view it is required to forgive all men."
-],
-[
-"michael",
-"What is the purpose of Church discipline?",
-0.77,
-"The door to repentance stays open.",
-"The door to repent and stays open."
-],
-[
-"michael",
-"How can couples resolve disagreements and communicate well?",
-0.77,
-"A soft answer turneth away wrath:",
-"A soft answer turneth the way wrath. //"
-],
-[
-"michael",
-"Do Women Receive Priesthood Power and Exercise Priesthood Authority?",
-0.5,
-"Acts 21:9",
-"x21 verse 9"
-],
-[
-"michael",
-"Why don't members clap hands in Church meetings?",
-0.77,
-"To every thing there is a season,",
-"To everything there is a season."
-],
-[
-"michael",
-"Why don't members clap hands in Church meetings?",
-0.0,
-"Acts 6:5",
-"Act 6"
-],
-[
-"michael",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"and to temperance patience;",
-"and to temperance patients."
-],
-[
-"michael",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"and to patience godliness;",
-"and to patients godliness"
-],
-[
-"michael",
-"What does it mean to make one's calling and election sure?",
-0.75,
-"2 Peter 1:5–7",
-"2nd Peter 1, verses 5 to 7."
-],
-[
-"michael",
-"Why is acting on same-sex attraction called a sin, but not the attraction itself?",
-0.4,
-"James 1:14–15",
-"James 1, vs. 14-15."
-],
-[
-"michael",
-"Was the Lord's Prayer meant to be repeated word for word?",
-0.67,
-"He told the Nephites,",
-"He told the knee fights."
-],
-[
-"michael",
-"Was the Lord's Prayer meant to be repeated word for word?",
-0.0,
-"Alma taught,",
-"Almatate"
-],
-[
-"michael",
-"Is speaking in tongues required as evidence of receiving the Holy Ghost?",
-0.67,
-"Are all apostles? are all prophets? are all teachers?",
-"Our all apostles, our all prophets, our all teachers."
-],
-[
-"michael",
-"Is speaking in tongues required as evidence of receiving the Holy Ghost?",
-0.25,
-"Mark 16:17",
-"<b>Mark 16, verse 17.</b> <b>B-B-B"
-],
-[
-"michael",
-"Is speaking in tongues required as evidence of receiving the Holy Ghost?",
-0.11,
-"Read the whole promise.",
-"Read read read read read read read read read read read read read read read"
-],
-[
-"michael",
-"Are Men and Women Equal Before God in Eternity?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"What is the position on gender identity and transgender people?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Are Patriarchal Blessings Inspired by God or Just Predictions About the Future?",
-0.5,
-"Numbers 6:24",
-"Number 6, verse 24"
-],
-[
-"michael",
-"Does the Bible Support Slavery? Understanding the Scriptural Context",
-0.73,
-"Others permit forms of slaveholding.",
-"Others permit forms of slave holding."
-],
-[
-"michael",
-"Does the Bible Support Slavery? Understanding the Scriptural Context",
-0.67,
-"Every fiftieth year Israel was to",
-"Every 50th year Israel was too."
-],
-[
-"michael",
-"What do the scriptures say about family planning and having children?",
-0.75,
-"Lo, children are an heritage of the LORD.",
-"Low children are in heritage of the Lord."
-],
-[
-"michael",
-"What were the Crusades, and what do they mean for Christians today?",
-0.75,
-"Before Pilate He said,",
-"Before pilot, he said,"
-],
-[
-"michael",
-"Why is missionary work done so actively? Is it disrespectful to other faiths?",
-0.71,
-"ye compass sea and land to make one proselyte.",
-"Yecumpus C and land to make one proselyte."
-],
-[
-"michael",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.0,
-"Acts 16:31",
-"16."
-],
-[
-"michael",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.67,
-"Acts 16:33",
-"16. verse 33"
-],
-[
-"michael",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.67,
-"shalt be saved.",
-"Shall be saved."
-],
-[
-"michael",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.5,
-"Hebrews 7:3",
-"Hebrew 7 verse 3"
-],
-[
-"michael",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.71,
-"a priest for ever after the order of Melchisedec.",
-"A priest forever after the order of Melchizedek."
-],
-[
-"michael",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.5,
-"Hebrews 7:17",
-"Hebrew 7 verse 17"
-],
-[
-"michael",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.75,
-"Amos spoke of a",
-"AIMAS spoke of a"
-],
-[
-"michael",
-"Why Was the Gospel Restored Rather Than Reformed?",
-0.33,
-"Acts 20:29–30",
-"X20 vs. 29 to 30"
-],
-[
-"michael",
-"Can Those Who Never Marry in This Life Receive the Blessings of Eternal Marriage?",
-0.75,
-"President Lorenzo Snow taught:",
-"President Lorenzo Snow Todd"
-],
-[
-"michael",
-"Can God Weep? What Enoch's Vision Teaches Us.",
-0.33,
-"Enoch saw Him weep.",
-"Inexime weep"
-],
-[
-"michael",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.77,
-"Separate me Barnabas and Saul for the work whereunto I have called them,",
-"Separate me Barnabas and solve for the work whereun't, I have called them."
-],
-[
-"michael",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.75,
-"When Korah argued that",
-"When Korra argued that"
-],
-[
-"michael",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.4,
-"Amos wrote of",
-"Amos Rodev"
-],
-[
-"michael",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.67,
-"Joseph Smith-History 1:68–69",
-"Joseph Smith History 1, v. 68-69."
-],
-[
-"michael",
-"What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
-0.4,
-"Jacob 2:27–30",
-"Jacob 2, v. 27-30."
-],
-[
-"michael",
-"What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
-0.4,
-"Jacob 2:27–30",
-"Jacob 2, v. 27-30."
-],
-[
-"michael",
-"Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings",
-0.78,
-"Yet forty days, and Nineveh shall be overthrown.",
-"Yet forty days, and none of us shall be overthrown."
-],
-[
-"michael",
-"Where did the image of hell as eternal fire come from, and what does the Bible actually teach?",
-0.75,
-"are sons of perdition.",
-"Our sons of perdition"
-],
-[
-"michael",
-"How did sprinkling and pouring come to replace immersion in Christian baptism?",
-0.75,
-"baptizing in Ænon near to Salim, because there was much water there.",
-"\"Baptizing an enan near to Salem, because there was much water there.\""
-],
-[
-"michael",
-"How did sprinkling and pouring come to replace immersion in Christian baptism?",
-0.67,
-"Acts 16:33",
-"16. verse 33"
-],
-[
-"michael",
-"Faith and Works: Why Paul and James Agree",
-0.0,
-"Nephi taught,",
-"Knee fight thought"
-],
-[
-"michael",
-"Are there three separate Gods? Isn't that polytheism?",
-0.77,
-"O my Father, if it be possible, let this cup pass from me:",
-"Oh, my father, if it be possible, let this cut past from me."
-],
-[
-"michael",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.75,
-"Ours is still mortal.",
-"Hours is still mortal."
-],
-[
-"michael",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56"
-],
-[
-"michael",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.75,
-"Eliza R. Snow wrote,",
-"Eliza R. Snow Road"
-],
-[
-"michael",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.71,
-"In the heav'ns are parents single? No;",
-"In the heavons our parents single, no."
-],
-[
-"michael",
-"How Was the Sacrament Changed After the Apostles?",
-0.67,
-"changed the ordinance.",
-"Change the ordinance."
-],
-[
-"michael",
-"Why does the Lord warn so strongly against anger and a violent temper?",
-0.62,
-"and he that ruleth his spirit than he that taketh a city.",
-"And he that rule of his spirit, then he that take of the city."
-],
-[
-"michael",
-"Why believe in a prophet who receives revelation that cannot be verified?",
-0.25,
-"hath appeared unto thee.",
-"Half appeared on 2-V."
-],
-[
-"michael",
-"Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
-0.77,
-"The prophet Hanani told King Asa,",
-"The prophet Hanaein I told King Asa."
-],
-[
-"michael",
-"Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
-0.62,
-"holiness becometh thine house, O LORD, for ever.",
-"holiness become a thine house, O Lord forever."
-],
-[
-"michael",
-"If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?",
-0.43,
-"the LORD seeth not as man seeth;",
-"The Lord's sieve not as man's sieve."
-],
-[
-"michael",
-"If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?",
-0.73,
-"Doctrine and Covenants 88:21–24",
-"Doctrine and Covenants section 88, v. 21-24."
-],
-[
-"michael",
-"What is the origin of the Pope, and does this office have a biblical foundation?",
-0.5,
-"Helaman 5:12",
-"Heleman 5 verse 12"
-],
-[
-"michael",
-"Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?",
-0.78,
-"ye shall hear of wars and rumours of wars,",
-"You shall hear of wars and rumors of wars."
-],
-[
-"michael",
-"Why is the sacrament taken every Sunday? Isn't that too frequent?",
-0.67,
-"Of the cup He said,",
-"of the copy said"
-],
-[
-"michael",
-"Why is the sacrament taken every Sunday? Isn't that too frequent?",
-0.0,
-"Acts 20:7",
-"20-7"
-],
-[
-"michael",
-"Why is the sacrament taken every Sunday? Isn't that too frequent?",
-0.67,
-"3 Nephi 18:11",
-"3rd Nephi 18 verse 11"
-],
-[
-"michael",
-"Why is the sacrament taken every Sunday? Isn't that too frequent?",
-0.67,
-"We need it that often.",
-"We needed that often."
-],
-[
-"michael",
-"What is the origin of Christmas, and is December 25 the actual birth date of Christ?",
-0.67,
-"3 Nephi 1:19",
-"3rd Nephi 1 verse 19"
-],
-[
-"michael",
-"What is the origin of Christmas, and is December 25 the actual birth date of Christ?",
-0.67,
-"3 Nephi 1:21",
-"3rd Nephi 1, verse 21"
-],
-[
-"michael",
-"How Did Persecution Affect the Early Church?",
-0.67,
-"Acts 12:2",
-"Acts"
-],
-[
-"michael",
-"How Did Persecution Affect the Early Church?",
-0.0,
-"Acts 20:30",
-"20."
-],
-[
-"michael",
-"Why do some Christians not use the Apostles' Creed or the Nicene Creed?",
-0.29,
-"3 Nephi 11:14–15",
-"3rd Nephi 11, v14-15."
-],
-[
-"michael",
-"Why does modesty in dress matter to God?",
-0.5,
-"Mosiah 4:30",
-"Messiah 4 verse 30"
-],
-[
-"michael",
-"Was the Garden of Eden in America?",
-0.57,
-"hath established the foundations of Adam-ondi-Ahman.",
-"have established the foundations of Adamondiamen."
-],
-[
-"michael",
-"Was the Garden of Eden in America?",
-0.78,
-"the mountains of Adam-ondi-Ahman, and on the plains of Olaha Shinehah, or the land where Adam dwelt.",
-"The mountains of Adamandhiyaman and on the plains of Ola Hashinaha or the land where Adam dwelt."
-],
-[
-"michael",
-"Was the Garden of Eden in America?",
-0.67,
-"Ether 13:3",
-"13. Verse 3"
-],
-[
-"michael",
-"Why do some churches not use the title Reverend for their clergy?",
-0.67,
-"Mark 10:42–44",
-"Mark 10, vs 42 to 44."
-],
-[
-"michael",
-"What Is the Light of Christ, and How Is It Different from the Holy Ghost?",
-0.73,
-"giveth life to all things.",
-"Give it life to all things."
-],
-[
-"michael",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.4,
-"John 5:28–29",
-"John 5, vs. 28-29"
-],
-[
-"michael",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:17",
-"Heleman 14 verse 17"
-],
-[
-"michael",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.73,
-"Alma said of Adam and Eve,",
-"Almasud of Adam and Eve"
-],
-[
-"michael",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:16",
-"Heleman 14 verse 16"
-],
-[
-"michael",
-"The Two Deaths of the Fall: Physical Death and Spiritual Death",
-0.5,
-"Helaman 14:18",
-"Heleman 14 verse 18"
-],
-[
-"michael",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.71,
-"To the church at Ephesus He said,",
-"\"To the church and emphasis,\" he said."
-],
-[
-"michael",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.55,
-"To Laodicea He said,",
-"\"To lay out a seeer,\" he said."
-],
-[
-"michael",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.67,
-"Acts 20:29",
-"20. verse 29"
-],
-[
-"michael",
-"Did the Apostasy Begin While the Apostles Were Still Alive?",
-0.75,
-"Talmage described two stages.",
-"Talmad described two stages."
-],
-[
-"michael",
-"Did Joseph Smith Really See God the Father and Jesus Christ?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56."
-],
-[
-"michael",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.73,
-"The restored gospel teaches foreordination.",
-"The restored gospel teaches for ordination."
-],
-[
-"michael",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.71,
-"thou wast chosen before thou wast born.",
-"Thou was chosen before thou was born."
-],
-[
-"michael",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.0,
-"were",
-"Word"
-],
-[
-"michael",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.73,
-"Doctrine and Covenants 138:55–56",
-"Doctrine and Covenants section 138, v. 55-56"
-],
-[
-"michael",
-"Predestination and Foreordination: Does God Decide Our Eternal Destiny?",
-0.67,
-"Esau himself was blessed.",
-"He saw himself was blessed."
-],
-[
-"michael",
-"Understanding Revelation: Its Symbols, Visions and Message",
-0.29,
-"1 Nephi 14:20–22",
-"1st Nephi 14, vs. 20-22"
-],
-[
-"michael",
-"Understanding Revelation: Its Symbols, Visions and Message",
-0.75,
-"1 Nephi 14:9–10",
-"1st Nephi 14, verses 9 to 10."
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"Jacob said,",
-"Jacob Senn"
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"but now mine eye seeth thee.",
-"But now mine I see the"
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.67,
-"The Son is",
-"The sun is."
-],
-[
-"michael",
-"Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56."
-],
-[
-"michael",
-"Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?",
-0.77,
-"O my Father, if it be possible, let this cup pass from me:",
-"Oh, my father, if it be possible, let this cut past from me."
-],
-[
-"michael",
-"Why is missionary work usually done one person at a time and not through crusades or street preaching?",
-0.53,
-"and there abide till ye go thence.",
-"and they're a bye till you go thence."
-],
-[
-"michael",
-"Why is missionary work usually done one person at a time and not through crusades or street preaching?",
-0.78,
-"And when ye come into an house, salute it.",
-"And when you come into a house, salute it."
-],
-[
-"michael",
-"Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?",
-0.75,
-"The teacher is to",
-"The teacher is too."
-],
-[
-"michael",
-"Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?",
-0.5,
-"High priests",
-"High Priest"
-],
-[
-"michael",
-"Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?",
-0.13,
-"a novice.",
-"a a a a a a a a a a a a a"
-],
-[
-"michael",
-"What do the scriptures say about gambling?",
-0.75,
-"and your labour for that which satisfieth not?",
-"and your labor for that which satisfyeth not."
-],
-[
-"michael",
-"Is Spirit Prison a literal place or a state of mind?",
-0.21,
-"a great gulf fixed.",
-"a a great a great a great a great a great a great a great"
-],
-[
-"michael",
-"Is Spirit Prison a literal place or a state of mind?",
-0.33,
-"They preached to",
-"They preach too."
-],
-[
-"michael",
-"How Do We Continue Following Christ After Baptism?",
-0.73,
-"Moroni wrote that the believers",
-"Morone I wrote that the believers"
-],
-[
-"michael",
-"Why Do We Need Living Apostles When We Already Have Their Writings?",
-0.78,
-"take thee Joshua... and lay thine hand upon him,",
-"Take the Joshua and lay then hand upon him."
-],
-[
-"michael",
-"Where Are the Golden Plates Today, and Why Can't Scientists Examine Them?",
-0.0,
-"Ether 5:3",
-"1"
-],
-[
-"michael",
-"Where Are the Golden Plates Today, and Why Can't Scientists Examine Them?",
-0.0,
-"Ether 5:4",
-"5."
-],
-[
-"michael",
-"How Can God Hear Every Prayer If He Has a Body?",
-0.0,
-"At Emmaus,",
-"Adam Mayus"
-],
-[
-"michael",
-"How Can God Hear Every Prayer If He Has a Body?",
-0.67,
-"Acts 1:9",
-"1 verse 9"
-],
-[
-"michael",
-"If Christ Established One Church, Why Are There So Many Churches Today?",
-0.67,
-"One Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"michael",
-"If Christ Established One Church, Why Are There So Many Churches Today?",
-0.33,
-"Acts 20:29–30",
-"X20 vs. 29 to 30"
-],
-[
-"heart",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.67,
-"2 Peter 1:21",
-"2nd Peter 1, verse 21"
-],
-[
-"heart",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.77,
-"he burst asunder in the midst.",
-"He burst a sundur in the midst."
-],
-[
-"heart",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.75,
-"Second Samuel says that",
-"2nd Samuel says that."
-],
-[
-"heart",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.67,
-"First Chronicles says,",
-"First Chronicle says"
-],
-[
-"heart",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.7,
-"The census of Israel is 800,000 and 500,000 in 2 Samuel 24:9, and “a thousand thousand and an hundred thousand” and “four hundred threescore and ten thousand” in 1 Chronicles 21:5.",
-"The census of Israel is 800,000 and 500,000 in 2 Samuel 24, verse 9, and 1,000 and 100,000 and 403 score, and 10,000 in 1 Chronicles 21, verse 5."
-],
-[
-"heart",
-"Can Sin Separate Us from God's Presence Forever?",
-0.67,
-"Hebrews 6:4–6",
-"Hebrew 6 verses 4 to 6"
-],
-[
-"heart",
-"Can Sin Separate Us from God's Presence Forever?",
-0.67,
-"1 Nephi 10:21",
-"1st Nephi 10, verse 21"
-],
-[
-"heart",
-"Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
-0.67,
-"4 Nephi 1:17",
-"4th Nephi 1 verse 17"
-],
-[
-"heart",
-"How Can a Person Acquire Spiritual Knowledge?",
-0.73,
-"Doctrine and Covenants 130:18–19",
-"Doctrine and Covenants section 130, v. 18-19."
-],
-[
-"heart",
-"What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?",
-0.0,
-"are",
-"R"
-],
-[
-"heart",
-"Will everyone be resurrected?",
-0.73,
-"Doctrine and Covenants 88:15–16",
-"Doctrine and Covenants section 88, v. 15-16."
-],
-[
-"heart",
-"Why are the terms Stake and Ward used?",
-0.78,
-"spare not, lengthen thy cords, and strengthen thy stakes.",
-"Spare not, lengthen my cords, and strengthen my stakes."
-],
-[
-"heart",
-"Why do members not buy and sell on Sunday, yet they pay for transportation?",
-0.74,
-"Six days shalt thou labour, and do all thy work:",
-"6 days shall thou labor, and do all thy work."
-],
-[
-"heart",
-"Why do members not buy and sell on Sunday, yet they pay for transportation?",
-0.76,
-"neither do ye any work, but hallow ye the sabbath day.",
-"Neither do any work, but halo you the Sabbath day."
-],
-[
-"heart",
-"How Does Priesthood Power Bring Healing?",
-0.67,
-"James 5:14–15",
-"James 5 vs 14 to 15."
-],
-[
-"heart",
-"How Does Priesthood Power Bring Healing?",
-0.62,
-"the same yesterday, and to day, and for ever.",
-"The same yesterday and today and forever."
-],
-[
-"heart",
-"Why do some Christians pray to saints, and what does scripture say about it?",
-0.71,
-"I am thy fellowservant... worship God.",
-"I am thy fellows of ant, worship God."
-],
-[
-"heart",
-"What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
-0.5,
-"Hebrews 7:21",
-"Hebrew 7 verse 21"
-],
-[
-"heart",
-"What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
-0.5,
-"Hebrews 6:13",
-"Hebrew 6 verse 13"
-],
-[
-"heart",
-"What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
-0.6,
-"confirmed it by an oath.",
-"Confirmeded it by an osu"
-],
-[
-"heart",
-"What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
-0.5,
-"Hebrews 6:17",
-"Hebrew 6 verse 17."
-],
-[
-"heart",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.75,
-"Hear now my words:",
-"Here now my words."
-],
-[
-"heart",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.73,
-"Doctrine and Covenants 121:45–46",
-"Doctrine and Covenants section 121, v. 45-46."
-],
-[
-"heart",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.7,
-"Jesus Christ the same yesterday, and to day, and for ever.",
-"Jesus Christ the same yesterday, and today, and forever."
-],
-[
-"heart",
-"How Can the Dead Receive the Gospel?",
-0.74,
-"for thus it becometh us to fulfil all righteousness.",
-"For thus it become with us to fulfill all righteousness."
-],
-[
-"heart",
-"How Can the Dead Receive the Gospel?",
-0.33,
-"Matthew 3:15",
-"Mass you three verse 15."
-],
-[
-"michael",
-"How Can a Person Acquire Spiritual Knowledge?",
-0.73,
-"Doctrine and Covenants 130:18–19",
-"Doctrine and Covenants section 130, v18-19."
-],
-[
-"michael",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.77,
-"he burst asunder in the midst.",
-"He burst a sonder in the midst."
-],
-[
-"michael",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.67,
-"First Chronicles says,",
-"First Chronicle says"
-],
-[
-"michael",
-"Are There Errors in the Bible, and What Do They Mean for Faith?",
-0.57,
-"The census of Israel is 800,000 and 500,000 in 2 Samuel 24:9, and “a thousand thousand and an hundred thousand” and “four hundred threescore and ten thousand” in 1 Chronicles 21:5.",
-"The census of Israel is 800,000 in Second Samuel 24, verse 9, and 1,000 in 100,000 in 403 score, and 10,000 in 1 Chronicles 21, verse 5."
-],
-[
-"michael",
-"Why Did Jesus Christ Wash His Disciples' Feet?",
-0.6,
-"That ye love one another;",
-"that he loved one another."
-],
-[
-"michael",
-"Why are the terms Stake and Ward used?",
-0.67,
-"Acts 20:28",
-"20 verse 28"
-],
-[
-"michael",
-"What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?",
-0.67,
-"are",
-"You are?"
-],
-[
-"michael",
-"What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?",
-0.73,
-"Doctrine and Covenants 84:35–38",
-"Doctrine and Covenants section 84, v. 35-38."
-],
-[
-"michael",
-"How Can the Dead Receive the Gospel?",
-0.73,
-"Doctrine and Covenants 138:29–30",
-"Doctrine and Covenants section 138, v. 29-30."
-],
-[
-"michael",
-"How Can the Dead Receive the Gospel?",
-0.67,
-"And Obadiah saw a day when",
-"An opidiah saw a day when"
-],
-[
-"michael",
-"Why do some Christians pray to saints, and what does scripture say about it?",
-0.75,
-"Hitherto have ye asked nothing in my name:",
-"Hitherto of he asked nothing in my name."
-],
-[
-"michael",
-"Why do some Christians pray to saints, and what does scripture say about it?",
-0.71,
-"I am thy fellowservant... worship God.",
-"I am thy fellows of an worship God."
-],
-[
-"michael",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.75,
-"Hear now my words:",
-"Here now my words."
-],
-[
-"michael",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.73,
-"Doctrine and Covenants 121:45–46",
-"Doctrine and Covenants section 121, v. 45-46."
-],
-[
-"michael",
-"Does God Still Speak Through Dreams, Visions and Personal Revelation?",
-0.7,
-"Jesus Christ the same yesterday, and to day, and for ever.",
-"Jesus Christ the same yesterday, and today and forever."
-],
-[
-"michael",
-"Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?",
-0.67,
-"4 Nephi 1:17",
-"4th Nephi 1 verse 17"
-],
-[
-"michael",
-"Will everyone be resurrected?",
-0.4,
-"John 5:28–29",
-"John 5, vs. 28-29"
-],
-[
-"michael",
-"Will everyone be resurrected?",
-0.73,
-"Doctrine and Covenants 88:15–16",
-"Doctrine and Covenants section 88, v. 15-16."
-],
-[
-"michael",
-"How Does Priesthood Power Bring Healing?",
-0.67,
-"James 5:14–15",
-"James 5 vs 14 to 15"
-],
-[
-"michael",
-"How Does Priesthood Power Bring Healing?",
-0.62,
-"the same yesterday, and to day, and for ever.",
-"The same yesterday and today and forever."
-],
-[
-"michael",
-"If God Was Protecting His Church, How Could the Great Apostasy Happen?",
-0.0,
-"Acts 20:30",
-"20."
-],
-[
-"michael",
-"How should parents teach and discipline children?",
-0.5,
-"Mosiah 4:14",
-"Messiah 4 verse 14"
-],
-[
-"michael",
-"How should parents teach and discipline children?",
-0.67,
-"They are to",
-"They are too."
-],
-[
-"michael",
-"How should a person choose a spouse? Does God choose for us?",
-0.13,
-"I will go.",
-"I I I I I I I I I I I I"
-],
-[
-"michael",
-"Why Are There Several Accounts of Joseph Smith's First Vision?",
-0.67,
-"The Church's historical essay identifies four firsthand accounts produced in 1832, 1835, 1838, and 1842.",
-"The Church's historical S identifies four first-hand accounts produced in 1832, 1835, 1838, and 1842."
-],
-[
-"michael",
-"Why Did God Command Violence in the Old Testament?",
-0.15,
-"who is",
-"Who Who Who Who Who Who Who Who Who Who Who"
-],
-[
-"michael",
-"What does the Bible say about wealth, and is the prosperity gospel scriptural?",
-0.75,
-"will answer for it.",
-"We'll answer for it."
-],
-[
-"michael",
-"Why Are Baptism and Confirmation Both Necessary?",
-0.53,
-"He told Ezra Thayre and Northrop Sweet to",
-"He told Ezra Thayer in Northrop Suite 2."
-],
-[
-"michael",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.78,
-"Have ye received the Holy Ghost since ye believed?",
-"Have you received the Holy Ghost since he believed?"
-],
-[
-"michael",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.73,
-"Two priesthoods stand behind this.",
-"Two priests would stand behind this."
-],
-[
-"michael",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.73,
-"Alma taught that such priests were",
-"Almataut that such priests were."
-],
-[
-"michael",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.67,
-"And now why tarriest thou?",
-"And now Waitarius thou."
-],
-[
-"michael",
-"Why is Fast Sunday held once a month? Where is that in the Bible?",
-0.0,
-"Esther 4:16",
-"4. 16"
-],
-[
-"michael",
-"How Did Elijah Fulfill Malachi's Prophecy?",
-0.75,
-"One was already past.",
-"One was already passed."
-],
-[
-"michael",
-"How Did Elijah Fulfill Malachi's Prophecy?",
-0.4,
-"I am not.",
-"I am not I am not I am not I am not"
-],
-[
-"michael",
-"How Did Elijah Fulfill Malachi's Prophecy?",
-0.75,
-"He said Elijah would",
-"He said Elijah Wood."
-],
-[
-"michael",
-"Why do men dress in white attire to administer the sacrament? Where is that in the Bible?",
-0.71,
-"arrayed in fine linen, clean and white:",
-"Arade and fine linen, clean and white."
-],
-[
-"michael",
-"Why do men dress in white attire to administer the sacrament? Where is that in the Bible?",
-0.43,
-"the LORD seeth not as man seeth;",
-"The Lord's sieve not as man's sieve."
-],
-[
-"michael",
-"Can the devil deceive even good people? Doesn't God protect the faithful?",
-0.55,
-"yea, Zion prospereth, all is well.",
-"Yazayan Prospereth all as well."
-],
-[
-"michael",
-"Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
-0.5,
-"Nephi saw that the",
-"Nefi saw that though."
-],
-[
-"michael",
-"Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
-0.78,
-"if ye believe that ye will believe this also.",
-"If you believe that you will believe this also"
-],
-[
-"michael",
-"What does the Bible say about divorce and remarriage? Does God forgive broken marriages?",
-0.67,
-"Malachi 2:14–16",
-"Malachi 2 vs 14 to 16"
-],
-[
-"michael",
-"What does scripture teach about marriage, and how should people with same-sex attraction be treated?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"What Is the Baptismal Covenant?",
-0.76,
-"When King Limhi's people wished to be baptized, it was",
-"When King Lim High's people wish to be baptized, it was."
-],
-[
-"michael",
-"What Is the Baptismal Covenant?",
-0.67,
-"3 Nephi 18:11",
-"3rd Nephi 18 verse 11"
-],
-[
-"michael",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.75,
-"and to temperance patience;",
-"and to temperance patients."
-],
-[
-"michael",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.75,
-"and to patience godliness.",
-"and to patients godliness"
-],
-[
-"michael",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.75,
-"2 Peter 1:5–6",
-"2nd Peter 1, verses 5 to 6."
-],
-[
-"michael",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.62,
-"heirs of God, and joint-heirs with Christ.",
-"\"Airs of God\" and \"Join Tares with Christ.\""
-],
-[
-"michael",
-"Did Christ's Original Church Really Fall Away? What About His Promise?",
-0.67,
-"Acts 20:29",
-"20. verse 29"
-],
-[
-"heart",
-"Why do some Christians not use the Apostles' Creed or the Nicene Creed?",
-0.29,
-"3 Nephi 11:14–15",
-"3rd Nephi 11, v14-15."
-],
-[
-"heart",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.75,
-"Ours is still mortal.",
-"Hours is still mortal."
-],
-[
-"heart",
-"Does God the Father Have a Body? Is Spirit Higher Than Flesh?",
-0.67,
-"Acts 7:55–56",
-"Act 7, verses 55 to 56."
-],
-[
-"heart",
-"How did sprinkling and pouring come to replace immersion in Christian baptism?",
-0.67,
-"3 Nephi 11:23",
-"3rd Nephi 11, verse 23."
-],
-[
-"heart",
-"How did sprinkling and pouring come to replace immersion in Christian baptism?",
-0.75,
-"The timing changed too.",
-"The timing change too."
-],
-[
-"heart",
-"How did sprinkling and pouring come to replace immersion in Christian baptism?",
-0.5,
-"Acts 16:33",
-"Act 16, verse 33."
-],
-[
-"heart",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.57,
-"Eliza R. Snow wrote,",
-"Eliza Arsono wrote"
-],
-[
-"heart",
-"Is There a Heavenly Mother? What Has Been Revealed?",
-0.71,
-"In the heav'ns are parents single? No;",
-"In the heavons our parents single, no."
-],
-[
-"heart",
-"What is the origin of Christmas, and is December 25 the actual birth date of Christ?",
-0.67,
-"3 Nephi 1:19",
-"3rd Nephi 1 verse 19"
-],
-[
-"heart",
-"What is the origin of Christmas, and is December 25 the actual birth date of Christ?",
-0.67,
-"3 Nephi 1:21",
-"3rd Nephi 1 verse 21"
-],
-[
-"heart",
-"Why does the Lord warn so strongly against anger and a violent temper?",
-0.75,
-"and he that ruleth his spirit than he that taketh a city.",
-"And he that ruleeth his spirit, then he that takeeth a city."
-],
-[
-"heart",
-"Why believe in a prophet who receives revelation that cannot be verified?",
-0.25,
-"hath appeared unto thee.",
-"Half appeared on Toothey."
-],
-[
-"heart",
-"Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?",
-0.78,
-"ye shall hear of wars and rumours of wars,",
-"You shall hear of wars and rumors of wars."
-],
-[
-"heart",
-"Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?",
-0.67,
-"for your redemption draweth nigh.",
-"For your redemption, drawthnigh."
-],
-[
-"heart",
-"If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?",
-0.43,
-"the LORD seeth not as man seeth;",
-"The Lord's sieth not as man's sieth."
-],
-[
-"heart",
-"If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?",
-0.73,
-"Doctrine and Covenants 88:21–24",
-"Doctrine and Covenants section 88, v. 21-24."
-],
-[
-"heart",
-"Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?",
-0.62,
-"holiness becometh thine house, O LORD, for ever.",
-"Holiness become a thine house, O Lord forever."
-],
-[
-"heart",
-"How Was the Sacrament Changed After the Apostles?",
-0.67,
-"changed the ordinance.",
-"Change the ordinance."
-],
-[
-"heart",
-"Was the Garden of Eden in America?",
-0.78,
-"the mountains of Adam-ondi-Ahman, and on the plains of Olaha Shinehah, or the land where Adam dwelt.",
-"The mountains of Adamandiamen and on the plains of Ola Hashinaha or the land where Adam dwelt."
-],
-[
-"michael",
-"Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness",
-0.67,
-"Mark 3:28–29",
-"Mark 3 vs 28 to 29"
-],
-[
-"michael",
-"Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness",
-0.0,
-"Alma called it",
-"Al"
-],
-[
-"michael",
-"Are there three degrees of glory? Doesn't everyone just go to heaven or hell?",
-0.67,
-"The telestial is",
-"The tylastral is"
-],
-[
-"michael",
-"Is the resurrection physical and universal? Some believe only in spiritual resurrection.",
-0.4,
-"John 5:28–29",
-"John 5, vs. 28-29"
-],
-[
-"michael",
-"Why do some Christians not use the cross as a symbol of faith?",
-0.77,
-"the firstfruits of them that slept.",
-"The first fruits of them that slept."
-],
-[
-"michael",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.57,
-"And he can tempt.",
-"And he contempt"
-],
-[
-"michael",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.57,
-"Nephi saw that",
-"Nif I saw that."
-],
-[
-"michael",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.5,
-"Get thee hence, Satan:",
-"Get the hand Satan."
-],
-[
-"michael",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.75,
-"the devil leaveth him.",
-"The devil leaveeth him."
-],
-[
-"michael",
-"What Are the Commandments of God and Why Does He Give Them?",
-0.4,
-"John 8:31–32",
-"John 8, v. 31-32."
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.4,
-"John 11:51–52",
-"John 11, v. 51-52"
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"Jacob blessed Joseph,",
-"Jacob bless Joseph"
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"3 Nephi 15:21",
-"3rd Nephi 15, verse 21"
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.0,
-"3 Nephi 16:3",
-"3."
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"hear ye him.",
-"Here ye him."
-],
-[
-"michael",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.71,
-"they were in number about two thousand and five hundred souls.",
-"They were in number about 2,500 souls."
-],
-[
-"michael",
-"What is eternal life, and how is it different from immortality?",
-0.67,
-"hath everlasting life.",
-"Have everlasting life."
-],
-[
-"michael",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.4,
-"John 4:41–42",
-"John 4, v. 41-42."
-],
-[
-"michael",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.73,
-"Alma taught people to start small:",
-"Almataut people to start small."
-],
-[
-"michael",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.73,
-"Doctrine and Covenants 89:5–9",
-"Doctrine and Covenants section 89, v. 5-9."
-],
-[
-"michael",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.67,
-"Matthew 15:11",
-"15. Verse 11"
-],
-[
-"michael",
-"Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
-0.33,
-"1 Kings 8:10–11",
-"1 Kings 8, vs. 10-11"
-],
-[
-"michael",
-"Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
-0.73,
-"I, Nephi, did build a temple.",
-"Ainifi did build a temple."
-],
-[
-"michael",
-"Why Is Eight the Age of Accountability?",
-0.0,
-"Mark 16:16",
-"16."
-],
-[
-"michael",
-"Why Is Eight the Age of Accountability?",
-0.78,
-"the infant perisheth not that dieth in his infancy;",
-"The infant perishof, not that dyath in his infancy."
-],
-[
-"michael",
-"Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
-0.67,
-"He told the Nephites,",
-"He told the knee fights."
-],
-[
-"michael",
-"Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
-0.67,
-"3 Nephi 15:5",
-"3rd Nephi 15 verse 5"
-],
-[
-"heart",
-"What are the duties of husbands and wives?",
-0.75,
-"Peter taught husbands to",
-"Peter taught husbands too."
-],
-[
-"heart",
-"Are Jesus Christ and Satan brothers? How is that possible?",
-0.5,
-"Numbers 16:22",
-"Number 16, verse 22."
-],
-[
-"heart",
-"Has the Bible Been Altered Over Time? What Does This Mean for God's Word?",
-0.46,
-"Lo, certainly in vain made he it;",
-"Low, certainly in vain mate yet."
-],
-[
-"heart",
-"Has the Bible Been Altered Over Time? What Does This Mean for God's Word?",
-0.75,
-"Men damaged the page.",
-"Men damage the page."
-],
-[
-"heart",
-"Are Temple Signs and Tokens Secret Requirements for Entering Heaven?",
-0.75,
-"I know you not.",
-"I know you're not."
-],
-[
-"heart",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.71,
-"a priest for ever after the order of Melchisedec.",
-"A priest forever after the order of Melchizedek."
-],
-[
-"heart",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.5,
-"Hebrews 7:17",
-"Hebrew 7 verse 17"
-],
-[
-"heart",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.5,
-"Hebrews 7:11",
-"Hebrew 7 verse 11"
-],
-[
-"heart",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.5,
-"Hebrews 7:12",
-"Hebrew 7 verse 12"
-],
-[
-"heart",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.67,
-"Priests baptize and bless the sacrament.",
-"Priests baptized and blessed the sacrament."
-],
-[
-"heart",
-"Why Was the Trial of Jesus Christ Unlawful?",
-0.67,
-"but if well, why smitest thou me?",
-"But if well, why smite a stow me?"
-],
-[
-"heart",
-"Is the resurrection literal and physical? Don't we rise as spirits?",
-0.4,
-"now mine eye seeth thee.",
-"Now mine I see the"
-],
-[
-"heart",
-"Will Christ appear more than once before His Second Coming?",
-0.75,
-"3 Nephi 21:23–25",
-"3rd Nephi 21, verses 23 to 25."
-],
-[
-"heart",
-"Will Christ appear more than once before His Second Coming?",
-0.73,
-"Doctrine and Covenants 45:51–52",
-"Doctrine and Covenants section 45, v. 51-52."
-],
-[
-"heart",
-"Why Does the Church Claim to Be the Only True and Living Church?",
-0.67,
-"One Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"heart",
-"Why Does the Church Claim to Be the Only True and Living Church?",
-0.11,
-"He told them that Christ",
-"He He He He He He He He He He He He He"
-],
-[
-"heart",
-"Why Does the Church Claim to Be the Only True and Living Church?",
-0.67,
-"1 Nephi 14:10",
-"1st Nephi 14, verse 10"
-],
-[
-"heart",
-"What does the Bible teach about the role of women in the Church?",
-0.75,
-"She turned herself, and saith unto him, Rabboni.",
-"She turned herself and Seth unto him, Rabona."
-],
-[
-"heart",
-"What does the Bible teach about the role of women in the Church?",
-0.67,
-"Romans 16:1–2",
-"Roman 16 verses 1 to 2."
-],
-[
-"heart",
-"What does the Bible teach about the role of women in the Church?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Why Are Marriage and Family Central to God's Plan?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?",
-0.73,
-"Scripture does call death a sleep.",
-"Scripture does call death asleep."
-],
-[
-"heart",
-"Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?",
-0.4,
-"John 11:11–14",
-"John 11, v. 11-14."
-],
-[
-"heart",
-"If Other Churches Teach Truth, Why Is the Fullness of the Gospel Found in One Church?",
-0.67,
-"one Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"heart",
-"Do social standing, wealth, or education affect a person's standing before God?",
-0.5,
-"for the LORD seeth not as man seeth;",
-"For the Lord's sith not as man's sith."
-],
-[
-"heart",
-"Did we live with God before we were born? Doesn't the Bible say God forms us in the womb?",
-0.76,
-"Thine hands have made me and fashioned me together round about.",
-"Thine hands have made me and fashion me together roundabout."
-],
-[
-"heart",
-"Did we live with God before we were born? Doesn't the Bible say God forms us in the womb?",
-0.5,
-"Numbers 16:22",
-"Number 16, verse 22."
-],
-[
-"heart",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.5,
-"Yea, Lord.",
-"Yay, Lord!"
-],
-[
-"heart",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.57,
-"In His home town,",
-"in his hometown."
-],
-[
-"heart",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.0,
-"Ether 12:12",
-"8."
-],
-[
-"heart",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.0,
-"Ether 12:6",
-"8"
-],
-[
-"heart",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.0,
-"Ether 12:30",
-"8."
-],
-[
-"heart",
-"Why is worship quiet in some Sunday meetings, without dancing and singing aloud, compared to other churches?",
-0.77,
-"To every thing there is a season.",
-"To everything, there is a season."
-],
-[
-"heart",
-"What Are Priesthood Keys?",
-0.73,
-"Doctrine and Covenants 121:41–42",
-"Doctrine and Covenants section 121, v. 41-42."
-],
-[
-"michael",
-"Do social standing, wealth, or education affect a person's standing before God?",
-0.5,
-"for the LORD seeth not as man seeth;",
-"For the Lord's sith not as man's sith."
-],
-[
-"michael",
-"Has the Bible Been Altered Over Time? What Does This Mean for God's Word?",
-0.75,
-"Men damaged the page.",
-"Men damage the page."
-],
-[
-"michael",
-"What Are Priesthood Keys?",
-0.73,
-"Doctrine and Covenants 121:41–42",
-"Doctrine and Covenants section 121, v. 41-42."
-],
-[
-"michael",
-"If Other Churches Teach Truth, Why Is the Fullness of the Gospel Found in One Church?",
-0.67,
-"one Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"michael",
-"Are Jesus Christ and Satan brothers? How is that possible?",
-0.5,
-"Numbers 16:22",
-"Number 16, verse 22"
-],
-[
-"michael",
-"Is there a pre-mortal life? Where is that in the Bible?",
-0.71,
-"thou wast chosen before thou wast born.",
-"Thou was chosen before thou was born."
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.5,
-"Yea, Lord.",
-"Yay, Lord."
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.57,
-"In His home town,",
-"in his hometown."
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.5,
-"Ether 12:12",
-"Either 12 verse 12"
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.0,
-"Ether 12:18",
-"8."
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.5,
-"Ether 12:6",
-"Either 12 verse 6"
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.73,
-"The brother of Jared “said unto the mountain Zerin, Remove” and",
-"The brother of Jared said unto the mountain's errand, \"Remove end.\""
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.0,
-"Ether 12:30",
-"8."
-],
-[
-"michael",
-"Must Faith Come Before Miracles? What Happens When Faith Is Absent?",
-0.5,
-"James taught,",
-"James Todd"
-],
-[
-"michael",
-"What is the origin of Purgatory, and what does the Bible actually say about the state of the dead?",
-0.33,
-"And John wrote that",
-"and John wrote and John wrote and John wrote and John wrote and John"
-],
-[
-"michael",
-"Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?",
-0.73,
-"Scripture does call death a sleep.",
-"Scripture does call death asleep."
-],
-[
-"michael",
-"Why is worship quiet in some Sunday meetings, without dancing and singing aloud, compared to other churches?",
-0.77,
-"thus saith the still small voice, which whispereth through and pierceth all things.",
-"Thus set the still small voice, which whisper through and pierceeth all things."
-],
-[
-"michael",
-"Why is worship quiet in some Sunday meetings, without dancing and singing aloud, compared to other churches?",
-0.77,
-"To every thing there is a season.",
-"To everything, there is a season."
-],
-[
-"michael",
-"Did we live with God before we were born? Doesn't the Bible say God forms us in the womb?",
-0.5,
-"Numbers 16:22",
-"Number 16, verse 22"
-],
-[
-"michael",
-"Why Are Marriage and Family Central to God's Plan?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"What are the duties of husbands and wives?",
-0.75,
-"Peter taught husbands to",
-"Peter taught husbands too."
-],
-[
-"michael",
-"Is the resurrection literal and physical? Don't we rise as spirits?",
-0.0,
-"Acts 10:41",
-"10."
-],
-[
-"michael",
-"Is the resurrection literal and physical? Don't we rise as spirits?",
-0.5,
-"Jacob said,",
-"Jacob Senn"
-],
-[
-"michael",
-"Is the resurrection literal and physical? Don't we rise as spirits?",
-0.4,
-"now mine eye seeth thee.",
-"Now mine I see the"
-],
-[
-"michael",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.71,
-"a priest for ever after the order of Melchisedec.",
-"A priest forever after the order of Melchizedek."
-],
-[
-"michael",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.5,
-"Hebrews 7:11",
-"Hebrew 7 verse 11"
-],
-[
-"michael",
-"What Is the Difference Between the Aaronic and Melchizedek Priesthoods?",
-0.5,
-"Hebrews 7:12",
-"Hebrew 7 verse 12"
-],
-[
-"michael",
-"Why Does the Church Claim to Be the Only True and Living Church?",
-0.67,
-"One Lord, one faith, one baptism.",
-"1 Lord, 1 faith, 1 baptism."
-],
-[
-"michael",
-"Why Does the Church Claim to Be the Only True and Living Church?",
-0.67,
-"Mark 9:39–40",
-"Mark 9 vs 39 to 40"
-],
-[
-"michael",
-"Are Temple Signs and Tokens Secret Requirements for Entering Heaven?",
-0.22,
-"I am the door:",
-"I I I I am I am I am I am I am I"
-],
-[
-"michael",
-"Are Temple Signs and Tokens Secret Requirements for Entering Heaven?",
-0.73,
-"He said of the rainbow,",
-"He said of the rain bow."
-],
-[
-"michael",
-"Will Christ appear more than once before His Second Coming?",
-0.57,
-"3 Nephi 21:23–25",
-"3rd Nephi 21, verses 23-25."
-],
-[
-"michael",
-"Will Christ appear more than once before His Second Coming?",
-0.73,
-"Doctrine and Covenants 45:51–52",
-"Doctrine and Covenants section 45, v. 51-52."
-],
-[
-"michael",
-"What does the Bible teach about the role of women in the Church?",
-0.75,
-"She turned herself, and saith unto him, Rabboni.",
-"She turned herself and Seth unto him, Rabonai."
-],
-[
-"michael",
-"What does the Bible teach about the role of women in the Church?",
-0.7,
-"assist her in whatsoever business she hath need of you.",
-"A sister in whatsoever business she has need of you."
-],
-[
-"michael",
-"What does the Bible teach about the role of women in the Church?",
-0.5,
-"Acts 21:9",
-"x21 verse 9"
-],
-[
-"michael",
-"What does the Bible teach about the role of women in the Church?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Why are records and genealogies kept so carefully?",
-0.73,
-"Doctrine and Covenants 110:13–16",
-"Doctrine and Covenants section 110, v. 13-16."
-],
-[
-"heart",
-"Is Jesus Christ the Literal Son of God?",
-0.57,
-"A mortal could die.",
-"Immortal could die."
-],
-[
-"heart",
-"What Are the Commandments of God and Why Does He Give Them?",
-0.73,
-"Doctrine and Covenants 89:18–20",
-"Doctrine and Covenants section 89, v18-20."
-],
-[
-"heart",
-"The Fall of Adam: Why Was It Necessary in God's Plan?",
-0.75,
-"doing no good, for they knew no sin.",
-"Doing no good for the new no-sin."
-],
-[
-"heart",
-"Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
-0.33,
-"1 Kings 8:10–11",
-"1 Kings 8, vs 10-11"
-],
-[
-"heart",
-"Are Temples a Modern Idea, or Do They Appear Throughout Scripture?",
-0.67,
-"3 Nephi 11:1",
-"3rd Nephi 11, verse 1"
-],
-[
-"heart",
-"Is the resurrection physical and universal? Some believe only in spiritual resurrection.",
-0.57,
-"Marvel not at this:",
-"Marvel nodded this."
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.4,
-"John 11:51–52",
-"John 11, v. 51-52."
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.5,
-"Alma 10:3",
-"Almatin verse 3"
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"Jacob blessed Joseph,",
-"Jacob bless Joseph."
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.77,
-"ye are they of whom I said:",
-"\"Y'are they of whom I said?\""
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"3 Nephi 15:21",
-"3rd Nephi 15, verse 21."
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
-0.67,
-"3 Nephi 15:22",
-"3rd Nephi 15, verse 22."
-],
-[
-"heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
 0.67,
 "3 Nephi 11:7",
 "3rd Nephi 11 verse 7"
 ],
 [
 "heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
 0.33,
 "hear ye him.",
 "Here eat him."
 ],
 [
 "heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
 0.67,
 "3 Nephi 11:7",
 "3rd Nephi 11 verse 7"
 ],
 [
 "heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
 0.67,
 "3 Nephi 11:10",
 "3rd Nephi 11, verse 10"
 ],
 [
 "heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ really exist? What is the evidence?",
 0.67,
-"3 Nephi 11:14",
-"3rd Nephi 11, verse 14"
+"so that Theophilus might",
+"so that the ophilus might."
 ],
 [
 "heart",
-"Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?",
+"Did Jesus Christ really exist? What is the evidence?",
+0.5,
+"Cæsar Augustus,",
+"Cesar Augustus"
+],
+[
+"heart",
+"Did Jesus Christ really exist? What is the evidence?",
+0.67,
+"3 Nephi 11:10",
+"3rd Nephi 11, verse 10"
+],
+[
+"heart",
+"Why Did Moses and Elijah Appear to Jesus Christ on the Mount of Transfiguration?",
+0.73,
+"Doctrine and Covenants 110:13–16",
+"Doctrine and Covenants section 110, v. 13-16."
+],
+[
+"heart",
+"Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
+0.67,
+"3 Nephi 21:23",
+"3rd Nephi 21, verse 23."
+],
+[
+"heart",
+"Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
+0.67,
+"Ether 13:4–6",
+"Ether 13 versus 4 to 6."
+],
+[
+"heart",
+"Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
 0.71,
-"they were in number about two thousand and five hundred souls.",
-"They were in number about 2,500 souls."
+"The Articles of Faith state it plainly:",
+"The articles of faith stayed at plainly."
 ],
 [
 "heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.5,
-"hot drinks.",
-"Heart drinks"
+"How Does the Restoration Explain the Question of Catholic Apostolic Authority?",
+0.12,
+"He told Timothy that",
+"He he he he he he he he he he he he he"
 ],
 [
 "heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.74,
-"to eat with unwashen hands defileth not a man.",
-"To eat with unwashing hands to Phylath, not a man."
-],
-[
-"heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.73,
-"Doctrine and Covenants 89:18–19",
-"Doctrine and Covenants section 89, v18-19."
-],
-[
-"heart",
-"Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
-0.67,
-"3 Nephi 12:44",
-"3rd Nephi 12, verse 44."
-],
-[
-"heart",
-"Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
-0.77,
-"therefore, the law in me is fulfilled.",
-"Therefore, the line me is fulfilled."
-],
-[
-"heart",
-"Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?",
-0.77,
-"To the Nephites He added Himself:",
-"To the knee fights he added himself."
-],
-[
-"heart",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.57,
-"Nephi saw that",
-"Nif I saw that."
-],
-[
-"heart",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.5,
-"Get thee hence, Satan:",
-"Get the hands Satan."
-],
-[
-"heart",
-"What does the Bible teach about Satan, and how much power does he actually have?",
-0.75,
-"the devil leaveth him.",
-"The Devil leaveeth him."
-],
-[
-"heart",
-"Why do some Christians not use the cross as a symbol of faith?",
-0.77,
-"the firstfruits of them that slept.",
-"The first roots of them that slept."
-],
-[
-"heart",
-"Why do some Christians not use the cross as a symbol of faith?",
-0.67,
-"3 Nephi 11:14",
-"3rd Nephi 11, verse 14"
-],
-[
-"heart",
-"Why Is Eight the Age of Accountability?",
-0.78,
-"the infant perisheth not that dieth in his infancy;",
-"The infant perishith, not that dyath in his infancy."
-],
-[
-"heart",
-"Why Is Eight the Age of Accountability?",
-0.67,
-"3 Nephi 11:33",
-"3rd Nephi 11, verse 33."
-],
-[
-"heart",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.75,
-"He asked readers to",
-"He asked readers too."
-],
-[
-"heart",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.73,
-"Alma taught people to start small:",
-"Almataut people to start small."
-],
-[
-"heart",
-"How did the worship of Mary enter Christianity, and what does scripture actually teach about her?",
-0.67,
-"3 Nephi 18:19",
-"3rd Nephi 18 verse 19"
-],
-[
-"heart",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.5,
-"Acts 16:31",
-"Act 16, verse 31."
-],
-[
-"heart",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.5,
-"Acts 16:33",
-"Act 16, verse 33."
-],
-[
-"heart",
-"Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience",
-0.67,
-"shalt be saved.",
-"Shall be saved."
-],
-[
-"heart",
-"Why Was Jesus Christ Baptized When He Had No Sin?",
-0.74,
-"for thus it becometh us to fulfil all righteousness.",
-"For thus it become with us to fulfill all righteousness."
-],
-[
-"heart",
-"What do the scriptures say about family planning and having children?",
-0.75,
-"Lo, children are an heritage of the LORD.",
-"Low, children are in heritage of the Lord."
-],
-[
-"heart",
-"What do the scriptures say about family planning and having children?",
-0.73,
-"Doctrine and Covenants 49:15–16",
-"Doctrine and Covenants section 49, v. 15-16."
-],
-[
-"heart",
-"Are Patriarchal Blessings Inspired by God or Just Predictions About the Future?",
-0.67,
-"Numbers 6:24",
-"6. Verse 24"
-],
-[
-"heart",
-"Does the Bible Support Slavery? Understanding the Scriptural Context",
-0.67,
-"Every fiftieth year Israel was to",
-"Every 50th year, Israel was too."
-],
-[
-"heart",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.5,
-"Hebrews 7:3",
-"Hebrew 7 verse 3"
-],
-[
-"heart",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.71,
-"a priest for ever after the order of Melchisedec.",
-"A priest forever after the order of Melchizedek."
-],
-[
-"heart",
-"Is the Melchizedek Priesthood Still on the Earth, and How Was It Restored?",
-0.5,
-"Hebrews 7:17",
-"Hebrew 7 verse 17"
-],
-[
-"heart",
-"What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
-0.4,
-"Jacob 2:27–30",
-"Jacob 2, vs. 27-30"
-],
-[
-"heart",
-"What Do We Know About Joseph Smith's Marriage to Helen Mar Kimball?",
-0.4,
-"Jacob 2:27–30",
-"Jacob 2, vs. 27-30"
-],
-[
-"heart",
-"Why Was the Gospel Restored Rather Than Reformed?",
-0.33,
-"Acts 20:29–30",
-"Ax 20 versus 29 to 30."
-],
-[
-"heart",
-"Why Was the Gospel Restored Rather Than Reformed?",
-0.73,
-"Doctrine and Covenants 110:11–16",
-"Doctrine and Covenants section 110, v. 11-16."
-],
-[
-"heart",
-"What were the Crusades, and what do they mean for Christians today?",
-0.75,
-"Before Pilate He said,",
-"Before pilot he said"
-],
-[
-"heart",
-"Can God Weep? What Enoch's Vision Teaches Us.",
-0.75,
-"Enoch saw Him weep.",
-"Enex saw him weep"
-],
-[
-"heart",
-"What is the position on gender identity and transgender people?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Where did the image of hell as eternal fire come from, and what does the Bible actually teach?",
-0.0,
-"Jude 1:7",
-"June 1 for 7."
-],
-[
-"heart",
-"Where did the image of hell as eternal fire come from, and what does the Bible actually teach?",
-0.75,
-"are sons of perdition.",
-"Our sons of perdition"
-],
-[
-"heart",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.77,
-"Separate me Barnabas and Saul for the work whereunto I have called them,",
-"Separate me Barnabas and solve for the work, whereunt I have called them."
-],
-[
-"heart",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.55,
-"Acts 13:2–3 Paul and Barnabas",
-"Axe 13, vs. 2-3 Paul and Barnabas"
-],
-[
-"heart",
-"Is Priesthood Authority from God Found in Only One Church?",
-0.75,
-"When Korah argued that",
-"When Korra argued that"
-],
-[
-"heart",
-"Can the devil deceive even good people? Doesn't God protect the faithful?",
-0.33,
-"Acts 8:9–10",
-"Ax 8 vs 9 to 10"
-],
-[
-"heart",
-"Can the devil deceive even good people? Doesn't God protect the faithful?",
-0.67,
-"1 Nephi 15:24",
-"1st Nephi 15, verse 24"
-],
-[
-"heart",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.75,
-"and to temperance patience;",
-"and to temperance patients."
-],
-[
-"heart",
-"Is there eternal progression? Can a person keep growing after this life?",
-0.75,
-"2 Peter 1:5–6",
-"2nd Peter 1, verses 5 to 6."
-],
-[
-"heart",
-"How Did Elijah Fulfill Malachi's Prophecy?",
-0.75,
-"One was already past.",
-"One was already passed."
-],
-[
-"heart",
-"How Did Elijah Fulfill Malachi's Prophecy?",
-0.25,
-"He said Elijah would",
-"He satellite a wood."
-],
-[
-"heart",
-"Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
-0.44,
-"Nephi saw that the",
-"Nif I saw that there."
-],
-[
-"heart",
-"Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?",
-0.78,
-"if ye believe that ye will believe this also.",
-"If you believe that you will believe this also"
-],
-[
-"heart",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.78,
-"Have ye received the Holy Ghost since ye believed?",
-"Have you received the holy ghost since you believed?"
-],
-[
-"heart",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.5,
-"Unto what then were ye baptized?",
-"Unto with them were e-baptized."
-],
-[
-"heart",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.73,
-"Alma taught that such priests were",
-"Almataut that such priests were."
-],
-[
-"heart",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.67,
-"3 Nephi 11:25",
-"3rd Nephi 11 verse 25"
-],
-[
-"heart",
-"Why Is Baptism by Priesthood Authority Necessary?",
-0.67,
-"And now why tarriest thou?",
-"And now, waitarias thou."
-],
-[
-"heart",
-"Did Christ's Original Church Really Fall Away? What About His Promise?",
+"How Does the Restoration Explain the Question of Catholic Apostolic Authority?",
 0.62,
 "except there come a falling away first.",
 "Except they're coming falling away first."
 ],
 [
 "heart",
-"What does the Bible say about divorce and remarriage? Does God forgive broken marriages?",
+"Why do some men always clean-shave? Is that part of doctrine? In the Bible, people kept beards.",
 0.67,
-"Malachi 2:14–16",
-"Malachi 2, vs 14 to 16."
+"2 Samuel 10:4–5",
+"2 Samuel 10, verses 4-5"
 ],
 [
 "heart",
-"What does the Bible say about wealth, and is the prosperity gospel scriptural?",
-0.75,
-"will answer for it.",
-"We'll answer for it."
-],
-[
-"heart",
-"Why Are There Several Accounts of Joseph Smith's First Vision?",
-0.74,
-"The Church's historical essay identifies four firsthand accounts produced in 1832, 1835, 1838, and 1842.",
-"The Church's historical essay identifies four first-hand accounts produced in 1832, 1835, 1838, and 1842."
-],
-[
-"heart",
-"Why Are Baptism and Confirmation Both Necessary?",
-0.75,
-"He told Ezra Thayre and Northrop Sweet to",
-"He told Ezra Thayer and Northrop Sweet too."
-],
-[
-"heart",
-"How should parents teach and discipline children?",
-0.67,
-"They are to",
-"They are too."
-],
-[
-"heart",
-"What does scripture teach about marriage, and how should people with same-sex attraction be treated?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Why do men dress in white attire to administer the sacrament? Where is that in the Bible?",
-0.71,
-"arrayed in fine linen, clean and white:",
-"Arade and fine linen, clean and white."
-],
-[
-"heart",
-"Why do men dress in white attire to administer the sacrament? Where is that in the Bible?",
+"Why do some men always clean-shave? Is that part of doctrine? In the Bible, people kept beards.",
 0.43,
 "the LORD seeth not as man seeth;",
 "The Lord's sieth not as man's sieth."
 ],
 [
 "heart",
-"If God Was Protecting His Church, How Could the Great Apostasy Happen?",
-0.67,
-"2 Peter 2:1",
-"2nd Peter 2, verse 1"
-],
-[
-"michael",
-"How will everyone be judged?",
+"If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?",
 0.75,
-"Alma told Zeezrom that",
-"Alma told Ziasrum that"
+"Rachel said of Bilhah,",
+"Rachel said of Billha."
+],
+[
+"heart",
+"What does forgiveness require in a marriage that has been hurt?",
+0.75,
+"but, Until seventy times seven.",
+"But until 70 times 7."
+],
+[
+"heart",
+"Did Joseph Smith Really Translate the Book of Mormon by the Power of God?",
+0.0,
+"Paul taught,",
+"Pole tight."
+],
+[
+"heart",
+"Did Joseph Smith Really Translate the Book of Mormon by the Power of God?",
+0.0,
+"Ether 12:6",
+"8"
+],
+[
+"heart",
+"Can the Dead Receive the Gospel? Understanding Salvation in the Spirit World",
+0.0,
+"He",
+"Here"
 ],
 [
 "michael",
-"What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?",
+"Why Does the Church Build Temples While There Are Still People Living in Poverty?",
+0.5,
+"Haggai 1:5",
+"Hag 1 verse 5"
+],
+[
+"michael",
+"Why Does the Church Build Temples While There Are Still People Living in Poverty?",
+0.5,
+"Haggai 1:8",
+"Haggah 1, verse 8"
+],
+[
+"michael",
+"What are Babylon and Zion?",
 0.67,
-"ye abide in my covenant.",
-"\"Yabide in my covenant.\""
+"4 Nephi 1:15",
+"4th Nephi 1 verse 15"
 ],
 [
 "michael",
-"Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?",
-0.73,
-"Paul and Aquila were tentmakers.",
-"Paul and Aquila were tent makers."
-],
-[
-"michael",
-"Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?",
-0.0,
-"Acts 20:30",
-"20."
-],
-[
-"michael",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.77,
-"tarry ye here, and watch with me.",
-"Tarii here and watch with me."
-],
-[
-"michael",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.77,
-"O my Father, if it be possible, let this cup pass from me:",
-"Oh, my father, if it be possible, let this cut past from me."
-],
-[
-"michael",
-"Did Christ Suffer for Our Sins in Gethsemane Before the Cross?",
-0.0,
-"Alma taught,",
-"Almatate"
-],
-[
-"michael",
-"Was there a literal war in heaven before this world began?",
-0.53,
-"Joseph Smith and Sidney Rigdon saw an angel",
-"Joseph Smith in Sydney, Rigdon-Sawn Angel"
-],
-[
-"michael",
-"Why Does Scripture Require Two or Three Witnesses?",
-0.0,
-"Ether 5:4",
-"5."
-],
-[
-"michael",
-"What does it mean to be born again?",
-0.78,
-"Have ye experienced this mighty change in your hearts?",
-"Have you experienced this mighty change in your heart?"
-],
-[
-"michael",
-"Bible Contradictions: Do the Different Accounts Really Disagree?",
-0.0,
-"Mark 16:5",
-"16.5"
-],
-[
-"michael",
-"Why Is the First Vision Central to the Restoration?",
+"What are Babylon and Zion?",
 0.67,
-"Joseph Smith-History 1:14–18",
-"Joseph Smith History 1, v. 14-18"
+"4 Nephi 1:16",
+"4th Nephi 1 verse 16"
 ],
 [
 "michael",
-"Does the Book of Mormon Violate the Bible's Warning Against Adding to Scripture?",
-0.76,
-"What thing soever I command you, observe to do it:",
-"What things so ever I command you, observe to do it."
+"What Does It Really Mean to Know That the Church Is True?",
+0.4,
+"Hebrews 11:1",
+"He brews 11 verse 1"
 ],
 [
 "michael",
-"Why Pray to Heavenly Father Instead of Praying to Jesus Christ?",
-0.77,
-"O my Father, if it be possible, let this cup pass from me:",
-"Oh, my father, if it be possible, let this cut past from me."
+"What is the origin of tithing, and is 10% the correct amount for Christians today?",
+0.5,
+"Hebrews 7:2",
+"Hebrew 7 verse 2"
 ],
 [
 "michael",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
+"Why Do Bishops and Other Local Leaders Sacrifice Their Time Without Financial Compensation?",
+0.57,
+"Nephi taught that",
+"Nif I taught that."
+],
+[
+"michael",
+"Why does the Bible say God is a Spirit if He also has a body?",
 0.73,
 "male and female created he them.",
 "Male and female created he/them."
 ],
 [
 "michael",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.77,
-"marriage is ordained of God unto man.",
-"\"Marriages ordained of God unto man.\""
+"Why does the Bible say God is a Spirit if He also has a body?",
+0.67,
+"Prophets saw God.",
+"\"Profit saw God.\""
 ],
 [
 "michael",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.75,
-"The sealing is done",
-"The ceiling is done."
+"Was baptism practised in every age, from Adam on?",
+0.78,
+"At the waters of Mormon, Alma baptized Helam, and",
+"At the waters of Mormon, alma baptized Helim end."
 ],
 [
 "michael",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.73,
-"Doctrine and Covenants 131:1–2",
-"Doctrine and Covenants section 131, v. 1-2."
-],
-[
-"michael",
-"Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage",
-0.77,
-"He did not contradict eternal marriage.",
-"He did not contradict the \"ternal marriage.\""
-],
-[
-"michael",
-"Why Does God Reveal His Truth Gradually, Line upon Line?",
-0.71,
-"here a little, and there a little.",
-"Here are little and they're a little."
-],
-[
-"michael",
-"Why are there paid general authorities if the Bible condemns paid ministry?",
-0.0,
-"Acts 20:34",
-"<break>"
-],
-[
-"michael",
-"Is there free agency when God already knows what we will do?",
+"Who wrote the Bible, and how was it assembled?",
 0.5,
-"Helaman 14:30",
-"Heelaman 14 verse 30"
+"1 Nephi 13:38–40",
+"1st Nephi 13 vs 38 to 40"
 ],
 [
 "michael",
-"Is there free agency when God already knows what we will do?",
+"Who wrote the Bible, and how was it assembled?",
+0.67,
+"3 Nephi 15:21",
+"3rd Nephi 15, verse 21"
+],
+[
+"michael",
+"Does man have a spirit that is separate from the body?",
+0.71,
+"thou wast chosen before thou wast born.",
+"Thou was chosen before thou was born."
+],
+[
+"michael",
+"Does man have a spirit that is separate from the body?",
+0.5,
+"Numbers 16:22",
+"Number 16, verse 22"
+],
+[
+"michael",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.67,
+"Omni 1:15",
+"1 verse 15"
+],
+[
+"michael",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.67,
+"Omni 1:16",
+"1 verse 16"
+],
+[
+"michael",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.57,
+"Ye are my disciples;",
+"E.R. My Disciples"
+],
+[
+"michael",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.67,
+"3 Nephi 15:13",
+"3rd Nephi 15 verse 13"
+],
+[
+"michael",
+"What will the Millennium be like?",
+0.0,
+"Micah 4:2",
+"4.2"
+],
+[
+"michael",
+"What is the final state of the earth?",
+0.15,
+"After that,",
+"After After After After After After After After After After After"
+],
+[
+"michael",
+"What Role Should a Bishop Play When Someone Seeks Help After Sexual Trauma?",
+0.67,
+"James 5:14–15",
+"James 5 vs 14 to 15"
+],
+[
+"michael",
+"Was the Holy Ghost not available in full before Christ's resurrection?",
+0.67,
+"departed from Saul.",
+"Departed from song"
+],
+[
+"michael",
+"Can families adopt? What does scripture say about adoption?",
+0.67,
+"God setteth the solitary in families.",
+"God seteth the solitary and families."
+],
+[
+"michael",
+"How Did the Role of the Presiding Bishopric Change Over Time?",
+0.67,
+"Acts 6:2",
+"Acts"
+],
+[
+"michael",
+"Do the sun, moon, and stars represent different kingdoms of glory? Isn't that reading too much into Paul?",
 0.75,
-"are agents unto themselves.",
-"Our agents unto themselves."
+"and the telestial, another.",
+"and the celestial another."
 ],
 [
 "michael",
-"If God speaks to prophets, why doesn't He reveal everything clearly to everyone?",
+"Do the sun, moon, and stars represent different kingdoms of glory? Isn't that reading too much into Paul?",
+0.67,
+"The telestial is",
+"The tylastral is"
+],
+[
+"michael",
+"How is faith different from belief?",
+0.4,
+"Hebrews 11:1",
+"He brews 11 verse 1"
+],
+[
+"michael",
+"How is faith different from belief?",
+0.5,
+"Ether 12:6",
+"Either 12 verse 6"
+],
+[
+"michael",
+"Does \"The Faith Once Delivered\" Mean Revelation Has Ended?",
+0.7,
+"Jesus Christ the same yesterday, and to day, and for ever.",
+"Jesus Christ the same yesterday, and today and forever."
+],
+[
+"michael",
+"Can God Look upon Sin with the Least Degree of Allowance?",
+0.75,
+"The prophets knew it.",
+"The profits knew it."
+],
+[
+"michael",
+"What does scripture say about adultery and rebuilding trust after infidelity?",
+0.71,
+"whoso committeth adultery with a woman lacketh understanding:",
+"who so committed adultery with a woman lacketh understanding."
+],
+[
+"michael",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.62,
+"John saw it in vision. An angel",
+"John sawed in vision and angel"
+],
+[
+"michael",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.0,
+"Micah 4:3",
+"4.5.5.5.5.5.5.5."
+],
+[
+"michael",
+"How were the twelve apostles of Jesus Christ killed?",
+0.67,
+"Acts 12:2",
+"Acts"
+],
+[
+"michael",
+"How were the twelve apostles of Jesus Christ killed?",
+0.75,
+"whither thou wouldest not.",
+"\" wither thou wouldest not.\""
+],
+[
+"michael",
+"What is the law of consecration? Is it the same as Communism?",
+0.57,
+"Among the Nephites,",
+"Among the knee fights"
+],
+[
+"michael",
+"What is the law of consecration? Is it the same as Communism?",
+0.67,
+"4 Nephi 1:3",
+"4th Nephi 1 verse 3"
+],
+[
+"michael",
+"What is the origin of Sunday worship, and why do some Christians still keep Saturday as the Sabbath?",
+0.0,
+"Acts 20:7",
+"20-7"
+],
+[
+"michael",
+"Where Did the Book of Mormon Events Take Place? What Do We Actually Know About Its Geography?",
+0.67,
+"Lehi later said,",
+"Lehigh later said."
+],
+[
+"michael",
+"Where Did the Book of Mormon Events Take Place? What Do We Actually Know About Its Geography?",
+0.0,
+"Ether 13:2",
+"13."
+],
+[
+"michael",
+"Why does God give commandments?",
+0.73,
+"Doctrine and Covenants 130:20–21",
+"Doctrine and Covenants section 130, v. 20-21"
+],
+[
+"michael",
+"Is tithing an Old Testament law that was done away? Why is it a tenth?",
+0.67,
+"tithes of all.",
+"Tides of all"
+],
+[
+"michael",
+"Is tithing an Old Testament law that was done away? Why is it a tenth?",
+0.5,
+"Hebrews 7:2",
+"Hebrew 7 verse 2"
+],
+[
+"michael",
+"Why is water used in the sacrament instead of wine?",
+0.75,
+"The emblems are symbols.",
+"The emblems are cymbals."
+],
+[
+"michael",
+"Why do missionaries focus on conversion and not only on helping people?",
+0.75,
+"what doth it profit?",
+"What duff it profit?"
+],
+[
+"michael",
+"Why do missionaries focus on conversion and not only on helping people?",
+0.67,
+"King Benjamin taught,",
+"King Benjamin Todd"
+],
+[
+"michael",
+"Why did Christianity split into so many different churches?",
+0.67,
+"One Lord, one faith, one baptism.",
+"1 Lord, 1 faith, 1 baptism."
+],
+[
+"michael",
+"Why did Christianity split into so many different churches?",
+0.33,
+"Acts 20:29–30",
+"X20 vs. 29 to 30"
+],
+[
+"michael",
+"What does the Bible actually teach about life after death?",
+0.67,
+"All wait there",
+"I'll wait there"
+],
+[
+"michael",
+"What does the Bible actually teach about life after death?",
+0.57,
+"1 Corinthians 15:40–41",
+"1 Corinthians 15, vs. 40 to 41"
+],
+[
+"heart",
+"Why are some traditional Christian practices not observed the same way in every church?",
+0.62,
+"except there come a falling away first.",
+"Except they're coming falling away first."
+],
+[
+"heart",
+"Does man have a spirit that is separate from the body?",
+0.5,
+"Numbers 16:22",
+"Number 16, verse 22."
+],
+[
+"heart",
+"What Role Should a Bishop Play When Someone Seeks Help After Sexual Trauma?",
+0.67,
+"James 5:14–15",
+"James 5 vs 14 to 15."
+],
+[
+"heart",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.67,
+"Omni 1:15",
+"1 verse 15"
+],
+[
+"heart",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.75,
+"Lehi's line is of Joseph. Aminadi was",
+"Lehi's line is of Joseph, a minute I was."
+],
+[
+"heart",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.5,
+"Alma 10:3",
+"Almatin verse 3"
+],
+[
+"heart",
+"Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?",
+0.75,
+"Ye are my disciples;",
+"Yee are my disciples."
+],
+[
+"heart",
+"What is the final state of the earth?",
+0.24,
+"In its final state,",
+"in its in its in its in its in its in its in"
+],
+[
+"heart",
+"Does \"The Faith Once Delivered\" Mean Revelation Has Ended?",
+0.5,
+"Jude 1:17",
+"June 1, verse 17."
+],
+[
+"heart",
+"Does \"The Faith Once Delivered\" Mean Revelation Has Ended?",
+0.5,
+"Jude 1:14",
+"June 1 verse 14."
+],
+[
+"heart",
+"Does \"The Faith Once Delivered\" Mean Revelation Has Ended?",
+0.7,
+"Jesus Christ the same yesterday, and to day, and for ever.",
+"Jesus Christ the same yesterday, and today, and forever."
+],
+[
+"heart",
+"How is faith different from belief?",
+0.0,
+"Ether 12:6",
+"8."
+],
+[
+"heart",
+"Was the Holy Ghost not available in full before Christ's resurrection?",
+0.67,
+"1 Nephi 10:17",
+"1st Nephi 10, verse 17"
+],
+[
+"heart",
+"Was the Holy Ghost not available in full before Christ's resurrection?",
+0.67,
+"2 Peter 1:21",
+"2nd Peter 1, verse 21"
+],
+[
+"heart",
+"What does scripture say about adultery and rebuilding trust after infidelity?",
+0.75,
+"whoso committeth adultery with a woman lacketh understanding:",
+"Housso committed adultery with a woman lacketh understanding."
+],
+[
+"heart",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.67,
+"John saw it in vision. An angel",
+"John Sodden vision, an angel"
+],
+[
+"heart",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.5,
+"Jude 1:14",
+"June 1 verse 14."
+],
+[
+"heart",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.0,
+"Zechariah 14:9",
+"2."
+],
+[
+"heart",
+"Will there be a literal millennium with Christ reigning on earth for a thousand years?",
+0.0,
+"Micah 4:3",
+"4."
+],
+[
+"heart",
+"Did Jesus Christ really rise physically from the dead? What is the evidence?",
+0.67,
+"3 Nephi 11:14",
+"3rd Nephi 11, verse 14"
+],
+[
+"heart",
+"Can God Look upon Sin with the Least Degree of Allowance?",
+0.75,
+"The prophets knew it.",
+"The profits knew it."
+],
+[
+"heart",
+"Can God Look upon Sin with the Least Degree of Allowance?",
+0.67,
+"1 Nephi 10:21",
+"1st Nephi 10, verse 21"
+],
+[
+"heart",
+"How Did the Role of the Presiding Bishopric Change Over Time?",
+0.4,
+"The Twelve would",
+"The 12 word"
+],
+[
+"heart",
+"What roles does Jesus Christ fill in our salvation?",
+0.0,
+"Judge.",
+"Giant"
+],
+[
+"heart",
+"The Law of Chastity: Why Does It Matter If Grace Can Forgive Sin?",
+0.0,
+"Flee fornication.",
+"Fleafornication"
+],
+[
+"heart",
+"What is truth, and how can anyone know it?",
+0.62,
+"the truth of the LORD endureth for ever.",
+"The truth of the Lord and Durith forever."
+],
+[
+"heart",
+"Why Is the Priesthood Conferred by the Laying on of Hands?",
+0.5,
+"Acts 6:6",
+"Act 6 verse 6"
+],
+[
+"heart",
+"Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+0.4,
+"James 1:14–15",
+"James 1, vs. 14-15."
+],
+[
+"heart",
+"Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+0.0,
+"Flee fornication.",
+"Fleafornication"
+],
+[
+"heart",
+"Pride: Why Is It One of the Greatest Enemies of the Soul?",
+0.75,
+"be clothed with humility:",
+"Be closed with humility."
+],
+[
+"heart",
+"What is the origin of Easter, and what does the resurrection mean for Christians?",
+0.71,
+"To the Nephites He said of the bread,",
+"To the knee fights he set of the bread."
+],
+[
+"michael",
+"How Can I Pray and Receive a Personal Witness of the Truth?",
+0.73,
+"both morning, mid-day, and evening.",
+"both morning, midday and evening."
+],
+[
+"michael",
+"How Can I Pray and Receive a Personal Witness of the Truth?",
+0.75,
+"Obey the commandments, for",
+"Abay the Commandments for"
+],
+[
+"michael",
+"Why do missionaries give so much of their time to this work? Is it extreme?",
+0.67,
+"Mark 10:29–30",
+"Mark 10 versus 29 to 30."
+],
+[
+"michael",
+"Why are church meetings structured and scheduled?",
+0.0,
+"Acts 20:7",
+"20-7"
+],
+[
+"michael",
+"Will everyone join the Church during the Millennium?",
+0.0,
+"Micah 4:5",
+"4.5"
+],
+[
+"michael",
+"What Is the Purpose of a Patriarchal Blessing, and How Is It Different from a Horoscope?",
+0.75,
+"Lehi told his children,",
+"Lehigh told his children."
+],
+[
+"michael",
+"What is the origin of the cross as a Christian symbol, and why do some churches not use it?",
+0.78,
+"Graydon Snyder finds very little cross imagery before Constantine in Ante Pacem.",
+"Greydon Snyder finds very little cross imagery before Constantine in Antipacham."
+],
+[
+"michael",
+"Elohim and Jehovah: What Do These Names Mean?",
+0.42,
+"I AM THAT I AM.",
+"I I I I I I am I am I am I am I"
+],
+[
+"michael",
+"Elohim and Jehovah: What Do These Names Mean?",
+0.71,
+"Then took they up stones to cast at him.",
+"Then took the upstones to cast at him."
+],
+[
+"michael",
+"Why is authority claimed through Joseph Smith when no one can verify that John the Baptist or Peter, James, and John physically appeared to him?",
+0.77,
+"on the fifteenth day of May, 1829.",
+"On the 15th day of May, 1829"
+],
+[
+"michael",
+"What Is the Meaning of the Temple Veil and Its Symbolic Marks?",
+0.5,
+"Hebrews 6:20",
+"Hebrew 6 verse 20"
+],
+[
+"michael",
+"Why are church leaders called President or Bishop? What does the Bible say about titles?",
+0.75,
+"worthy of double honour.",
+"Worthy of double honor."
+],
+[
+"michael",
+"Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+0.4,
+"Hebrews 11:1",
+"He brews 11 verse 1"
+],
+[
+"michael",
+"Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+0.67,
+"Omni 1:17",
+"1 verse 17"
+],
+[
+"michael",
+"Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+0.67,
+"Omni 1:17",
+"1 verse 17"
+],
+[
+"michael",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.73,
+"Doctrine and Covenants 89:14–16",
+"Doctrine and Covenants section 89, v. 14-16."
+],
+[
+"michael",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.43,
+"It is not a ban.",
+"It is it it is not it is not"
+],
+[
+"michael",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.67,
+"Acts 10:13–15",
+"Acts 10 vs. 13 to 15"
+],
+[
+"michael",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.33,
+"1 Timothy 4:4–5",
+"1 Timothy 4, vs 4-5"
+],
+[
+"michael",
+"Blood Atonement: Can Anyone Pay for Sin with Their Own Blood?",
+0.78,
+"Whoso sheddeth man's blood, by man shall his blood be shed:",
+"Who so shedeth man's blood, by man shall his blood be shed?"
+],
+[
+"michael",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.71,
+"and, behold, I am alive for evermore...",
+"And behold, I am alive forever more."
+],
+[
+"michael",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.73,
+"Doctrine and Covenants 110:13–16",
+"Doctrine and Covenants section 110, v. 13-16."
+],
+[
+"michael",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.78,
+"offered them money, saying, Give me also this power.",
+"Offer the money saying, \"Give me also this power.\""
+],
+[
+"michael",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.5,
+"Get thee hence, Satan:",
+"Get the hand Satan."
+],
+[
+"michael",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.75,
+"the devil leaveth him.",
+"The devil leaveeth him."
+],
+[
+"michael",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.75,
+"Lehi said of him,",
+"Lehigh said of him."
+],
+[
+"michael",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.5,
+"Helaman 5:12",
+"Heleman 5 verse 12"
+],
+[
+"michael",
+"What Were the Kinderhook Plates, and What Do They Reveal About Joseph Smith's Translation?",
+0.75,
+"Prophets are not perfect.",
+"Profits are not perfect."
+],
+[
+"michael",
+"Did Horses, Steel and Silk Exist in Ancient America? Understanding the Book of Mormon's References",
+0.0,
+"Ether 12:26",
+"8."
+],
+[
+"michael",
+"Exaltation: Does Becoming Like God Mean Receiving a Planet?",
+0.62,
+"heirs of God, and joint-heirs with Christ.",
+"\"Airs of God\" and \"Join Tares with Christ.\""
+],
+[
+"michael",
+"The Unforgivable Sin: What Is Blasphemy Against the Holy Ghost?",
+0.0,
+"Mark 3:29",
+"3.5.3.3.3.3.3.3.3"
+],
+[
+"heart",
+"Elohim and Jehovah: What Do These Names Mean?",
+0.71,
+"Then took they up stones to cast at him.",
+"Then took the upstones to cast at him."
+],
+[
+"heart",
+"Why are church leaders called President or Bishop? What does the Bible say about titles?",
+0.75,
+"worthy of double honour.",
+"Worthy of double honor."
+],
+[
+"heart",
+"How Can I Pray and Receive a Personal Witness of the Truth?",
+0.67,
+"3 Nephi 18:19",
+"3rd Nephi 18 verse 19"
+],
+[
+"heart",
+"How Can I Pray and Receive a Personal Witness of the Truth?",
+0.73,
+"both morning, mid-day, and evening.",
+"Both morning, midday and evening."
+],
+[
+"heart",
+"How Can I Pray and Receive a Personal Witness of the Truth?",
+0.57,
+"Obey the commandments, for",
+"Abay the Commandments 4."
+],
+[
+"heart",
+"What Is the Meaning of the Temple Veil and Its Symbolic Marks?",
+0.5,
+"Hebrews 6:19",
+"Hebrew 6 verse 19"
+],
+[
+"heart",
+"What is the origin of the cross as a Christian symbol, and why do some churches not use it?",
+0.78,
+"Graydon Snyder finds very little cross imagery before Constantine in Ante Pacem.",
+"Gradon Snyder finds very little cross imagery before Constantine in Antipatcham."
+],
+[
+"heart",
+"Why is authority claimed through Joseph Smith when no one can verify that John the Baptist or Peter, James, and John physically appeared to him?",
+0.75,
+"The Aaronic Priesthood was conferred on him and Oliver Cowdery together.",
+"The Aaronic priesthood was conferred on him and all of her coudary together."
+],
+[
+"heart",
+"Why is authority claimed through Joseph Smith when no one can verify that John the Baptist or Peter, James, and John physically appeared to him?",
+0.77,
+"on the fifteenth day of May, 1829.",
+"On the 15th day of May 1829"
+],
+[
+"michael",
+"Why Can Women Perform Temple Ordinances but Are Not Ordained to Priesthood Offices?",
+0.67,
+"Luke 8:2–3",
+"Locate verses 2 to 3."
+],
+[
+"michael",
+"What is the significance of Jerusalem in the Bible and in the last days?",
+0.57,
+"3 Nephi 20:30–33",
+"3 Nephi 20 vs. 30 to 33"
+],
+[
+"michael",
+"What is the significance of Jerusalem in the Bible and in the last days?",
+0.67,
+"Ether 13:5",
+"13 verse 5"
+],
+[
+"michael",
+"What Is the Second Anointing, and What Is Its Place in Temple Worship?",
+0.22,
+"He also promised,",
+"He also he also he also he also he also he also he also he"
+],
+[
+"michael",
+"Why should children honour their parents?",
+0.67,
+"The command was given at Sinai:",
+"The command was given its sign."
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Ether 15:2",
+"Either 15 verse 2"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:7",
+"Heelaman 3 verse 7"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.75,
+"In the north they",
+"in the north thing"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:9",
+"Heleman 3 verse 9"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:10",
+"Heleman 3 verse 10"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.5,
+"Helaman 3:11",
+"Heelaman 3 verse 11"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.75,
+"Helaman 3:14 says that",
+"Heelaman 3, verse 14 says that"
+],
+[
+"michael",
+"Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?",
+0.4,
+"Hebrews 11:1",
+"He brews 11 verse 1"
+],
+[
+"michael",
+"Why do missionaries travel in pairs?",
+0.67,
+"He that heareth you heareth me.",
+"He that hereth you hearth me."
+],
+[
+"michael",
+"Why do missionaries travel in pairs?",
+0.77,
+"Separate me Barnabas and Saul for the work whereunto I have called them.",
+"Separate me Barnabas and solve for the work whereun't, I have called them."
+],
+[
+"michael",
+"Why do missionaries travel in pairs?",
+0.75,
+"Two are better than one;",
+"2 are better than 1."
+],
+[
+"michael",
+"Is Intelligence Eternal? What Did God Reveal?",
+0.71,
+"thou wast chosen before thou wast born.",
+"Thou was chosen before thou was born."
+],
+[
+"michael",
+"Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
+0.67,
+"Ether 13:5",
+"13 verse 5"
+],
+[
+"michael",
+"Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?",
+0.71,
+"The Articles of Faith state it plainly:",
+"The articles of faith stayed at plainly."
+],
+[
+"michael",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
+0.73,
+"In the thirty and fourth year,",
+"in the 30 and 4th year."
+],
+[
+"michael",
+"Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?",
+0.67,
+"hear ye him.",
+"Here ye him."
+],
+[
+"michael",
+"Did Joseph Smith Really Translate the Book of Mormon by the Power of God?",
+0.75,
+"Isaiah foresaw the book.",
+"Isaiah Forso the book"
+],
+[
+"michael",
+"Did Joseph Smith Really Translate the Book of Mormon by the Power of God?",
+0.5,
+"Paul taught,",
+"Paul Dodge"
+],
+[
+"michael",
+"Did Joseph Smith Really Translate the Book of Mormon by the Power of God?",
+0.5,
+"Ether 12:6",
+"Either 12 verse 6"
+],
+[
+"michael",
+"If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?",
+0.75,
+"Rachel said of Bilhah,",
+"Rachel said of Billha"
+],
+[
+"michael",
+"What does forgiveness require in a marriage that has been hurt?",
+0.75,
+"but, Until seventy times seven.",
+"But until 70 times 7."
+],
+[
+"michael",
+"Why Did Moses and Elijah Appear to Jesus Christ on the Mount of Transfiguration?",
+0.4,
+"Luke 9:30–31",
+"Luke 9, vs. 30-31"
+],
+[
+"michael",
+"How Does the Restoration Explain the Question of Catholic Apostolic Authority?",
+0.67,
+"Acts 20:29",
+"20. verse 29"
+],
+[
+"michael",
+"Why do some men always clean-shave? Is that part of doctrine? In the Bible, people kept beards.",
+0.43,
+"the LORD seeth not as man seeth;",
+"The Lord's sieve not as man's sieve."
+],
+[
+"michael",
+"What are the two resurrections, and who comes forth in each?",
+0.7,
+"Christ the firstfruits; afterward they that are Christ's at his coming.",
+"Christ the first fruits, afterward they that are Christ's that is coming."
+],
+[
+"michael",
+"Did Jesus Christ really exist? What is the evidence?",
+0.4,
+"so that Theophilus might",
+"So that the awful is mine."
+],
+[
+"michael",
+"Did Jesus Christ really exist? What is the evidence?",
+0.5,
+"Cæsar Augustus,",
+"Cesar Augustus"
+],
+[
+"michael",
+"What roles does Jesus Christ fill in our salvation?",
+0.5,
+"Helaman 5:12",
+"Heleman 5 verse 12"
+],
+[
+"michael",
+"Why Are Church Patriarchs Generally Not Assigned Other Callings?",
+0.73,
+"Doctrine and Covenants 124:92–93",
+"Doctrine and Covenants section 124, v. 92-93."
+],
+[
+"michael",
+"The Law of Chastity: Why Does It Matter If Grace Can Forgive Sin?",
+0.5,
+"Flee fornication.",
+"Fleet fornication"
+],
+[
+"michael",
+"What is the origin of Easter, and what does the resurrection mean for Christians?",
+0.4,
+"Job 19:25–26",
+"Job 19, vs. 25-26."
+],
+[
+"michael",
+"Why Is the Priesthood Conferred by the Laying on of Hands?",
+0.75,
+"Paul told Timothy to",
+"Par told Timothy to"
+],
+[
+"michael",
+"Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+0.4,
+"James 1:14–15",
+"James 1, vs. 14-15."
+],
+[
+"michael",
+"Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+0.75,
+"Paul gave plain counsel:",
+"Paul gave plane counsel."
+],
+[
+"michael",
+"Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?",
+0.5,
+"Flee fornication.",
+"Fleet fornication"
+],
+[
+"michael",
+"Is God Still Progressing in Knowledge?",
 0.0,
 "Nephi taught,",
-"Knee fight thought"
+"Nif I thought"
+],
+[
+"michael",
+"How does the Theory of Everything in physics compare with the concept of miracles?",
+0.73,
+"rebuked the wind, and said unto the sea, Peace, be still.",
+"\"Rebuke the wind and set onto the sea peace be still.\""
+],
+[
+"michael",
+"How does the Theory of Everything in physics compare with the concept of miracles?",
+0.29,
+"Mark 4:39",
+"<b>Mark 4, verse 39</b> <b>B-B-"
+],
+[
+"michael",
+"What Are the Steps to Joining the Church?",
+0.75,
+"The invitation is to",
+"The invitation is true."
+],
+[
+"michael",
+"Can a single parent still raise a gospel-centered home?",
+0.75,
+"Helaman wrote of them,",
+"Heelaman wrote of them."
+],
+[
+"michael",
+"Why is dating before a certain age discouraged?",
+0.75,
+"The counsel is protective.",
+"The council is protective."
+],
+[
+"michael",
+"Why is dating before a certain age discouraged?",
+0.5,
+"Flee fornication.",
+"Fleet fornication"
+],
+[
+"michael",
+"Who may take the sacrament, and how should one prepare?",
+0.79,
+"whoso eateth and drinketh my flesh and blood unworthily eateth and drinketh damnation to his soul;",
+"Who sow Edith and drinketh my flesh and blood, unworthily Edith and drinketh damnation to his soul."
+],
+[
+"michael",
+"Overcoming the Natural Man: How Does Christ Change Our Nature?",
+0.73,
+"Willpower alone cannot do it.",
+"\"Will power alone\" cannot do it."
+],
+[
+"heart",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.5,
+"Get thee hence, Satan:",
+"Get the hands Satan."
+],
+[
+"heart",
+"Is Satan a real being with real power? Isn't evil just an absence of good?",
+0.75,
+"the devil leaveth him.",
+"The Devil leaveeth him."
+],
+[
+"heart",
+"What Were the Kinderhook Plates, and What Do They Reveal About Joseph Smith's Translation?",
+0.75,
+"Prophets are not perfect.",
+"Profits are not perfect."
+],
+[
+"heart",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.71,
+"and, behold, I am alive for evermore...",
+"And behold, I am alive forever more."
+],
+[
+"heart",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.73,
+"Doctrine and Covenants 110:13–16",
+"Doctrine and Covenants section 110, v. 13-16."
+],
+[
+"heart",
+"Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?",
+0.78,
+"offered them money, saying, Give me also this power.",
+"Offer the money saying give me also this power."
+],
+[
+"heart",
+"Blood Atonement: Can Anyone Pay for Sin with Their Own Blood?",
+0.78,
+"Whoso sheddeth man's blood, by man shall his blood be shed:",
+"Who so sheteth man's blood, by man shall his blood be shed."
+],
+[
+"heart",
+"Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+0.0,
+"Omni 1:17",
+"I'm night 1 for 17"
+],
+[
+"heart",
+"Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?",
+0.0,
+"Omni 1:17",
+"I'm night 1 for 17"
+],
+[
+"heart",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.73,
+"Doctrine and Covenants 89:14–16",
+"Doctrine and Covenants section 89, v. 14-16."
+],
+[
+"heart",
+"Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?",
+0.57,
+"1 Timothy 4:4–5",
+"1 Timothy 4 vs 4 to 5"
+],
+[
+"heart",
+"Why Does the Church Build Temples While There Are Still People Living in Poverty?",
+0.5,
+"Haggai 1:5",
+"Hage 1 verse 5"
+],
+[
+"heart",
+"Was baptism practised in every age, from Adam on?",
+0.4,
+"Matthew 3:15",
+"Mass you 3 verse 15"
+],
+[
+"heart",
+"Why Do Bishops and Other Local Leaders Sacrifice Their Time Without Financial Compensation?",
+0.71,
+"the labourer is worthy of his hire.",
+"The laborer is worthy of his higher."
+],
+[
+"heart",
+"What is the origin of tithing, and is 10% the correct amount for Christians today?",
+0.5,
+"Hebrews 7:2",
+"Hebrew 7 verse 2"
+],
+[
+"heart",
+"What is the origin of tithing, and is 10% the correct amount for Christians today?",
+0.75,
+"In tithes and offerings.",
+"In tides and offerings"
+],
+[
+"heart",
+"What is the origin of tithing, and is 10% the correct amount for Christians today?",
+0.22,
+"He did not end tithing.",
+"He did he did he did he he did he did he he"
+],
+[
+"heart",
+"What are Babylon and Zion?",
+0.67,
+"4 Nephi 1:15",
+"4th Nephi 1 verse 15"
+],
+[
+"heart",
+"What are Babylon and Zion?",
+0.67,
+"4 Nephi 1:16",
+"4th Nephi 1 verse 16"
+],
+[
+"heart",
+"Why does the Bible say God is a Spirit if He also has a body?",
+0.73,
+"male and female created he them.",
+"Male and female created he/them."
+],
+[
+"heart",
+"Why does the Bible say God is a Spirit if He also has a body?",
+0.67,
+"Prophets saw God.",
+"Prophet saw God."
+],
+[
+"heart",
+"Who wrote the Bible, and how was it assembled?",
+0.33,
+"Peter explained how it came:",
+"Peter"
+],
+[
+"heart",
+"Who wrote the Bible, and how was it assembled?",
+0.75,
+"1 Nephi 13:38–40",
+"1st Nephi 13, verses 38 to 40."
+],
+[
+"heart",
+"Who wrote the Bible, and how was it assembled?",
+0.77,
+"ye are they of whom I said:",
+"\"Y'are they of whom I said?\""
+],
+[
+"heart",
+"Who wrote the Bible, and how was it assembled?",
+0.67,
+"3 Nephi 15:21",
+"3rd Nephi 15, verse 21."
+],
+[
+"heart",
+"Must Church Leaders Be Married? What Does the Bible Teach?",
+0.73,
+"ordain elders in every city.",
+"or Dane Elders in every city."
+],
+[
+"heart",
+"Why did Christianity split into so many different churches?",
+0.67,
+"One Lord, one faith, one baptism.",
+"1 Lord, 1 faith, 1 baptism."
+],
+[
+"heart",
+"Why did Christianity split into so many different churches?",
+0.67,
+"Acts 20:29–30",
+"Acts 20 versus 29 to 30."
+],
+[
+"heart",
+"Why did Christianity split into so many different churches?",
+0.62,
+"except there come a falling away first.",
+"Except they're coming falling away first."
+],
+[
+"heart",
+"What is the origin of Sunday worship, and why do some Christians still keep Saturday as the Sabbath?",
+0.74,
+"Six days shalt thou labour, and do all thy work:",
+"6 days shall thou labor, and do all thy work."
+],
+[
+"heart",
+"Why do missionaries focus on conversion and not only on helping people?",
+0.75,
+"what doth it profit?",
+"What does it profit?"
+],
+[
+"heart",
+"Why do missionaries focus on conversion and not only on helping people?",
+0.4,
+"James 2:15–16",
+"James 2, vs. 15-16."
+],
+[
+"heart",
+"How were the twelve apostles of Jesus Christ killed?",
+0.67,
+"whither thou wouldest not.",
+"With her thou wouldest not."
+],
+[
+"heart",
+"Is the earth itself a living creation that feels the effects of righteousness and sin?",
+0.75,
+"Wo, wo is me, the mother of men;",
+"\"Woe woe is me, the mother of men.\""
+],
+[
+"heart",
+"What is the difference between justification and sanctification?",
+0.73,
+"Doctrine and Covenants 20:30–31",
+"Doctrine and Covenants Section 20, v. 30-31."
+],
+[
+"heart",
+"Were Other Scriptures Lost? What Do We Know About Lost Scriptures and the Apocrypha?",
+0.75,
+"whoso readeth it, let him understand, for the Spirit manifesteth truth.",
+"Who so readeth it, let him understand, for the spirit manifest of truth."
+],
+[
+"heart",
+"Were Other Scriptures Lost? What Do We Know About Lost Scriptures and the Apocrypha?",
+0.5,
+"Jude 1:14",
+"June 1 verse 14."
+],
+[
+"heart",
+"Why does God give commandments?",
+0.73,
+"Doctrine and Covenants 130:20–21",
+"Doctrine and Covenants section 130, v. 20-21."
+],
+[
+"heart",
+"What does the Bible actually teach about life after death?",
+0.67,
+"All wait there",
+"I'll wait there."
+],
+[
+"heart",
+"What is the law of consecration? Is it the same as Communism?",
+0.57,
+"Among the Nephites,",
+"Among the knee fights"
+],
+[
+"heart",
+"What is the law of consecration? Is it the same as Communism?",
+0.67,
+"4 Nephi 1:3",
+"4th Nephi 1 verse 3"
+],
+[
+"heart",
+"Is tithing an Old Testament law that was done away? Why is it a tenth?",
+0.67,
+"tithes of all.",
+"Tides of all."
+],
+[
+"heart",
+"Is tithing an Old Testament law that was done away? Why is it a tenth?",
+0.5,
+"Hebrews 7:2",
+"Hebrew 7 verse 2"
+],
+[
+"heart",
+"Where Did the Book of Mormon Events Take Place? What Do We Actually Know About Its Geography?",
+0.57,
+"Nephi saw in vision",
+"Nephi-san Vision"
+],
+[
+"heart",
+"How Did Baptism Grow from a Simple Act into a Long Ceremony?",
+0.74,
+"for thus it becometh us to fulfil all righteousness.",
+"For thus it become with us to fulfill all righteousness."
+],
+[
+"heart",
+"How Did Baptism Grow from a Simple Act into a Long Ceremony?",
+0.4,
+"Matthew 3:15",
+"Mass you 3 verse 15"
+],
+[
+"heart",
+"Why is dating before a certain age discouraged?",
+0.75,
+"The counsel is protective.",
+"The council is protective."
+],
+[
+"heart",
+"Why is dating before a certain age discouraged?",
+0.0,
+"Flee fornication.",
+"Fleafornication"
+],
+[
+"heart",
+"What is Africa's place in the history of Christianity?",
+0.77,
+"Carthage gave it Tertullian and Cyprian.",
+"Carthage gave it to Tullian and Cyprian."
+],
+[
+"heart",
+"How does the Theory of Everything in physics compare with the concept of miracles?",
+0.61,
+"rebuked the wind, and said unto the sea, Peace, be still.",
+"Rebuked the wind and set onto the C-E-P's be still."
+],
+[
+"heart",
+"What Are the Steps to Joining the Church?",
+0.75,
+"The invitation is to",
+"The invitation is two."
 ]
 ]
