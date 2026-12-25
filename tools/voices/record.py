@@ -21,7 +21,7 @@ def ref(m):
     return f"{b} {c}, verse{'s '+v+' to '+w if w else ' '+v}"
 def year(m): return f"{ {'18':'eighteen','19':'nineteen','20':'twenty'}[m[1]]} {'hundred' if m[2]=='00' else m[2] if int(m[2])>9 else 'oh '+m[2][1]}"
 PAST=[('his home, read a promise','his home, red a promise'),('Nazareth and read from','Nazareth and red from'),('Abinadi read the','Abinadi red the'),('read with Revelation','red with Revelation'),('Read with Hebrews','Red with Hebrews')]
-SAY={'LORD':'Lord','GOD':'God','HOLINESS TO THE':'Holiness to the','JEHOVAH':'Jehovah','AD':'A D','shew':'show','Shew':'Show','shewed':'showed','sheweth':'showeth','Separate me':'Seperate me','Judæa':'Judea','II':'the Second','VIII':'the Eighth'}
+SAY={'JESUS':'Jesus','ZION':'Zion','I AM THAT I AM':'I am that I am','I AM':'I am','LORD':'Lord','GOD':'God','HOLINESS TO THE':'Holiness to the','JEHOVAH':'Jehovah','AD':'A D','shew':'show','Shew':'Show','shewed':'showed','sheweth':'showeth','Separate me':'Seperate me','Judæa':'Judea','II':'the Second','VIII':'the Eighth'}
 def spoken(t):
     for a,b in PAST:t=t.replace(a,b)
     t=re.sub(REF,lambda m:ref(m[0]),t)
@@ -59,6 +59,11 @@ def cut(q,ans):
                 for s in join(re.findall(r'.+?(?<!\b[A-Z])[.!?](?=\s+[A-Z“]|$)|.+$',x)): A+=[(s.strip(),0),.25]
         A.append(.35)
     return A+[.6]
+def answers():
+    """Every answer of the app: the ones kept in qa/corrections.json, and the ones that are only inside the app
+    (app_answers.json, taken from the app's own files). An answer that is in both is read from corrections.json."""
+    a=json.load(open(REPO+'/qa/corrections.json'))['items'];have={i['match'].strip() for i in a}
+    return a+[i for i in json.load(open(HERE+'/app_answers.json'))['items'] if i['match'].strip() not in have]
 class Reader:
     def __init__(s):
         from misaki import en,espeak
@@ -99,7 +104,7 @@ def make(r,q,ans,v,out):
     return dict(ms=int(t*1000/R),say=say,at=at,low=low)
 if __name__=='__main__':
     n,of=int(sys.argv[1]),int(sys.argv[2]);out=sys.argv[3] if len(sys.argv)>3 else W+'/out';os.makedirs(out,exist_ok=True)
-    items=json.load(open(REPO+'/qa/corrections.json'))['items'];jobs=[]
+    items=answers();jobs=[]
     for i in items:
         m=mark(i['match'],i['answer']);have=REPO+f'/voices/{m}.json'
         done=json.load(open(have)) if os.path.exists(have) else {}

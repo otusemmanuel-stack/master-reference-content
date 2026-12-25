@@ -4,7 +4,7 @@ Run: python publish.py <folder with the .json files of record.py>"""
 import json,os,sys,glob,re
 HERE=os.path.dirname(os.path.abspath(__file__));REPO=os.path.join(HERE,'..','..')
 sys.path.insert(0,HERE)
-from record import mark,VOICES,REF
+from record import mark,answers,VOICES,REF
 sys.path.insert(0,os.path.join(HERE,'..','lessons'))
 from topics import TOPICS
 POINTS=json.load(open(os.path.join(HERE,'..','lessons','points.json')))
@@ -16,7 +16,7 @@ for f in glob.glob(sys.argv[1]+'/**/*.json',recursive=True):
     json.dump(a,open(p,'w'),ensure_ascii=False,separators=(',',':'))
     unclear+=[[d['voice'],d['q']]+x for x in d['low']]
 live={i['match']:i for i in json.load(open(REPO+'/qa/corrections.json'))['items']}
-now={mark(q,i['answer']) for q,i in live.items()}
+now={mark(i['match'],i['answer']) for i in answers()}
 for v in VOICES:
     topics=[]
     for sec,pic,qs in TOPICS:
