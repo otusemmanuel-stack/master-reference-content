@@ -1,0 +1,85 @@
+name: Record the answers
+
+# Reads every answer aloud with the two voices, Heart and Michael, and saves the recordings.
+# Press "Run workflow" to start it. Only answers that are new or changed are recorded,
+# so it is safe to press it again at any time.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: record-answers
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env:
+      VOICE_WORK: /tmp/voices
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            qa
+            voices
+            tools
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Get the voices
+        run: |
+          pip install -q "misaki[en]==0.9.4" kokoro-onnx soundfile scipy sherpa-onnx==1.13.8
+          pip install -q https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          pip uninstall -q -y spacy-curated-transformers curated-transformers curated-tokenizers
+          mkdir -p $VOICE_WORK/out && cd $VOICE_WORK
+          curl -sSfL --retry 5 -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -sSfL --retry 5 -O https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          curl -sSfL --retry 5 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-base.en.tar.bz2 | tar xj
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -qy ffmpeg)
+      - name: Record
+        run: python tools/voices/record.py ${{ matrix.part }} 20
+      - name: Save the sound
+        if: always()
+        run: |
+          cd $VOICE_WORK/out
+          gh release view voices -R $GITHUB_REPOSITORY >/dev/null 2>&1 || gh release create voices -R $GITHUB_REPOSITORY --title "Voices" --notes "The app's answers, read aloud by computer voices (Kokoro, Apache-2.0)." || true
+          # A recording without its list was cut short, so it is left out.
+          for f in *.json; do
+            [ -e "$f" ] || continue
+            n=1; until gh release upload voices "${f%.json}.m4a" --clobber -R $GITHUB_REPOSITORY; do n=$((n+1)); [ $n -gt 6 ] && { rm "$f"; break; }; sleep $((n*8)); done
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: list-${{ matrix.part }}
+          path: /tmp/voices/out/*.json
+          if-no-files-found: ignore
+
+  publish:
+    needs: record
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: list-*
+          path: /tmp/lists
+      - run: pip install -q numpy scipy soundfile
+      - run: mkdir -p /tmp/lists && python tools/voices/publish.py /tmp/lists
+      - name: Save the lists
+        run: |
+          git config user.name "voices-bot"
+          git config user.email "voices-bot@users.noreply.github.com"
+          git add voices lessons
+          git diff --cached --quiet || { git commit -m "Recorded answers"; git pull --rebase; git push; }
