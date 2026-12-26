@@ -309,3 +309,15 @@ MORE = {
    'Choisissez un moment pour les Écritures chaque jour. Commencez aujourd’hui, et recommencez demain.')),
 ],
 }
+
+# Other verses that the words of "What this verse means" quote or speak of. Each one can be tapped. Day: (book, chapter, first, last).
+ALSO = {
+    'jesus_christ': {2: [('Luke', 2, 4, 4)], 3: [('Matthew', 3, 13, 17)], 4: [('Leviticus', 19, 18, 18), ('John', 13, 4, 5)],
+                     5: [('D&C', 19, 17, 19)], 6: [('Luke', 24, 36, 43)], 7: [('Acts', 1, 9, 12)]},
+    'godhead': {1: [('Acts', 7, 56, 56)], 2: [('Romans', 8, 17, 17)], 3: [('John', 3, 17, 17)], 5: [('Luke', 24, 39, 39)],
+                6: [('John', 17, 20, 20)], 7: [('3 Nephi', 18, 18, 18)]},
+    'restoration': {1: [('Ephesians', 2, 19, 21)], 2: [('2 Thessalonians', 2, 1, 2)], 3: [('James', 1, 6, 6)], 7: [('Amos', 7, 14, 15)]},
+    'book_of_mormon': {2: [('1 Nephi', 4, 6, 6)], 4: [('Alma', 32, 27, 27)], 5: [('3 Nephi', 11, 14, 15)]},
+    'temple': {2: [('Exodus', 25, 2, 2)], 3: [('D&C', 110, 6, 6)], 5: [('D&C', 110, 13, 16)], 6: [('1 Corinthians', 15, 12, 12)]},
+    'foundations': {5: [('Acts', 2, 39, 41)]},
+}

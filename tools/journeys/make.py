@@ -1,7 +1,7 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
 import json, os
-V = 5
+V = 6
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
@@ -235,8 +235,8 @@ J = [
 # A question answered in a few days. day: title, picture, verse, what stands before it, what it teaches, its verses, what is not revealed.
 # Sources: the scriptures and churchofjesuschrist.org only.
 S = [
- dict(id='melchizedek', pic='star', section='priesthood_authority', en=('Who was Melchizedek?', 'He was the king of Salem and a great high priest of God. He led his people to repent, and there was peace in the land. He was a type of Jesus Christ.'),
-  fr=('Qui était Melchisédek ?', 'Il était roi de Salem et un grand prêtre éminent de Dieu. Il a conduit son peuple au repentir, et la paix a régné dans le pays. Il était une figure de Jésus-Christ.'),
+ dict(id='melchizedek', pic='star', section='priesthood_authority', en=('Who was Melchizedek?', 'He was a prophet, a great high priest of God and the king of Salem. He led his people to repent, and there was peace in the land. He was a type of Jesus Christ.'),
+  fr=('Qui était Melchisédek ?', 'Il était prophète, grand prêtre éminent de Dieu et roi de Salem. Il a conduit son peuple au repentir, et la paix a régné dans le pays. Il était une figure de Jésus-Christ.'),
   source=('Guide to the Scriptures, “Melchizedek”', 'Guide des Écritures, « Melchisédek »', 'https://www.churchofjesuschrist.org/study/scriptures/gs/melchizedek?lang='),
   none=('The name of his father. Alma teaches only that Melchizedek reigned under him.', 'Le nom de son père. Alma enseigne seulement que Melchisédek a régné sous lui.'),
   clues=[
@@ -246,17 +246,17 @@ S = [
    ('Jesus Christ is “a priest for ever after the order of Melchisedec.”', 'Jésus-Christ est « sacrificateur pour toujours selon l’ordre de Melchisédek ».', 'Hebrews 7:17', 'Hébreux 7:17')],
   days=[
    ('bread', ('Genesis', 14, 18),
-    ('The king who met Abram', 'Abram had rescued his nephew Lot in battle. On his way home, this king came out to meet him.', 'Melchizedek was both a king and a priest of God. He blessed Abram, whose name was later changed to Abraham. Abram paid him tithes, one-tenth of all he possessed.', 'Genesis 14:19–20; Alma 13:15', 'Genesis does not say how Melchizedek received the priesthood. Other scriptures say more.'),
-    ('Le roi venu vers Abram', 'Abram avait délivré son neveu Lot au combat. Sur le chemin du retour, ce roi est venu à sa rencontre.', 'Melchisédek était à la fois roi et prêtre de Dieu. Il a béni Abram, qui a reçu plus tard le nom d’Abraham. Abram lui a payé la dîme, le dixième de tout ce qu’il possédait.', 'Genèse 14:19–20 ; Alma 13:15', 'La Genèse ne dit pas comment Melchisédek a reçu la prêtrise. D’autres Écritures en disent davantage.')),
+    ('The king who met Abram', 'Abram had rescued his nephew Lot in battle. On his way home, this king came out to meet him.', 'Melchizedek was a prophet, a great high priest and the king of Salem. He blessed Abram, whose name was later changed to Abraham. Abram paid him tithes, one-tenth of all he possessed.', 'Genesis 14:19–20; Alma 13:14–15', 'Scripture does not say when or where Melchizedek was born.'),
+    ('Le roi venu vers Abram', 'Abram avait délivré son neveu Lot au combat. Sur le chemin du retour, ce roi est venu à sa rencontre.', 'Melchisédek était prophète, grand prêtre éminent et roi de Salem. Il a béni Abram, qui a reçu plus tard le nom d’Abraham. Abram lui a payé la dîme, le dixième de tout ce qu’il possédait.', 'Genèse 14:19–20 ; Alma 13:14–15', 'Les Écritures ne disent pas quand ni où Melchisédek est né.')),
    ('lamp', ('D&C', 107, 2),
-    ('His priesthood', 'The Lord gave this revelation on the priesthood through the Prophet Joseph Smith.', 'Before his day, it was called the Holy Priesthood, after the Order of the Son of God. The Church in ancient days used Melchizedek’s name so that the name of God would not be repeated too often. Abraham received the priesthood from Melchizedek.', 'Doctrine and Covenants 107:3–4; 84:14', 'Scripture does not name the person who ordained him.'),
-    ('Sa prêtrise', 'Le Seigneur a donné cette révélation sur la prêtrise par l’intermédiaire de Joseph Smith, le prophète.', 'Avant son temps, elle s’appelait la Sainte Prêtrise selon l’ordre du Fils de Dieu. L’Église, dans les temps anciens, lui a donné le nom de Melchisédek pour ne pas répéter trop souvent le nom de Dieu. Abraham a reçu la prêtrise de Melchisédek.', 'Doctrine et Alliances 107:3–4 ; 84:14', 'Les Écritures ne nomment pas la personne qui l’a ordonné.')),
+    ('His priesthood', 'The Lord gave this revelation on the priesthood through the Prophet Joseph Smith.', 'Before his day, it was called the Holy Priesthood, after the Order of the Son of God. The Church in ancient days used Melchizedek’s name so that the name of God would not be repeated too often. Melchizedek received the priesthood through the lineage of his fathers, and Abraham received it from him.', 'Doctrine and Covenants 107:3–4; Doctrine and Covenants 84:14', 'Scripture does not name the person who ordained him.'),
+    ('Sa prêtrise', 'Le Seigneur a donné cette révélation sur la prêtrise par l’intermédiaire de Joseph Smith, le prophète.', 'Avant son temps, elle s’appelait la Sainte Prêtrise selon l’ordre du Fils de Dieu. L’Église, dans les temps anciens, lui a donné le nom de Melchisédek pour ne pas répéter trop souvent le nom de Dieu. Melchisédek a reçu la prêtrise par le lignage de ses pères, et Abraham l’a reçue de lui.', 'Doctrine et Alliances 107:3–4 ; Doctrine et Alliances 84:14', 'Les Écritures ne nomment pas la personne qui l’a ordonné.')),
    ('hills', ('Alma', 13, 18),
     ('The people who repented', 'Alma called the people of Ammonihah to repentance. He told them about Melchizedek and his people.', 'The people of Salem had fallen into great wickedness. Melchizedek had mighty faith, held the high priesthood and preached repentance. They repented, and there was peace.', 'Alma 13:17–19', 'Scripture does not say how long he reigned, and it does not name his father.'),
     ('Le peuple qui s’est repenti', 'Alma appelait le peuple d’Ammonihah au repentir. Il lui a parlé de Melchisédek et de son peuple.', 'Le peuple de Salem était tombé dans une grande méchanceté. Melchisédek avait une grande foi, détenait la haute prêtrise et a prêché le repentir. Le peuple s’est repenti, et il y a eu la paix.', 'Alma 13:17–19', 'Les Écritures ne disent pas combien de temps il a régné et ne nomment pas son père.')),
    ('sunrise', ('Hebrews', 7, 17),
-    ('A type of Jesus Christ', 'The Epistle to the Hebrews teaches that Jesus Christ fulfilled this old prophecy.', 'Melchizedek was a type of Jesus Christ, our King, our great High Priest and the Prince of Peace. Hebrews 7:3 says “without father, without mother”. The Joseph Smith Translation shows that these words speak of the priesthood, not of the man.', 'Alma 13:18; Isaiah 9:6; Joseph Smith Translation, Hebrews 7:3', 'Scripture does not describe his death.'),
-    ('Une figure de Jésus-Christ', 'L’épître aux Hébreux enseigne que Jésus-Christ a accompli cette ancienne prophétie.', 'Melchisédek était une figure de Jésus-Christ, notre Roi, notre souverain sacrificateur et le Prince de la paix. Hébreux 7:3 dit « sans père, sans mère ». La traduction de Joseph Smith montre que ces mots parlent de la prêtrise, et non de l’homme.', 'Alma 13:18 ; Ésaïe 9:6 ; Traduction de Joseph Smith, Hébreux 7:3', 'Les Écritures ne décrivent pas sa mort.')),
+    ('A type of Jesus Christ', 'The Epistle to the Hebrews teaches that Jesus Christ fulfilled this old prophecy.', 'Melchizedek was a type of Jesus Christ, our King, our great High Priest and the Prince of Peace. Hebrews 7:3 says “without father, without mother”. The Joseph Smith Translation shows that these words speak of the priesthood, not of the man.', 'Alma 13:18; Isaiah 9:6; Joseph Smith Translation, Hebrews 7:3', 'Scripture does not say how his life on earth ended.'),
+    ('Une figure de Jésus-Christ', 'L’épître aux Hébreux enseigne que Jésus-Christ a accompli cette ancienne prophétie.', 'Melchisédek était une figure de Jésus-Christ, notre Roi, notre souverain sacrificateur et le Prince de la paix. Hébreux 7:3 dit « sans père, sans mère ». La traduction de Joseph Smith montre que ces mots parlent de la prêtrise, et non de l’homme.', 'Alma 13:18 ; Ésaïe 9:6 ; Traduction de Joseph Smith, Hébreux 7:3', 'Les Écritures ne disent pas comment sa vie sur la terre s’est terminée.')),
   ]),
 ]
 # The one main point of each day (English, French). It stands on the last page, and at the top of the next day.
@@ -320,12 +320,16 @@ for j in out['journeys']:
     assert len(POINTS[j['id']]) == len(j['days'])
     for d, (e, f) in zip(j['days'], POINTS[j['id']]): d['en']['point'] = e; d['fr']['point'] = f
 # The two later slides of every day, and one small thing to do today (deeper.py). Older versions of the app skip them.
-from deeper import MORE
+from deeper import MORE, ALSO
 assert set(MORE) == {j['id'] for j in out['journeys']}
 for j in out['journeys']:
     assert len(MORE[j['id']]) == len(j['days'])
     for d, (w, _, e, f) in zip(j['days'], MORE[j['id']]):
         assert len(e) == len(f) == 3 and all(e) and all(f)
+        d['also'] = []
+        for b, c, a, z in ALSO.get(j['id'], {}).get(j['days'].index(d) + 1, []):
+            assert all(EN[b][str(c)][str(v)] and FR[b][str(c)][str(v)] for v in range(a, z + 1))
+            d['also'].append(f'{ENB.get(b, b)} {c}:{a}' + (f'–{z}' if z > a else ''))
         d['witness'] = verse(*w); assert d['witness']['key'] != d['verse']['key']
         d['en'].update(zip(('means', 'witness', 'today'), e)); d['fr'].update(zip(('means', 'witness', 'today'), f))
 def sday(d):
