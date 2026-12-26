@@ -369,7 +369,7 @@ for j in out['journeys'] + out['searches']:
 for j in out['journeys'] + out['searches']:
     for name in [j['pic']] + [d['pic'] for d in j['days']]:
         assert os.path.exists(os.path.join(H, '..', '..', 'hymns', name + '.webp')), name
-        # The small copy for mobile data: tools/pictures/make_small.py makes it.
+        # The copy for screens of 720 pixels: tools/pictures/make_small.py makes it.
         assert os.path.exists(os.path.join(H, '..', '..', 'hymns', 'm', name + '.webp')), name
 json.dump(out, open(os.path.join(H, '..', '..', 'journeys', 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if __name__ == '__main__':
