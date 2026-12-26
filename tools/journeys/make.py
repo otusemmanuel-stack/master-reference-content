@@ -1,11 +1,11 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
 import json, os
-V = 4
+V = 5
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
-FRB = {'Genesis': 'Genèse', 'Exodus': 'Exode', 'Psalms': 'Psaume', 'Isaiah': 'Ésaïe', '1 Corinthians': '1 Corinthiens', '1 Nephi': '1 Néphi', '2 Nephi': '2 Néphi', 'Mosiah': 'Mosiah', 'Ether': 'Éther', 'Moses': 'Moïse', 'Alma': 'Alma', 'Hebrews': 'Hébreux', 'John': 'Jean', 'Luke': 'Luc', 'Matthew': 'Matthieu', 'Acts': 'Actes', 'Romans': 'Romains', 'Ephesians': 'Éphésiens', '2 Thessalonians': '2 Thessaloniciens', 'James': 'Jacques', '3 Nephi': '3 Néphi', 'Moroni': 'Moroni', 'D&C': 'Doctrine et Alliances', 'Amos': 'Amos', 'Joseph Smith-History': 'Joseph Smith, Histoire'}
+FRB = {'Philippians': 'Philippiens', '2 Corinthians': '2 Corinthiens', 'Helaman': 'Hélaman', 'Genesis': 'Genèse', 'Exodus': 'Exode', 'Psalms': 'Psaume', 'Isaiah': 'Ésaïe', '1 Corinthians': '1 Corinthiens', '1 Nephi': '1 Néphi', '2 Nephi': '2 Néphi', 'Mosiah': 'Mosiah', 'Ether': 'Éther', 'Moses': 'Moïse', 'Alma': 'Alma', 'Hebrews': 'Hébreux', 'John': 'Jean', 'Luke': 'Luc', 'Matthew': 'Matthieu', 'Acts': 'Actes', 'Romans': 'Romains', 'Ephesians': 'Éphésiens', '2 Thessalonians': '2 Thessaloniciens', 'James': 'Jacques', '3 Nephi': '3 Néphi', 'Moroni': 'Moroni', 'D&C': 'Doctrine et Alliances', 'Amos': 'Amos', 'Joseph Smith-History': 'Joseph Smith, Histoire'}
 ENB = {'Psalms': 'Psalm', 'D&C': 'Doctrine and Covenants', 'Joseph Smith-History': 'Joseph Smith\u2014History'}
 # day: title, picture, (book, chapter, verse), lesson, before the verse, question, the answer in the app
 J = [
@@ -319,6 +319,15 @@ out = dict(v=V, journeys=[dict(id=j['id'], pic=j['pic'], en=dict(title=j['en'][0
 for j in out['journeys']:
     assert len(POINTS[j['id']]) == len(j['days'])
     for d, (e, f) in zip(j['days'], POINTS[j['id']]): d['en']['point'] = e; d['fr']['point'] = f
+# The two later slides of every day, and one small thing to do today (deeper.py). Older versions of the app skip them.
+from deeper import MORE
+assert set(MORE) == {j['id'] for j in out['journeys']}
+for j in out['journeys']:
+    assert len(MORE[j['id']]) == len(j['days'])
+    for d, (w, _, e, f) in zip(j['days'], MORE[j['id']]):
+        assert len(e) == len(f) == 3 and all(e) and all(f)
+        d['witness'] = verse(*w); assert d['witness']['key'] != d['verse']['key']
+        d['en'].update(zip(('means', 'witness', 'today'), e)); d['fr'].update(zip(('means', 'witness', 'today'), f))
 def sday(d):
     pic, r, en, fr = d; k = ('title', 'lead', 'lesson', 'proof', 'ask')
     return dict(pic=pic, full='', verse=verse(*r), en=dict(zip(k, en)), fr=dict(zip(k, fr)))

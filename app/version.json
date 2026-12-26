@@ -90,7 +90,7 @@
           "New: A gold number on the bell shows how many items you have not seen yet",
           "New: Sunday summary card. It sits where the search bar is. Tap it once and it goes away",
           "New: A new Home top: a greeting with your name under it, and your study streak beside the bell. A gold flame means today's study is done",
-          "Better: Music, Talk and Healing cards sit under the Daily Story. Talk opens the teleprompter. The Music card shows moving bars while a hymn plays",
+          "Better: Music, Talk and Journeys cards sit under the Daily Story. Talk opens the teleprompter. The Music card shows moving bars while a hymn plays",
           "Better: Daily Story now has one small step to do today and an invitation to pray about the message. In English you can also listen to it",
           "Better: When a topic is almost finished, its card says how many questions are left",
           "New: Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
@@ -101,7 +101,7 @@
           "Nouveau : Un nombre doré sur la cloche indique combien d'éléments vous n'avez pas encore vus",
           "Nouveau : Carte du résumé du dimanche. Elle prend la place de la barre de recherche. Touchez-la une fois et elle disparaît",
           "Nouveau : Un nouvel accueil : un message avec votre prénom en dessous, et votre série d'étude à côté de la cloche. Une flamme dorée veut dire que l'étude du jour est faite",
-          "Amélioré : Les cartes Musique, Discours et Guérison sont sous l'histoire du jour. Discours ouvre le téléprompteur. La carte Musique montre des barres animées pendant un cantique",
+          "Amélioré : Les cartes Musique, Discours et Parcours sont sous l'histoire du jour. Discours ouvre le téléprompteur. La carte Musique montre des barres animées pendant un cantique",
           "Amélioré : L'histoire du jour propose maintenant une petite chose à faire aujourd'hui et une invitation à prier sur le message",
           "Amélioré : Quand un thème est presque terminé, sa carte indique combien de questions il reste",
           "Nouveau : Recherche vocale avec le microphone, ou choix du lieu de recherche : Tout, Questions ou Sections"
@@ -273,20 +273,6 @@
           "Amélioré : La liste des cantiques commence maintenant par « Count Your Blessings »",
           "Nouveau : Mon parcours dans l'Évangile, dans Mon journal : les thèmes, chapitres, questions et badges que vous avez terminés",
           "Amélioré : La sauvegarde Google Drive garde maintenant aussi votre étude, vos plans de lecture, vos badges et votre série"
-        ]
-      }
-    },
-    {
-      "title": {
-        "en": "Healing",
-        "fr": "Guérison"
-      },
-      "items": {
-        "en": [
-          "New: Healing mode: a new home, a step planner with reminders, a 10-minute help screen for hard moments, and a daily check-in"
-        ],
-        "fr": [
-          "Nouveau : Mode Guérison : un nouvel accueil, un planificateur d'étapes avec rappels, un écran d'aide de 10 minutes pour les moments difficiles et un point quotidien"
         ]
       }
     },
