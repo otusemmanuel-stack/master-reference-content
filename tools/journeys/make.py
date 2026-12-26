@@ -1,7 +1,7 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
 import json, os
-V = 6
+V = 7
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
@@ -339,6 +339,15 @@ out['searches'] = [dict(id=s['id'], pic=s['pic'], section=s['section'], url=s['s
     en=dict(title=s['en'][0], answer=s['en'][1], source=s['source'][0], none=s['none'][0], clues=[[c[0], c[2]] for c in s['clues']]),
     fr=dict(title=s['fr'][0], answer=s['fr'][1], source=s['source'][1], none=s['none'][1], clues=[[c[1], c[3]] for c in s['clues']]),
     days=[sday(d) for d in s['days']]) for s in S]
+# The pictures of the journeys are their own: hymns/j_<name>_<day>.webp, and day 0 is the cover. Never shared with
+# the lessons or the hymns. To change one, add it under a new name: a phone does not fetch the same name twice.
+NAME = dict(jesus_christ='jesus', book_of_mormon='mormon')
+for j in out['journeys'] + out['searches']:
+    j['pic'] = 'j_%s_0' % NAME.get(j['id'], j['id'])
+    for n, d in enumerate(j['days'], 1): d['pic'] = 'j_%s_%d' % (NAME.get(j['id'], j['id']), n)
+for j in out['journeys'] + out['searches']:
+    for name in [j['pic']] + [d['pic'] for d in j['days']]:
+        assert os.path.exists(os.path.join(H, '..', '..', 'hymns', name + '.webp')), name
 json.dump(out, open(os.path.join(H, '..', '..', 'journeys', 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if __name__ == '__main__':
     for j in out['journeys'] + out['searches']:
