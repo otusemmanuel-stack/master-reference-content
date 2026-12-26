@@ -1,7 +1,7 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
 import json, os
-V = 7
+V = 8
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
@@ -259,6 +259,22 @@ S = [
     ('Une figure de Jésus-Christ', 'L’épître aux Hébreux enseigne que Jésus-Christ a accompli cette ancienne prophétie.', 'Melchisédek était une figure de Jésus-Christ, notre Roi, notre souverain sacrificateur et le Prince de la paix. Hébreux 7:3 dit « sans père, sans mère ». La traduction de Joseph Smith montre que ces mots parlent de la prêtrise, et non de l’homme.', 'Alma 13:18 ; Ésaïe 9:6 ; Traduction de Joseph Smith, Hébreux 7:3', 'Les Écritures ne disent pas comment sa vie sur la terre s’est terminée.')),
   ]),
 ]
+# What it means for me: it takes the lesson of each day into the reader's own life, with one more verse to open.
+# (words, verses), first English, then French. The last one is for the page with the answer. Since number 8 the app
+# shows this in the place of what is not revealed, which stays above only for older versions of the app.
+ME = {
+ 'melchizedek': [
+  (('Abram paid tithes to God’s priest. When I pay my tithing, I show my faith in God.', 'Malachi 3:10'),
+   ('Abram a payé la dîme au sacrificateur de Dieu. Quand je paie la dîme, je montre ma foi en Dieu.', 'Malachie 3:10')),
+  (('The same priesthood is on the earth today. In its ordinances I can feel the power of God in my life.', 'Doctrine and Covenants 84:19–20'),
+   ('La même prêtrise est sur la terre aujourd’hui. Dans ses ordonnances, je peux ressentir le pouvoir de Dieu dans ma vie.', 'Doctrine et Alliances 84:19–20')),
+  (('When I repent through Jesus Christ, I can feel peace too.', 'Mosiah 4:3'),
+   ('Quand je me repens grâce à Jésus-Christ, je peux ressentir la paix, moi aussi.', 'Mosiah 4:3')),
+  (('Jesus Christ is my great High Priest. I can pray to God in His name for mercy and help.', 'Hebrews 4:14–16'),
+   ('Jésus-Christ est mon souverain sacrificateur. Je peux prier Dieu en son nom pour obtenir miséricorde et secours.', 'Hébreux 4:14–16')),
+  (('Through the faith of one man, a whole people repented. My faith can help someone come unto Jesus Christ.', 'Doctrine and Covenants 18:15–16'),
+   ('Par la foi d’un seul homme, tout un peuple s’est repenti. Ma foi peut aider quelqu’un à venir à Jésus-Christ.', 'Doctrine et Alliances 18:15–16'))],
+}
 # The one main point of each day (English, French). It stands on the last page, and at the top of the next day.
 POINTS = {
  'jesus_christ': [
@@ -339,6 +355,11 @@ out['searches'] = [dict(id=s['id'], pic=s['pic'], section=s['section'], url=s['s
     en=dict(title=s['en'][0], answer=s['en'][1], source=s['source'][0], none=s['none'][0], clues=[[c[0], c[2]] for c in s['clues']]),
     fr=dict(title=s['fr'][0], answer=s['fr'][1], source=s['source'][1], none=s['none'][1], clues=[[c[1], c[3]] for c in s['clues']]),
     days=[sday(d) for d in s['days']]) for s in S]
+assert set(ME) == {s['id'] for s in S}
+for s in out['searches']:
+    assert len(ME[s['id']]) == len(s['days']) + 1
+    for o, (e, f) in zip(s['days'] + [s], ME[s['id']]):
+        o['en']['me'], o['en']['meProof'] = e; o['fr']['me'], o['fr']['meProof'] = f
 # The pictures of the journeys are their own: hymns/j_<name>_<day>.webp, and day 0 is the cover. Never shared with
 # the lessons or the hymns. To change one, add it under a new name: a phone does not fetch the same name twice.
 NAME = dict(jesus_christ='jesus', book_of_mormon='mormon')
