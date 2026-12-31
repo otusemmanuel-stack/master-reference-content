@@ -1,0 +1,32 @@
+name: Easter journey
+
+# Puts the Easter journey in the list on its day (START in tools/journeys/easter.py), and moves it to the
+# end of the list after Easter. On every other day nothing changes.
+on:
+  schedule:
+    - cron: "10 1 * 3,4 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: journeys
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/journeys/make.py
+      - name: Save the list
+        run: |
+          git config user.name "journeys-bot"
+          git config user.email "journeys-bot@users.noreply.github.com"
+          git add journeys/index.json
+          if git diff --cached --quiet; then
+            echo "Nothing new today."
+          else
+            git commit -m "Easter journey"
+            git pull --rebase -q
+            git push
+          fi

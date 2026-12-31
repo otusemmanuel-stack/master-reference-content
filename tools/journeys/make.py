@@ -1,11 +1,14 @@
 """Makes journeys/index.json. Every verse is copied from the app's own scripture files, never typed.
 Raise V after any change, so every phone takes the new text. Then copy the file to the app (assets/journeys.json) too."""
-import json, os
-V = 8
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import easter
+# The Easter journey comes by itself (easter.py): the number goes up by one when it comes, and by one after Easter.
+V = 8 + easter.phase()
 H = os.path.dirname(os.path.abspath(__file__)); S = os.path.join(H, '..', 'scriptures')
 load = lambda n: json.load(open(os.path.join(S, n), encoding='utf-8'))
 EN = {**load('kjv_bible.json'), **load('lds_scriptures.json')}; FR = {**load('lsg_bible.json'), **load('lds_scriptures_fr.json')}
-FRB = {'Philippians': 'Philippiens', '2 Corinthians': '2 Corinthiens', 'Helaman': 'Hélaman', 'Genesis': 'Genèse', 'Exodus': 'Exode', 'Psalms': 'Psaume', 'Isaiah': 'Ésaïe', '1 Corinthians': '1 Corinthiens', '1 Nephi': '1 Néphi', '2 Nephi': '2 Néphi', 'Mosiah': 'Mosiah', 'Ether': 'Éther', 'Moses': 'Moïse', 'Alma': 'Alma', 'Hebrews': 'Hébreux', 'John': 'Jean', 'Luke': 'Luc', 'Matthew': 'Matthieu', 'Acts': 'Actes', 'Romans': 'Romains', 'Ephesians': 'Éphésiens', '2 Thessalonians': '2 Thessaloniciens', 'James': 'Jacques', '3 Nephi': '3 Néphi', 'Moroni': 'Moroni', 'D&C': 'Doctrine et Alliances', 'Amos': 'Amos', 'Joseph Smith-History': 'Joseph Smith, Histoire'}
+FRB = {'Zechariah': 'Zacharie', '1 Peter': '1 Pierre', 'Philippians': 'Philippiens', '2 Corinthians': '2 Corinthiens', 'Helaman': 'Hélaman', 'Genesis': 'Genèse', 'Exodus': 'Exode', 'Psalms': 'Psaume', 'Isaiah': 'Ésaïe', '1 Corinthians': '1 Corinthiens', '1 Nephi': '1 Néphi', '2 Nephi': '2 Néphi', 'Mosiah': 'Mosiah', 'Ether': 'Éther', 'Moses': 'Moïse', 'Alma': 'Alma', 'Hebrews': 'Hébreux', 'John': 'Jean', 'Luke': 'Luc', 'Matthew': 'Matthieu', 'Acts': 'Actes', 'Romans': 'Romains', 'Ephesians': 'Éphésiens', '2 Thessalonians': '2 Thessaloniciens', 'James': 'Jacques', '3 Nephi': '3 Néphi', 'Moroni': 'Moroni', 'D&C': 'Doctrine et Alliances', 'Amos': 'Amos', 'Joseph Smith-History': 'Joseph Smith, Histoire'}
 ENB = {'Psalms': 'Psalm', 'D&C': 'Doctrine and Covenants', 'Joseph Smith-History': 'Joseph Smith\u2014History'}
 # day: title, picture, (book, chapter, verse), lesson, before the verse, question, the answer in the app
 J = [
@@ -326,6 +329,8 @@ POINTS = {
   ('In the sacrament, we renew our covenants.', 'Dans la Sainte-Cène, nous renouvelons nos alliances.'),
   ('We stay on the covenant path all our life.', 'Nous restons toute notre vie sur le chemin des alliances.')],
 }
+if easter.phase():
+    J.insert(0 if easter.phase() == 1 else len(J), easter.J); POINTS['easter'] = easter.POINTS
 def verse(b, c, v):
     return dict(ref=f'{ENB.get(b, b)} {c}:{v}', refFr=f'{FRB[b]} {c}:{v}', key=f'{b} {c}:{v}', text=EN[b][str(c)][str(v)].strip(), textFr=FR[b][str(c)][str(v)].strip())
 def day(d):
@@ -337,6 +342,7 @@ for j in out['journeys']:
     for d, (e, f) in zip(j['days'], POINTS[j['id']]): d['en']['point'] = e; d['fr']['point'] = f
 # The two later slides of every day, and one small thing to do today (deeper.py). Older versions of the app skip them.
 from deeper import MORE, ALSO
+if easter.phase(): MORE['easter'] = easter.MORE; ALSO['easter'] = easter.ALSO
 assert set(MORE) == {j['id'] for j in out['journeys']}
 for j in out['journeys']:
     assert len(MORE[j['id']]) == len(j['days'])
@@ -374,5 +380,5 @@ for j in out['journeys'] + out['searches']:
 json.dump(out, open(os.path.join(H, '..', '..', 'journeys', 'index.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 if __name__ == '__main__':
     for j in out['journeys'] + out['searches']:
-        assert len(j['days']) in (4, 7)
+        assert len(j['days']) in (4, 7, 8)
         for d in j['days']: print(d['verse']['ref'], '|', d['verse']['text'], '\n   ', d['verse']['refFr'], '|', d['verse']['textFr'])
