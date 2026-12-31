@@ -1,0 +1,36 @@
+name: Packs for new phones
+
+# Makes the packs again whenever one of their pages changes, and once a week for the talks,
+# which are kept in another repository.
+on:
+  push:
+    branches: [main]
+    paths: ["historical/**", "mission/**", "explain/**", "tools/build_packs.py"]
+  schedule:
+    - cron: "20 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: packs
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 https://github.com/otusemmanuel-stack/master-reference-talks /tmp/talks
+      - run: python3 tools/build_packs.py /tmp/talks
+      - name: Save new packs
+        run: |
+          git config user.name "packs-bot"
+          git config user.email "packs-bot@users.noreply.github.com"
+          git add packs
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Packs for new phones"
+            git pull --rebase -q
+            git push
+          fi
