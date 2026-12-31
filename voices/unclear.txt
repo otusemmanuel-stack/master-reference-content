@@ -1,163 +1,100 @@
 [
 [
 "heart",
-"Why Does God Still Call Living Prophets When We Already Have the Bible?",
-0.79,
-"at sundry times and in divers manners spake in time past unto the fathers by the prophets.",
-"At sundry times, an endivers manners spake in time passed unto the fathers by the prophets."
+"Why does the Bible say God is a Spirit if He also has a body?",
+0.73,
+"male and female created he them.",
+"Male and female created he/them."
 ],
 [
-"michael",
-"Why do missionaries travel in pairs?",
+"heart",
+"Why does the Bible say God is a Spirit if He also has a body?",
 0.67,
-"He that heareth you heareth me.",
-"He that hereth you hearth me."
+"Prophets saw God.",
+"Prophet saw God."
 ],
 [
 "michael",
-"Why do missionaries travel in pairs?",
-0.77,
-"Separate me Barnabas and Saul for the work whereunto I have called them.",
-"Separate me Barnabas and solve for the work whereun't, I have called them."
+"Did Joseph Smith Really See God the Father and Jesus Christ?",
+0.67,
+"Acts 7:55–56",
+"Act 7 verses 55 to 56"
 ],
 [
 "michael",
-"Why do missionaries travel in pairs?",
-0.75,
-"Two are better than one;",
-"2 are better than 1."
-],
-[
-"michael",
-"Elohim and Jehovah: What Do These Names Mean?",
-0.42,
-"I AM THAT I AM.",
-"I I I I I I am I am I am I am I"
-],
-[
-"michael",
-"Elohim and Jehovah: What Do These Names Mean?",
+"Is Intelligence Eternal? What Did God Reveal?",
 0.71,
-"Then took they up stones to cast at him.",
-"Then took the upstones to cast at him."
-],
-[
-"michael",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.4,
-"John 4:41–42",
-"John 4, v. 41-42."
-],
-[
-"michael",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.73,
-"Alma taught people to start small:",
-"Almataut people to start small."
+"thou wast chosen before thou wast born.",
+"Thou was chosen before thou was born."
 ],
 [
 "heart",
-"Elohim and Jehovah: What Do These Names Mean?",
-0.71,
-"Then took they up stones to cast at him.",
-"Then took the upstones to cast at him."
-],
-[
-"michael",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.73,
-"Doctrine and Covenants 89:5–9",
-"Doctrine and Covenants section 89, v. 5-9."
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.11,
-"He said that God",
-"He He He He He He He He He He He He He He"
-],
-[
-"michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
+"Did Joseph Smith Really See God the Father and Jesus Christ?",
 0.67,
-"That is called foreordination.",
-"That is called \"foreward nation.\""
+"Acts 7:55–56",
+"Act 7, verses 55 to 56."
 ],
 [
 "michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
+"Does God Have a Body? Understanding the Bible's Description of God.",
 0.73,
-"Alma taught how these callings work.",
-"Almatyte how these callings work."
+"male and female created he them.",
+"Male and female created he/them."
 ],
 [
 "michael",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.75,
-"Foreordination is not predestination.",
-"4. Ordination is not predestination."
-],
-[
-"heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
+"Does God Have a Body? Understanding the Bible's Description of God.",
 0.5,
-"hot drinks.",
-"Heart drinks"
+"Jacob said,",
+"Jacob Senn"
 ],
 [
-"heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.74,
-"to eat with unwashen hands defileth not a man.",
-"To eat with unwashing hands to Phylath, not a man."
+"michael",
+"Does God Have a Body? Understanding the Bible's Description of God.",
+0.5,
+"but now mine eye seeth thee.",
+"But now mine I see the"
 ],
 [
-"heart",
-"What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?",
-0.73,
-"Doctrine and Covenants 89:18–19",
-"Doctrine and Covenants section 89, v. 18-19."
-],
-[
-"heart",
-"Did God choose us before we were born? Doesn't that destroy equality?",
+"michael",
+"Does God Have a Body? Understanding the Bible's Description of God.",
 0.67,
-"That is called foreordination.",
-"That is called forward nation."
+"The Son is",
+"The sun is."
 ],
 [
-"heart",
-"Did God choose us before we were born? Doesn't that destroy equality?",
-0.75,
-"Foreordination is not predestination.",
-"4. Nation is not predestination."
-],
-[
-"heart",
-"Why do missionaries travel in pairs?",
-0.5,
-"He that heareth you heareth me.",
-"T. that hereth you hearth me."
-],
-[
-"heart",
-"Why do missionaries travel in pairs?",
-0.77,
-"Separate me Barnabas and Saul for the work whereunto I have called them.",
-"Separate me Barnabas and solve for the work, whereunt I have called them."
-],
-[
-"heart",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
-0.75,
-"He asked readers to",
-"He asked readers too."
-],
-[
-"heart",
-"Why Do I Need My Own Testimony When the Church Already Has One?",
+"michael",
+"Why does the Bible say God is a Spirit if He also has a body?",
 0.73,
-"Alma taught people to start small:",
-"Almataut people to start small."
+"male and female created he them.",
+"Male and female created he/them."
+],
+[
+"michael",
+"Why does the Bible say God is a Spirit if He also has a body?",
+0.67,
+"Prophets saw God.",
+"\"Profit saw God.\""
+],
+[
+"heart",
+"Does God Have a Body? Understanding the Bible's Description of God.",
+0.73,
+"male and female created he them.",
+"Male and female created he/them."
+],
+[
+"heart",
+"Does God Have a Body? Understanding the Bible's Description of God.",
+0.5,
+"but now mine eye seeth thee.",
+"But now mine I see the"
+],
+[
+"heart",
+"Does God Have a Body? Understanding the Bible's Description of God.",
+0.67,
+"The Son is",
+"The sun is."
 ]
 ]
