@@ -410,7 +410,7 @@
  "teaching": {
   "What Is the Godhead?": {
    "id": "t-godhead",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -418,7 +418,7 @@
   },
   "What Is the Plan of Salvation?": {
    "id": "t-plan",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -426,7 +426,7 @@
   },
   "What Is the Atonement of Jesus Christ?": {
    "id": "t-atonement",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -434,7 +434,7 @@
   },
   "What Are Prophets and Why Is Revelation Needed Today?": {
    "id": "t-prophets",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -442,7 +442,7 @@
   },
   "What Are Priesthood Keys?": {
    "id": "t-keys",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -450,7 +450,7 @@
   },
   "What Are Ordinances and Covenants?": {
    "id": "t-ordinances",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -458,7 +458,7 @@
   },
   "Why Are Marriage and Family Central to God's Plan?": {
    "id": "t-family",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -466,7 +466,7 @@
   },
   "What Are the Commandments of God and Why Does He Give Them?": {
    "id": "t-commandments",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -474,7 +474,7 @@
   },
   "How Can a Person Acquire Spiritual Knowledge?": {
    "id": "t-knowledge",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -482,7 +482,7 @@
   },
   "Are there three degrees of glory? Doesn't everyone just go to heaven or hell?": {
    "id": "t-glory",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -490,7 +490,7 @@
   },
   "Why Is Baptism by Priesthood Authority Necessary?": {
    "id": "t-baptism-authority",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -498,7 +498,7 @@
   },
   "Is there a spirit world after death? Doesn't the Bible say the dead are simply asleep?": {
    "id": "t-spirit-world",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -506,7 +506,7 @@
   },
   "Did Jesus Christ Really Appear to People in the Americas? Why Is There No Historical Record?": {
    "id": "t-americas",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -514,7 +514,7 @@
   },
   "Grace and Works: What Does Salvation Actually Require?": {
    "id": "t-grace",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -522,7 +522,7 @@
   },
   "Does the Bible Teach Us to Follow Living Prophets?": {
    "id": "t-living-prophets",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -530,7 +530,7 @@
   },
   "What does the Word of Wisdom say about coffee and tea? Where is that in the Bible?": {
    "id": "t-word-of-wisdom",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -538,7 +538,7 @@
   },
   "Is tithing an Old Testament law that was done away? Why is it a tenth?": {
    "id": "t-tithing",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -546,7 +546,7 @@
   },
   "Why is missionary work done so actively? Is it disrespectful to other faiths?": {
    "id": "t-missionary",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -554,7 +554,7 @@
   },
   "Does the Word of Wisdom restrict meat? What does the Bible say about eating meat?": {
    "id": "t-meat",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -562,7 +562,7 @@
   },
   "Why do missionaries travel in pairs?": {
    "id": "t-pairs",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -570,7 +570,7 @@
   },
   "What is the law of consecration? Is it the same as Communism?": {
    "id": "t-consecration",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -578,7 +578,7 @@
   },
   "What is ministering? Is Sunday worship enough?": {
    "id": "t-ministering",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -586,7 +586,7 @@
   },
   "Do social standing, wealth, or education affect a person's standing before God?": {
    "id": "t-standing",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -594,7 +594,7 @@
   },
   "Why is education emphasized? Doesn't the Spirit teach all we need to know?": {
    "id": "t-education",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -602,7 +602,7 @@
   },
   "Why are missionaries called Elders? How can a young man be one?": {
    "id": "t-elders",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -610,7 +610,7 @@
   },
   "Why confess serious sins to a bishop and not only to God?": {
    "id": "t-confession",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -618,7 +618,7 @@
   },
   "What do the scriptures say about gambling?": {
    "id": "t-gambling",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -626,7 +626,7 @@
   },
   "Can families adopt? What does scripture say about adoption?": {
    "id": "t-adoption",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -634,7 +634,7 @@
   },
   "How are callings given and released in the Church?": {
    "id": "t-callings",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -642,7 +642,7 @@
   },
   "What does scripture teach about funerals, burial and cremation?": {
    "id": "t-funerals",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -650,7 +650,7 @@
   },
   "Is there a pre-mortal life? Where is that in the Bible?": {
    "id": "t-premortal",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -658,7 +658,7 @@
   },
   "Did we live with God before we were born? Doesn't the Bible say God forms us in the womb?": {
    "id": "t-premortal",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -666,7 +666,7 @@
   },
   "Was there a Council in Heaven before this world was created?": {
    "id": "t-council",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -674,7 +674,7 @@
   },
   "Was there a literal war in heaven before this world began?": {
    "id": "d-war-heaven",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -682,7 +682,7 @@
   },
   "Must moral agency be preserved at all costs, even allowing wickedness?": {
    "id": "d-agency",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -690,7 +690,7 @@
   },
   "Is there free agency when God already knows what we will do?": {
    "id": "t-foreknow",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -698,7 +698,7 @@
   },
   "Did God choose us before we were born? Doesn't that destroy equality?": {
    "id": "d-chosen",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -706,7 +706,7 @@
   },
   "Is the gathering of Israel literal? Isn't that symbolic?": {
    "id": "t-gathering",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -714,7 +714,7 @@
   },
   "Will the Ten Tribes of Israel be gathered from the north? Where did they go?": {
    "id": "d-ten-tribes",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -722,7 +722,7 @@
   },
   "What is a Dispensation?": {
    "id": "t-dispensation",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -730,7 +730,7 @@
   },
   "What is the Fulness of Times?": {
    "id": "d-fulness-times",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -738,7 +738,7 @@
   },
   "Our Divine Potential: Can We Become Like God?": {
    "id": "t-divine-potential",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -746,7 +746,7 @@
   },
   "Exaltation: Does Becoming Like God Mean Receiving a Planet?": {
    "id": "d-exaltation-planet",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -754,7 +754,7 @@
   },
   "Are Jesus Christ and Satan brothers? How is that possible?": {
    "id": "t-brothers",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -762,7 +762,7 @@
   },
   "Does God Have a Body? Understanding the Bible's Description of God.": {
    "id": "t-god-near",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -770,7 +770,7 @@
   },
   "Does God the Father Have a Body? Is Spirit Higher Than Flesh?": {
    "id": "t-god-near",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -778,7 +778,7 @@
   },
   "How Can God Hear Every Prayer If He Has a Body?": {
    "id": "d-hear-prayers",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -786,7 +786,7 @@
   },
   "Why Pray to Heavenly Father Instead of Praying to Jesus Christ?": {
    "id": "t-pray-father",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -794,7 +794,7 @@
   },
   "Is God Eternal? Understanding Teachings About God's Past.": {
    "id": "t-god-trust",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -802,7 +802,7 @@
   },
   "Did Heavenly Father Once Live as a Mortal? What Has Been Revealed?": {
    "id": "d-god-past",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -810,7 +810,7 @@
   },
   "Is God Still Progressing in Knowledge?": {
    "id": "d-god-knows",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -818,7 +818,7 @@
   },
   "Is the Holy Ghost a Person or Just an Influence?": {
    "id": "t-holy-ghost",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -826,7 +826,7 @@
   },
   "Why Does the Holy Ghost Not Have a Body of Flesh and Bones?": {
    "id": "d-spirit-person",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -834,7 +834,7 @@
   },
   "Was Jesus Christ Jehovah in the Old Testament?": {
    "id": "t-jehovah",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -842,7 +842,7 @@
   },
   "Elohim and Jehovah: What Do These Names Mean?": {
    "id": "d-elohim",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -850,7 +850,7 @@
   },
   "Can God Weep? What Enoch's Vision Teaches Us.": {
    "id": "t-god-weeps",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -858,7 +858,7 @@
   },
   "Is Jesus Christ the Literal Son of God?": {
    "id": "t-son-of-god",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -866,7 +866,7 @@
   },
   "Was Jesus Christ Really Born of a Virgin?": {
    "id": "d-virgin",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -874,7 +874,7 @@
   },
   "Who is Jesus Christ? If He is the Son of God, does it mean God gave birth to Him during His heavenly life before becoming God and being sealed to Him?": {
    "id": "d-who-is-christ",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -882,7 +882,7 @@
   },
   "What Is the Light of Christ, and How Is It Different from the Holy Ghost?": {
    "id": "t-light",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -890,7 +890,7 @@
   },
   "If God speaks to prophets, why doesn't He reveal everything clearly to everyone?": {
    "id": "t-why-hidden",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -898,7 +898,7 @@
   },
   "Why believe in a prophet who receives revelation that cannot be verified?": {
    "id": "d-verify",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -906,7 +906,7 @@
   },
   "Why Does God Reveal His Truth Gradually, Line upon Line?": {
    "id": "d-line-upon-line",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -914,7 +914,7 @@
   },
   "Why are there paid general authorities if the Bible condemns paid ministry?": {
    "id": "d-support",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -922,7 +922,7 @@
   },
   "Why Does the Church Have an Unpaid Ministry Instead of Professional Clergy?": {
    "id": "t-unpaid",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -930,7 +930,7 @@
   },
   "Why Do Local Church Leaders Serve Without Receiving a Salary?": {
    "id": "t-unpaid",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -938,7 +938,7 @@
   },
   "Why Do Bishops and Other Local Leaders Sacrifice Their Time Without Financial Compensation?": {
    "id": "d-bishop-time",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -946,7 +946,7 @@
   },
   "Can the devil deceive even good people? Doesn't God protect the faithful?": {
    "id": "t-satan",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -954,7 +954,7 @@
   },
   "Is Satan a real being with real power? Isn't evil just an absence of good?": {
    "id": "d-satan-person",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -962,7 +962,7 @@
   },
   "Does man have a spirit that is separate from the body?": {
    "id": "t-spirit-body",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -970,7 +970,7 @@
   },
   "Does the Sermon on the Mount apply literally today? Wasn't it just for the disciples?": {
    "id": "t-sermon",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -978,7 +978,7 @@
   },
   "Was the gospel preached to Adam? Isn't the gospel a New Testament concept?": {
    "id": "t-gospel-adam",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -986,7 +986,7 @@
   },
   "Is God just if He punishes the children of Israel for the sins of their ancestors?": {
    "id": "t-ancestors",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -994,7 +994,7 @@
   },
   "Is the earth itself a living creation that feels the effects of righteousness and sin?": {
    "id": "d-earth-alive",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1002,7 +1002,7 @@
   },
   "Will the earth itself be renewed and become a celestial sphere? Where is that in the Bible?": {
    "id": "t-earth",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1010,7 +1010,7 @@
   },
   "Is the Jesus Christ of the restored gospel the same as the Jesus Christ of other Christians?": {
    "id": "t-same-christ",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1018,7 +1018,7 @@
   },
   "How does the Theory of Everything in physics compare with the concept of miracles?": {
    "id": "t-miracles",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1026,7 +1026,7 @@
   },
   "Must Faith Come Before Miracles? What Happens When Faith Is Absent?": {
    "id": "d-faith-miracles",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1034,7 +1034,7 @@
   },
   "Why Did Jesus Christ Teach in Parables?": {
    "id": "t-parables",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1042,7 +1042,7 @@
   },
   "Why Does Scripture Require Two or Three Witnesses?": {
    "id": "t-witnesses",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1050,7 +1050,7 @@
   },
   "Why Is Eight the Age of Accountability?": {
    "id": "t-children",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1058,7 +1058,7 @@
   },
   "What Happens to Children Who Die Before Baptism?": {
    "id": "d-children-die",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1066,7 +1066,7 @@
   },
   "How Can the Dead Receive the Gospel?": {
    "id": "t-dead",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1074,7 +1074,7 @@
   },
   "How Can Ordinances for the Dead Respect Their Agency?": {
    "id": "d-dead-agency",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1082,7 +1082,7 @@
   },
   "Can the Dead Receive the Gospel? Understanding Salvation in the Spirit World": {
    "id": "t-dead",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1090,7 +1090,7 @@
   },
   "Can Those Who Never Heard the Gospel Be Saved?": {
    "id": "d-never-heard",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1098,7 +1098,7 @@
   },
   "Why Are Baptism and Confirmation Both Necessary?": {
    "id": "d-both",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1106,7 +1106,7 @@
   },
   "What Does It Mean to Receive the Holy Ghost as a Constant Companion?": {
    "id": "t-gift",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1114,7 +1114,7 @@
   },
   "How Is the Gift of the Holy Ghost Conferred?": {
    "id": "d-gift-conferred",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1122,7 +1122,7 @@
   },
   "What Is the Holy Ghost's Role in Forgiveness After Baptism?": {
    "id": "d-forgive-after",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1130,7 +1130,7 @@
   },
   "Was the Holy Ghost not available in full before Christ's resurrection?": {
    "id": "d-spirit-before",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1138,7 +1138,7 @@
   },
   "How Does Priesthood Power Bring Healing?": {
    "id": "t-healing",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1146,7 +1146,7 @@
   },
   "How Did Elijah Fulfill Malachi's Prophecy?": {
    "id": "t-elijah",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1154,7 +1154,7 @@
   },
   "Can the Holy Ghost Testify of Truth Before Baptism?": {
    "id": "d-first-witness",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1162,7 +1162,7 @@
   },
   "Is a Spiritual Witness from God or Simply an Emotional Feeling?": {
    "id": "d-witness-feeling",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1170,7 +1170,7 @@
   },
   "Why Do I Need My Own Testimony When the Church Already Has One?": {
    "id": "t-testimony",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1178,7 +1178,7 @@
   },
   "What Does It Really Mean to Know That the Church Is True?": {
    "id": "d-know-church",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1186,7 +1186,7 @@
   },
   "How Can I Pray and Receive a Personal Witness of the Truth?": {
    "id": "d-ask-god",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1194,7 +1194,7 @@
   },
   "Why Is Baptism Required to Join the Church?": {
    "id": "d-required",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1202,7 +1202,7 @@
   },
   "What Are the Steps to Joining the Church?": {
    "id": "t-joining",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1210,7 +1210,7 @@
   },
   "How Do We Continue Following Christ After Baptism?": {
    "id": "d-after-baptism",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1218,7 +1218,7 @@
   },
   "Why Was Jesus Christ Baptized When He Had No Sin?": {
    "id": "t-jesus-baptized",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1226,7 +1226,7 @@
   },
   "What Is the Baptismal Covenant?": {
    "id": "t-covenant-water",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1234,7 +1234,7 @@
   },
   "Is the resurrection literal and physical? Don't we rise as spirits?": {
    "id": "t-resurrection",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1242,7 +1242,7 @@
   },
   "Is the resurrection physical and universal? Some believe only in spiritual resurrection.": {
    "id": "t-resurrection",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1250,7 +1250,7 @@
   },
   "Is there eternal progression? Can a person keep growing after this life?": {
    "id": "t-progress",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1258,7 +1258,7 @@
   },
   "What Is the Difference Between Immortality and Eternal Life?": {
    "id": "d-eternal-life",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1266,7 +1266,7 @@
   },
   "Will a New Jerusalem be built in America? Isn't the New Jerusalem in the Bible in the Middle East?": {
    "id": "t-zion",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1274,7 +1274,7 @@
   },
   "Will Christ return to Independence, Missouri as well as Jerusalem?": {
    "id": "d-two-cities",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1282,7 +1282,7 @@
   },
   "Will there be a literal millennium with Christ reigning on earth for a thousand years?": {
    "id": "d-reign",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1290,7 +1290,7 @@
   },
   "Can We Know When Jesus Christ Will Return? What Does Prophecy Actually Reveal?": {
    "id": "t-return",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1298,7 +1298,7 @@
   },
   "The Fall of Adam: Why Was It Necessary in God's Plan?": {
    "id": "t-fall",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1306,7 +1306,7 @@
   },
   "The Two Deaths of the Fall: Physical Death and Spiritual Death": {
    "id": "d-two-deaths",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1314,7 +1314,7 @@
   },
   "Why Do Adam and Eve Matter to Temple Worship?": {
    "id": "d-adam-temple",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1322,7 +1322,7 @@
   },
   "The Law of Chastity: Why Does It Matter If Grace Can Forgive Sin?": {
    "id": "t-chastity",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1330,7 +1330,7 @@
   },
   "Can God Forgive Sexual Sin and Make a Person Clean Again?": {
    "id": "d-clean-again",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1338,7 +1338,7 @@
   },
   "Pornography: Why Is It Spiritually Harmful, and How Can Someone Recover?": {
    "id": "d-porn",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1346,7 +1346,7 @@
   },
   "Is Having a Wrong Thought a Sin? Understanding Temptation and Intent": {
    "id": "t-thoughts",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1354,7 +1354,7 @@
   },
   "Can Sin Separate Us from God's Presence Forever?": {
    "id": "t-sin",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1362,7 +1362,7 @@
   },
   "Are There Sins That Cannot Be Forgiven? Understanding the Limits of Forgiveness": {
    "id": "d-unforgivable",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1370,7 +1370,7 @@
   },
   "Can God Look upon Sin with the Least Degree of Allowance?": {
    "id": "d-no-allowance",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1378,7 +1378,7 @@
   },
   "Is Faith Alone Enough for Exaltation? Understanding the Role of Obedience": {
    "id": "d-faith-alone",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1386,7 +1386,7 @@
   },
   "Will We Be Judged by Our Works? Understanding Faith, Grace and Judgment": {
    "id": "t-judged",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1394,7 +1394,7 @@
   },
   "Pride: Why Is It One of the Greatest Enemies of the Soul?": {
    "id": "t-pride",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1402,7 +1402,7 @@
   },
   "Can the Atonement of Jesus Christ Heal a Broken Marriage?": {
    "id": "t-marriage-heal",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1410,7 +1410,7 @@
   },
   "Overcoming the Natural Man: How Does Christ Change Our Nature?": {
    "id": "t-change",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1418,7 +1418,7 @@
   },
   "What Does It Mean to Be Perfect as God Is Perfect?": {
    "id": "d-perfect",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1426,7 +1426,7 @@
   },
   "Why Is Death Part of God's Plan?": {
    "id": "t-death",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1434,7 +1434,7 @@
   },
   "Do Women Receive Priesthood Power and Exercise Priesthood Authority?": {
    "id": "t-women",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1442,7 +1442,7 @@
   },
   "Why Can Women Perform Temple Ordinances but Are Not Ordained to Priesthood Offices?": {
    "id": "d-women-temple",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1450,7 +1450,7 @@
   },
   "Are Men and Women Equal Before God in Eternity?": {
    "id": "d-equal",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1458,7 +1458,7 @@
   },
   "Why Did Moses and Elijah Appear to Jesus Christ on the Mount of Transfiguration?": {
    "id": "t-transfiguration",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1466,7 +1466,7 @@
   },
   "If God Never Changes, Why Does He Continue to Give New Revelation?": {
    "id": "t-more-word",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1474,7 +1474,7 @@
   },
   "Does \"The Faith Once Delivered\" Mean Revelation Has Ended?": {
    "id": "d-once-delivered",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1482,7 +1482,7 @@
   },
   "Does God Still Speak Through Dreams, Visions and Personal Revelation?": {
    "id": "t-dreams",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1490,7 +1490,7 @@
   },
   "Should We Follow the Prophet Without Questioning or Thinking for Ourselves?": {
    "id": "t-think",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1498,7 +1498,7 @@
   },
   "Can a Prophet Make Mistakes? Understanding Prophetic Fallibility and Past Teachings": {
    "id": "d-prophet-mistakes",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1506,7 +1506,7 @@
   },
   "Are Patriarchal Blessings Inspired by God or Just Predictions About the Future?": {
    "id": "t-patriarchal",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1514,7 +1514,7 @@
   },
   "What Is the Purpose of a Patriarchal Blessing, and How Is It Different from a Horoscope?": {
    "id": "d-blessing-purpose",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1522,7 +1522,7 @@
   },
   "Why Are People Assigned a Tribe of Israel in Patriarchal Blessings? Is It Literal or Symbolic?": {
    "id": "d-tribe",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1530,7 +1530,7 @@
   },
   "Why Is the Name Mormon Used When the Church Belongs to Jesus Christ?": {
    "id": "t-name",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1538,7 +1538,7 @@
   },
   "Was Christ's Church Already Organized Before the Day of Pentecost?": {
    "id": "t-church-is",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1546,7 +1546,7 @@
   },
   "Why Are Temples Not Open to Everyone After Dedication?": {
    "id": "t-temple-open",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -1554,7 +1554,7 @@
   },
   "What Happens Inside Temples, and Why Are the Ordinances Sacred?": {
    "id": "d-inside",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1562,7 +1562,7 @@
   },
   "What Covenants Do Members Make in the Temple, and Why Are They Kept Sacred?": {
    "id": "d-temple-promises",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1570,7 +1570,7 @@
   },
   "Why Does the Church Build Temples While There Are Still People Living in Poverty?": {
    "id": "t-temple-poor",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1578,7 +1578,7 @@
   },
   "Did Jesus Christ Teach That Marriage Ends at Death? Understanding Eternal Marriage": {
    "id": "t-eternal-marriage",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1586,7 +1586,7 @@
   },
   "Does the Bible Support the Doctrine That Families Can Be Together Forever?": {
    "id": "d-forever",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1594,7 +1594,7 @@
   },
   "What Is Celestial Marriage, and How Is It Different from Ordinary Marriage?": {
    "id": "d-celestial-marriage",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1602,7 +1602,7 @@
   },
   "Is Temple Marriage Necessary to Receive the Highest Degree of Celestial Glory?": {
    "id": "d-highest",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1610,7 +1610,7 @@
   },
   "Can Those Who Never Marry in This Life Receive the Blessings of Eternal Marriage?": {
    "id": "t-single",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1618,7 +1618,7 @@
   },
   "What Does the Gospel Teach About Marrying Someone of a Different Faith?": {
    "id": "t-faiths",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1626,7 +1626,7 @@
   },
   "What Happens to Eternal Family Sealing, and What About Those Who Never Had the Opportunity?": {
    "id": "d-second-chance",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1634,7 +1634,7 @@
   },
   "What Happens to a Family's Temple Sealing When One Spouse Leaves the Church?": {
    "id": "t-sealing-hope",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1642,7 +1642,7 @@
   },
   "How Are Children Connected to the Eternal Family Through Temple Sealing?": {
    "id": "d-children-sealed",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1650,7 +1650,7 @@
   },
   "Will Temple Work and Missionary Work Continue During the Millennium?": {
    "id": "t-temple-now",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1658,7 +1658,7 @@
   },
   "What Is the True Purpose and Spiritual Significance of Temple Garments?": {
    "id": "t-garment",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -1666,7 +1666,7 @@
   },
   "Are Temples a Modern Idea, or Do They Appear Throughout Scripture?": {
    "id": "t-temples-always",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -1674,7 +1674,7 @@
   },
   "What Was the Kirtland Temple, and What Happened There?": {
    "id": "d-kirtland",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1682,7 +1682,7 @@
   },
   "Do Temple Ordinances Ever Change in Wording or Method?": {
    "id": "t-ordinance-change",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1690,7 +1690,7 @@
   },
   "Does Scripture Speak of a New Name Given by God?": {
    "id": "t-new-name",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1698,7 +1698,7 @@
   },
   "Was the Garden of Eden in America?": {
    "id": "t-eden",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1706,7 +1706,7 @@
   },
   "Are Adam and Michael the same being?": {
    "id": "t-adam",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1714,7 +1714,7 @@
   },
   "Why Is the Priesthood Conferred by the Laying on of Hands?": {
    "id": "d-hands",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1722,7 +1722,7 @@
   },
   "Why Are There Different Priesthood Offices? Are They Positions of Rank or Responsibilities of Service?": {
    "id": "t-priesthood",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1730,7 +1730,7 @@
   },
   "Why Are Priesthood Keys Necessary When the Church Is Also Governed by the Holy Ghost?": {
    "id": "d-keys",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1738,7 +1738,7 @@
   },
   "What Makes the Oath and Covenant of the Priesthood So Sacred and Binding?": {
    "id": "d-oath",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1746,7 +1746,7 @@
   },
   "What Is the Difference Between the Aaronic and Melchizedek Priesthoods?": {
    "id": "d-two-priesthoods",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1754,7 +1754,7 @@
   },
   "Is Priesthood Authority from God Found in Only One Church?": {
    "id": "d-one-authority",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1762,7 +1762,7 @@
   },
   "Why Does the Church Claim to Be the Only True and Living Church?": {
    "id": "t-only-church",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1770,7 +1770,7 @@
   },
   "Why Does God Still Call Living Prophets When We Already Have the Bible?": {
    "id": "t-living-voice",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1778,7 +1778,7 @@
   },
   "Why Do We Need Living Apostles When We Already Have Their Writings?": {
    "id": "d-living-apostles",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1786,7 +1786,7 @@
   },
   "Why Does Christ's Church Need Apostles and Prophets Today?": {
    "id": "t-living-voice",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1794,7 +1794,7 @@
   },
   "What Role Should a Bishop Play When Someone Seeks Help After Sexual Trauma?": {
    "id": "t-hurt",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1802,7 +1802,7 @@
   },
   "How Did the Role of the Presiding Bishopric Change Over Time?": {
    "id": "t-bishopric",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1810,7 +1810,7 @@
   },
   "Why Are Church Patriarchs Generally Not Assigned Other Callings?": {
    "id": "t-patriarch",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1818,7 +1818,7 @@
   },
   "Why did past prophets teach that Black people were less valiant in the pre-existence?": {
    "id": "d-valiant",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1826,7 +1826,7 @@
   },
   "Why Was Priesthood Ordination Restricted for Black Men of African Descent Until 1978?": {
    "id": "d-1978",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1834,7 +1834,7 @@
   },
   "Is There a Heavenly Mother? What Has Been Revealed?": {
    "id": "t-heavenly-mother",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1842,7 +1842,7 @@
   },
   "Heavenly Mother: What Do We Know About Her Name and Role?": {
    "id": "t-heavenly-mother",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1850,7 +1850,7 @@
   },
   "Why Is Jesus Christ Sometimes Called the Father in Scripture?": {
    "id": "t-called-father",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1858,7 +1858,7 @@
   },
   "Was Jesus Christ Married? What Do the Scriptures Tell Us?": {
    "id": "t-married",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1866,7 +1866,7 @@
   },
   "Is Intelligence Eternal? What Did God Reveal?": {
    "id": "t-intelligence",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -1874,7 +1874,7 @@
   },
   "Do the sun, moon, and stars represent different kingdoms of glory? Isn't that reading too much into Paul?": {
    "id": "t-kingdoms",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1882,7 +1882,7 @@
   },
   "If someone leaves the Church, can they still go to a Kingdom of Glory if they keep the commandments?": {
    "id": "d-left-church",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1890,7 +1890,7 @@
   },
   "Can someone eventually move from the Telestial Kingdom to the Celestial Kingdom over eternity?": {
    "id": "d-between-kingdoms",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1898,7 +1898,7 @@
   },
   "Is the spirit world near the earth? Where is that in the Bible?": {
    "id": "t-spirits",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -1906,7 +1906,7 @@
   },
   "Is Spirit Prison a literal place or a state of mind?": {
    "id": "d-prisoners",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1914,7 +1914,7 @@
   },
   "The Infinite Atonement of Jesus Christ: What Does Infinite Mean?": {
    "id": "t-infinite",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1922,7 +1922,7 @@
   },
   "Did Christ Suffer for Our Sins in Gethsemane Before the Cross?": {
    "id": "d-gethsemane",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1930,7 +1930,7 @@
   },
   "Articles of Faith": {
    "id": "t-articles",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1938,7 +1938,7 @@
   },
   "The Family: A Proclamation to the World": {
    "id": "t-proclamation",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1946,7 +1946,7 @@
   },
   "What Is the Connection Between Temple Ceremonies and Freemasonry?": {
    "id": "d-masonry",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1954,7 +1954,7 @@
   },
   "Why Do Some Historic Temples Feature the All-Seeing Eye and Other Symbols?": {
    "id": "t-symbols",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1962,7 +1962,7 @@
   },
   "What Do the Marks on Temple Garments Represent?": {
    "id": "d-marks",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1970,7 +1970,7 @@
   },
   "What Is the Meaning of the Temple Veil and Its Symbolic Marks?": {
    "id": "d-veil",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1978,7 +1978,7 @@
   },
   "What Is the Holy Spirit of Promise, and How Does It Confirm Our Covenants?": {
    "id": "t-promise",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -1986,7 +1986,7 @@
   },
   "What Is the New and Everlasting Covenant, and Why Is It Essential to Exaltation?": {
    "id": "d-everlasting-covenant",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -1994,7 +1994,7 @@
   },
   "Are there three separate Gods? Isn't that polytheism?": {
    "id": "t-one",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2002,7 +2002,7 @@
   },
   "Are God and Christ separate beings? Didn't Christ say \"I and my Father are one\"?": {
    "id": "t-one",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2010,7 +2010,7 @@
   },
   "Predestination and Foreordination: Does God Decide Our Eternal Destiny?": {
    "id": "d-predestined",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2018,7 +2018,7 @@
   },
   "Why does the Bible say God is a Spirit if He also has a body?": {
    "id": "t-god-near",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2026,7 +2026,7 @@
   },
   "What is the Light of Christ, and how is it different from the Holy Ghost?": {
    "id": "t-light",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2034,7 +2034,7 @@
   },
   "What does the Bible teach about Satan, and how much power does he actually have?": {
    "id": "t-satan",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2042,7 +2042,7 @@
   },
   "Was baptism practised in every age, from Adam on?": {
    "id": "d-baptism-ages",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2050,7 +2050,7 @@
   },
   "How can God be no respecter of persons if only a small part of humanity has heard the gospel in this life?": {
    "id": "d-fair-chance",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2058,7 +2058,7 @@
   },
   "Why are records and genealogies kept so carefully?": {
    "id": "t-elijah",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2066,7 +2066,7 @@
   },
   "Why does God ask us to seek out our ancestors?": {
    "id": "t-elijah",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2074,7 +2074,7 @@
   },
   "Why Did Early Writers Struggle to Explain the Baptism of a Sinless Jesus?": {
    "id": "t-jesus-baptized",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2082,7 +2082,7 @@
   },
   "What are the two resurrections, and who comes forth in each?": {
    "id": "d-two-resurrections",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2090,7 +2090,7 @@
   },
   "What is eternal life, and how is it different from immortality?": {
    "id": "d-eternal-life",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2098,7 +2098,7 @@
   },
   "What are the signs before the Second Coming?": {
    "id": "d-signs",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2106,7 +2106,7 @@
   },
   "Will Christ appear more than once before His Second Coming?": {
    "id": "d-appearings",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2114,7 +2114,7 @@
   },
   "The Unforgivable Sin: What Is Blasphemy Against the Holy Ghost?": {
    "id": "d-unforgivable",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2122,7 +2122,7 @@
   },
   "Faith and Works: Why Paul and James Agree": {
    "id": "d-paul-james",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2130,7 +2130,7 @@
   },
   "How will everyone be judged?": {
    "id": "d-judgment",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2138,7 +2138,7 @@
   },
   "What does it mean to be born again?": {
    "id": "d-born-again",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2146,7 +2146,7 @@
   },
   "What is the difference between justification and sanctification?": {
    "id": "d-justified",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2154,7 +2154,7 @@
   },
   "If the Bible Is Complete, Why Does God Continue to Reveal His Word?": {
    "id": "d-bible-complete",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2162,7 +2162,7 @@
   },
   "What can a single person do who wants to marry and cannot?": {
    "id": "t-single",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2170,7 +2170,7 @@
   },
   "Do the Curse of Cain or the Curse of Ham apply to certain races?": {
    "id": "t-race",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2178,7 +2178,7 @@
   },
   "What does \"pure and delightsome\" mean in 2 Nephi 30:6?": {
    "id": "d-delightsome",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2186,7 +2186,7 @@
   },
   "Has the Church officially rejected the teaching that dark skin is a sign of divine disfavor?": {
    "id": "d-skin",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2194,7 +2194,7 @@
   },
   "What does the Bible actually teach about life after death?": {
    "id": "d-after-death",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2202,7 +2202,7 @@
   },
   "What Was the Relationship Between Freemasonry and the Temple Endowment?": {
    "id": "d-masonry",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2210,7 +2210,7 @@
   },
   "What does it mean to make one's calling and election sure?": {
    "id": "d-election",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2218,7 +2218,7 @@
   },
   "What is the final state of the earth?": {
    "id": "d-earth-end",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2226,7 +2226,7 @@
   },
   "Will everyone be resurrected?": {
    "id": "d-everyone-rises",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2234,7 +2234,7 @@
   },
   "What are Babylon and Zion?": {
    "id": "d-babylon",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2242,7 +2242,7 @@
   },
   "What is the significance of Jerusalem in the Bible and in the last days?": {
    "id": "d-jerusalem",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2250,7 +2250,7 @@
   },
   "Why are sexual relations reserved for marriage? Is that outdated?": {
    "id": "d-kept-for-marriage",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2258,7 +2258,7 @@
   },
   "What does the Bible teach about the role of women in the Church?": {
    "id": "d-women-bible",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2266,7 +2266,7 @@
   },
   "Does the Book of Mormon Violate the Bible's Warning Against Adding to Scripture?": {
    "id": "t-another-book",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2274,7 +2274,7 @@
   },
   "Why Are the Book of Mormon, Doctrine and Covenants and Pearl of Great Price Needed Alongside the Bible?": {
    "id": "d-more-scripture",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2282,7 +2282,7 @@
   },
   "Is the Book of Mormon Another Witness of Jesus Christ Alongside the Bible?": {
    "id": "d-another-witness",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2290,7 +2290,7 @@
   },
   "Did Jesus Christ Visit the Ancient Americas? What Does the Bible Say?": {
    "id": "t-visit",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2298,7 +2298,7 @@
   },
   "Where Did the Book of Mormon Events Take Place? What Do We Actually Know About Its Geography?": {
    "id": "d-geography",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2306,7 +2306,7 @@
   },
   "Do DNA and Archaeology Disprove the Book of Mormon's Account of Ancient Peoples?": {
    "id": "d-dna",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2314,7 +2314,7 @@
   },
   "What Were the Kinderhook Plates, and What Do They Reveal About Joseph Smith's Translation?": {
    "id": "d-kinderhook",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2322,7 +2322,7 @@
   },
   "Why Has Archaeology Not Confirmed the Major Battles Described in the Book of Mormon?": {
    "id": "t-proof",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2330,7 +2330,7 @@
   },
   "Did Horses, Steel and Silk Exist in Ancient America? Understanding the Book of Mormon's References": {
    "id": "d-horses",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2338,7 +2338,7 @@
   },
   "Are Native Americans Descendants of Book of Mormon Peoples? What Does the Church Actually Teach?": {
    "id": "t-peoples",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2346,7 +2346,7 @@
   },
   "If God Commanded Plural Marriage, Why Does the Book of Mormon Condemn It?": {
    "id": "d-jacob-two",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2354,7 +2354,7 @@
   },
   "Why was plural marriage stopped if it was once allowed?": {
    "id": "t-plural",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2362,7 +2362,7 @@
   },
   "Why Did Joseph Smith Run for President in 1844?": {
    "id": "t-candidate",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2370,7 +2370,7 @@
   },
   "What does scripture teach about marriage, and how should people with same-sex attraction be treated?": {
    "id": "t-attraction",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2378,7 +2378,7 @@
   },
   "Why is acting on same-sex attraction called a sin, but not the attraction itself?": {
    "id": "d-attraction-act",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2386,7 +2386,7 @@
   },
   "What is the position on gender identity and transgender people?": {
    "id": "t-identity",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2394,7 +2394,7 @@
   },
   "What is the purpose of Church discipline?": {
    "id": "t-discipline",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2402,7 +2402,7 @@
   },
   "Why are some traditional Christian practices not observed the same way in every church?": {
    "id": "d-customs",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2410,7 +2410,7 @@
   },
   "Why do some Christian churches mix Old and New Testament practices inconsistently?": {
    "id": "t-traditions",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2418,7 +2418,7 @@
   },
   "Why do some Christians not use the Apostles' Creed or the Nicene Creed?": {
    "id": "d-creed",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2426,7 +2426,7 @@
   },
   "Why are church leaders called President or Bishop? What does the Bible say about titles?": {
    "id": "d-titles",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2434,7 +2434,7 @@
   },
   "Why do some churches not use the title Reverend for their clergy?": {
    "id": "t-titles",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2442,7 +2442,7 @@
   },
   "Why do missionaries focus on conversion and not only on helping people?": {
    "id": "d-bread-and-word",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2450,7 +2450,7 @@
   },
   "Why do missionaries give so much of their time to this work? Is it extreme?": {
    "id": "d-two-years",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2458,7 +2458,7 @@
   },
   "Why is missionary work usually done one person at a time and not through crusades or street preaching?": {
    "id": "d-by-one",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2466,7 +2466,7 @@
   },
   "What should a person expect when missionaries visit?": {
    "id": "t-missionaries",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2474,7 +2474,7 @@
   },
   "Why are church meetings structured and scheduled?": {
    "id": "t-order",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2482,7 +2482,7 @@
   },
   "Why are the terms Stake and Ward used?": {
    "id": "d-stake-ward",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2490,7 +2490,7 @@
   },
   "What does the Bible say about divorce and remarriage? Does God forgive broken marriages?": {
    "id": "t-divorce",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2498,7 +2498,7 @@
   },
   "Is divorce ever right? What is \"just cause\"?": {
    "id": "d-divorce",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2506,7 +2506,7 @@
   },
   "What does forgiveness require in a marriage that has been hurt?": {
    "id": "d-marriage-hurt",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2514,7 +2514,7 @@
   },
   "What does scripture say about adultery and rebuilding trust after infidelity?": {
    "id": "t-trust",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2522,7 +2522,7 @@
   },
   "How should a person respond to abuse in the home, and does forgiveness mean staying?": {
    "id": "t-safe-home",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2530,7 +2530,7 @@
   },
   "What do the scriptures say about family planning and having children?": {
    "id": "t-having-children",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2538,7 +2538,7 @@
   },
   "Is intimacy in marriage only for having children?": {
    "id": "d-married-love",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2546,7 +2546,7 @@
   },
   "Should mothers work outside the home?": {
    "id": "t-mothers",
-   "v": 4,
+   "v": 5,
    "langs": [
     "en",
     "fr"
@@ -2554,7 +2554,7 @@
   },
   "What does scripture teach about abortion?": {
    "id": "t-unborn",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2562,7 +2562,7 @@
   },
   "How are tithing and fast offerings used?": {
    "id": "t-offering",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2570,7 +2570,7 @@
   },
   "What is the origin of tithing, and is 10% the correct amount for Christians today?": {
    "id": "d-tenth",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2578,7 +2578,7 @@
   },
   "What does the Bible say about wealth, and is the prosperity gospel scriptural?": {
    "id": "t-wealth",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2586,7 +2586,7 @@
   },
   "What is asked in a temple recommend interview?": {
    "id": "t-recommend",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2594,7 +2594,7 @@
   },
   "How are children named and blessed in the Church?": {
    "id": "t-naming",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2602,7 +2602,7 @@
   },
   "Understanding Revelation: Its Symbols, Visions and Message": {
    "id": "t-revelation",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2610,7 +2610,7 @@
   },
   "Why Did God Command Violence in the Old Testament?": {
    "id": "t-violence",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2618,7 +2618,7 @@
   },
   "Bible Contradictions: Do the Different Accounts Really Disagree?": {
    "id": "t-accounts",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2626,7 +2626,7 @@
   },
   "Does the Bible Support Slavery? Understanding the Scriptural Context": {
    "id": "t-slavery",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2634,7 +2634,7 @@
   },
   "Blood Atonement: Can Anyone Pay for Sin with Their Own Blood?": {
    "id": "t-blood",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2642,7 +2642,7 @@
   },
   "Must Church Leaders Be Married? What Does the Bible Teach?": {
    "id": "t-married-leaders",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2650,7 +2650,7 @@
   },
   "What is truth, and how can anyone know it?": {
    "id": "t-truth",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2658,7 +2658,7 @@
   },
   "What roles does Jesus Christ fill in our salvation?": {
    "id": "t-roles",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2666,7 +2666,7 @@
   },
   "What is the purpose of life on earth?": {
    "id": "t-purpose",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2674,7 +2674,7 @@
   },
   "What is the plan of happiness, and where do families fit?": {
    "id": "d-plan",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2682,7 +2682,7 @@
   },
   "Did God create the earth out of nothing?": {
    "id": "t-creation",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2690,7 +2690,7 @@
   },
   "How is faith different from belief?": {
    "id": "t-faith",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2698,7 +2698,7 @@
   },
   "What are the steps of true repentance?": {
    "id": "t-repent",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2706,7 +2706,7 @@
   },
   "Why should repentance not be put off?": {
    "id": "d-not-tomorrow",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2714,7 +2714,7 @@
   },
   "What are the gifts of the Spirit?": {
    "id": "t-gifts",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2722,7 +2722,7 @@
   },
   "Is speaking in tongues required as evidence of receiving the Holy Ghost?": {
    "id": "t-tongues",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2730,7 +2730,7 @@
   },
   "Why do some churches not speak in tongues like others do?": {
    "id": "t-tongues",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2738,7 +2738,7 @@
   },
   "Why does God give commandments?": {
    "id": "t-commands",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2746,7 +2746,7 @@
   },
   "Why is water used in the sacrament instead of wine?": {
    "id": "t-sacrament",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2754,7 +2754,7 @@
   },
   "Who may take the sacrament, and how should one prepare?": {
    "id": "d-table",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2762,7 +2762,7 @@
   },
   "Why is the sacrament taken every Sunday? Isn't that too frequent?": {
    "id": "d-every-sunday",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2770,7 +2770,7 @@
   },
   "Why is the Lord's Supper not observed with fermented wine? Didn't Christ use wine at the Last Supper?": {
    "id": "t-sacrament",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2778,7 +2778,7 @@
   },
   "Why do men dress in white attire to administer the sacrament? Where is that in the Bible?": {
    "id": "t-white",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2786,7 +2786,7 @@
   },
   "How should the Sabbath be kept, and what blessings come from it?": {
    "id": "t-sabbath",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2794,7 +2794,7 @@
   },
   "Why do members not buy and sell on Sunday, yet they pay for transportation?": {
    "id": "d-sunday-buying",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2802,7 +2802,7 @@
   },
   "Why is Fast Sunday held once a month? Where is that in the Bible?": {
    "id": "t-fasting",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2810,7 +2810,7 @@
   },
   "Was the Lord's Prayer meant to be repeated word for word?": {
    "id": "t-prayer-words",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2818,7 +2818,7 @@
   },
   "Why is worship quiet in some Sunday meetings, without dancing and singing aloud, compared to other churches?": {
    "id": "t-worship",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2826,7 +2826,7 @@
   },
   "Why don't members clap hands in Church meetings?": {
    "id": "d-quiet",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2834,7 +2834,7 @@
   },
   "Why don't the women in the church cover their hair with cloth, as directed by the Bible?": {
    "id": "t-head",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2842,7 +2842,7 @@
   },
   "Why do some women not cover their heads while attending Sunday meetings?": {
    "id": "t-head",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2850,7 +2850,7 @@
   },
   "Why do some men always clean-shave? Is that part of doctrine? In the Bible, people kept beards.": {
    "id": "t-beard",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2858,7 +2858,7 @@
   },
   "Why Did Jesus Christ Wash His Disciples' Feet?": {
    "id": "t-feet",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2866,7 +2866,7 @@
   },
   "Why did God ordain marriage and family?": {
    "id": "t-husband-wife",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2874,7 +2874,7 @@
   },
   "What are the duties of husbands and wives?": {
    "id": "d-husband-wife",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2882,7 +2882,7 @@
   },
   "How should parents teach and discipline children?": {
    "id": "t-parents",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2890,7 +2890,7 @@
   },
   "Why should children honour their parents?": {
    "id": "t-honour",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2898,7 +2898,7 @@
   },
   "Can a single parent still raise a gospel-centered home?": {
    "id": "t-single-parent",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2906,7 +2906,7 @@
   },
   "What will the Millennium be like?": {
    "id": "t-millennium",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2914,7 +2914,7 @@
   },
   "Will everyone join the Church during the Millennium?": {
    "id": "d-millennium-faith",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -2922,7 +2922,7 @@
   },
   "Why does modesty in dress matter to God?": {
    "id": "t-modesty",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2930,7 +2930,7 @@
   },
   "What is wrong with living together before marriage?": {
    "id": "t-together",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2938,7 +2938,7 @@
   },
   "Why are movies, music and online content a spiritual concern?": {
    "id": "t-media",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2946,7 +2946,7 @@
   },
   "How should a person choose a spouse? Does God choose for us?": {
    "id": "t-spouse",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2954,7 +2954,7 @@
   },
   "Why is dating before a certain age discouraged?": {
    "id": "t-dating",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2962,7 +2962,7 @@
   },
   "What is the right way to handle money in marriage, and why avoid debt?": {
    "id": "t-money",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2970,7 +2970,7 @@
   },
   "How can couples resolve disagreements and communicate well?": {
    "id": "t-disagree",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2978,7 +2978,7 @@
   },
   "Why does the Lord warn so strongly against anger and a violent temper?": {
    "id": "t-anger",
-   "v": 3,
+   "v": 4,
    "langs": [
     "en",
     "fr"
@@ -2986,7 +2986,7 @@
   },
   "How did the worship of Mary enter Christianity, and what does scripture actually teach about her?": {
    "id": "t-mary",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -2994,7 +2994,7 @@
   },
   "What is the origin of Purgatory, and what does the Bible actually say about the state of the dead?": {
    "id": "d-purgatory",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -3002,7 +3002,7 @@
   },
   "Where did the image of hell as eternal fire come from, and what does the Bible actually teach?": {
    "id": "t-hell",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3010,7 +3010,7 @@
   },
   "What is the origin of Christmas, and is December 25 the actual birth date of Christ?": {
    "id": "t-christmas",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3018,7 +3018,7 @@
   },
   "What is the origin of Easter, and what does the resurrection mean for Christians?": {
    "id": "t-easter",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3026,7 +3026,7 @@
   },
   "Did Jesus Christ really rise physically from the dead? What is the evidence?": {
    "id": "t-evidence",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3034,7 +3034,7 @@
   },
   "Did Jesus Christ really exist? What is the evidence?": {
    "id": "d-he-lived",
-   "v": 1,
+   "v": 2,
    "langs": [
     "en",
     "fr"
@@ -3042,7 +3042,7 @@
   },
   "Who wrote the Bible, and how was it assembled?": {
    "id": "t-bible",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3050,7 +3050,7 @@
   },
   "What is Africa's place in the history of Christianity?": {
    "id": "t-africa",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3058,7 +3058,7 @@
   },
   "What is the origin of the cross as a Christian symbol, and why do some churches not use it?": {
    "id": "t-cross",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3066,7 +3066,7 @@
   },
   "Why do some Christians not use the cross as a symbol of faith?": {
    "id": "t-cross",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3074,7 +3074,7 @@
   },
   "What were the Crusades, and what do they mean for Christians today?": {
    "id": "t-crusades",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"
@@ -3082,7 +3082,7 @@
   },
   "Why Do Similar Rites Appear in So Many Ancient Religions?": {
    "id": "t-rites",
-   "v": 2,
+   "v": 3,
    "langs": [
     "en",
     "fr"

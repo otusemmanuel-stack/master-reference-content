@@ -1,7 +1,7 @@
 {
  "v": 1,
  "en": {
-  "title": "What people often get wrong",
+  "title": "Common misunderstandings",
   "intro": "Here is what some people say, and what scripture shows.",
   "cards": [
    {
@@ -25,11 +25,11 @@
   ],
   "closing": {
    "label": "WHAT THIS MEANS",
-   "text": "You are not one voice in a crowd to Him. The Father knows the sound of yours, and He answers in the name of Jesus Christ."
+   "text": "You are not one voice in a crowd to Him. The Father knows the sound of yours, and you can come to Him in the name of Jesus Christ at any hour."
   }
  },
  "fr": {
-  "title": "Ce que l’on confond souvent",
+  "title": "Malentendus courants",
   "intro": "Voici ce que certains disent, et ce que montrent les Écritures.",
   "cards": [
    {
@@ -53,7 +53,7 @@
   ],
   "closing": {
    "label": "CE QUE CELA SIGNIFIE",
-   "text": "Pour lui, vous n’êtes pas une voix dans la foule. Le Père connaît la vôtre, et il répond au nom de Jésus-Christ."
+   "text": "Pour lui, vous n’êtes pas une voix dans la foule. Le Père connaît la vôtre, et vous pouvez vous adresser à lui au nom de Jésus-Christ à toute heure."
   }
  }
 }
