@@ -85,7 +85,7 @@
       },
       "items": {
         "en": [
-          "New: Serve. The middle button at the bottom opens Mission, I Am Wondering, the study modes and your Journal",
+          "New: Serve. The middle button at the bottom opens Mission, I Am Wondering, your Journal and Sacrament meeting",
           "New: Inbox. The bell on Home opens your Inbox. It holds app updates, quiz wins, badges, your Sunday summary and the daily scripture reminder. Tap the bin to remove one, or tap Clear all",
           "New: A gold number on the bell shows how many items you have not seen yet",
           "New: Sunday summary card. It sits where the search bar is. Tap it once and it goes away",
@@ -96,7 +96,7 @@
           "New: Search by voice with the microphone, or choose where to search: Everything, Questions or Sections"
         ],
         "fr": [
-          "Nouveau : Servir. Le bouton du milieu, en bas, ouvre Mission, Je me pose une question, les modes d'étude et votre journal",
+          "Nouveau : Servir. Le bouton du milieu, en bas, ouvre Mission, Je me pose une question, votre journal et Réunion de Sainte-Cène",
           "Nouveau : Boîte de réception. La cloche de l'accueil ouvre votre boîte de réception. Elle garde les mises à jour, les quiz réussis, les badges, votre résumé du dimanche et le rappel d'Écriture du jour. Touchez la corbeille pour en retirer un, ou touchez Tout effacer",
           "Nouveau : Un nombre doré sur la cloche indique combien d'éléments vous n'avez pas encore vus",
           "Nouveau : Carte du résumé du dimanche. Elle prend la place de la barre de recherche. Touchez-la une fois et elle disparaît",
@@ -243,14 +243,14 @@
           "New: Teach Mode: one step on each screen, an example under every Say, and an alert when time runs short",
           "New: Meeting Criticism: answers in Teaching Tools on the Mission home",
           "Better: Common questions open on top of the Mission page, and verses open with a tap, so you stay where you are teaching",
-          "Better: Mission, Youth and YSA are remembered when you reopen the app. Back goes to the normal Home first"
+          "Better: Mission is remembered when you reopen the app. Back goes to the normal Home first"
         ],
         "fr": [
           "Nouveau : Mode Mission : un enseignement sur chaque sujet, avec des questions à poser, des Écritures expliquées et les étapes de la prochaine visite",
           "Nouveau : Mode Enseigner : une étape par écran, un exemple sous chaque « Dire » et une alerte quand le temps manque",
           "Nouveau : Faire face à la critique : des réponses dans Outils d'enseignement, sur l'accueil Mission",
           "Amélioré : Les questions courantes s'ouvrent par-dessus la page Mission et les versets s'ouvrent d'un toucher, pour rester là où vous enseignez",
-          "Amélioré : Mission, Jeunes et JA sont mémorisés quand vous rouvrez l'application. Retour ramène d'abord à l'accueil normal"
+          "Amélioré : Mission est mémorisé quand vous rouvrez l'application. Retour ramène d'abord à l'accueil normal"
         ]
       }
     },
