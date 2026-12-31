@@ -1,100 +1,37 @@
 [
 [
-"heart",
-"Why does the Bible say God is a Spirit if He also has a body?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"heart",
-"Why does the Bible say God is a Spirit if He also has a body?",
+"michael",
+"If Christ Established One Church, Why Are There So Many Churches Today?",
 0.67,
-"Prophets saw God.",
-"Prophet saw God."
+"One Lord, one faith, one baptism.",
+"1 Lord, 1 faith, 1 baptism."
 ],
 [
 "michael",
-"Did Joseph Smith Really See God the Father and Jesus Christ?",
-0.67,
-"Acts 7:55–56",
-"Act 7 verses 55 to 56"
-],
-[
-"michael",
-"Is Intelligence Eternal? What Did God Reveal?",
-0.71,
-"thou wast chosen before thou wast born.",
-"Thou was chosen before thou was born."
+"If Christ Established One Church, Why Are There So Many Churches Today?",
+0.33,
+"Acts 20:29–30",
+"X20 vs. 29 to 30"
 ],
 [
 "heart",
-"Did Joseph Smith Really See God the Father and Jesus Christ?",
+"If Christ Established One Church, Why Are There So Many Churches Today?",
 0.67,
-"Acts 7:55–56",
-"Act 7, verses 55 to 56."
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"Jacob said,",
-"Jacob Senn"
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"but now mine eye seeth thee.",
-"But now mine I see the"
-],
-[
-"michael",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.67,
-"The Son is",
-"The sun is."
-],
-[
-"michael",
-"Why does the Bible say God is a Spirit if He also has a body?",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
-],
-[
-"michael",
-"Why does the Bible say God is a Spirit if He also has a body?",
-0.67,
-"Prophets saw God.",
-"\"Profit saw God.\""
+"One Lord, one faith, one baptism.",
+"1 Lord, 1 faith, 1 baptism."
 ],
 [
 "heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.73,
-"male and female created he them.",
-"Male and female created he/them."
+"If Christ Established One Church, Why Are There So Many Churches Today?",
+0.33,
+"Acts 20:29–30",
+"Ax 20 vs. 29 to 30"
 ],
 [
 "heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.5,
-"but now mine eye seeth thee.",
-"But now mine I see the"
-],
-[
-"heart",
-"Does God Have a Body? Understanding the Bible's Description of God.",
-0.67,
-"The Son is",
-"The sun is."
+"If Christ Established One Church, Why Are There So Many Churches Today?",
+0.62,
+"except there come a falling away first.",
+"Except they're coming falling away first."
 ]
 ]
