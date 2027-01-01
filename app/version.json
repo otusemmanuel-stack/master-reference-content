@@ -1,6 +1,6 @@
 {
   "code": 0,
-  "name": "",
+  "name": "2.2.7",
   "required": false,
   "minCode": 0,
   "notes": {
@@ -58,6 +58,7 @@
           "New: Audio lessons. Open a topic and tap Listen to this topic. Lessons are in English for now. Save one to hear it with no internet",
           "New: Read along, saved places, a sleep timer and soft music in the audio lessons",
           "New: Journeys. Study Jesus Christ, the Restoration, the temple and more, about three minutes a day",
+          "New: A reminder for your journey. After you finish a day, choose when to be reminded of the next one",
           "New: Search the Scriptures. Follow one question through scripture, one day at a time, like who Melchizedek was",
           "New: Keyboard Tunes in Music: hymn tunes without singing, for quiet study",
           "New: Choose how the music sounds: Natural, Deeper bass, Clearer voices, Soft or Original",
@@ -69,6 +70,7 @@
           "Nouveau : Leçons audio. Ouvrez un thème et touchez Écouter ce thème. Les leçons sont en anglais pour le moment. Enregistrez-en une pour l'écouter sans internet",
           "Nouveau : Suivre le texte, passages gardés, minuterie de sommeil et musique douce dans les leçons audio",
           "Nouveau : Parcours. Étudiez Jésus-Christ, le Rétablissement, le temple et plus encore, environ trois minutes par jour",
+          "Nouveau : Un rappel pour votre parcours. Après avoir terminé un jour, choisissez quand on vous rappelle le suivant",
           "Nouveau : Sondez les Écritures. Suivez une question dans les Écritures, un jour à la fois, par exemple qui était Melchisédek",
           "Nouveau : Au clavier, dans Musique : des mélodies de cantiques sans chant, pour étudier au calme",
           "Nouveau : Choisissez le son de la musique : Naturel, Basses profondes, Voix plus claires, Doux ou Original",
@@ -110,6 +112,30 @@
     },
     {
       "title": {
+        "en": "Sacrament meeting",
+        "fr": "Réunion de Sainte-Cène"
+      },
+      "items": {
+        "en": [
+          "New: Plan a sacrament meeting part by part. Open Serve, then Sacrament meeting",
+          "New: See who is taking part, who was asked and who accepted",
+          "New: Next four Sundays shows who is speaking and what is still missing",
+          "New: Follow the meeting with the time left for each part",
+          "New: Share the agenda as PDF, Word or text, or print it, with a program for the members",
+          "New: Plan a baptismal service"
+        ],
+        "fr": [
+          "Nouveau : Préparez une réunion de Sainte-Cène partie par partie. Ouvrez Servir, puis Réunion de Sainte-Cène",
+          "Nouveau : Voyez qui participe, qui a été invité et qui a accepté",
+          "Nouveau : Les quatre prochains dimanches montrent qui parle et ce qui manque encore",
+          "Nouveau : Suivez la réunion avec le temps qui reste pour chaque partie",
+          "Nouveau : Partagez le programme en PDF, en Word ou en texte, ou imprimez-le, avec un programme pour les membres",
+          "Nouveau : Préparez un service de baptême"
+        ]
+      }
+    },
+    {
+      "title": {
         "en": "Look and feel",
         "fr": "Apparence"
       },
@@ -119,14 +145,16 @@
           "Better: Animations stop when Remove animations is on in your phone settings",
           "Better: The start screen is shorter, and shorter again after the first time you open the app",
           "Fixed: Christmas reminders no longer open with \"Merry Christmas\". They show the day's verse",
-          "New: Use real black, for OLED and AMOLED screens, whenever the app is dark"
+          "New: Use real black, for OLED and AMOLED screens, whenever the app is dark",
+          "Better: Settings slides open from the left"
         ],
         "fr": [
           "Nouveau : Thèmes : Clair, Sombre et Réglage du système, qui suit votre téléphone. Ils sont dans Paramètres",
           "Amélioré : Les animations s'arrêtent quand « Supprimer les animations » est activé dans les réglages de votre téléphone",
           "Amélioré : L'écran de démarrage est plus court, et encore plus court après la première ouverture",
           "Corrigé : Les rappels de Noël ne commencent plus par « Joyeux Noël ». Ils montrent le verset du jour",
-          "Nouveau : Utiliser le noir pur, pour les écrans OLED et AMOLED, quand l'application est sombre"
+          "Nouveau : Utiliser le noir pur, pour les écrans OLED et AMOLED, quand l'application est sombre",
+          "Amélioré : Les Paramètres s'ouvrent en glissant depuis la gauche"
         ]
       }
     },
@@ -140,6 +168,7 @@
           "New: Before and now. A question at the end of an answer. Come back later and see how your answer has changed. Only you see it",
           "New: Common mix-ups. A button under the Summary that opens a short list",
           "New: Same truth, another side. Related answers, closed until you tap",
+          "New: Criticism, in the bar of an answer. See what people may say, and how to answer",
           "New: Highlights. Select words in answers, the Bible and the Journal of Discourses. See them all in My Highlights",
           "New: Core doctrine tab in Mission mode, inside Gospel Foundations",
           "Better: Scripture quotes sit in a soft blue card and the words of Church leaders in a milk card, so the two are easy to tell apart",
@@ -151,6 +180,7 @@
           "Nouveau : Avant et maintenant. Une question à la fin d'une réponse. Revenez plus tard et voyez comment votre réponse a changé. Vous seul la voyez",
           "Nouveau : Confusions courantes. Un bouton sous le résumé qui ouvre une courte liste",
           "Nouveau : La même vérité, un autre angle. Des réponses liées, fermées jusqu'à ce que vous touchiez",
+          "Nouveau : Critiques, dans la barre d'une réponse. Voyez ce que les gens peuvent dire et comment répondre",
           "Nouveau : Surlignages. Sélectionnez des mots dans les réponses, la Bible et le Journal of Discourses. Retrouvez-les dans Mes surlignages",
           "Nouveau : Onglet Doctrines fondamentales en mode Mission, dans Fondements de l'Évangile",
           "Amélioré : Les citations d'Écriture sont dans une carte bleu doux et les paroles des dirigeants dans une carte couleur lait, pour les distinguer facilement",
@@ -243,14 +273,16 @@
           "New: Teach Mode: one step on each screen, an example under every Say, and an alert when time runs short",
           "New: Meeting Criticism: answers in Teaching Tools on the Mission home",
           "Better: Common questions open on top of the Mission page, and verses open with a tap, so you stay where you are teaching",
-          "Better: Mission is remembered when you reopen the app. Back goes to the normal Home first"
+          "Better: Mission is remembered when you reopen the app. Back goes to the normal Home first",
+          "Better: On the Mission home, the page now goes up from Class teaching and training, so you see more at once"
         ],
         "fr": [
           "Nouveau : Mode Mission : un enseignement sur chaque sujet, avec des questions à poser, des Écritures expliquées et les étapes de la prochaine visite",
           "Nouveau : Mode Enseigner : une étape par écran, un exemple sous chaque « Dire » et une alerte quand le temps manque",
           "Nouveau : Faire face à la critique : des réponses dans Outils d'enseignement, sur l'accueil Mission",
           "Amélioré : Les questions courantes s'ouvrent par-dessus la page Mission et les versets s'ouvrent d'un toucher, pour rester là où vous enseignez",
-          "Amélioré : Mission est mémorisé quand vous rouvrez l'application. Retour ramène d'abord à l'accueil normal"
+          "Amélioré : Mission est mémorisé quand vous rouvrez l'application. Retour ramène d'abord à l'accueil normal",
+          "Amélioré : Sur l'accueil Mission, la page monte maintenant à partir d'Enseignement et formation, pour en voir plus à la fois"
         ]
       }
     },
